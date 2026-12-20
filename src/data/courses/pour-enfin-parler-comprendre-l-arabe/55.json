@@ -1,0 +1,571 @@
+{
+ "n": 55,
+ "slug": "dialogue-11-la-priere",
+ "title": "Dialogue 11 : la prière",
+ "summary": "Les leçons du tome 1 de Médine étant terminées, l'enseignant poursuit avec les dialogues du livre al-ʿArabiyya bayna yadayk. Il révise le dialogue 10 sur le repas, puis explique le dialogue 11 entre Muṣṭafâ et Quṣayy, sur les cinq prières, le réveil et le travail de nuit. Il en tire les préfixes de la conjugaison et quelques mots d'usage courant.",
+ "sections": [
+  {
+   "title": "Introduction",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant espère qu'à ce stade on commence à comprendre des dialogues simples, et pour certains une partie du sermon du vendredi en arabe. Comprendre ne serait-ce que la moitié du sermon est déjà une réussite. Il rappelle que l'arabe est la langue qu'Allah a choisie pour la révélation du Coran. Les textes ont été choisis pour avancer au rythme des cours de grammaire : on y retrouve des mots et des règles déjà vus dans le tome de Médine."
+    }
+   ]
+  },
+  {
+   "title": "Révision du dialogue 10",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les questions vont toujours du français vers l'arabe. Si l'on sait traduire dans ce sens, l'inverse est facile."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "J'ai très faim.",
+       "La transcription ne garde que la fin, jiddan (très)."
+      ],
+      [
+       "Le déjeuner est sur la table.",
+       "al-ġadâʾu ʿalâ l-mâʾidati. Une table où l'on sert le repas s'appelle mâʾida."
+      ],
+      [
+       "Assieds-toi.",
+       "ijlis."
+      ],
+      [
+       "J'ai très soif.",
+       "anâ ʿaṭšânu."
+      ],
+      [
+       "Où sont les invités ?",
+       "La transcription ne garde que ayna (où)."
+      ],
+      [
+       "De la viande.",
+       "laḥmun."
+      ],
+      [
+       "Il s'assoit.",
+       "yajlisu. Pour « il », le verbe commence par yâʾ : yatakallamu (il parle), yaʾkulu (il mange)."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le dialogue 11",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Muṣṭafâ",
+       "أَيْنَ تُصَلِّي الصَّلَوَاتِ الْخَمْسَ؟",
+       "ayna tuṣallî ṣ-ṣalawâti l-ḫamsa ?",
+       "Où pries-tu les cinq prières ?"
+      ],
+      [
+       "Quṣayy",
+       "أُصَلِّي الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ فِي مَسْجِدِ بِلَالٍ",
+       "uṣallî ẓ-ẓuhra wa l-ʿaṣra wa l-maġriba wa l-ʿišâʾa fî masjidi Bilâlin",
+       "Je prie le ẓuhr, le ʿaṣr, le maġrib et le ʿišâʾ à la mosquée de Bilâl"
+      ],
+      [
+       "Muṣṭafâ",
+       "وَأَيْنَ تُصَلِّي الْفَجْرَ؟",
+       "wa ayna tuṣallî l-fajra ?",
+       "Et où pries-tu le fajr ?"
+      ],
+      [
+       "Quṣayy",
+       "أُصَلِّي الْفَجْرَ فِي الْبَيْتِ",
+       "uṣallî l-fajra fi l-bayti",
+       "Je prie le fajr à la maison"
+      ],
+      [
+       "Muṣṭafâ",
+       "هَلْ تَسْتَيْقِظُ مُتَأَخِّرًا؟",
+       "hal tastayqiẓu mutaʾaḫḫiran ?",
+       "Est-ce que tu te réveilles en retard ?"
+      ],
+      [
+       "Quṣayy",
+       "نَعَمْ، بَعْدَ صَلَاةِ الْفَجْرِ",
+       "naʿam, baʿda ṣalâti l-fajri",
+       "Oui, après la prière du fajr"
+      ],
+      [
+       "Muṣṭafâ",
+       "اسْتَيْقِظْ مُبَكِّرًا",
+       "istayqiẓ mubakkiran",
+       "Lève-toi tôt"
+      ],
+      [
+       "Quṣayy",
+       "لَا أَسْتَطِيعُ، أَعْمَلُ فِي اللَّيْلِ",
+       "lâ astaṭîʿu, aʿmalu fi l-layli",
+       "Je ne peux pas, je travaille la nuit"
+      ],
+      [
+       "Muṣṭafâ",
+       "ضَعِ الْمُنَبِّهَ بِجَانِبِكَ",
+       "ḍaʿi l-munabbiha bi-jânibika",
+       "Pose le réveil à côté de toi"
+      ],
+      [
+       "Quṣayy",
+       "هَذِهِ فِكْرَةٌ طَيِّبَةٌ، جَزَاكَ اللَّهُ خَيْرًا",
+       "hâḏihi fikratun ṭayyibatun, jazâka llâhu ḫayran",
+       "C'est une bonne idée, qu'Allah te récompense en bien"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "Les préfixes de la conjugaison",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Pour « je », le verbe commence par une hamza, prononcée a ou u selon le verbe : uṣallî (je prie), âkulu (je mange), atakallamu (je parle), aqûlu (je dis), ufaḍḍilu (je préfère), astayqiẓu (je me réveille), astaṭîʿu (je peux).",
+      "Pour « tu », il commence par un tâʾ, comme le t du français « tu » : tuṣallî, tastayqiẓu.",
+      "Pour « il », il commence par un yâʾ : yasmaʿu (il entend), yajlisu (il s'assoit)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Les noms des prières",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "aẓ-ẓuhr, al-ʿaṣr (avec un ṣâd), al-maġrib (le coucher du soleil), al-ʿišâʾ, al-fajr. Il ne faut pas confondre al-ʿišâʾ (la prière de la nuit) avec al-ʿašâʾ (le repas du soir, le dîner). aṣ-ṣalawât est le pluriel de ṣalât."
+    }
+   ]
+  },
+  {
+   "title": "Quelques points de grammaire",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "fî masjidi Bilâlin, fi l-bayti : après le ḥarf jarr fî, le nom est majrûr.",
+      "uṣallî l-fajra : le « a » final vient du complément d'objet direct, qui sera vu au niveau 3.",
+      "baʿda ṣalâti l-fajri : après les mots de temps et de lieu comme baʿda (après), qabla (avant), amâma (devant), ḫalfa (derrière), le mot suivant prend une kasra.",
+      "istayqiẓ (réveille-toi) et ḍaʿ (pose) sont à l'impératif, qui sera vu plus tard.",
+      "mutaʾaḫḫiran signifie « en retard », mubakkiran « tôt ».",
+      "bi-jânibika (à côté de toi, à un homme), bi-jânibiki (à une femme).",
+      "ḍaʿ signifie « pose ». Exemples : ḍaʿi l-qalama ʿalâ ṭ-ṭâwilati (pose le stylo sur la table), ḍaʿi l-kitâba ʿalâ l-maktabi (pose le livre sur le bureau). Le verbe waḍaʿa sert à dire mettre ou poser : waḍaʿtu l-kimâmata ʿalâ wajhî (j'ai mis le masque sur mon visage).",
+      "fikratun ṭayyibatun : une bonne idée.",
+      "jazâka llâhu ḫayran : jazâ est la récompense, ḫayr le bien."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le prénom Muṣṭafâ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Muṣṭafâ s'écrit avec un ṣâd et non un sîn."
+    }
+   ]
+  },
+  {
+   "title": "Mots illustrés",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Sous le dialogue, des images présentent les mots : aẓ-ẓuhr, al-ʿaṣr, al-maġrib, al-ʿišâʾ, waḍaʿa (poser), yasmaʿu (il entend), yaʿmalu (il travaille), yastayqiẓu (il se réveille), yastaṭîʿu (il peut), lâ astaṭîʿu (je ne peux pas), al-layl (la nuit), bi-jânibika, munabbih (réveil)."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "الْغَدَاءُ عَلَى الْمَائِدَةِ",
+   "tr": "al-ġadâʾu ʿalâ l-mâʾidati",
+   "fr": "le déjeuner est sur la table"
+  },
+  {
+   "ar": "اِجْلِسْ",
+   "tr": "ijlis",
+   "fr": "assieds-toi"
+  },
+  {
+   "ar": "أَنَا عَطْشَانُ",
+   "tr": "anâ ʿaṭšânu",
+   "fr": "j'ai très soif"
+  },
+  {
+   "ar": "لَحْمٌ",
+   "tr": "laḥmun",
+   "fr": "de la viande"
+  },
+  {
+   "ar": "يَجْلِسُ، يَتَكَلَّمُ، يَأْكُلُ",
+   "tr": "yajlisu, yatakallamu, yaʾkulu",
+   "fr": "il s'assoit, il parle, il mange"
+  },
+  {
+   "ar": "ضَعِ الْكِتَابَ عَلَى الْمَكْتَبِ",
+   "tr": "ḍaʿi l-kitâba ʿalâ l-maktabi",
+   "fr": "pose le livre sur le bureau"
+  },
+  {
+   "ar": "وَضَعْتُ الْكِمَامَةَ عَلَى وَجْهِي",
+   "tr": "waḍaʿtu l-kimâmata ʿalâ wajhî",
+   "fr": "j'ai mis le masque sur mon visage"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ṣalât, ṣalawât",
+   "ar": "صَلَاة، صَلَوَات",
+   "fr": "prière, prières"
+  },
+  {
+   "term": "uṣallî, tuṣallî",
+   "ar": "أُصَلِّي، تُصَلِّي",
+   "fr": "je prie, tu pries"
+  },
+  {
+   "term": "al-ʿišâʾ / al-ʿašâʾ",
+   "ar": "الْعِشَاء / الْعَشَاء",
+   "fr": "prière de la nuit / dîner"
+  },
+  {
+   "term": "istayqiẓ, astayqiẓu",
+   "ar": "اسْتَيْقِظْ، أَسْتَيْقِظُ",
+   "fr": "réveille-toi, je me réveille"
+  },
+  {
+   "term": "mubakkiran",
+   "ar": "مُبَكِّرًا",
+   "fr": "tôt"
+  },
+  {
+   "term": "lâ astaṭîʿu",
+   "ar": "لَا أَسْتَطِيعُ",
+   "fr": "je ne peux pas"
+  },
+  {
+   "term": "aʿmalu, al-ʿamal",
+   "ar": "أَعْمَلُ، الْعَمَل",
+   "fr": "je travaille, le travail"
+  },
+  {
+   "term": "al-layl",
+   "ar": "اللَّيْل",
+   "fr": "la nuit"
+  },
+  {
+   "term": "ḍaʿ, waḍaʿa",
+   "ar": "ضَعْ، وَضَعَ",
+   "fr": "pose, il a posé"
+  },
+  {
+   "term": "munabbih",
+   "ar": "مُنَبِّه",
+   "fr": "réveil"
+  },
+  {
+   "term": "bi-jânibika",
+   "ar": "بِجَانِبِكَ",
+   "fr": "à côté de toi"
+  },
+  {
+   "term": "fikra ṭayyiba",
+   "ar": "فِكْرَة طَيِّبَة",
+   "fr": "bonne idée"
+  },
+  {
+   "term": "mâʾida",
+   "ar": "مَائِدَة",
+   "fr": "table servie"
+  },
+  {
+   "term": "ġadâʾ",
+   "ar": "غَدَاء",
+   "fr": "déjeuner"
+  }
+ ],
+ "keyPoints": [
+  "Préfixes du verbe : hamza pour « je », tâʾ pour « tu », yâʾ pour « il ».",
+  "Les cinq prières : aẓ-ẓuhr, al-ʿaṣr, al-maġrib, al-ʿišâʾ, al-fajr. al-ʿišâʾ n'est pas al-ʿašâʾ (le dîner).",
+  "Après baʿda, qabla, amâma, ḫalfa, le nom suivant prend une kasra.",
+  "fikratun ṭayyibatun, jazâka llâhu ḫayran : deux formules d'usage courant."
+ ],
+ "cards": [
+  {
+   "term": "waḍaʿtu l-kimâmata ʿalâ wajhî",
+   "ar": "وَضَعْتُ الْكِمَامَةَ عَلَى وَجْهِي",
+   "fr": "j'ai mis le masque sur mon visage"
+  },
+  {
+   "term": "lâ astaṭîʿu",
+   "ar": "لَا أَسْتَطِيعُ",
+   "fr": "je ne peux pas"
+  },
+  {
+   "term": "bi-jânibika",
+   "ar": "بِجَانِبِكَ",
+   "fr": "à côté de toi"
+  },
+  {
+   "term": "mâʾida",
+   "ar": "مَائِدَة",
+   "fr": "table servie"
+  },
+  {
+   "term": "laḥmun",
+   "ar": "لَحْمٌ",
+   "fr": "de la viande"
+  },
+  {
+   "term": "uṣallî",
+   "ar": "أُصَلِّي",
+   "fr": "je prie"
+  },
+  {
+   "term": "ḍaʿi l-kitâba ʿalâ l-maktabi",
+   "ar": "ضَعِ الْكِتَابَ عَلَى الْمَكْتَبِ",
+   "fr": "pose le livre sur le bureau"
+  },
+  {
+   "term": "ṣalawât",
+   "ar": "صَلَوَات",
+   "fr": "prières"
+  },
+  {
+   "term": "aʿmalu",
+   "ar": "أَعْمَلُ",
+   "fr": "je travaille"
+  },
+  {
+   "term": "yajlisu, yatakallamu, yaʾkulu",
+   "ar": "يَجْلِسُ، يَتَكَلَّمُ، يَأْكُلُ",
+   "fr": "il s'assoit, il parle, il mange"
+  },
+  {
+   "term": "al-ġadâʾu ʿalâ l-mâʾidati",
+   "ar": "الْغَدَاءُ عَلَى الْمَائِدَةِ",
+   "fr": "le déjeuner est sur la table"
+  },
+  {
+   "term": "ḍaʿ",
+   "ar": "ضَعْ",
+   "fr": "pose"
+  },
+  {
+   "term": "al-ʿišâʾ",
+   "ar": "الْعِشَاء",
+   "fr": "prière de la nuit"
+  },
+  {
+   "term": "al-ʿamal",
+   "ar": "الْعَمَل",
+   "fr": "le travail"
+  },
+  {
+   "term": "munabbih",
+   "ar": "مُنَبِّه",
+   "fr": "réveil"
+  },
+  {
+   "term": "istayqiẓ",
+   "ar": "اسْتَيْقِظْ",
+   "fr": "réveille-toi"
+  },
+  {
+   "term": "ṣalât",
+   "ar": "صَلَاة",
+   "fr": "prière"
+  },
+  {
+   "term": "al-layl",
+   "ar": "اللَّيْل",
+   "fr": "la nuit"
+  },
+  {
+   "term": "ijlis",
+   "ar": "اِجْلِسْ",
+   "fr": "assieds-toi"
+  },
+  {
+   "term": "anâ ʿaṭšânu",
+   "ar": "أَنَا عَطْشَانُ",
+   "fr": "j'ai très soif"
+  },
+  {
+   "term": "fikra ṭayyiba",
+   "ar": "فِكْرَة طَيِّبَة",
+   "fr": "bonne idée"
+  },
+  {
+   "term": "waḍaʿa",
+   "ar": "وَضَعَ",
+   "fr": "il a posé"
+  },
+  {
+   "term": "ġadâʾ",
+   "ar": "غَدَاء",
+   "fr": "déjeuner"
+  },
+  {
+   "term": "mubakkiran",
+   "ar": "مُبَكِّرًا",
+   "fr": "tôt"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "أُصَلِّي",
+   "choices": [
+    "prière de la nuit",
+    "tôt",
+    "déjeuner",
+    "je prie"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "اسْتَيْقِظْ",
+   "choices": [
+    "pose",
+    "à côté de toi",
+    "réveille-toi",
+    "assieds-toi"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "وَضَعْتُ الْكِمَامَةَ عَلَى وَجْهِي",
+   "choices": [
+    "le déjeuner est sur la table",
+    "il s'assoit, il parle, il mange",
+    "pose le livre sur le bureau",
+    "j'ai mis le masque sur mon visage"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَعْمَلُ",
+   "choices": [
+    "table servie",
+    "réveil",
+    "il a posé",
+    "je travaille"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْعَمَل",
+   "choices": [
+    "le travail",
+    "je travaille",
+    "la nuit",
+    "il a posé"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "je travaille",
+   "choices": [
+    "مُبَكِّرًا",
+    "وَضَعَ",
+    "صَلَاة",
+    "أَعْمَلُ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "déjeuner",
+   "choices": [
+    "غَدَاء",
+    "اللَّيْل",
+    "مَائِدَة",
+    "وَضَعَ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "je prie",
+   "choices": [
+    "بِجَانِبِكَ",
+    "تُصَلِّي",
+    "أُصَلِّي",
+    "صَلَاة"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "al-ġadâʾu ʿalâ l-mâʾidati",
+   "choices": [
+    "أَنَا عَطْشَانُ",
+    "لَحْمٌ",
+    "الْغَدَاءُ عَلَى الْمَائِدَةِ",
+    "اِجْلِسْ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "anâ ʿaṭšânu",
+   "choices": [
+    "الْغَدَاءُ عَلَى الْمَائِدَةِ",
+    "اِجْلِسْ",
+    "أَنَا عَطْشَانُ",
+    "لَحْمٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ijlis",
+   "choices": [
+    "اِجْلِسْ",
+    "أَنَا عَطْشَانُ",
+    "الْغَدَاءُ عَلَى الْمَائِدَةِ",
+    "لَحْمٌ"
+   ],
+   "answer": 0
+  }
+ ]
+}

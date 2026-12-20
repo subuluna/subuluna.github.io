@@ -1,0 +1,728 @@
+{
+ "n": 54,
+ "slug": "cours-23-la-fatha-des-noms-interdits-de-tanwin",
+ "title": "Cours 23 : la fatha des noms interdits de tanwîn au cas indirect",
+ "summary": "Dernière leçon basée sur le tome 1 de Médine. L'enseignant complète la règle des noms interdits de tanwîn : au cas indirect, ils prennent une fatha au lieu d'une kasra, sauf s'ils ont l'article ou sont suivis d'un complément du nom. Il l'applique au texte de la leçon 23 et à quatre exercices, dont un qui combine cette règle avec le numéral de 3 à 10.",
+ "sections": [
+  {
+   "title": "Les deux particularités des noms interdits de tanwîn",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le cours précédent a fait le résumé des noms mamnûʿ min aṣ-ṣarf. L'enseignant pensait voir leur seconde particularité au niveau 3, mais elle est traitée dès maintenant. Ces noms :"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "n'acceptent pas de tanwîn.",
+      "ont pour voyelle finale la fatha quand ils sont au cas indirect (majrûr), au lieu de la kasra."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Exemple. On dit Ibrâhîmu tâjirun kabîrun (Ibrâhîm est un grand commerçant), sans difficulté. Mais dans hâḏâ kitâbu… (ceci est le livre de…), le complément du nom devrait prendre une kasra. Comme Ibrâhîm est interdit de tanwîn, on dit hâḏâ kitâbu Ibrâhîma. Il en va de même pour tous ces noms."
+    }
+   ]
+  },
+  {
+   "title": "L'exception : l'article ou l'annexion",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Si le nom interdit de tanwîn porte l'article, ou s'il est lui-même annexé à un complément (muḍâf), sa déclinaison redevient régulière et il prend la kasra au cas indirect :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "aṭ-ṭullâbu kaṯîrûna fi l-madârisi (les étudiants sont nombreux dans les écoles).",
+      "aṭ-ṭullâbu fî madârisinâ mujtahidûna (les étudiants de nos écoles sont appliqués)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon 23",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le texte est un dialogue en classe entre l'enseignant (al-mudarris) et des étudiants. L'enseignant du cours relève chaque nom interdit de tanwîn au cas indirect."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Réplique",
+      "Traduction et remarque"
+     ],
+     "rows": [
+      [
+       "L'enseignant",
+       "man anta yâ aḫî ?",
+       "Qui es-tu, mon frère ?"
+      ],
+      [
+       "Aḥmad",
+       "anâ ṭâlibun jadîdun.",
+       "Je suis un nouvel étudiant."
+      ],
+      [
+       "L'enseignant",
+       "mâ smuka ?",
+       "Quel est ton nom ?"
+      ],
+      [
+       "Aḥmad",
+       "ismî Aḥmadu.",
+       "Je m'appelle Aḥmad."
+      ],
+      [
+       "L'enseignant",
+       "min ayna anta ?",
+       "D'où es-tu ?"
+      ],
+      [
+       "Aḥmad",
+       "anâ min Bâkistâna.",
+       "Je suis du Pakistan. On ne dit pas min Bâkistâni, car le nom est interdit de tanwîn."
+      ],
+      [
+       "L'enseignant",
+       "ʿindî sabʿatu dafâtira. li-man hiya ?",
+       "J'ai sept cahiers. À qui sont-ils ? dafâtir est interdit de tanwîn, donc dafâtira et non dafâtiri."
+      ],
+      [
+       "ʿAbbâs",
+       "hâti yâ ustâḏu. hâḏâ lî, wa hâḏâ li-Muḥammadin, wa hâḏâ li-Ḥâmidin, wa hâḏâ li-Ibrâhîma, wa hâḏâ li-ʿUṯmâna, wa hâḏâ li-Yûsufa, wa hâḏâ li-Ṭalḥata.",
+       "Donne, professeur. Celui-ci est à moi, à Muḥammad, à Ḥâmid, à Ibrâhîm, à ʿUṯmân, à Yûsuf, à Ṭalḥa. hâti (donne-moi) sera vu plus tard. li marque l'appartenance et rend le nom majrûr : kasra pour Muḥammad et Ḥâmid, fatha pour les noms interdits de tanwîn."
+      ],
+      [
+       "L'enseignant",
+       "a-hâḏâ kitâbuka yâ Muḥammadu ?",
+       "Est-ce ton livre, Muḥammad ?"
+      ],
+      [
+       "Muḥammad",
+       "lâ, hâḏâ kitâbu Ḥamzata.",
+       "Non, c'est le livre de Ḥamza. Ḥamza est interdit de tanwîn."
+      ],
+      [
+       "L'enseignant",
+       "ayna ʿAliyyun yâ iḫwân ?",
+       "Où est ʿAlî, mes frères ?"
+      ],
+      [
+       "Ḥâmid",
+       "ḏahaba ilâ r-Riyâḍi.",
+       "Il est allé à Riyad."
+      ],
+      [
+       "L'enseignant",
+       "wa ayna Yaʿqûbu ?",
+       "Et où est Yaʿqûb ?"
+      ],
+      [
+       "Ḥâmid",
+       "ḏahaba ilâ Makkata.",
+       "Il est allé à La Mecque. Après ilâ on attendrait une kasra, mais Makka porte la marque du féminin."
+      ],
+      [
+       "L'enseignant",
+       "ayna Isḥâqu ?",
+       "Où est Isḥâq ? Nom non arabe, interdit de tanwîn."
+      ],
+      [
+       "Un étudiant",
+       "ḫaraja ilâ l-mudîri.",
+       "Il est sorti, chez le directeur."
+      ],
+      [
+       "L'enseignant",
+       "matâ ḫaraja ?",
+       "Quand est-il sorti ? ḫaraja est au passé, comme ḏahaba, faʿala, qâla."
+      ],
+      [
+       "Muḥammad",
+       "ḫaraja qabla ḫamsi daqâʾiqa.",
+       "Il est sorti il y a cinq minutes. Après qabla vient une kasra (ḫamsi), et daqâʾiq, interdit de tanwîn, prend la fatha."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : observer les exemples",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est taʾammal al-amṯila (observe attentivement les exemples). Le livre met en regard un nom ordinaire et un nom interdit de tanwîn :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nom ordinaire",
+      "Nom interdit de tanwîn"
+     ],
+     "rows": [
+      [
+       "min Muḥammadin",
+       "min Zaynaba"
+      ],
+      [
+       "ilâ Muḥammadin",
+       "ilâ Zaynaba"
+      ],
+      [
+       "li-Muḥammadin",
+       "li-Zaynaba"
+      ],
+      [
+       "kitâbu Muḥammadin",
+       "kitâbu Zaynaba"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : lire et écrire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est iqraʾ wa-ktub (lis et écris), qui sert aussi d'exercice d'écriture. Les vingt phrases sont dans le tableau des exemples ci-dessous. Pour chacune, l'enseignant repère le ḥarf jarr ou le complément du nom et vérifie si le nom prend la kasra ou la fatha."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : donner la terminaison",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut lire chaque mot et écrire sa terminaison. Les réponses de l'enseignant :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Âminatu, min Âminata (nom propre féminin).",
+      "li-Aḥmada, Aḥmadu (schème afʿal).",
+      "min Bâkistâna, Bâkistânu (nom non arabe).",
+      "li-Ḫadîjata (nom propre féminin).",
+      "Lundunu, ilâ Baġdâda, Isṭanbûlu (noms non arabes).",
+      "fî Makkata, Juddatu.",
+      "masâjidu, fî madârisa (schème du pluriel).",
+      "Yaʿqûbu, li-Isḥâqa (noms non arabes).",
+      "Muʿâwiyatu, min Muʿâwiyata, par exemple aḫaḏtu hâḏâ min Muʿâwiyata (j'ai pris cela de Muʿâwiya).",
+      "li-ʿÂʾišata.",
+      "Muḥammadun, Ḫâlidun, min ʿAbbâsin (sans difficulté).",
+      "Nuʿmânu (alif et nûn)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : les nombres de 3 à 10 avec ces noms",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est d'écrire les numéraux de 3 à 10 et de faire de chaque mot donné leur dénombré. Les mots sont masjid, funduq, mindîl, miftâḥ, ṣadîq (camarade), zamîl (ami), kursî (masculins), et madrasa, daqîqa (féminins)."
+    },
+    {
+     "type": "p",
+     "text": "Les pluriels de ces mots sont tous interdits de tanwîn. Le dénombré, qui se comporte comme un complément du nom, prend donc une fatha au lieu de la kasra."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Dénombré masculin, numéral au féminin",
+      "Dénombré féminin, numéral au masculin"
+     ],
+     "rows": [
+      [
+       "ṯalâṯatu masâjida, ṯalâṯatu fanâdiqa, ṯalâṯatu manâdîla, ṯalâṯatu mafâtîḥa, ṯalâṯatu aṣdiqâʾa, ṯalâṯatu zumalâʾa, ṯalâṯatu karâsiyya",
+       "ṯalâṯu madârisa, ṯalâṯu daqâʾiqa"
+      ],
+      [
+       "arbaʿatu masâjida, arbaʿatu fanâdiqa… jusqu'à ʿašaratu masâjida",
+       "arbaʿu madârisa… ṯamânî madârisa, tisʿu daqâʾiqa, ʿašru daqâʾiqa"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour dire « dans dix minutes » (baʿda ʿašri daqâʾiqa), on n'emploie pas ʿašaratu, car daqâʾiq est féminin."
+    }
+   ]
+  },
+  {
+   "title": "Fin des cours sur le tome 1",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le lexique à la fin du livre reprend tous les mots du tome 1. Connaître 90 % de ces mots est déjà bien, 100 % est l'idéal. Il reste un ou deux dialogues pour terminer le niveau, puis viendra le niveau 3 avec le tome 2 de Médine."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "إِبْرَاهِيمُ تَاجِرٌ كَبِيرٌ",
+   "tr": "Ibrâhîmu tâjirun kabîrun",
+   "fr": "Ibrâhîm est un grand commerçant"
+  },
+  {
+   "ar": "هَذَا كِتَابُ إِبْرَاهِيمَ",
+   "tr": "hâḏâ kitâbu Ibrâhîma",
+   "fr": "ceci est le livre d'Ibrâhîm"
+  },
+  {
+   "ar": "الطُّلَّابُ كَثِيرُونَ فِي الْمَدَارِسِ",
+   "tr": "aṭ-ṭullâbu kaṯîrûna fi l-madârisi",
+   "fr": "les étudiants sont nombreux dans les écoles"
+  },
+  {
+   "ar": "الطُّلَّابُ فِي مَدَارِسِنَا مُجْتَهِدُونَ",
+   "tr": "aṭ-ṭullâbu fî madârisinâ mujtahidûna",
+   "fr": "les étudiants dans nos écoles sont appliqués"
+  },
+  {
+   "ar": "أَنَا مِنْ بَاكِسْتَانَ",
+   "tr": "anâ min Bâkistâna",
+   "fr": "je suis du Pakistan"
+  },
+  {
+   "ar": "عِنْدِي سَبْعَةُ دَفَاتِرَ، لِمَنْ هِيَ؟",
+   "tr": "ʿindî sabʿatu dafâtira, li-man hiya ?",
+   "fr": "j'ai sept cahiers, à qui sont-ils ?"
+  },
+  {
+   "ar": "خَرَجَ قَبْلَ خَمْسِ دَقَائِقَ",
+   "tr": "ḫaraja qabla ḫamsi daqâʾiqa",
+   "fr": "il est sorti il y a cinq minutes"
+  },
+  {
+   "ar": "هَذَا الْكِتَابُ لِمُحَمَّدٍ، وَذَلِكَ لِزَيْنَبَ",
+   "tr": "hâḏa l-kitâbu li-Muḥammadin, wa ḏâlika li-Zaynaba",
+   "fr": "ce livre est à Muḥammad, et celui-là à Zaynab"
+  },
+  {
+   "ar": "ذَهَبَ خَالِدٌ إِلَى أَحْمَدَ",
+   "tr": "ḏahaba Ḫâlidun ilâ Aḥmada",
+   "fr": "Ḫâlid est allé chez Aḥmad"
+  },
+  {
+   "ar": "ذَهَبَ أَبِي إِلَى مَكَّةَ، وَذَهَبَ عَمِّي إِلَى جُدَّةَ",
+   "tr": "ḏahaba abî ilâ Makkata, wa ḏahaba ʿammî ilâ Juddata",
+   "fr": "mon père est allé à La Mecque, et mon oncle à Djeddah"
+  },
+  {
+   "ar": "أُخْتُ مَرْوَانَ مَرِيضَةٌ",
+   "tr": "uḫtu Marwâna marîḍatun",
+   "fr": "la sœur de Marwân est malade"
+  },
+  {
+   "ar": "أَيْنَ زَوْجُ خَدِيجَةَ؟ هُوَ فِي لُنْدُنَ",
+   "tr": "ayna zawju Ḫadîjata ? huwa fî Lunduna",
+   "fr": "où est le mari de Ḫadîja ? Il est à Londres"
+  },
+  {
+   "ar": "سَيَّارَةُ حَامِدٍ جَدِيدَةٌ، وَسَيَّارَةُ إِبْرَاهِيمَ قَدِيمَةٌ",
+   "tr": "sayyâratu Ḥâmidin jadîdatun, wa sayyâratu Ibrâhîma qadîmatun",
+   "fr": "la voiture de Ḥâmid est neuve, celle d'Ibrâhîm est ancienne"
+  },
+  {
+   "ar": "بَيْتُ خَالِدٍ كَبِيرٌ، وَبَيْتُ أُسَامَةَ صَغِيرٌ",
+   "tr": "baytu Ḫâlidin kabîrun, wa baytu Usâmata ṣaġîrun",
+   "fr": "la maison de Ḫâlid est grande, celle d'Usâma est petite"
+  },
+  {
+   "ar": "أَيْنَ ذَهَبَ أَبُوكِ يَا لَيْلَى؟ ذَهَبَ إِلَى بَغْدَادَ",
+   "tr": "ayna ḏahaba abûki yâ Laylâ ? ḏahaba ilâ Baġdâda",
+   "fr": "où est parti ton père, Laylâ ? Il est parti à Bagdad"
+  },
+  {
+   "ar": "فِي إِسْطَنْبُولَ مَسَاجِدُ كَثِيرَةٌ",
+   "tr": "fî Isṭanbûla masâjidu kaṯîratun",
+   "fr": "à Istanbul il y a beaucoup de mosquées"
+  },
+  {
+   "ar": "عِنْدِي خَمْسَةُ مَفَاتِيحَ",
+   "tr": "ʿindî ḫamsatu mafâtîḥa",
+   "fr": "j'ai cinq clés"
+  },
+  {
+   "ar": "الْكَعْبَةُ فِي مَكَّةَ",
+   "tr": "al-Kaʿbatu fî Makkata",
+   "fr": "la Kaʿba est à La Mecque"
+  },
+  {
+   "ar": "فِي هَذَا الشَّارِعِ ثَلَاثَةُ مَسَاجِدَ",
+   "tr": "fî hâḏa š-šâriʿi ṯalâṯatu masâjida",
+   "fr": "dans cette rue il y a trois mosquées"
+  },
+  {
+   "ar": "هَذَا الطَّبِيبُ اسْمُهُ وِلْيَمُ، وَهُوَ مِنْ لُنْدُنَ، وَذَلِكَ اسْمُهُ لُويِسُ، وَهُوَ مِنْ بَارِيسَ",
+   "tr": "hâḏa ṭ-ṭabîbu smuhu Wilyamu, wa huwa min Lunduna, wa ḏâlika smuhu Lûwîsu, wa huwa min Bârîsa",
+   "fr": "ce médecin s'appelle William, il est de Londres, et celui-là s'appelle Louis, il est de Paris"
+  },
+  {
+   "ar": "سَيَّارَتِي لَوْنُهَا أَخْضَرُ",
+   "tr": "sayyâratî lawnuhâ aḫḍaru",
+   "fr": "ma voiture, sa couleur est verte"
+  },
+  {
+   "ar": "عِنْدِي قَلَمٌ أَحْمَرُ",
+   "tr": "ʿindî qalamun aḥmaru",
+   "fr": "j'ai un crayon rouge"
+  },
+  {
+   "ar": "الْبَيْتُ الْحَرَامُ فِي مَكَّةَ",
+   "tr": "al-baytu l-ḥarâmu fî Makkata",
+   "fr": "la Maison sacrée est à La Mecque"
+  },
+  {
+   "ar": "ذَهَبَ أَحْمَدُ إِلَى مُحَمَّدٍ / ذَهَبَ مُحَمَّدٌ إِلَى أَحْمَدَ",
+   "tr": "ḏahaba Aḥmadu ilâ Muḥammadin / ḏahaba Muḥammadun ilâ Aḥmada",
+   "fr": "Aḥmad est allé chez Muḥammad / Muḥammad est allé chez Aḥmad"
+  },
+  {
+   "ar": "أَنْتَ مِنْ مَكَّةَ؟ لَا، أَنَا مِنَ الطَّائِفِ",
+   "tr": "anta min Makkata ? lâ, anâ mina ṭ-Ṭâʾifi",
+   "fr": "es-tu de La Mecque ? Non, je suis de Ṭâʾif"
+  },
+  {
+   "ar": "أُخْتُ فَاطِمَةَ طَالِبَةٌ",
+   "tr": "uḫtu Fâṭimata ṭâlibatun",
+   "fr": "la sœur de Fâṭima est étudiante"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "majrûr",
+   "ar": "مَجْرُور",
+   "fr": "au cas indirect"
+  },
+  {
+   "term": "fatḥa, kasra",
+   "ar": "فَتْحَة، كَسْرَة",
+   "fr": "voyelle a, voyelle i"
+  },
+  {
+   "term": "muḍâf, muḍâf ilayhi",
+   "ar": "مُضَاف، مُضَاف إِلَيْهِ",
+   "fr": "nom annexé, complément du nom"
+  },
+  {
+   "term": "daftar, dafâtir",
+   "ar": "دَفْتَر، دَفَاتِر",
+   "fr": "cahier, cahiers"
+  },
+  {
+   "term": "hâti",
+   "ar": "هَاتِ",
+   "fr": "donne-moi"
+  },
+  {
+   "term": "ustâḏ",
+   "ar": "أُسْتَاذ",
+   "fr": "professeur"
+  },
+  {
+   "term": "mudîr",
+   "ar": "مُدِير",
+   "fr": "directeur"
+  },
+  {
+   "term": "matâ",
+   "ar": "مَتَى",
+   "fr": "quand"
+  },
+  {
+   "term": "qabla",
+   "ar": "قَبْلَ",
+   "fr": "avant, il y a (temps)"
+  },
+  {
+   "term": "ṣadîq, aṣdiqâʾ",
+   "ar": "صَدِيق، أَصْدِقَاء",
+   "fr": "camarade, camarades"
+  },
+  {
+   "term": "zamîl, zumalâʾ",
+   "ar": "زَمِيل، زُمَلَاء",
+   "fr": "ami, collègue"
+  },
+  {
+   "term": "tâjir",
+   "ar": "تَاجِر",
+   "fr": "commerçant"
+  },
+  {
+   "term": "šâriʿ",
+   "ar": "شَارِع",
+   "fr": "rue"
+  },
+  {
+   "term": "marîḍ",
+   "ar": "مَرِيض",
+   "fr": "malade"
+  }
+ ],
+ "keyPoints": [
+  "Un nom interdit de tanwîn prend la fatha là où les autres noms prennent la kasra : min Makkata, li-Ibrâhîma, kitâbu Zaynaba.",
+  "S'il porte l'article ou s'il est suivi d'un complément, il reprend la kasra : fi l-madârisi, fî madârisinâ.",
+  "Avec le numéral de 3 à 10, un dénombré interdit de tanwîn prend aussi la fatha : ṯalâṯatu masâjida, ʿašru daqâʾiqa.",
+  "Le lexique de fin du tome 1 permet de réviser tout le vocabulaire du niveau."
+ ],
+ "cards": [
+  {
+   "term": "ḏahaba Ḫâlidun ilâ Aḥmada",
+   "ar": "ذَهَبَ خَالِدٌ إِلَى أَحْمَدَ",
+   "fr": "Ḫâlid est allé chez Aḥmad"
+  },
+  {
+   "term": "aṣdiqâʾ",
+   "ar": "أَصْدِقَاء",
+   "fr": "camarades"
+  },
+  {
+   "term": "matâ",
+   "ar": "مَتَى",
+   "fr": "quand"
+  },
+  {
+   "term": "ḏahaba Aḥmadu ilâ Muḥammadin / ḏahaba Muḥammadun ilâ Aḥmada",
+   "ar": "ذَهَبَ أَحْمَدُ إِلَى مُحَمَّدٍ / ذَهَبَ مُحَمَّدٌ إِلَى أَحْمَدَ",
+   "fr": "Aḥmad est allé chez Muḥammad / Muḥammad est allé chez Aḥmad"
+  },
+  {
+   "term": "anâ min Bâkistâna",
+   "ar": "أَنَا مِنْ بَاكِسْتَانَ",
+   "fr": "je suis du Pakistan"
+  },
+  {
+   "term": "ʿindî qalamun aḥmaru",
+   "ar": "عِنْدِي قَلَمٌ أَحْمَرُ",
+   "fr": "j'ai un crayon rouge"
+  },
+  {
+   "term": "hâḏâ kitâbu Ibrâhîma",
+   "ar": "هَذَا كِتَابُ إِبْرَاهِيمَ",
+   "fr": "ceci est le livre d'Ibrâhîm"
+  },
+  {
+   "term": "kasra",
+   "ar": "كَسْرَة",
+   "fr": "voyelle i"
+  },
+  {
+   "term": "ḏahaba abî ilâ Makkata, wa ḏahaba ʿammî ilâ Juddata",
+   "ar": "ذَهَبَ أَبِي إِلَى مَكَّةَ، وَذَهَبَ عَمِّي إِلَى جُدَّةَ",
+   "fr": "mon père est allé à La Mecque, et mon oncle à Djeddah"
+  },
+  {
+   "term": "aṭ-ṭullâbu kaṯîrûna fi l-madârisi",
+   "ar": "الطُّلَّابُ كَثِيرُونَ فِي الْمَدَارِسِ",
+   "fr": "les étudiants sont nombreux dans les écoles"
+  },
+  {
+   "term": "ayna ḏahaba abûki yâ Laylâ ? ḏahaba ilâ Baġdâda",
+   "ar": "أَيْنَ ذَهَبَ أَبُوكِ يَا لَيْلَى؟ ذَهَبَ إِلَى بَغْدَادَ",
+   "fr": "où est parti ton père, Laylâ ? Il est parti à Bagdad"
+  },
+  {
+   "term": "al-Kaʿbatu fî Makkata",
+   "ar": "الْكَعْبَةُ فِي مَكَّةَ",
+   "fr": "la Kaʿba est à La Mecque"
+  },
+  {
+   "term": "uḫtu Marwâna marîḍatun",
+   "ar": "أُخْتُ مَرْوَانَ مَرِيضَةٌ",
+   "fr": "la sœur de Marwân est malade"
+  },
+  {
+   "term": "tâjir",
+   "ar": "تَاجِر",
+   "fr": "commerçant"
+  },
+  {
+   "term": "marîḍ",
+   "ar": "مَرِيض",
+   "fr": "malade"
+  },
+  {
+   "term": "muḍâf",
+   "ar": "مُضَاف",
+   "fr": "nom annexé"
+  },
+  {
+   "term": "fî hâḏa š-šâriʿi ṯalâṯatu masâjida",
+   "ar": "فِي هَذَا الشَّارِعِ ثَلَاثَةُ مَسَاجِدَ",
+   "fr": "dans cette rue il y a trois mosquées"
+  },
+  {
+   "term": "sayyâratu Ḥâmidin jadîdatun, wa sayyâratu Ibrâhîma qadîmatun",
+   "ar": "سَيَّارَةُ حَامِدٍ جَدِيدَةٌ، وَسَيَّارَةُ إِبْرَاهِيمَ قَدِيمَةٌ",
+   "fr": "la voiture de Ḥâmid est neuve, celle d'Ibrâhîm est ancienne"
+  },
+  {
+   "term": "ḫaraja qabla ḫamsi daqâʾiqa",
+   "ar": "خَرَجَ قَبْلَ خَمْسِ دَقَائِقَ",
+   "fr": "il est sorti il y a cinq minutes"
+  },
+  {
+   "term": "hâti",
+   "ar": "هَاتِ",
+   "fr": "donne-moi"
+  },
+  {
+   "term": "majrûr",
+   "ar": "مَجْرُور",
+   "fr": "au cas indirect"
+  },
+  {
+   "term": "ʿindî ḫamsatu mafâtîḥa",
+   "ar": "عِنْدِي خَمْسَةُ مَفَاتِيحَ",
+   "fr": "j'ai cinq clés"
+  },
+  {
+   "term": "šâriʿ",
+   "ar": "شَارِع",
+   "fr": "rue"
+  },
+  {
+   "term": "baytu Ḫâlidin kabîrun, wa baytu Usâmata ṣaġîrun",
+   "ar": "بَيْتُ خَالِدٍ كَبِيرٌ، وَبَيْتُ أُسَامَةَ صَغِيرٌ",
+   "fr": "la maison de Ḫâlid est grande, celle d'Usâma est petite"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "دَفَاتِر",
+   "choices": [
+    "ami",
+    "cahiers",
+    "rue",
+    "quand"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "تَاجِر",
+   "choices": [
+    "donne-moi",
+    "voyelle a",
+    "commerçant",
+    "malade"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "فَتْحَة",
+   "choices": [
+    "voyelle a",
+    "camarades",
+    "quand",
+    "malade"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَتَى",
+   "choices": [
+    "camarade",
+    "nom annexé",
+    "quand",
+    "rue"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا الْكِتَابُ لِمُحَمَّدٍ، وَذَلِكَ لِزَيْنَبَ",
+   "choices": [
+    "la Maison sacrée est à La Mecque",
+    "dans cette rue il y a trois mosquées",
+    "j'ai sept cahiers, à qui sont-ils ?",
+    "ce livre est à Muḥammad, et celui-là à Zaynab"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "rue",
+   "choices": [
+    "مَرِيض",
+    "شَارِع",
+    "أَصْدِقَاء",
+    "زَمِيل"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "la sœur de Marwân est malade",
+   "choices": [
+    "أَنَا مِنْ بَاكِسْتَانَ",
+    "عِنْدِي قَلَمٌ أَحْمَرُ",
+    "أُخْتُ مَرْوَانَ مَرِيضَةٌ",
+    "عِنْدِي خَمْسَةُ مَفَاتِيحَ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "quand",
+   "choices": [
+    "مَرِيض",
+    "زَمِيل",
+    "مَتَى",
+    "شَارِع"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "uḫtu Marwâna marîḍatun",
+   "choices": [
+    "هَذَا كِتَابُ إِبْرَاهِيمَ",
+    "إِبْرَاهِيمُ تَاجِرٌ كَبِيرٌ",
+    "أُخْتُ مَرْوَانَ مَرِيضَةٌ",
+    "أَنَا مِنْ بَاكِسْتَانَ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "al-Kaʿbatu fî Makkata",
+   "choices": [
+    "أُخْتُ فَاطِمَةَ طَالِبَةٌ",
+    "الْكَعْبَةُ فِي مَكَّةَ",
+    "إِبْرَاهِيمُ تَاجِرٌ كَبِيرٌ",
+    "أَنَا مِنْ بَاكِسْتَانَ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ʿindî ḫamsatu mafâtîḥa",
+   "choices": [
+    "الْكَعْبَةُ فِي مَكَّةَ",
+    "هَذَا كِتَابُ إِبْرَاهِيمَ",
+    "عِنْدِي خَمْسَةُ مَفَاتِيحَ",
+    "أُخْتُ فَاطِمَةَ طَالِبَةٌ"
+   ],
+   "answer": 2
+  }
+ ]
+}

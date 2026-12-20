@@ -1,0 +1,542 @@
+{
+ "n": 16,
+ "slug": "cours-8-2-2-le-substitutif-suite",
+ "title": "Cours 8 (2/2) : le substitutif (suite)",
+ "summary": "L'enseignant termine la leçon 8. Il fait transformer des phrases du type hâdhâ kitâbun en phrases avec badal (hâdhâ l-kitâbu li-Muḥammadin), puis former des questions et réponses avec liman. Il présente le nom terminé par alif maqṣûra, dont la fin ne change pas après une préposition, et corrige deux exercices de lecture avant de donner le vocabulaire.",
+ "sections": [
+  {
+   "title": "Exercice 3 : transforme les phrases sur le modèle",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il n'y a pas de révision au début, car l'enseignant n'interroge qu'une fois une leçon terminée. La consigne est iqraʾ al-mithâl thumma ḥawwil al-jumal al-âtiya mithlahu : lis l'exemple puis transforme les phrases de la même façon."
+    },
+    {
+     "type": "p",
+     "text": "Le modèle oppose هَذَا كِتَابٌ (c'est un livre), phrase complète formée d'un mubtadaʾ et d'un khabar, à هَذَا الْكِتَابُ لِمُحَمَّدٍ (ce livre est à Muḥammad). Avec l'article, al-kitâbu devient un badal et la phrase attend une information. Muḥammad prend la kasra à cause de li."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase de départ",
+      "Phrase transformée",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "هَذَا طَبِيبٌ",
+       "هَذَا الطَّبِيبُ مِنَ الْهِنْدِ",
+       "Ce médecin vient d'Inde"
+      ],
+      [
+       "هَذِهِ سَيَّارَةٌ",
+       "هَذِهِ السَّيَّارَةُ لِلْمُدِيرِ",
+       "Cette voiture est au directeur"
+      ],
+      [
+       "ذَلِكَ وَلَدٌ",
+       "ذَلِكَ الْوَلَدُ ابْنُ الْمُدَرِّسِ",
+       "Cet enfant-là est le fils de l'enseignant"
+      ],
+      [
+       "تِلْكَ سَاعَةٌ",
+       "تِلْكَ السَّاعَةُ مِنْ سُوِيسْرَا",
+       "Cette montre-là vient de Suisse"
+      ],
+      [
+       "هَذَا بَيْتٌ",
+       "هَذَا الْبَيْتُ لِلْمُهَنْدِسِ",
+       "Cette maison est à l'ingénieur"
+      ],
+      [
+       "هَذَا قَلَمٌ",
+       "هَذَا الْقَلَمُ لِعَبَّاسٍ",
+       "Ce crayon est à ʿAbbâs"
+      ],
+      [
+       "ذَلِكَ رَجُلٌ",
+       "ذَلِكَ الرَّجُلُ مُؤَذِّنٌ",
+       "Cet homme-là est muezzin"
+      ],
+      [
+       "هَذِهِ بَيْضَةٌ",
+       "هَذِهِ الْبَيْضَةُ كَبِيرَةٌ",
+       "Cet œuf est gros"
+      ],
+      [
+       "هَذَا مِنْدِيلٌ",
+       "هَذَا الْمِنْدِيلُ وَسِخٌ",
+       "Ce mouchoir est sale"
+      ],
+      [
+       "هَذِهِ حَقِيبَةٌ",
+       "هَذِهِ الْحَقِيبَةُ لِلْمُدَرِّسِ",
+       "Ce sac est à l'enseignant"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans هَذِهِ السَّيَّارَةُ, l'article ne se prononce pas car le sîn est une lettre solaire qui porte la chadda. Dans ibnu l-mudarrisi, ibnu n'a ni article ni tanwîn : c'est le fils de quelqu'un, et le nom qui suit prend la kasra. Un nom défini (maʿrifa) perd le tanwîn, l'article l'a « mangé »."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : construis des questions et des réponses",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne demande de lire l'exemple puis de construire la question et la réponse. Exemple : لِمَنْ هَذَا الْكِتَابُ ؟ هَذَا الْكِتَابُ لِمُحَمَّدٍ (à qui est ce livre ? Ce livre est à Muḥammad)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "لِمَنْ هَذَا الْقَلَمُ ؟",
+       "هَذَا الْقَلَمُ لِعَبَّاسٍ",
+       "Ce crayon est à ʿAbbâs"
+      ],
+      [
+       "لِمَنْ هَذَا الْمِفْتَاحُ ؟",
+       "هَذَا الْمِفْتَاحُ لِعَلِيٍّ",
+       "Cette clé est à ʿAlî"
+      ],
+      [
+       "لِمَنْ هَذِهِ السَّيَّارَةُ ؟",
+       "هَذِهِ السَّيَّارَةُ لِلْمُدِيرِ",
+       "Cette voiture est au directeur"
+      ],
+      [
+       "لِمَنْ هَذِهِ الْبَقَرَةُ ؟",
+       "هَذِهِ الْبَقَرَةُ لِلْفَلَّاحِ",
+       "Cette vache est au paysan"
+      ],
+      [
+       "À qui est ce cartable ?",
+       "Ce cartable est à l'enseignant",
+       ""
+      ],
+      [
+       "لِمَنْ هَذَا الْكُرْسِيُّ ؟",
+       "هَذَا الْكُرْسِيُّ لِعَمَّارٍ",
+       "Cette chaise est à ʿAmmâr"
+      ],
+      [
+       "لِمَنْ هَذِهِ الدَّجَاجَةُ ؟",
+       "هَذِهِ الدَّجَاجَةُ لِبِنْتِ الْفَلَّاحِ",
+       "Cette poule est à la fille du paysan"
+      ],
+      [
+       "لِمَنْ هَذِهِ السَّاعَةُ ؟",
+       "هَذِهِ السَّاعَةُ لِابْنِ الْمُدِيرِ",
+       "Cette montre est au fils du directeur"
+      ],
+      [
+       "لِمَنْ هَذَا الْبَيْتُ ؟",
+       "(réponse incomplète dans le cours)",
+       "À qui est cette maison ?"
+      ],
+      [
+       "لِمَنْ هَذِهِ الْمِلْعَقَةُ ؟",
+       "هَذِهِ الْمِلْعَقَةُ لِلطَّالِبِ",
+       "Cette cuillère est à l'étudiant"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Kursî (chaise) est masculin en arabe, d'où hâdhâ. Dans li-binti l-fallâḥi, bint prend la kasra à cause de li, et al-fallâḥ la prend parce qu'il est muḍâf ilayh. L'enseignant note qu'on dit jâj pour la poule dans le dialecte. Pour la cuillère, il dit d'abord « au médecin » puis se reprend : « à l'étudiant »."
+    }
+   ]
+  },
+  {
+   "title": "Le nom terminé par alif maqṣûra",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Certains mots se terminent par un alif qui a la forme d'un yâʾ sans ses deux points. On l'appelle al-alif al-maqṣûra, et le nom qui se termine ainsi s'appelle al-ism al-maqṣûr, que l'enseignant traduit par « nom restreint ». C'est la façon dont ces mots s'écrivent."
+    },
+    {
+     "type": "p",
+     "text": "La leçon compare ces mots à un nom ordinaire :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Avec fî",
+      "Avec min",
+      "Avec ilâ"
+     ],
+     "rows": [
+      [
+       "الْبَيْتُ (la maison)",
+       "فِي الْبَيْتِ",
+       "مِنَ الْبَيْتِ",
+       "إِلَى الْبَيْتِ"
+      ],
+      [
+       "الْمُسْتَشْفَى (l'hôpital)",
+       "فِي الْمُسْتَشْفَى",
+       "مِنَ الْمُسْتَشْفَى",
+       "إِلَى الْمُسْتَشْفَى"
+      ],
+      [
+       "أَمْرِيكَا (l'Amérique)",
+       "فِي أَمْرِيكَا",
+       "مِنْ أَمْرِيكَا",
+       "إِلَى أَمْرِيكَا"
+      ],
+      [
+       "أَلْمَانِيَا (l'Allemagne)",
+       "فِي أَلْمَانِيَا",
+       "مِنْ أَلْمَانِيَا",
+       "إِلَى أَلْمَانِيَا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Al-bayt prend la kasra après fî, min et ilâ, qui sont des ḥurûf jarr. Al-mustashfâ, terminé par alif maqṣûra, ne change pas. Les noms terminés par un alif, comme Amrîkâ ou Almâniyâ, ne changent pas non plus."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ol",
+     "items": [
+      "هَذَا الطَّبِيبُ مِنْ إِنْكِلْتِرَا : ce médecin vient d'Angleterre. Sans l'article, ce serait l'information : هَذَا طَبِيبٌ.",
+      "ذَهَبَ حَامِدٌ إِلَى فَرَنْسَا : Ḥâmid est parti en France. Dhahaba veut dire il est parti. Faransâ ne change pas après ilâ.",
+      "مَحْمُودٌ مَرِيضٌ، هُوَ الْآنَ فِي الْمُسْتَشْفَى : Maḥmûd est malade, il est maintenant à l'hôpital. Al-âna veut dire maintenant.",
+      "ذَهَبَ عَبْدُ اللَّهِ مِنْ أَلْمَانِيَا إِلَى إِنْكِلْتِرَا : ʿAbd Allâh est parti d'Allemagne pour l'Angleterre.",
+      "هَذَا الْكِتَابُ لِعِيسَى وَذَلِكَ الْكِتَابُ لِمُوسَى : ce livre est à ʿÎsâ et ce livre-là à Mûsâ. Les deux noms se terminent par alif maqṣûra et ne changent pas après li.",
+      "هَذَا الْمُهَنْدِسُ مِنْ أَمْرِيكَا : cet ingénieur vient d'Amérique."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "À la quatrième phrase, l'enseignant rappelle qu'il est plus correct, selon lui, de commencer la phrase par le verbe."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 6 : lis",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ol",
+     "items": [
+      "السَّبُّورَةُ أَمَامَ الطُّلَّابِ وَهِيَ خَلْفَ الْمُدَرِّسِ : le tableau est devant les étudiants et il est derrière l'enseignant. As-sabbûra (le tableau) est féminin en arabe, d'où hiya. L'enseignant raconte que c'est le seul mot qu'il avait retenu de l'école arabe quand il était petit (« regarde le tableau »).",
+      "أَيْنَ سَيَّارَةُ الْمُدَرِّسِ ؟ هِيَ أَمَامَ الْمَدْرَسَةِ : où est la voiture de l'enseignant ? Elle est devant l'école.",
+      "أَيْنَ بَيْتُ الْإِمَامِ ؟ بَيْتُ الْإِمَامِ خَلْفَ الْمَسْجِدِ : où est la maison de l'imam ? Elle est derrière la mosquée.",
+      "أَيْنَ جَلَسَ حَامِدٌ ؟ جَلَسَ خَلْفَ مَحْمُودٍ : où Ḥâmid s'est-il assis ? Il s'est assis derrière Maḥmûd. Jalasa est le verbe s'asseoir au passé.",
+      "ذَهَبَ عَمَّارٌ إِلَى الْمَسْجِدِ وَجَلَسَ أَمَامَ الْمِحْرَابِ : ʿAmmâr est allé à la mosquée et s'est assis devant le miḥrâb. Le miḥrâb est l'endroit, une sorte de niche, où l'on fait la prière."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant donne les mots à apprendre par cœur : al-mustashfâ (l'hôpital), Almâniyâ (l'Allemagne), Inkiltirâ (l'Angleterre), Suwisrâ (la Suisse), as-sikkîn (le couteau), Faransâ (la France), amâma (devant), khalfa (derrière). Il ajoute deux mots vus dans la leçon : sabbûra (tableau) et jalasa (il s'est assis). Le prochain cours sera un dialogue, et il interrogera d'abord sur le dialogue précédent."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَذَا الْكِتَابُ لِمُحَمَّدٍ",
+   "tr": "hâdhâ l-kitâbu li-Muḥammadin",
+   "fr": "Ce livre appartient à Muḥammad"
+  },
+  {
+   "ar": "تِلْكَ السَّاعَةُ مِنْ سُوِيسْرَا",
+   "tr": "tilka s-sâʿatu min Suwisrâ",
+   "fr": "Cette montre-là vient de Suisse"
+  },
+  {
+   "ar": "هَذِهِ الدَّجَاجَةُ لِبِنْتِ الْفَلَّاحِ",
+   "tr": "hâdhihi d-dajâjatu li-binti l-fallâḥi",
+   "fr": "Cette poule est à la fille du paysan"
+  },
+  {
+   "ar": "هُوَ الْآنَ فِي الْمُسْتَشْفَى",
+   "tr": "huwa l-âna fî l-mustashfâ",
+   "fr": "Il est maintenant à l'hôpital"
+  },
+  {
+   "ar": "ذَهَبَ حَامِدٌ إِلَى فَرَنْسَا",
+   "tr": "dhahaba Ḥâmidun ilâ Faransâ",
+   "fr": "Ḥâmid est parti en France"
+  },
+  {
+   "ar": "هَذَا الْكِتَابُ لِعِيسَى",
+   "tr": "hâdhâ l-kitâbu li-ʿÎsâ",
+   "fr": "Ce livre est à ʿÎsâ"
+  },
+  {
+   "ar": "جَلَسَ أَمَامَ الْمِحْرَابِ",
+   "tr": "jalasa amâma l-miḥrâbi",
+   "fr": "Il s'est assis devant le miḥrâb"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-alif al-maqṣûra",
+   "ar": "الْأَلِفُ الْمَقْصُورَةُ",
+   "fr": "alif final écrit comme un yâʾ sans points"
+  },
+  {
+   "term": "al-ism al-maqṣûr",
+   "ar": "الِاسْمُ الْمَقْصُورُ",
+   "fr": "nom terminé par alif maqṣûra"
+  },
+  {
+   "term": "maʿrifa",
+   "ar": "مَعْرِفَةٌ",
+   "fr": "nom défini"
+  },
+  {
+   "term": "mustashfâ",
+   "ar": "مُسْتَشْفًى",
+   "fr": "hôpital"
+  },
+  {
+   "term": "sikkîn",
+   "ar": "سِكِّينٌ",
+   "fr": "couteau"
+  },
+  {
+   "term": "sabbûra",
+   "ar": "سَبُّورَةٌ",
+   "fr": "tableau"
+  },
+  {
+   "term": "miḥrâb",
+   "ar": "مِحْرَابٌ",
+   "fr": "niche de la mosquée où se place l'imam"
+  },
+  {
+   "term": "dhahaba",
+   "ar": "ذَهَبَ",
+   "fr": "il est parti, il est allé"
+  },
+  {
+   "term": "jalasa",
+   "ar": "جَلَسَ",
+   "fr": "il s'est assis"
+  },
+  {
+   "term": "al-âna",
+   "ar": "الْآنَ",
+   "fr": "maintenant"
+  },
+  {
+   "term": "kursî",
+   "ar": "كُرْسِيٌّ",
+   "fr": "chaise"
+  }
+ ],
+ "keyPoints": [
+  "Avec l'article, le nom qui suit le démonstratif devient un badal et la phrase attend une information.",
+  "Liman (à qui) se construit avec le démonstratif et un nom défini : لِمَنْ هَذَا الْقَلَمُ ؟",
+  "Les noms terminés par alif maqṣûra (mustashfâ, ʿÎsâ, Mûsâ) ou par un alif (Amrîkâ, Faransâ) ne changent pas après une préposition.",
+  "Après amâma et khalfa, le nom prend la kasra."
+ ],
+ "cards": [
+  {
+   "term": "dhahaba",
+   "ar": "ذَهَبَ",
+   "fr": "il est parti, il est allé"
+  },
+  {
+   "term": "hâdhâ l-kitâbu li-ʿÎsâ",
+   "ar": "هَذَا الْكِتَابُ لِعِيسَى",
+   "fr": "Ce livre est à ʿÎsâ"
+  },
+  {
+   "term": "al-alif al-maqṣûra",
+   "ar": "الْأَلِفُ الْمَقْصُورَةُ",
+   "fr": "alif final écrit comme un yâʾ sans points"
+  },
+  {
+   "term": "jalasa amâma l-miḥrâbi",
+   "ar": "جَلَسَ أَمَامَ الْمِحْرَابِ",
+   "fr": "Il s'est assis devant le miḥrâb"
+  },
+  {
+   "term": "tilka s-sâʿatu min Suwisrâ",
+   "ar": "تِلْكَ السَّاعَةُ مِنْ سُوِيسْرَا",
+   "fr": "Cette montre-là vient de Suisse"
+  },
+  {
+   "term": "hâdhâ l-kitâbu li-Muḥammadin",
+   "ar": "هَذَا الْكِتَابُ لِمُحَمَّدٍ",
+   "fr": "Ce livre appartient à Muḥammad"
+  },
+  {
+   "term": "maʿrifa",
+   "ar": "مَعْرِفَةٌ",
+   "fr": "nom défini"
+  },
+  {
+   "term": "hâdhihi d-dajâjatu li-binti l-fallâḥi",
+   "ar": "هَذِهِ الدَّجَاجَةُ لِبِنْتِ الْفَلَّاحِ",
+   "fr": "Cette poule est à la fille du paysan"
+  },
+  {
+   "term": "mustashfâ",
+   "ar": "مُسْتَشْفًى",
+   "fr": "hôpital"
+  },
+  {
+   "term": "sikkîn",
+   "ar": "سِكِّينٌ",
+   "fr": "couteau"
+  },
+  {
+   "term": "miḥrâb",
+   "ar": "مِحْرَابٌ",
+   "fr": "niche de la mosquée où se place l'imam"
+  },
+  {
+   "term": "sabbûra",
+   "ar": "سَبُّورَةٌ",
+   "fr": "tableau"
+  },
+  {
+   "term": "al-âna",
+   "ar": "الْآنَ",
+   "fr": "maintenant"
+  },
+  {
+   "term": "huwa l-âna fî l-mustashfâ",
+   "ar": "هُوَ الْآنَ فِي الْمُسْتَشْفَى",
+   "fr": "Il est maintenant à l'hôpital"
+  },
+  {
+   "term": "kursî",
+   "ar": "كُرْسِيٌّ",
+   "fr": "chaise"
+  },
+  {
+   "term": "jalasa",
+   "ar": "جَلَسَ",
+   "fr": "il s'est assis"
+  },
+  {
+   "term": "al-ism al-maqṣûr",
+   "ar": "الِاسْمُ الْمَقْصُورُ",
+   "fr": "nom terminé par alif maqṣûra"
+  },
+  {
+   "term": "dhahaba Ḥâmidun ilâ Faransâ",
+   "ar": "ذَهَبَ حَامِدٌ إِلَى فَرَنْسَا",
+   "fr": "Ḥâmid est parti en France"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "هُوَ الْآنَ فِي الْمُسْتَشْفَى",
+   "choices": [
+    "Ce livre appartient à Muḥammad",
+    "Cette poule est à la fille du paysan",
+    "Ḥâmid est parti en France",
+    "Il est maintenant à l'hôpital"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "سِكِّينٌ",
+   "choices": [
+    "il est parti, il est allé",
+    "chaise",
+    "couteau",
+    "hôpital"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا الْكِتَابُ لِمُحَمَّدٍ",
+   "choices": [
+    "Cette poule est à la fille du paysan",
+    "Ce livre appartient à Muḥammad",
+    "Il est maintenant à l'hôpital",
+    "Il s'est assis devant le miḥrâb"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "ذَهَبَ حَامِدٌ إِلَى فَرَنْسَا",
+   "choices": [
+    "Il est maintenant à l'hôpital",
+    "Ce livre appartient à Muḥammad",
+    "Cette poule est à la fille du paysan",
+    "Ḥâmid est parti en France"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْأَلِفُ الْمَقْصُورَةُ",
+   "choices": [
+    "il s'est assis",
+    "couteau",
+    "alif final écrit comme un yâʾ sans points",
+    "il est parti, il est allé"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Cette poule est à la fille du paysan",
+   "choices": [
+    "ذَهَبَ حَامِدٌ إِلَى فَرَنْسَا",
+    "هَذَا الْكِتَابُ لِمُحَمَّدٍ",
+    "هُوَ الْآنَ فِي الْمُسْتَشْفَى",
+    "هَذِهِ الدَّجَاجَةُ لِبِنْتِ الْفَلَّاحِ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Ce livre est à ʿÎsâ",
+   "choices": [
+    "هَذَا الْكِتَابُ لِعِيسَى",
+    "الْأَلِفُ الْمَقْصُورَةُ",
+    "تِلْكَ السَّاعَةُ مِنْ سُوِيسْرَا",
+    "جَلَسَ أَمَامَ الْمِحْرَابِ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "alif final écrit comme un yâʾ sans points",
+   "choices": [
+    "الْأَلِفُ الْمَقْصُورَةُ",
+    "هَذَا الْكِتَابُ لِمُحَمَّدٍ",
+    "ذَهَبَ",
+    "جَلَسَ أَمَامَ الْمِحْرَابِ"
+   ],
+   "answer": 0
+  }
+ ]
+}

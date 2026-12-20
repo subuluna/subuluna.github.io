@@ -1,0 +1,468 @@
+{
+ "n": 17,
+ "slug": "dialogue-3-la-priere",
+ "title": "Dialogue 3 : la prière",
+ "summary": "Au moment de l'appel à la prière de l'aube, un père demande où sont ses enfants avant de partir à la mosquée. Le dialogue apporte du vocabulaire de la maison et de la prière, et les premiers verbes au présent commençant par ya-.",
+ "sections": [
+  {
+   "title": "Révision du dialogue 2",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il rappelle que celui qui y parvient traduira sans peine de l'arabe vers le français."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question en français",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "Celle-là est la famille du Messager",
+       "هَذِهِ أُسْرَةُ الرَّسُولِ (hâdhihi usratu r-rasûli)"
+      ],
+      [
+       "Celui-là est son fils ʿAbd Allâh",
+       "هَذَا ابْنُهُ عَبْدُ اللَّهِ (hâdhâ bnuhu ʿAbdu Llâh)"
+      ],
+      [
+       "Celui-là est son père ʿAbd Allâh",
+       "هَذَا وَالِدُهُ عَبْدُ اللَّهِ (hâdhâ wâliduhu ʿAbdu Llâh)"
+      ],
+      [
+       "Celui-là est son oncle Ḥamza",
+       "هَذَا عَمُّهُ حَمْزَةُ (hâdhâ ʿammuhu Ḥamza)"
+      ],
+      [
+       "Celle-là est sa fille Umm Kulthûm",
+       "هَذِهِ ابْنَتُهُ أُمُّ كُلْثُومٍ (hâdhihi bnatuhu Umm Kulthûm)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le suffixe -hu veut dire « son, sa » : ʿammî (mon oncle), ʿammuhu (son oncle), kitâbun (un livre), kitâbî (mon livre), kitâbuhu (son livre). L'oncle paternel se dit ʿamm et l'oncle maternel khâl. Au féminin on ajoute le tâʾ : ʿammatî (ma tante paternelle), khâlatî (ma tante maternelle)."
+    }
+   ]
+  },
+  {
+   "title": "Le dialogue",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant conseille de lire et de traduire seul avant de se corriger avec lui."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Réplique",
+      "Translittération",
+      "Traduction donnée"
+     ],
+     "rows": [
+      [
+       "La mère",
+       "هَذَا أَذَانُ الْفَجْرِ",
+       "hâdhâ adhânu l-fajri",
+       "C'est l'appel à la prière de l'aube"
+      ],
+      [
+       "Le père",
+       "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ. أَيْنَ الْأَوْلَادُ ؟",
+       "Allâhu akbar, Allâhu akbar. ayna l-awlâdu ?",
+       "Allah est le plus grand. Où sont les enfants ?"
+      ],
+      [
+       "La mère",
+       "سَعْدٌ فِي الْحَمَّامِ يَتَوَضَّأُ",
+       "Saʿdun fî l-ḥammâmi yatawaḍḍaʾu",
+       "Saʿd est dans la salle de bain, il fait ses ablutions"
+      ],
+      [
+       "Le père",
+       "وَأَيْنَ سَعِيدٌ ؟",
+       "wa ayna Saʿîdun ?",
+       "Et où est Saʿîd ?"
+      ],
+      [
+       "La mère",
+       "سَعِيدٌ فِي الْغُرْفَةِ يَقْرَأُ الْقُرْآنَ",
+       "Saʿîdun fî l-ghurfati yaqraʾu l-qurʾâna",
+       "Saʿîd est dans la chambre, il lit le Coran"
+      ],
+      [
+       "Le père",
+       "وَأَيْنَ سَعِيدَةُ ؟",
+       "wa ayna Saʿîdatu ?",
+       "Et où est Saʿîda ?"
+      ],
+      [
+       "La mère",
+       "سَعِيدَةُ فِي الْمُصَلَّى تُصَلِّي",
+       "Saʿîdatu fî l-muṣallâ tuṣallî",
+       "Saʿîda est dans la salle de prière, elle prie"
+      ],
+      [
+       "Le père",
+       "أَيْنَ الْمِعْطَفُ ؟",
+       "ayna l-miʿṭafu ?",
+       "Où est le manteau ?"
+      ],
+      [
+       "Saʿd",
+       "هَذَا هُوَ الْمِعْطَفُ يَا وَالِدِي",
+       "hâdhâ huwa l-miʿṭafu yâ wâlidî",
+       "Le voici, le manteau, ô mon père"
+      ],
+      [
+       "Le père",
+       "وَأَيْنَ النَّظَّارَةُ ؟",
+       "wa ayna n-naẓẓâratu ?",
+       "Et où sont les lunettes ?"
+      ],
+      [
+       "Saʿîd",
+       "هَذِهِ هِيَ النَّظَّارَةُ يَا وَالِدِي",
+       "hâdhihi hiya n-naẓẓâratu yâ wâlidî",
+       "Voici les lunettes, ô mon père"
+      ],
+      [
+       "Le père",
+       "هَيَّا بِنَا إِلَى الْمَسْجِدِ",
+       "hayyâ binâ ilâ l-masjidi",
+       "Allons à la mosquée"
+      ],
+      [
+       "Saʿd et Saʿîd",
+       "هَيَّا بِنَا",
+       "hayyâ binâ",
+       "Allons-y"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Adhânu l-fajri est une annexion : l'appel à la prière de quoi ? de l'aube. Le muḍâf ilayh prend la kasra. Dans Allâhu akbar, l'enseignant signale une faute de frappe dans le livre sur la voyelle du mot Allâh."
+    },
+    {
+     "type": "p",
+     "text": "Al-awlâd (les enfants) est le pluriel de waladun (un enfant)."
+    },
+    {
+     "type": "p",
+     "text": "Le yâʾ au début de yatawaḍḍaʾu (il fait ses ablutions) montre qu'une personne est en train de faire l'action. De même yaʾkulu (il mange), yatakallamu (il parle), yaqraʾu (il lit). Au féminin, le verbe commence par tâʾ : tuṣallî (elle prie)."
+    },
+    {
+     "type": "p",
+     "text": "Fî est un ḥarf jarr et le nom qui suit prend la kasra : fî l-ḥammâmi, fî l-ghurfati. Mais al-muṣallâ, le lieu où l'on prie, se termine par alif maqṣûra. Comme vu au cours de grammaire, il ne change pas : fî l-muṣallâ."
+    },
+    {
+     "type": "p",
+     "text": "Yâ sert à appeler quelqu'un : yâ wâlidî, ô mon père. Hayyâ binâ est une expression qui veut dire « allez, on y va »."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire du dialogue",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant reprend les mots à retenir. Il précise que dans le dialecte on dit souvent bît pour la chambre, alors qu'en arabe al-bayt est la maison et la chambre se dit al-ghurfa. Il recommande d'apprendre les verbes avec leur forme en ya- : celui qui sait que « il lit » se dit yaqraʾu saura dire yaʾkulu (il mange) quand il apprendra akala (manger). La conjugaison viendra de façon naturelle au fil des cours, avec un tableau de base qu'il fournira plus tard. Il demande de savoir traduire ce dialogue du français vers l'arabe pour le prochain cours."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَذَا ابْنُهُ عَبْدُ اللَّهِ",
+   "tr": "hâdhâ bnuhu ʿAbdu Llâh",
+   "fr": "Celui-là est son fils ʿAbd Allâh"
+  },
+  {
+   "ar": "هَذَا أَذَانُ الْفَجْرِ",
+   "tr": "hâdhâ adhânu l-fajri",
+   "fr": "C'est l'appel à la prière de l'aube"
+  },
+  {
+   "ar": "سَعْدٌ فِي الْحَمَّامِ يَتَوَضَّأُ",
+   "tr": "Saʿdun fî l-ḥammâmi yatawaḍḍaʾu",
+   "fr": "Saʿd est dans la salle de bain, il fait ses ablutions"
+  },
+  {
+   "ar": "سَعِيدَةُ فِي الْمُصَلَّى تُصَلِّي",
+   "tr": "Saʿîdatu fî l-muṣallâ tuṣallî",
+   "fr": "Saʿîda est dans la salle de prière, elle prie"
+  },
+  {
+   "ar": "هَيَّا بِنَا إِلَى الْمَسْجِدِ",
+   "tr": "hayyâ binâ ilâ l-masjidi",
+   "fr": "Allons à la mosquée"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "adhân",
+   "ar": "أَذَانٌ",
+   "fr": "appel à la prière"
+  },
+  {
+   "term": "fajr",
+   "ar": "فَجْرٌ",
+   "fr": "aube"
+  },
+  {
+   "term": "awlâd",
+   "ar": "أَوْلَادٌ",
+   "fr": "enfants (pluriel de walad)"
+  },
+  {
+   "term": "ḥammâm",
+   "ar": "حَمَّامٌ",
+   "fr": "salle de bain"
+  },
+  {
+   "term": "yatawaḍḍaʾu",
+   "ar": "يَتَوَضَّأُ",
+   "fr": "il fait ses ablutions"
+  },
+  {
+   "term": "yaqraʾu",
+   "ar": "يَقْرَأُ",
+   "fr": "il lit"
+  },
+  {
+   "term": "tuṣallî",
+   "ar": "تُصَلِّي",
+   "fr": "elle prie"
+  },
+  {
+   "term": "ghurfa",
+   "ar": "غُرْفَةٌ",
+   "fr": "chambre"
+  },
+  {
+   "term": "muṣallâ",
+   "ar": "مُصَلًّى",
+   "fr": "lieu de prière"
+  },
+  {
+   "term": "miʿṭaf",
+   "ar": "مِعْطَفٌ",
+   "fr": "manteau"
+  },
+  {
+   "term": "naẓẓâra",
+   "ar": "نَظَّارَةٌ",
+   "fr": "lunettes"
+  },
+  {
+   "term": "hayyâ binâ",
+   "ar": "هَيَّا بِنَا",
+   "fr": "allons-y"
+  },
+  {
+   "term": "khâl, khâla",
+   "ar": "خَالٌ، خَالَةٌ",
+   "fr": "oncle et tante maternels"
+  }
+ ],
+ "keyPoints": [
+  "ʿAmm et ʿamma désignent l'oncle et la tante paternels, khâl et khâla l'oncle et la tante maternels.",
+  "Le verbe au présent commence par ya- pour « il » (yaqraʾu) et par ta- ou tu- pour « elle » (tuṣallî).",
+  "Al-muṣallâ, terminé par alif maqṣûra, ne change pas après fî.",
+  "Al-bayt est la maison, al-ghurfa la chambre."
+ ],
+ "cards": [
+  {
+   "term": "ghurfa",
+   "ar": "غُرْفَةٌ",
+   "fr": "chambre"
+  },
+  {
+   "term": "hâdhâ adhânu l-fajri",
+   "ar": "هَذَا أَذَانُ الْفَجْرِ",
+   "fr": "C'est l'appel à la prière de l'aube"
+  },
+  {
+   "term": "hâdhâ bnuhu ʿAbdu Llâh",
+   "ar": "هَذَا ابْنُهُ عَبْدُ اللَّهِ",
+   "fr": "Celui-là est son fils ʿAbd Allâh"
+  },
+  {
+   "term": "hayyâ binâ ilâ l-masjidi",
+   "ar": "هَيَّا بِنَا إِلَى الْمَسْجِدِ",
+   "fr": "Allons à la mosquée"
+  },
+  {
+   "term": "adhân",
+   "ar": "أَذَانٌ",
+   "fr": "appel à la prière"
+  },
+  {
+   "term": "khâl, khâla",
+   "ar": "خَالٌ، خَالَةٌ",
+   "fr": "oncle et tante maternels"
+  },
+  {
+   "term": "ḥammâm",
+   "ar": "حَمَّامٌ",
+   "fr": "salle de bain"
+  },
+  {
+   "term": "naẓẓâra",
+   "ar": "نَظَّارَةٌ",
+   "fr": "lunettes"
+  },
+  {
+   "term": "fajr",
+   "ar": "فَجْرٌ",
+   "fr": "aube"
+  },
+  {
+   "term": "Saʿîdatu fî l-muṣallâ tuṣallî",
+   "ar": "سَعِيدَةُ فِي الْمُصَلَّى تُصَلِّي",
+   "fr": "Saʿîda est dans la salle de prière, elle prie"
+  },
+  {
+   "term": "tuṣallî",
+   "ar": "تُصَلِّي",
+   "fr": "elle prie"
+  },
+  {
+   "term": "yaqraʾu",
+   "ar": "يَقْرَأُ",
+   "fr": "il lit"
+  },
+  {
+   "term": "hayyâ binâ",
+   "ar": "هَيَّا بِنَا",
+   "fr": "allons-y"
+  },
+  {
+   "term": "yatawaḍḍaʾu",
+   "ar": "يَتَوَضَّأُ",
+   "fr": "il fait ses ablutions"
+  },
+  {
+   "term": "miʿṭaf",
+   "ar": "مِعْطَفٌ",
+   "fr": "manteau"
+  },
+  {
+   "term": "muṣallâ",
+   "ar": "مُصَلًّى",
+   "fr": "lieu de prière"
+  },
+  {
+   "term": "awlâd",
+   "ar": "أَوْلَادٌ",
+   "fr": "enfants (pluriel de walad)"
+  },
+  {
+   "term": "Saʿdun fî l-ḥammâmi yatawaḍḍaʾu",
+   "ar": "سَعْدٌ فِي الْحَمَّامِ يَتَوَضَّأُ",
+   "fr": "Saʿd est dans la salle de bain, il fait ses ablutions"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "سَعْدٌ فِي الْحَمَّامِ يَتَوَضَّأُ",
+   "choices": [
+    "Celui-là est son fils ʿAbd Allâh",
+    "Allons à la mosquée",
+    "C'est l'appel à la prière de l'aube",
+    "Saʿd est dans la salle de bain, il fait ses ablutions"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "نَظَّارَةٌ",
+   "choices": [
+    "chambre",
+    "aube",
+    "appel à la prière",
+    "lunettes"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مِعْطَفٌ",
+   "choices": [
+    "appel à la prière",
+    "manteau",
+    "il lit",
+    "aube"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُصَلًّى",
+   "choices": [
+    "lunettes",
+    "chambre",
+    "manteau",
+    "lieu de prière"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا ابْنُهُ عَبْدُ اللَّهِ",
+   "choices": [
+    "Celui-là est son fils ʿAbd Allâh",
+    "Allons à la mosquée",
+    "Saʿîda est dans la salle de prière, elle prie",
+    "oncle et tante maternels"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "C'est l'appel à la prière de l'aube",
+   "choices": [
+    "هَذَا ابْنُهُ عَبْدُ اللَّهِ",
+    "هَذَا أَذَانُ الْفَجْرِ",
+    "خَالٌ، خَالَةٌ",
+    "هَيَّا بِنَا"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "allons-y",
+   "choices": [
+    "فَجْرٌ",
+    "هَيَّا بِنَا",
+    "يَتَوَضَّأُ",
+    "خَالٌ، خَالَةٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "enfants (pluriel de walad)",
+   "choices": [
+    "أَذَانٌ",
+    "نَظَّارَةٌ",
+    "حَمَّامٌ",
+    "أَوْلَادٌ"
+   ],
+   "answer": 3
+  }
+ ]
+}

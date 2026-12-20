@@ -1,0 +1,594 @@
+{
+ "n": 27,
+ "slug": "cours-11-nom-annexant",
+ "title": "Cours 11 : nom annexant",
+ "summary": "La leçon 11 du tome 1 de Médine est courte. Elle s'appuie sur un texte, « Baytî » (ma maison), qui réemploie les pronoms suffixés, l'annexion et les prépositions. L'enseignant explique pourquoi on dit fîhi et non fîhu, corrige deux exercices de lecture, puis présente les trois cas du nom : rafʿ (ḍamma), jarr (kasra) et naṣb (fatḥa).",
+ "sections": [
+  {
+   "title": "Le texte : Baytî, ma maison",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le titre baytî signifie « ma maison ». Sans pronom, on aurait dit baytun, « une maison ». L'enseignant conseille de lire le texte seul d'abord, puis avec lui."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "هَذَا بَيْتِي",
+       "hâḏâ baytî",
+       "Ceci est ma maison"
+      ],
+      [
+       "بَيْتِي أَمَامَ الْمَسْجِدِ",
+       "baytî amâma l-masjidi",
+       "Ma maison est devant la mosquée"
+      ],
+      [
+       "بَيْتِي جَمِيلٌ، فِيهِ حَدِيقَةٌ صَغِيرَةٌ",
+       "baytî jamîlun, fîhi ḥadîqatun ṣaġîratun",
+       "Ma maison est belle, il y a dedans un petit jardin"
+      ],
+      [
+       "هَذِهِ غُرْفَتِي، فِيهَا نَافِذَةٌ كَبِيرَةٌ وَمِرْوَحَةٌ جَمِيلَةٌ",
+       "hâḏihi ġurfatî, fîhâ nâfiḏatun kabîratun wa-mirwaḥatun jamîlatun",
+       "Celle-ci est ma chambre, il y a dedans une grande fenêtre et un beau ventilateur"
+      ],
+      [
+       "هَذَا سَرِيرِي، وَهَذَا كُرْسِيِّي، وَهَذَا مَكْتَبِي",
+       "hâḏâ sarîrî, wa-hâḏâ kursiyyî, wa-hâḏâ maktabî",
+       "Ceci est mon lit, ceci est ma chaise et ceci est mon bureau"
+      ],
+      [
+       "سَاعَتِي وَقَلَمِي وَكِتَابِي عَلَى الْمَكْتَبِ",
+       "sâʿatî wa-qalamî wa-kitâbî ʿalâ l-maktabi",
+       "Ma montre, mon crayon et mon livre sont sur le bureau"
+      ],
+      [
+       "وَحَقِيبَتِي تَحْتَ الْمَكْتَبِ",
+       "wa-ḥaqîbatî taḥta l-maktabi",
+       "Et mon cartable est sous le bureau"
+      ],
+      [
+       "نَافِذَةُ غُرْفَتِي مَفْتُوحَةٌ",
+       "nâfiḏatu ġurfatî maftûḥatun",
+       "La fenêtre de ma chambre est ouverte"
+      ],
+      [
+       "هَذِهِ غُرْفَةُ أَخِي، وَتِلْكَ غُرْفَةُ أُخْتِي",
+       "hâḏihi ġurfatu aḫî, wa-tilka ġurfatu uḫtî",
+       "Ceci est la chambre de mon frère, et celle-là est la chambre de ma sœur"
+      ],
+      [
+       "غُرْفَةُ أَخِي كَبِيرَةٌ، وَغُرْفَةُ أُخْتِي صَغِيرَةٌ",
+       "ġurfatu aḫî kabîratun, wa-ġurfatu uḫtî ṣaġîratun",
+       "La chambre de mon frère est grande, et la chambre de ma sœur est petite"
+      ],
+      [
+       "غُرْفَةُ أَخِي أَمَامَ غُرْفَتِي، وَغُرْفَةُ أُخْتِي أَمَامَ الْمَطْبَخِ",
+       "ġurfatu aḫî amâma ġurfatî, wa-ġurfatu uḫtî amâma l-maṭbaḫi",
+       "La chambre de mon frère est devant ma chambre, et la chambre de ma sœur est devant la cuisine"
+      ],
+      [
+       "لِي أَخٌ وَاحِدٌ اسْمُهُ أُسَامَةُ، وَلِي أُخْتٌ وَاحِدَةٌ اسْمُهَا سُعَادُ",
+       "lî aḫun wâḥidun ismuhu Usâmatu, wa-lî uḫtun wâḥidatun ismuhâ Suʿâdu",
+       "J'ai un seul frère, il s'appelle Usâma, et j'ai une seule sœur, elle s'appelle Suʿâd"
+      ],
+      [
+       "أَبِي وَأُمِّي فِي تِلْكَ الْغُرْفَةِ الْكَبِيرَةِ",
+       "abî wa-ummî fî tilka l-ġurfati l-kabîrati",
+       "Mon père et ma mère sont dans cette grande chambre là-bas"
+      ],
+      [
+       "أَنَا أُحِبُّ أَبِي وَأُمِّي، وَأُحِبُّ أَخِي وَأُخْتِي",
+       "anâ uḥibbu abî wa-ummî, wa-uḥibbu aḫî wa-uḫtî",
+       "J'aime mon père et ma mère, et j'aime mon frère et ma sœur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications du texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "amâma (devant) et ḫalfa (derrière) sont des compléments de lieu (ẓarf makân). Le mot qui suit prend une kasra : amâma l-masjidi. De même après ʿalâ (sur) et taḥta (sous).",
+      "On dit baytî jamîlun et non jamîlatun. En français « maison » est féminin, mais bayt est masculin en arabe.",
+      "nâfiḏa signifie fenêtre, ḥadîqa jardin, sâʿa montre, maktab bureau.",
+      "nâfiḏatu ġurfatî : nâfiḏa est suivi d'un complément, « la fenêtre de », donc il ne prend ni article ni tanwîn et finit par « u ».",
+      "maftûḥ signifie « ouvert », maftûḥa au féminin. Le contraire, « fermé », sera vu dans le vocabulaire.",
+      "Sans alif-lâm et sans tanwîn, le nom se traduit avec « de » : ġurfatu aḫî, « la chambre de mon frère ». tilka désigne ce qui est plus loin.",
+      "On dit lî aḫun et non ʿindî aḫun, parce que ʿindî est pour les objets.",
+      "Dans abî, ummî, ismuhu, les pronoms sont des pronoms suffixés (ḍamîr muttaṣil).",
+      "Dans fî tilka l-ġurfati l-kabîrati, al-kabîra est un qualificatif (naʿt). Il prend l'alif-lâm et la kasra comme al-ġurfa."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "fîhi et non fîhu",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans fîhi, le pronom suffixé renvoie à la maison. On attendrait -hu (huwa), donc « fîhu ». Mais quand le pronom -hu est précédé de la lettre yâʾ ou de la voyelle kasra, il devient -hi. C'est aussi une règle d'orthographe. « fîhu » ne sonne pas bien à l'oreille, et cela deviendra mécanique. Pour un nom féminin, on dit fîhâ : fîhâ nâfiḏatun, « il y a dedans une fenêtre »."
+    }
+   ]
+  },
+  {
+   "title": "Exercice : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse",
+      "Remarque"
+     ],
+     "rows": [
+      [
+       "man fî hâḏâ l-bayti ? Qui est dans cette maison ?",
+       "fîhi Ḥâmidun",
+       "hâḏâ n'a pas d'effet sur le mot. On peut dire man fî l-bayti, et c'est fî qui provoque la kasra."
+      ],
+      [
+       "mâḏâ fî l-ḥaqîbati ? Qu'y a-t-il dans le cartable ?",
+       "fîhâ kitâbî wa-qalamî wa-daftarî",
+       "ḥaqîba porte la marque du féminin, d'où fîhâ."
+      ],
+      [
+       "man fî s-sayyârati ? Qui est dans la voiture ?",
+       "fîhâ abî wa-ummî wa-aḫî wa-uḫtî",
+       "wa signifie « et »."
+      ],
+      [
+       "man fî masjidi l-jâmiʿati l-âna ? Qui est dans la mosquée de l'université maintenant ?",
+       "mâ fîhi aḥadun, il n'y a personne",
+       "masjidi n'a ni alif-lâm ni tanwîn, c'est « la mosquée de ». al-âna s'écrit toujours ainsi, avec une fatḥa."
+      ],
+      [
+       "man fî hâḏihi l-ġurfati ? Qui est dans cette chambre ?",
+       "fîhâ l-mudîru",
+       "Le directeur est dedans."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice : lis",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "أُحِبُّ أَبِي وَأُمِّي",
+       "uḥibbu abî wa-ummî",
+       "J'aime mon père et ma mère"
+      ],
+      [
+       "أُحِبُّ أَخِي وَأُخْتِي",
+       "uḥibbu aḫî wa-uḫtî",
+       "J'aime mon frère et ma sœur"
+      ],
+      [
+       "أُحِبُّ زَمِيلِي",
+       "uḥibbu zamîlî",
+       "J'aime mon camarade"
+      ],
+      [
+       "أُحِبُّ أُسْتَاذِي",
+       "uḥibbu ustâḏî",
+       "J'aime mon professeur"
+      ],
+      [
+       "أُحِبُّ اللَّهَ",
+       "uḥibbu Llâha",
+       "J'aime Allah"
+      ],
+      [
+       "أُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ",
+       "uḥibbu l-luġata l-ʿarabiyyata",
+       "J'aime la langue arabe"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "La fatḥa de al-luġata relève d'une règle qui n'a pas encore été vue."
+    }
+   ]
+  },
+  {
+   "title": "Les trois cas du nom",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avant le vocabulaire, le livre présente les cas de variabilité du nom. Un nom peut finir de trois façons :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Cas",
+      "Marque",
+      "Quand",
+      "Exemple"
+     ],
+     "rows": [
+      [
+       "ar-rafʿ",
+       "ḍamma (u)",
+       "Le nom commence la phrase (mubtadaʾ) ou il est sujet",
+       "al-masjidu jamîlun, la mosquée est belle"
+      ],
+      [
+       "al-jarr",
+       "kasra (i)",
+       "Le nom suit un ḥarf jarr, ou c'est un complément du nom (muḍâf ilayhi)",
+       "fî l-masjidi"
+      ],
+      [
+       "an-naṣb",
+       "fatḥa (a)",
+       "Le nom est complément d'objet direct : il subit l'action d'un verbe",
+       "uḥibbu l-masjida, j'aime la mosquée. iftaḥ al-bâba, ouvre la porte"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant résume « grossièrement » : « u » pour le sujet ou le mubtadaʾ, « i » après un ḥarf jarr ou pour le complément du nom, « a » pour le complément d'objet direct. Le naṣb sera étudié en détail plus tard."
+    }
+   ]
+  },
+  {
+   "title": "Versets et paroles cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Source",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي ۝ يَفْقَهُوا قَوْلِي",
+       "Coran 20:25-28 (formule d'ouverture)",
+       "Non traduit dans le cours"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "النَّافِذَةُ مَفْتُوحَةٌ",
+   "tr": "an-nâfiḏatu maftûḥatun",
+   "fr": "La fenêtre est ouverte"
+  },
+  {
+   "ar": "مَا فِيهِ أَحَدٌ",
+   "tr": "mâ fîhi aḥadun",
+   "fr": "Il n'y a personne"
+  },
+  {
+   "ar": "الْمَسْجِدُ جَمِيلٌ",
+   "tr": "al-masjidu jamîlun",
+   "fr": "La mosquée est belle"
+  },
+  {
+   "ar": "أُحِبُّ الْمَسْجِدَ",
+   "tr": "uḥibbu l-masjida",
+   "fr": "J'aime la mosquée"
+  },
+  {
+   "ar": "اِفْتَحِ الْبَابَ",
+   "tr": "iftaḥi l-bâba",
+   "fr": "Ouvre la porte"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ḥadîqa",
+   "ar": "حَدِيقَة",
+   "fr": "jardin"
+  },
+  {
+   "term": "nâfiḏa",
+   "ar": "نَافِذَة",
+   "fr": "fenêtre"
+  },
+  {
+   "term": "sâʿa",
+   "ar": "سَاعَة",
+   "fr": "montre"
+  },
+  {
+   "term": "maftûḥ, maftûḥa",
+   "ar": "مَفْتُوح، مَفْتُوحَة",
+   "fr": "ouvert, ouverte"
+  },
+  {
+   "term": "ẓarf makân",
+   "ar": "ظَرْف مَكَان",
+   "fr": "complément de lieu (amâma, ḫalfa)"
+  },
+  {
+   "term": "aḥad",
+   "ar": "أَحَد",
+   "fr": "quelqu'un, personne (avec la négation)"
+  },
+  {
+   "term": "uḥibbu",
+   "ar": "أُحِبُّ",
+   "fr": "j'aime"
+  },
+  {
+   "term": "nabiyy",
+   "ar": "نَبِيّ",
+   "fr": "prophète"
+  },
+  {
+   "term": "ustâḏ",
+   "ar": "أُسْتَاذ",
+   "fr": "professeur"
+  },
+  {
+   "term": "ar-rafʿ",
+   "ar": "الرَّفْع",
+   "fr": "cas sujet, marqué par la ḍamma"
+  },
+  {
+   "term": "al-jarr",
+   "ar": "الْجَرّ",
+   "fr": "cas indirect, marqué par la kasra"
+  },
+  {
+   "term": "an-naṣb",
+   "ar": "النَّصْب",
+   "fr": "cas direct, marqué par la fatḥa"
+  }
+ ],
+ "keyPoints": [
+  "Après amâma, ḫalfa, ʿalâ, taḥta ou fî, le nom prend la kasra.",
+  "bayt est masculin en arabe : baytî jamîlun.",
+  "Le pronom -hu devient -hi après un yâʾ ou une kasra : fîhi.",
+  "Un nom sans article ni tanwîn suivi d'un autre nom se traduit avec « de » : ġurfatu aḫî.",
+  "Le nom a trois cas : rafʿ (u), jarr (i), naṣb (a)."
+ ],
+ "cards": [
+  {
+   "term": "al-masjidu jamîlun",
+   "ar": "الْمَسْجِدُ جَمِيلٌ",
+   "fr": "La mosquée est belle"
+  },
+  {
+   "term": "ḥadîqa",
+   "ar": "حَدِيقَة",
+   "fr": "jardin"
+  },
+  {
+   "term": "uḥibbu",
+   "ar": "أُحِبُّ",
+   "fr": "j'aime"
+  },
+  {
+   "term": "nâfiḏa",
+   "ar": "نَافِذَة",
+   "fr": "fenêtre"
+  },
+  {
+   "term": "an-naṣb",
+   "ar": "النَّصْب",
+   "fr": "cas direct, marqué par la fatḥa"
+  },
+  {
+   "term": "sâʿa",
+   "ar": "سَاعَة",
+   "fr": "montre"
+  },
+  {
+   "term": "maftûḥa",
+   "ar": "مَفْتُوحَة",
+   "fr": "ouverte"
+  },
+  {
+   "term": "iftaḥi l-bâba",
+   "ar": "اِفْتَحِ الْبَابَ",
+   "fr": "Ouvre la porte"
+  },
+  {
+   "term": "maftûḥ",
+   "ar": "مَفْتُوح",
+   "fr": "ouvert"
+  },
+  {
+   "term": "ar-rafʿ",
+   "ar": "الرَّفْع",
+   "fr": "cas sujet, marqué par la ḍamma"
+  },
+  {
+   "term": "ustâḏ",
+   "ar": "أُسْتَاذ",
+   "fr": "professeur"
+  },
+  {
+   "term": "mâ fîhi aḥadun",
+   "ar": "مَا فِيهِ أَحَدٌ",
+   "fr": "Il n'y a personne"
+  },
+  {
+   "term": "an-nâfiḏatu maftûḥatun",
+   "ar": "النَّافِذَةُ مَفْتُوحَةٌ",
+   "fr": "La fenêtre est ouverte"
+  },
+  {
+   "term": "aḥad",
+   "ar": "أَحَد",
+   "fr": "quelqu'un, personne (avec la négation)"
+  },
+  {
+   "term": "uḥibbu l-masjida",
+   "ar": "أُحِبُّ الْمَسْجِدَ",
+   "fr": "J'aime la mosquée"
+  },
+  {
+   "term": "nabiyy",
+   "ar": "نَبِيّ",
+   "fr": "prophète"
+  },
+  {
+   "term": "al-jarr",
+   "ar": "الْجَرّ",
+   "fr": "cas indirect, marqué par la kasra"
+  },
+  {
+   "term": "ẓarf makân",
+   "ar": "ظَرْف مَكَان",
+   "fr": "complément de lieu (amâma, ḫalfa)"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "مَفْتُوحَة",
+   "choices": [
+    "ouverte",
+    "cas indirect, marqué par la kasra",
+    "j'aime",
+    "fenêtre"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَا فِيهِ أَحَدٌ",
+   "choices": [
+    "Ouvre la porte",
+    "La fenêtre est ouverte",
+    "Il n'y a personne",
+    "La mosquée est belle"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "النَّصْب",
+   "choices": [
+    "professeur",
+    "jardin",
+    "cas direct, marqué par la fatḥa",
+    "fenêtre"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "اِفْتَحِ الْبَابَ",
+   "choices": [
+    "La mosquée est belle",
+    "Ouvre la porte",
+    "La fenêtre est ouverte",
+    "complément de lieu (amâma, ḫalfa)"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "الرَّفْع",
+   "choices": [
+    "montre",
+    "quelqu'un, personne (avec la négation)",
+    "cas sujet, marqué par la ḍamma",
+    "jardin"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "cas direct, marqué par la fatḥa",
+   "choices": [
+    "أُحِبُّ",
+    "حَدِيقَة",
+    "سَاعَة",
+    "النَّصْب"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "professeur",
+   "choices": [
+    "أُسْتَاذ",
+    "نَبِيّ",
+    "مَفْتُوح",
+    "مَفْتُوحَة"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "cas indirect, marqué par la kasra",
+   "choices": [
+    "نَبِيّ",
+    "مَفْتُوحَة",
+    "حَدِيقَة",
+    "الْجَرّ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "an-nâfiḏatu maftûḥatun",
+   "choices": [
+    "أُحِبُّ الْمَسْجِدَ",
+    "الْمَسْجِدُ جَمِيلٌ",
+    "اِفْتَحِ الْبَابَ",
+    "النَّافِذَةُ مَفْتُوحَةٌ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "iftaḥi l-bâba",
+   "choices": [
+    "الْمَسْجِدُ جَمِيلٌ",
+    "النَّافِذَةُ مَفْتُوحَةٌ",
+    "أُحِبُّ الْمَسْجِدَ",
+    "اِفْتَحِ الْبَابَ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "mâ fîhi aḥadun",
+   "choices": [
+    "النَّافِذَةُ مَفْتُوحَةٌ",
+    "اِفْتَحِ الْبَابَ",
+    "مَا فِيهِ أَحَدٌ",
+    "أُحِبُّ الْمَسْجِدَ"
+   ],
+   "answer": 2
+  }
+ ]
+}

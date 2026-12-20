@@ -1,0 +1,747 @@
+{
+ "n": 31,
+ "slug": "cours-13-le-pluriel-1-5",
+ "title": "Cours 13 (1/5) : le pluriel",
+ "summary": "L'enseignant ouvre la leçon 13 du tome 1 de Médine, qu'il annonce longue et découpe en plusieurs épisodes. Après une révision de la leçon 12, il rappelle que le khabar et le naʿt s'accordent en nombre avec le mot qu'ils accompagnent, lit le texte de la leçon et présente le singulier, le duel et le pluriel. Il termine par une première approche du schème (wazn), qui permet de retrouver la racine d'un mot.",
+ "sections": [
+  {
+   "title": "Révision de la leçon 12",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La leçon 12 portait sur la phrase verbale (al-jumla al-fiʿliyya). Elle commence par le verbe et non par le sujet. Le sujet prend une ḍamma, ou deux ḍamma s'il est indéfini comme un nom propre (Muḥammadun). Après la préposition min, le nom prend une kasra : mina l-faṣli."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant fait traduire quelques phrases déjà vues :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Français",
+      "Arabe",
+      "Translittération"
+     ],
+     "rows": [
+      [
+       "Mohamed est sorti de la classe.",
+       "خَرَجَ مُحَمَّدٌ مِنَ الْفَصْلِ",
+       "kharaja Muḥammadun mina l-faṣli"
+      ],
+      [
+       "Comment vas-tu, ô mon père ?",
+       "كَيْفَ حَالُكَ يَا أَبِي؟",
+       "kayfa ḥâluka yâ abî"
+      ],
+      [
+       "Comment vas-tu, ô ma mère ?",
+       "كَيْفَ حَالُكِ يَا أُمِّي؟",
+       "kayfa ḥâluki yâ ummî"
+      ],
+      [
+       "Est-ce ton stylo, ô Mohamed ?",
+       "أَهَذَا قَلَمُكَ يَا مُحَمَّدُ؟",
+       "a-hâdhâ qalamuka yâ Muḥammadu"
+      ],
+      [
+       "Es-tu médecin, ô ma sœur ?",
+       "أَأَنْتِ طَبِيبَةٌ يَا أُخْتِي؟",
+       "a-anti ṭabîbatun yâ ukhtî"
+      ],
+      [
+       "Où est ton père ? (à un homme)",
+       "أَيْنَ أَبُوكَ؟",
+       "ayna abûka"
+      ],
+      [
+       "Où est ton père ? (à une femme)",
+       "أَيْنَ أَبُوكِ؟",
+       "ayna abûki"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "La fatha du suffixe -ka marque le masculin, la kasra de -ki le féminin. Abun veut dire un père, abî mon père, abûka ton père (à un homme), abûki ton père (à une femme)."
+    },
+    {
+     "type": "p",
+     "text": "Révision du vocabulaire : kayfa (comment), fatâtun (une jeune fille, une adolescente). Les autres mots demandés (le collège, miséricorde, conseiller) ne sont pas audibles dans la transcription."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant insiste sur l'apprentissage du vocabulaire par cœur. Même si l'on peine encore à traduire une phrase entière, connaître les mots permet déjà de comprendre. On reconnaît les mots, par exemple dans un sermon du vendredi, et le cerveau reconstitue le sens comme un puzzle."
+    }
+   ]
+  },
+  {
+   "title": "Les règles d'accord",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La leçon 13 commence par deux rappels sur l'accord. L'enseignant redonne d'abord les termes : le mubtadaʾ est le nom qui commence la phrase, le khabar est l'information donnée sur lui, le fâʿil est le sujet et le fiʿl le verbe."
+    }
+   ]
+  },
+  {
+   "title": "Le khabar s'accorde en nombre avec le mubtadaʾ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Si le mubtadaʾ est au singulier, le khabar est au singulier. S'il est au pluriel, le khabar passe au pluriel. C'est logique, comme en français."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "التَّاجِرُ غَنِيٌّ",
+       "at-tâjiru ghaniyyun",
+       "Le commerçant est riche."
+      ],
+      [
+       "التُّجَّارُ أَغْنِيَاءُ",
+       "at-tujjâru aghniyâʾu",
+       "Les commerçants sont riches."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Tâjirun (commerçant) a pour pluriel tujjârun, ghaniyyun (riche) a pour pluriel aghniyâʾu. Ces pluriels s'apprennent."
+    }
+   ]
+  },
+  {
+   "title": "Le naʿt s'accorde en nombre avec le manʿût",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le qualificatif (an-naʿt) est un adjectif qui n'est pas indispensable au sens de la phrase. Il s'accorde avec le nom qu'il qualifie (al-manʿût) et prend la même terminaison. Dans « ar-rajulu tâjirun », la phrase est complète. On peut y ajouter un qualificatif pour dire quel commerçant (grand, intelligent, riche, pauvre)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "الرَّجُلُ تَاجِرٌ غَنِيٌّ",
+       "ar-rajulu tâjirun ghaniyyun",
+       "L'homme est un riche commerçant."
+      ],
+      [
+       "الرِّجَالُ تُجَّارٌ أَغْنِيَاءُ",
+       "ar-rijâlu tujjârun aghniyâʾu",
+       "Les hommes sont des commerçants riches."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant lit et traduit le texte. Il explique au passage les mots nouveaux."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Hâʾulâʾi est le pluriel de hâdhâ et hâdhihi. Il sert pour un groupe d'hommes comme pour un groupe de femmes. On le rencontre souvent dans le Coran. L'enseignant encourage à repérer ces mots et ces règles en lisant le Coran en arabe.",
+      "Al-fityatu (les jeunes) et aṭ-ṭiwâlu, pluriel de ṭawîl (grand de taille, long).",
+      "Hum veut dire « ils, eux ».",
+      "Ṭullâbun est le pluriel de ṭâlibun (étudiant). Judud est le pluriel de jadîd (nouveau). Le qualificatif a la même terminaison que le nom qualifié.",
+      "Zumalâʾu est le pluriel de zamîl (ami, camarade de classe).",
+      "Mujtahid veut dire motivé, qui fait des efforts.",
+      "Asmâʾ est le pluriel de ism (nom), comme dans « asmâʾ Allâh », les noms d'Allah. Mâ smuhu veut dire « quel est son nom », mâ asmâʾuhum « quels sont leurs noms ».",
+      "Ar-rijâl est le pluriel de rajul, al-qiṣâr celui de qaṣîr (petit, court de taille). Ḥujjâj veut dire des pèlerins.",
+      "Baʿḍuhum veut dire « certains d'entre eux ».",
+      "Aṣdiqâʾ est le pluriel de ṣadîq (camarade). Le suffixe -hu remplace huwa : aṣdiqâʾuhu, ses camarades. De même kitâbun (un livre), kitâbuhu (son livre), kitâbuka (ton livre), kitâbuki (ton livre, à une femme), kitâbuhum (leur livre).",
+      "Dhahaba veut dire « il est parti », dhahabû « ils sont partis ». Al-maṭʿam est le restaurant. Après la préposition ilâ, on dit al-maṭʿami."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant signale aussi une forme d'écriture du mîm, avec un petit crochet sur le côté, que l'on voit parfois dans le Coran."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "مَنْ هَؤُلَاءِ الْفِتْيَةُ الطِّوَالُ يَا عَلِيُّ؟",
+       "man hâʾulâʾi l-fityatu ṭ-ṭiwâlu yâ ʿAliyy",
+       "Qui sont ces grands jeunes gens, ô Ali ?"
+      ],
+      [
+       "هُمْ طُلَّابٌ جُدُدٌ",
+       "hum ṭullâbun judud",
+       "Ce sont des étudiants nouveaux."
+      ],
+      [
+       "مِنْ أَيْنَ هُمْ؟",
+       "min ayna hum",
+       "D'où sont-ils ?"
+      ],
+      [
+       "هُمْ مِنْ أَمْرِيكَا",
+       "hum min Amrîkâ",
+       "Ils sont d'Amérique."
+      ],
+      [
+       "أَهُمْ زُمَلَاؤُكَ؟",
+       "a-hum zumalâʾuka",
+       "Est-ce que ce sont tes amis ?"
+      ],
+      [
+       "نَعَمْ، هُمْ زُمَلَائِي",
+       "naʿam, hum zumalâʾî",
+       "Oui, ce sont mes amis."
+      ],
+      [
+       "أَهُمْ مُجْتَهِدُونَ؟ نَعَمْ، هُمْ مُجْتَهِدُونَ",
+       "a-hum mujtahidûna ? naʿam, hum mujtahidûna",
+       "Font-ils des efforts ? Oui, ils sont motivés."
+      ],
+      [
+       "مَا أَسْمَاؤُهُمْ؟",
+       "mâ asmâʾuhum",
+       "Quels sont leurs noms ?"
+      ],
+      [
+       "يَاسِرٌ وَزَكَرِيَّا وَمُوسَى وَعَبْدُ اللهِ",
+       "Yâsirun wa Zakariyyâ wa Mûsâ wa ʿAbdu Llâh",
+       "Yassir, Zakaria, Moussa et Abdullah."
+      ],
+      [
+       "وَمَنْ هَؤُلَاءِ الرِّجَالُ الْقِصَارُ؟",
+       "wa man hâʾulâʾi r-rijâlu l-qiṣâru",
+       "Et qui sont ces hommes petits de taille ?"
+      ],
+      [
+       "هُمْ حُجَّاجٌ",
+       "hum ḥujjâjun",
+       "Ce sont des pèlerins."
+      ],
+      [
+       "بَعْضُهُمْ مِنَ الصِّينِ وَبَعْضُهُمْ مِنَ الْيَابَانِ",
+       "baʿḍuhum mina ṣ-Ṣîni wa baʿḍuhum mina l-Yâbâni",
+       "Certains d'entre eux sont de Chine et d'autres du Japon."
+      ],
+      [
+       "أَيْنَ مُوسَى وَأَصْدِقَاؤُهُ؟",
+       "ayna Mûsâ wa aṣdiqâʾuhu",
+       "Où sont Moussa et ses camarades ?"
+      ],
+      [
+       "ذَهَبُوا إِلَى الْمَطْعَمِ",
+       "dhahabû ilâ l-maṭʿami",
+       "Ils sont partis au restaurant."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le singulier, le duel et le pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avant le premier exercice, l'enseignant reprend les explications du livre sans entrer dans tous les détails, pour ne pas embrouiller."
+    },
+    {
+     "type": "p",
+     "text": "Le pluriel (al-jamʿ) se découvre au fur et à mesure : kitâbun, kutubun (un livre, des livres), jadîdun, judud (nouveau), rajulun, rijâlun (un homme, des hommes). Le nom (al-ism) se divise en trois catégories selon la quantité qu'il indique."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Catégorie",
+      "Arabe",
+      "Sens",
+      "Exemple"
+     ],
+     "rows": [
+      [
+       "al-mufrad",
+       "الْمُفْرَد",
+       "le singulier",
+       "kitâbun, un livre"
+      ],
+      [
+       "al-muthannâ",
+       "الْمُثَنَّى",
+       "le duel, pour deux",
+       "kitâbâni, deux livres"
+      ],
+      [
+       "al-jamʿ",
+       "الْجَمْع",
+       "le pluriel, à partir de trois",
+       "kutubun, des livres"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On n'utilise pas le pluriel pour deux. Le duel se forme en ajoutant alif et nûn au singulier. Il sera étudié plus tard. L'enseignant conseille d'écrire les explications directement dans le livre ou dans un cahier."
+    }
+   ]
+  },
+  {
+   "title": "Les trois sortes de pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le pluriel se divise en trois catégories. L'enseignant les cite à titre d'information et précise qu'elles viendront naturellement avec l'usage."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le pluriel irrégulier (jamʿ at-taksîr) modifie la structure interne du nom : ses voyelles, le nombre de ses lettres ou les deux.",
+      "Le pluriel masculin régulier.",
+      "Le pluriel féminin régulier."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le schème (wazn)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le pluriel irrégulier suit des schèmes (awzân) précis qui s'apprennent à l'usage. La notion de schème est fondamentale en arabe. Elle permet de retrouver la racine d'un mot et donc d'utiliser le dictionnaire."
+    },
+    {
+     "type": "p",
+     "text": "Les mots arabes ont en général trois lettres de racine : une lettre au début, une lettre de fin sur laquelle on s'arrête, et au moins une lettre au milieu. Par convention, le schème de base est faʿala (فَعَلَ)."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le fâʾ représente la première lettre de la racine.",
+      "Le ʿayn représente la deuxième.",
+      "Le lâm représente la troisième."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On ajoute ensuite au schème les lettres qui ne font pas partie de la racine. Les voyelles du schème sont celles du mot étudié."
+    },
+    {
+     "type": "p",
+     "text": "Exemple : ṭâlibun (étudiant) et son pluriel ṭullâbun ont en commun les lettres ṭâʾ, lâm et bâʾ. C'est leur racine. On remplace ṭ par f, l par ʿ et b par l. Connaître le schème d'un mot permet ensuite d'appliquer des règles liées à ce schème."
+    },
+    {
+     "type": "p",
+     "text": "Le livre donne huit schèmes de pluriel irrégulier vus dans cette leçon. L'enseignant les lit rapidement. D'après les exemples de la leçon, il s'agit probablement de fuʿulun (kutub), fiʿâlun (rijâl), afʿâlun (awlâd), fuʿûlun (ḍuyûf), afʿilâʾu (aṣdiqâʾ), fuʿalâʾu (zumalâʾ), fiʿlatun (ikhwa) et fuʿʿâlun (ṭullâb). Ils seront repris plus tard."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant s'arrête avant le premier exercice, pour avancer doucement dans cette leçon."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "تَاجِرٌ / تُجَّارٌ",
+   "tr": "tâjirun / tujjârun",
+   "fr": "un commerçant / des commerçants"
+  },
+  {
+   "ar": "غَنِيٌّ / أَغْنِيَاءُ",
+   "tr": "ghaniyyun / aghniyâʾu",
+   "fr": "riche / riches"
+  },
+  {
+   "ar": "طَالِبٌ / طُلَّابٌ",
+   "tr": "ṭâlibun / ṭullâbun",
+   "fr": "un étudiant / des étudiants"
+  },
+  {
+   "ar": "جَدِيدٌ / جُدُدٌ",
+   "tr": "jadîdun / judud",
+   "fr": "nouveau / nouveaux"
+  },
+  {
+   "ar": "طَوِيلٌ / طِوَالٌ",
+   "tr": "ṭawîlun / ṭiwâlun",
+   "fr": "grand de taille / grands"
+  },
+  {
+   "ar": "قَصِيرٌ / قِصَارٌ",
+   "tr": "qaṣîrun / qiṣârun",
+   "fr": "petit de taille / petits"
+  },
+  {
+   "ar": "زَمِيلٌ / زُمَلَاءُ",
+   "tr": "zamîlun / zumalâʾu",
+   "fr": "ami / amis"
+  },
+  {
+   "ar": "صَدِيقٌ / أَصْدِقَاءُ",
+   "tr": "ṣadîqun / aṣdiqâʾu",
+   "fr": "camarade / camarades"
+  },
+  {
+   "ar": "اسْمٌ / أَسْمَاءٌ",
+   "tr": "ismun / asmâʾun",
+   "fr": "un nom / des noms"
+  },
+  {
+   "ar": "كِتَابٌ / كِتَابَانِ / كُتُبٌ",
+   "tr": "kitâbun / kitâbâni / kutubun",
+   "fr": "un livre / deux livres / des livres"
+  },
+  {
+   "ar": "رَجُلٌ / رِجَالٌ",
+   "tr": "rajulun / rijâlun",
+   "fr": "un homme / des hommes"
+  },
+  {
+   "ar": "كِتَابُهُ، كِتَابُكَ، كِتَابُكِ، كِتَابُهُمْ",
+   "tr": "kitâbuhu, kitâbuka, kitâbuki, kitâbuhum",
+   "fr": "son livre, ton livre, ton livre (fém.), leur livre"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "mubtadaʾ",
+   "ar": "مُبْتَدَأ",
+   "fr": "nom qui commence la phrase nominale"
+  },
+  {
+   "term": "khabar",
+   "ar": "خَبَر",
+   "fr": "information, attribut du mubtadaʾ"
+  },
+  {
+   "term": "naʿt / manʿût",
+   "ar": "نَعْت / مَنْعُوت",
+   "fr": "qualificatif / nom qualifié"
+  },
+  {
+   "term": "mufrad",
+   "ar": "مُفْرَد",
+   "fr": "singulier"
+  },
+  {
+   "term": "muthannâ",
+   "ar": "مُثَنًّى",
+   "fr": "duel"
+  },
+  {
+   "term": "jamʿ",
+   "ar": "جَمْع",
+   "fr": "pluriel"
+  },
+  {
+   "term": "jamʿ at-taksîr",
+   "ar": "جَمْع التَّكْسِير",
+   "fr": "pluriel irrégulier"
+  },
+  {
+   "term": "wazn, pl. awzân",
+   "ar": "وَزْن، أَوْزَان",
+   "fr": "schème"
+  },
+  {
+   "term": "hâʾulâʾi",
+   "ar": "هَؤُلَاءِ",
+   "fr": "ceux-là, celles-là (proximité)"
+  },
+  {
+   "term": "baʿḍuhum",
+   "ar": "بَعْضُهُمْ",
+   "fr": "certains d'entre eux"
+  },
+  {
+   "term": "mujtahid",
+   "ar": "مُجْتَهِد",
+   "fr": "motivé, qui fait des efforts"
+  },
+  {
+   "term": "maṭʿam",
+   "ar": "مَطْعَم",
+   "fr": "restaurant"
+  },
+  {
+   "term": "ḥâjj, pl. ḥujjâj",
+   "ar": "حَاجّ، حُجَّاج",
+   "fr": "pèlerin"
+  }
+ ],
+ "keyPoints": [
+  "Le khabar et le naʿt s'accordent en nombre avec le mot auquel ils se rapportent : singulier avec singulier, pluriel avec pluriel.",
+  "Hâʾulâʾi est le pluriel de hâdhâ et de hâdhihi, pour les hommes comme pour les femmes.",
+  "L'arabe distingue le singulier, le duel (deux) et le pluriel (trois et plus).",
+  "Il existe trois sortes de pluriel : irrégulier, masculin régulier, féminin régulier.",
+  "Le schème se construit sur fâʾ, ʿayn, lâm. Il aide à retrouver la racine et à appliquer des règles."
+ ],
+ "cards": [
+  {
+   "term": "kitâbun / kitâbâni / kutubun",
+   "ar": "كِتَابٌ / كِتَابَانِ / كُتُبٌ",
+   "fr": "un livre / deux livres / des livres"
+  },
+  {
+   "term": "jamʿ",
+   "ar": "جَمْع",
+   "fr": "pluriel"
+  },
+  {
+   "term": "mufrad",
+   "ar": "مُفْرَد",
+   "fr": "singulier"
+  },
+  {
+   "term": "jadîdun / judud",
+   "ar": "جَدِيدٌ / جُدُدٌ",
+   "fr": "nouveau / nouveaux"
+  },
+  {
+   "term": "maṭʿam",
+   "ar": "مَطْعَم",
+   "fr": "restaurant"
+  },
+  {
+   "term": "manʿût",
+   "ar": "مَنْعُوت",
+   "fr": "nom qualifié"
+  },
+  {
+   "term": "ghaniyyun / aghniyâʾu",
+   "ar": "غَنِيٌّ / أَغْنِيَاءُ",
+   "fr": "riche / riches"
+  },
+  {
+   "term": "jamʿ at-taksîr",
+   "ar": "جَمْع التَّكْسِير",
+   "fr": "pluriel irrégulier"
+  },
+  {
+   "term": "zamîlun / zumalâʾu",
+   "ar": "زَمِيلٌ / زُمَلَاءُ",
+   "fr": "ami / amis"
+  },
+  {
+   "term": "muthannâ",
+   "ar": "مُثَنًّى",
+   "fr": "duel"
+  },
+  {
+   "term": "qaṣîrun / qiṣârun",
+   "ar": "قَصِيرٌ / قِصَارٌ",
+   "fr": "petit de taille / petits"
+  },
+  {
+   "term": "khabar",
+   "ar": "خَبَر",
+   "fr": "information, attribut du mubtadaʾ"
+  },
+  {
+   "term": "ismun / asmâʾun",
+   "ar": "اسْمٌ / أَسْمَاءٌ",
+   "fr": "un nom / des noms"
+  },
+  {
+   "term": "mujtahid",
+   "ar": "مُجْتَهِد",
+   "fr": "motivé, qui fait des efforts"
+  },
+  {
+   "term": "mubtadaʾ",
+   "ar": "مُبْتَدَأ",
+   "fr": "nom qui commence la phrase nominale"
+  },
+  {
+   "term": "tâjirun / tujjârun",
+   "ar": "تَاجِرٌ / تُجَّارٌ",
+   "fr": "un commerçant / des commerçants"
+  },
+  {
+   "term": "baʿḍuhum",
+   "ar": "بَعْضُهُمْ",
+   "fr": "certains d'entre eux"
+  },
+  {
+   "term": "ṭâlibun / ṭullâbun",
+   "ar": "طَالِبٌ / طُلَّابٌ",
+   "fr": "un étudiant / des étudiants"
+  },
+  {
+   "term": "rajulun / rijâlun",
+   "ar": "رَجُلٌ / رِجَالٌ",
+   "fr": "un homme / des hommes"
+  },
+  {
+   "term": "naʿt",
+   "ar": "نَعْت",
+   "fr": "qualificatif"
+  },
+  {
+   "term": "hâʾulâʾi",
+   "ar": "هَؤُلَاءِ",
+   "fr": "ceux-là, celles-là (proximité)"
+  },
+  {
+   "term": "ṣadîqun / aṣdiqâʾu",
+   "ar": "صَدِيقٌ / أَصْدِقَاءُ",
+   "fr": "camarade / camarades"
+  },
+  {
+   "term": "wazn, pl. awzân",
+   "ar": "وَزْن، أَوْزَان",
+   "fr": "schème"
+  },
+  {
+   "term": "ṭawîlun / ṭiwâlun",
+   "ar": "طَوِيلٌ / طِوَالٌ",
+   "fr": "grand de taille / grands"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "قَصِيرٌ / قِصَارٌ",
+   "choices": [
+    "schème",
+    "pèlerin",
+    "un homme / des hommes",
+    "petit de taille / petits"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "اسْمٌ / أَسْمَاءٌ",
+   "choices": [
+    "un nom / des noms",
+    "riche / riches",
+    "un étudiant / des étudiants",
+    "petit de taille / petits"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَنْعُوت",
+   "choices": [
+    "nom qualifié",
+    "pluriel",
+    "restaurant",
+    "ceux-là, celles-là (proximité)"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُفْرَد",
+   "choices": [
+    "qualificatif",
+    "certains d'entre eux",
+    "nom qui commence la phrase nominale",
+    "singulier"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُجْتَهِد",
+   "choices": [
+    "motivé, qui fait des efforts",
+    "qualificatif",
+    "singulier",
+    "nom qualifié"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "qualificatif",
+   "choices": [
+    "نَعْت",
+    "مُبْتَدَأ",
+    "مُجْتَهِد",
+    "مُثَنًّى"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "schème",
+   "choices": [
+    "صَدِيقٌ / أَصْدِقَاءُ",
+    "جَدِيدٌ / جُدُدٌ",
+    "وَزْن، أَوْزَان",
+    "رَجُلٌ / رِجَالٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "pluriel irrégulier",
+   "choices": [
+    "زَمِيلٌ / زُمَلَاءُ",
+    "جَمْع التَّكْسِير",
+    "تَاجِرٌ / تُجَّارٌ",
+    "اسْمٌ / أَسْمَاءٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "zamîlun / zumalâʾu",
+   "choices": [
+    "زَمِيلٌ / زُمَلَاءُ",
+    "جَدِيدٌ / جُدُدٌ",
+    "غَنِيٌّ / أَغْنِيَاءُ",
+    "قَصِيرٌ / قِصَارٌ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ṭawîlun / ṭiwâlun",
+   "choices": [
+    "غَنِيٌّ / أَغْنِيَاءُ",
+    "قَصِيرٌ / قِصَارٌ",
+    "طَوِيلٌ / طِوَالٌ",
+    "طَالِبٌ / طُلَّابٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "rajulun / rijâlun",
+   "choices": [
+    "رَجُلٌ / رِجَالٌ",
+    "جَدِيدٌ / جُدُدٌ",
+    "صَدِيقٌ / أَصْدِقَاءُ",
+    "اسْمٌ / أَسْمَاءٌ"
+   ],
+   "answer": 0
+  }
+ ]
+}

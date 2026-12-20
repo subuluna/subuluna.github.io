@@ -1,0 +1,587 @@
+{
+ "n": 11,
+ "slug": "cours-6-1-2-la-marque-du-feminin",
+ "title": "Cours 6 (1/2) : la marque du féminin",
+ "summary": "Le cours s'ouvre sur une révision orale du premier dialogue (salutations, présentation, origine, famille). L'enseignant présente ensuite la marque du féminin, le tâʾ marbûṭa, et signale les noms féminins qui n'ont pas cette marque. Il lit et explique le texte de la leçon 6 du livre, puis corrige le premier exercice de lecture et d'écriture.",
+ "sections": [
+  {
+   "title": "Révision du dialogue 1",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant interroge l'élève en français et donne la réponse juste après. Il rappelle la règle vue au dialogue : la terminaison en a s'adresse à un homme, en i à une femme, et en um à plusieurs personnes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question en français",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "Saluer (formule générale)",
+       "السَّلَامُ عَلَيْكُمْ (as-salâmu ʿalaykum)"
+      ],
+      [
+       "Saluer un seul homme",
+       "السَّلَامُ عَلَيْكَ (as-salâmu ʿalayka)"
+      ],
+      [
+       "Saluer une seule femme",
+       "السَّلَامُ عَلَيْكِ (as-salâmu ʿalayki)"
+      ],
+      [
+       "Répondre à as-salâmu ʿalaykum",
+       "وَعَلَيْكُمُ السَّلَامُ (wa ʿalaykumu s-salâm)"
+      ],
+      [
+       "Répondre à un homme",
+       "وَعَلَيْكَ السَّلَامُ (wa ʿalayka s-salâm)"
+      ],
+      [
+       "Répondre à une femme",
+       "وَعَلَيْكِ السَّلَامُ (wa ʿalayki s-salâm)"
+      ],
+      [
+       "Mon nom est Muḥammad",
+       "اِسْمِي مُحَمَّدٌ (ismî Muḥammad)"
+      ],
+      [
+       "Quel est ton nom ? (à une femme)",
+       "مَا اسْمُكِ ؟ (mâ smuki)"
+      ],
+      [
+       "Comment vas-tu ? (à une femme)",
+       "كَيْفَ حَالُكِ ؟ (kayfa ḥâluki)"
+      ],
+      [
+       "D'où es-tu ? (à un homme)",
+       "مِنْ أَيْنَ أَنْتَ ؟ (min ayna anta)"
+      ],
+      [
+       "D'où es-tu ? (à une femme)",
+       "مِنْ أَيْنَ أَنْتِ ؟ (min ayna anti)"
+      ],
+      [
+       "Bienvenue",
+       "أَهْلًا وَسَهْلًا (ahlan wa sahlan)"
+      ],
+      [
+       "Je suis d'Égypte",
+       "أَنَا مِنْ مِصْرَ (anâ min Miṣr)"
+      ],
+      [
+       "Je suis de France",
+       "أَنَا مِنْ فَرَنْسَا (anâ min Faransâ)"
+      ],
+      [
+       "Celui-là est mon frère",
+       "هَذَا أَخِي (hâdhâ akhî)"
+      ],
+      [
+       "Celle-là est ma sœur",
+       "هَذِهِ أُخْتِي (hâdhihi ukhtî)"
+      ],
+      [
+       "Celui-là est mon ami",
+       "هَذَا صَدِيقِي (hâdhâ ṣadîqî)"
+      ],
+      [
+       "Celle-là est mon amie",
+       "هَذِهِ صَدِيقَتِي (hâdhihi ṣadîqatî)"
+      ],
+      [
+       "Au revoir",
+       "إِلَى اللِّقَاءِ (ilâ l-liqâʾ), مَعَ السَّلَامَةِ (maʿa s-salâma, « va en paix »)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Il précise qu'on peut s'arrêter sur kayfa ḥâluk sans prononcer la terminaison, mais qu'en cours on la prononce. Le mot min (de) sert à dire d'où l'on vient."
+    }
+   ]
+  },
+  {
+   "title": "La marque du féminin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La leçon 6 du livre (ad-darsu s-sâdis) porte sur la marque du féminin (ʿalâmat at-taʾnîth)."
+    },
+    {
+     "type": "p",
+     "text": "En arabe, la marque des noms féminins est le tâʾ marbûṭa, appelé aussi tâʾ du féminin (tâʾ at-taʾnîth). C'est le tâʾ fermé, avec deux points au-dessus, qui s'écrit en fin de mot. Pour montrer un objet ou une personne, on emploie hâdhâ (celui-ci) pour le masculin (mudhakkar) et hâdhihi (celle-ci) pour le féminin (muʾannath)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Masculin",
+      "Féminin",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "هَذَا طَبِيبٌ (hâdhâ ṭabîbun)",
+       "هَذِهِ طَبِيبَةٌ (hâdhihi ṭabîbatun)",
+       "c'est un médecin, c'est une médecin"
+      ],
+      [
+       "طَالِبٌ (ṭâlibun)",
+       "طَالِبَةٌ (ṭâlibatun)",
+       "un étudiant, une étudiante"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "En règle générale, les noms terminés par le tâʾ marbûṭa sont féminins, comme les prénoms Khadîja ou ʿÂʾisha. Il existe cependant des noms féminins sans marque, comme شَمْسٌ (shamsun, le soleil), et des noms employés au masculin comme au féminin, comme سُوقٌ (sûqun, le marché). On l'apprend par l'usage, en lisant, en écoutant et en parlant l'arabe."
+    }
+   ]
+  },
+  {
+   "title": "Lecture du texte de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant conseille de lire d'abord le texte seul, puis de reprendre avec lui. Il explique chaque phrase et rappelle les règles déjà vues."
+    },
+    {
+     "type": "p",
+     "text": "Avec ibn (fils), la hamza est une hamzat waṣl : on lie et on dit hâdhâ bnu, pas hâdhâ ibnu. Un nom sans article al- et sans tanwîn, comme ibnu, bintu, ukhtu ou sayyâratu, appelle un second nom qui le complète. C'est l'annexion (iḍâfa) : le premier terme est le muḍâf, le second le muḍâf ilayh (complément du nom), qui prend la kasra. Ainsi Ḥâmidun devient ibnu Ḥâmidin, le fils de Ḥâmid."
+    },
+    {
+     "type": "p",
+     "text": "Le khabar (l'information) s'accorde au féminin : on dit wâqifatun (debout) pour la fille, là où l'on dirait wâqifun pour un homme. De même jadîdatun (nouvelle), qadîmatun (ancienne) et jamîlatun (belle) quand le nom est féminin."
+    },
+    {
+     "type": "p",
+     "text": "Le mot hâdhihi s'écrit sans le petit alif de prolongation qu'on voit parfois dans le Coran, mais la première voyelle se prolonge quand même à la lecture."
+    },
+    {
+     "type": "p",
+     "text": "Pour demander à qui appartient une chose, on dit liman (à qui). Li est une préposition qui agit comme un ḥarf jarr : le nom qui suit prend la kasra, comme après fî. On dit liman hâdhâ l-kitâb (à qui est ce livre ?) et la réponse est li-Khâlidin (à Khâlid)."
+    },
+    {
+     "type": "p",
+     "text": "L'interrogation commence soit par hal, soit par a-. On peut dire a-hâdhâ li-Muḥammad ou hal hâdhâ li-Muḥammad."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant relève les noms dont le genre diffère du français. Darrâja (vélo) est féminin dans les deux langues. Fam (bouche) est masculin en arabe, ʿayn (œil) est féminin, et bâb (porte) est masculin. Il note aussi que qidr (récipient, marmite) s'emploie au masculin et au féminin. Les arabophones du Maghreb reconnaîtront beaucoup de mots, proches du dialecte (qadîm, thallâja, fum)."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exercice iqraʾ wa-ktub (lis et écris) peut se faire à la maison. Les voyelles commencent à disparaître du livre et c'est à l'élève de les déduire grâce aux règles vues : le mubtadaʾ et le khabar prennent la ḍamma, le muḍâf ilayh et le nom après un ḥarf jarr prennent la kasra."
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Cela est une mosquée, et cela est une école (hâdhihi, donc terminaison en -atun).",
+      "Qui est celle-là ? Celle-là est la sœur de ʿAbbâs.",
+      "Cela est un coq, et cela est une poule (دَجَاجَةٌ, dajâjatun, et non dajâjun).",
+      "هَذَا ابْنُ الْمُدِيرِ وَهَذِهِ بِنْتُ الْمُدَرِّسِ : celui-ci est le fils du directeur et celle-ci est la fille de l'enseignant.",
+      "La mère de Yâsir (أُمُّ يَاسِرٍ, ummu Yâsirin).",
+      "Où est la marmite de viande (قِدْرُ اللَّحْمِ, qidru l-laḥmi) ? Elle est dans le réfrigérateur (فِي الثَّلَّاجَةِ, fî th-thallâjati).",
+      "هَذَا بَابٌ وَهَذِهِ نَافِذَةٌ : ceci est une porte et ceci est une fenêtre."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Il conseille de pratiquer ces phrases à deux, entre époux, avec les enfants ou entre collègues, l'un lisant le livre et l'autre traduisant."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَذَا ابْنُ حَامِدٍ وَهَذِهِ بِنْتُ يَاسِرٍ",
+   "tr": "hâdhâ bnu Ḥâmidin wa hâdhihi bintu Yâsirin",
+   "fr": "Celui-ci est le fils de Ḥâmid et celle-ci est la fille de Yâsir"
+  },
+  {
+   "ar": "ابْنُ حَامِدٍ جَالِسٌ وَبِنْتُ يَاسِرٍ وَاقِفَةٌ",
+   "tr": "ibnu Ḥâmidin jâlisun wa bintu Yâsirin wâqifatun",
+   "fr": "Le fils de Ḥâmid est assis et la fille de Yâsir est debout"
+  },
+  {
+   "ar": "مَنْ هَذِهِ ؟ هَذِهِ أُخْتُ الْمُهَنْدِسِ",
+   "tr": "man hâdhihi ? hâdhihi ukhtu l-muhandisi",
+   "fr": "Qui est celle-là ? C'est la sœur de l'ingénieur"
+  },
+  {
+   "ar": "أَهِيَ أَيْضًا مُهَنْدِسَةٌ ؟ لَا، هِيَ طَبِيبَةٌ",
+   "tr": "a-hiya ayḍan muhandisatun ? lâ, hiya ṭabîbatun",
+   "fr": "Est-elle aussi ingénieure ? Non, elle est médecin"
+  },
+  {
+   "ar": "سَيَّارَةُ مَنْ هَذِهِ ؟ هَذِهِ سَيَّارَةُ الْمُدِيرِ",
+   "tr": "sayyâratu man hâdhihi ? hâdhihi sayyâratu l-mudîri",
+   "fr": "À qui est cette voiture ? C'est la voiture du directeur"
+  },
+  {
+   "ar": "مَا هَذِهِ ؟ هَذِهِ مِكْوَاةٌ",
+   "tr": "mâ hâdhihi ? hâdhihi mikwâtun",
+   "fr": "Qu'est-ce que c'est ? C'est un fer à repasser"
+  },
+  {
+   "ar": "لِمَنْ هَذِهِ ؟ هَذِهِ لِخَالِدٍ",
+   "tr": "liman hâdhihi ? hâdhihi li-Khâlidin",
+   "fr": "À qui appartient-elle ? Elle est à Khâlid"
+  },
+  {
+   "ar": "أَدَرَّاجَةُ أَنَسٍ هَذِهِ ؟ لَا، هَذِهِ دَرَّاجَةُ عَمَّارٍ",
+   "tr": "a-darrâjatu Anasin hâdhihi ? lâ, hâdhihi darrâjatu ʿAmmârin",
+   "fr": "Est-ce le vélo d'Anas ? Non, c'est le vélo de ʿAmmâr"
+  },
+  {
+   "ar": "هَذِهِ جَدِيدَةٌ وَدَرَّاجَةُ أَنَسٍ قَدِيمَةٌ",
+   "tr": "hâdhihi jadîdatun wa darrâjatu Anasin qadîmatun",
+   "fr": "Celle-ci est neuve et le vélo d'Anas est ancien"
+  },
+  {
+   "ar": "هَذِهِ سَاعَةُ عَلِيٍّ، هِيَ جَمِيلَةٌ جِدًّا",
+   "tr": "hâdhihi sâʿatu ʿAliyyin, hiya jamîlatun jiddan",
+   "fr": "C'est la montre de ʿAlî, elle est très belle"
+  },
+  {
+   "ar": "هَذِهِ مِلْعَقَةٌ وَهَذِهِ قِدْرٌ",
+   "tr": "hâdhihi milʿaqatun wa hâdhihi qidrun",
+   "fr": "Ceci est une cuillère et ceci est un récipient"
+  },
+  {
+   "ar": "الْمِلْعَقَةُ فِي الْقِدْرِ",
+   "tr": "al-milʿaqatu fî l-qidri",
+   "fr": "La cuillère est dans le récipient"
+  },
+  {
+   "ar": "هَذِهِ بَقَرَةُ الْفَلَّاحِ",
+   "tr": "hâdhihi baqaratu l-fallâḥi",
+   "fr": "C'est la vache du paysan"
+  },
+  {
+   "ar": "هَذَا أَنْفٌ وَهَذَا فَمٌ",
+   "tr": "hâdhâ anfun wa hâdhâ famun",
+   "fr": "Ceci est un nez et ceci est une bouche"
+  },
+  {
+   "ar": "هَذِهِ أُذُنٌ وَهَذِهِ عَيْنٌ",
+   "tr": "hâdhihi udhunun wa hâdhihi ʿaynun",
+   "fr": "Ceci est une oreille et ceci est un œil"
+  },
+  {
+   "ar": "هَذِهِ يَدٌ وَهَذِهِ رِجْلٌ",
+   "tr": "hâdhihi yadun wa hâdhihi rijlun",
+   "fr": "Ceci est une main et ceci est un pied"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ʿalâmat at-taʾnîth",
+   "ar": "عَلَامَةُ التَّأْنِيثِ",
+   "fr": "marque du féminin"
+  },
+  {
+   "term": "tâʾ marbûṭa",
+   "ar": "تَاءٌ مَرْبُوطَةٌ",
+   "fr": "tâʾ fermé de fin de mot, marque du féminin"
+  },
+  {
+   "term": "mudhakkar",
+   "ar": "مُذَكَّرٌ",
+   "fr": "masculin"
+  },
+  {
+   "term": "muʾannath",
+   "ar": "مُؤَنَّثٌ",
+   "fr": "féminin"
+  },
+  {
+   "term": "muḍâf, muḍâf ilayh",
+   "ar": "مُضَافٌ، مُضَافٌ إِلَيْهِ",
+   "fr": "premier et second terme de l'annexion (complément du nom)"
+  },
+  {
+   "term": "ḥarf jarr",
+   "ar": "حَرْفُ جَرٍّ",
+   "fr": "préposition, le nom qui suit prend la kasra"
+  },
+  {
+   "term": "liman",
+   "ar": "لِمَنْ",
+   "fr": "à qui"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِسٌ",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "mudîr",
+   "ar": "مُدِيرٌ",
+   "fr": "directeur"
+  },
+  {
+   "term": "mikwâ",
+   "ar": "مِكْوَاةٌ",
+   "fr": "fer à repasser"
+  },
+  {
+   "term": "darrâja",
+   "ar": "دَرَّاجَةٌ",
+   "fr": "vélo"
+  },
+  {
+   "term": "milʿaqa",
+   "ar": "مِلْعَقَةٌ",
+   "fr": "cuillère"
+  },
+  {
+   "term": "qidr",
+   "ar": "قِدْرٌ",
+   "fr": "récipient, marmite"
+  },
+  {
+   "term": "fallâḥ",
+   "ar": "فَلَّاحٌ",
+   "fr": "paysan"
+  },
+  {
+   "term": "nâfidha",
+   "ar": "نَافِذَةٌ",
+   "fr": "fenêtre"
+  },
+  {
+   "term": "jiddan",
+   "ar": "جِدًّا",
+   "fr": "très"
+  }
+ ],
+ "keyPoints": [
+  "La marque habituelle du féminin est le tâʾ marbûṭa en fin de mot : ṭabîbun devient ṭabîbatun.",
+  "On montre le masculin avec hâdhâ et le féminin avec hâdhihi.",
+  "Un nom sans al- ni tanwîn annonce un complément du nom, qui prend la kasra.",
+  "Liman sert à demander à qui appartient une chose, et le nom après li prend la kasra."
+ ],
+ "cards": [
+  {
+   "term": "ibnu Ḥâmidin jâlisun wa bintu Yâsirin wâqifatun",
+   "ar": "ابْنُ حَامِدٍ جَالِسٌ وَبِنْتُ يَاسِرٍ وَاقِفَةٌ",
+   "fr": "Le fils de Ḥâmid est assis et la fille de Yâsir est debout"
+  },
+  {
+   "term": "hâdhihi sâʿatu ʿAliyyin, hiya jamîlatun jiddan",
+   "ar": "هَذِهِ سَاعَةُ عَلِيٍّ، هِيَ جَمِيلَةٌ جِدًّا",
+   "fr": "C'est la montre de ʿAlî, elle est très belle"
+  },
+  {
+   "term": "hâdhihi udhunun wa hâdhihi ʿaynun",
+   "ar": "هَذِهِ أُذُنٌ وَهَذِهِ عَيْنٌ",
+   "fr": "Ceci est une oreille et ceci est un œil"
+  },
+  {
+   "term": "ʿalâmat at-taʾnîth",
+   "ar": "عَلَامَةُ التَّأْنِيثِ",
+   "fr": "marque du féminin"
+  },
+  {
+   "term": "liman",
+   "ar": "لِمَنْ",
+   "fr": "à qui"
+  },
+  {
+   "term": "man hâdhihi ? hâdhihi ukhtu l-muhandisi",
+   "ar": "مَنْ هَذِهِ ؟ هَذِهِ أُخْتُ الْمُهَنْدِسِ",
+   "fr": "Qui est celle-là ? C'est la sœur de l'ingénieur"
+  },
+  {
+   "term": "hâdhihi jadîdatun wa darrâjatu Anasin qadîmatun",
+   "ar": "هَذِهِ جَدِيدَةٌ وَدَرَّاجَةُ أَنَسٍ قَدِيمَةٌ",
+   "fr": "Celle-ci est neuve et le vélo d'Anas est ancien"
+  },
+  {
+   "term": "fallâḥ",
+   "ar": "فَلَّاحٌ",
+   "fr": "paysan"
+  },
+  {
+   "term": "al-milʿaqatu fî l-qidri",
+   "ar": "الْمِلْعَقَةُ فِي الْقِدْرِ",
+   "fr": "La cuillère est dans le récipient"
+  },
+  {
+   "term": "mâ hâdhihi ? hâdhihi mikwâtun",
+   "ar": "مَا هَذِهِ ؟ هَذِهِ مِكْوَاةٌ",
+   "fr": "Qu'est-ce que c'est ? C'est un fer à repasser"
+  },
+  {
+   "term": "sayyâratu man hâdhihi ? hâdhihi sayyâratu l-mudîri",
+   "ar": "سَيَّارَةُ مَنْ هَذِهِ ؟ هَذِهِ سَيَّارَةُ الْمُدِيرِ",
+   "fr": "À qui est cette voiture ? C'est la voiture du directeur"
+  },
+  {
+   "term": "tâʾ marbûṭa",
+   "ar": "تَاءٌ مَرْبُوطَةٌ",
+   "fr": "tâʾ fermé de fin de mot, marque du féminin"
+  },
+  {
+   "term": "a-hiya ayḍan muhandisatun ? lâ, hiya ṭabîbatun",
+   "ar": "أَهِيَ أَيْضًا مُهَنْدِسَةٌ ؟ لَا، هِيَ طَبِيبَةٌ",
+   "fr": "Est-elle aussi ingénieure ? Non, elle est médecin"
+  },
+  {
+   "term": "liman hâdhihi ? hâdhihi li-Khâlidin",
+   "ar": "لِمَنْ هَذِهِ ؟ هَذِهِ لِخَالِدٍ",
+   "fr": "À qui appartient-elle ? Elle est à Khâlid"
+  },
+  {
+   "term": "milʿaqa",
+   "ar": "مِلْعَقَةٌ",
+   "fr": "cuillère"
+  },
+  {
+   "term": "mikwâ",
+   "ar": "مِكْوَاةٌ",
+   "fr": "fer à repasser"
+  },
+  {
+   "term": "hâdhâ anfun wa hâdhâ famun",
+   "ar": "هَذَا أَنْفٌ وَهَذَا فَمٌ",
+   "fr": "Ceci est un nez et ceci est une bouche"
+  },
+  {
+   "term": "muḍâf, muḍâf ilayh",
+   "ar": "مُضَافٌ، مُضَافٌ إِلَيْهِ",
+   "fr": "premier et second terme de l'annexion (complément du nom)"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِسٌ",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "a-darrâjatu Anasin hâdhihi ? lâ, hâdhihi darrâjatu ʿAmmârin",
+   "ar": "أَدَرَّاجَةُ أَنَسٍ هَذِهِ ؟ لَا، هَذِهِ دَرَّاجَةُ عَمَّارٍ",
+   "fr": "Est-ce le vélo d'Anas ? Non, c'est le vélo de ʿAmmâr"
+  },
+  {
+   "term": "hâdhihi yadun wa hâdhihi rijlun",
+   "ar": "هَذِهِ يَدٌ وَهَذِهِ رِجْلٌ",
+   "fr": "Ceci est une main et ceci est un pied"
+  },
+  {
+   "term": "mudhakkar",
+   "ar": "مُذَكَّرٌ",
+   "fr": "masculin"
+  },
+  {
+   "term": "mudîr",
+   "ar": "مُدِيرٌ",
+   "fr": "directeur"
+  },
+  {
+   "term": "hâdhihi milʿaqatun wa hâdhihi qidrun",
+   "ar": "هَذِهِ مِلْعَقَةٌ وَهَذِهِ قِدْرٌ",
+   "fr": "Ceci est une cuillère et ceci est un récipient"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "حَرْفُ جَرٍّ",
+   "choices": [
+    "préposition, le nom qui suit prend la kasra",
+    "à qui",
+    "marque du féminin",
+    "premier et second terme de l'annexion (complément du nom)"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذِهِ مِلْعَقَةٌ وَهَذِهِ قِدْرٌ",
+   "choices": [
+    "premier et second terme de l'annexion (complément du nom)",
+    "À qui appartient-elle ? Elle est à Khâlid",
+    "Qu'est-ce que c'est ? C'est un fer à repasser",
+    "Ceci est une cuillère et ceci est un récipient"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا أَنْفٌ وَهَذَا فَمٌ",
+   "choices": [
+    "À qui appartient-elle ? Elle est à Khâlid",
+    "Qu'est-ce que c'est ? C'est un fer à repasser",
+    "C'est la vache du paysan",
+    "Ceci est un nez et ceci est une bouche"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُذَكَّرٌ",
+   "choices": [
+    "féminin",
+    "masculin",
+    "fenêtre",
+    "paysan"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "تَاءٌ مَرْبُوطَةٌ",
+   "choices": [
+    "tâʾ fermé de fin de mot, marque du féminin",
+    "cuillère",
+    "ingénieur",
+    "préposition, le nom qui suit prend la kasra"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "ingénieur",
+   "choices": [
+    "مِكْوَاةٌ",
+    "مِلْعَقَةٌ",
+    "مُهَنْدِسٌ",
+    "دَرَّاجَةٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "À qui est cette voiture ? C'est la voiture du directeur",
+   "choices": [
+    "مَنْ هَذِهِ ؟ هَذِهِ أُخْتُ الْمُهَنْدِسِ",
+    "ابْنُ حَامِدٍ جَالِسٌ وَبِنْتُ يَاسِرٍ وَاقِفَةٌ",
+    "سَيَّارَةُ مَنْ هَذِهِ ؟ هَذِهِ سَيَّارَةُ الْمُدِيرِ",
+    "هَذِهِ سَاعَةُ عَلِيٍّ، هِيَ جَمِيلَةٌ جِدًّا"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Celle-ci est neuve et le vélo d'Anas est ancien",
+   "choices": [
+    "هَذِهِ سَاعَةُ عَلِيٍّ، هِيَ جَمِيلَةٌ جِدًّا",
+    "ابْنُ حَامِدٍ جَالِسٌ وَبِنْتُ يَاسِرٍ وَاقِفَةٌ",
+    "مَا هَذِهِ ؟ هَذِهِ مِكْوَاةٌ",
+    "هَذِهِ جَدِيدَةٌ وَدَرَّاجَةُ أَنَسٍ قَدِيمَةٌ"
+   ],
+   "answer": 3
+  }
+ ]
+}

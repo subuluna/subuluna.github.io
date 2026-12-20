@@ -1,0 +1,550 @@
+{
+ "n": 41,
+ "slug": "dialogue-8-la-vie-quotidienne",
+ "title": "Dialogue 8 : la vie quotidienne",
+ "summary": "L'enseignant révise d'abord le dialogue 7 en faisant traduire quelques phrases. Il présente ensuite le dialogue 8, le dernier sur le thème de la vie quotidienne : Ādil et Fayṣal parlent de leur réveil, de leurs occupations du matin et de la prière du vendredi.",
+ "sections": [
+  {
+   "title": "Révision du dialogue 7",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant fait traduire en arabe des phrases du dialogue précédent."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "« C'est le jour de vacances » se dit هَذَا يَوْمُ الْعُطْلَةِ. Les vacances se disent al-ʿuṭla.",
+      "« Que feras-tu, Ṭâriq ? » se dit مَاذَا سَتَفْعَلُ يَا طَارِقُ؟ Le verbe « faire » est faʿala, yafʿalu (il fait). Avec anta, le verbe commence par un tâʾ : tafʿalu. Pour le futur, on ajoute le sîn : sa-tafʿalu.",
+      "Pour « je passerai l'aspirateur (ou le balai) dans le salon », l'enseignant rappelle le verbe de balayer et la phrase vue au dialogue 7.",
+      "Au féminin, on ne dit pas مَاذَا سَتَفْعَلُ mais مَاذَا سَتَفْعَلِينَ يَا فَاطِمَةُ؟ Quand on s'adresse directement à une femme, la marque du féminin est le yâʾ suivi du nûn.",
+      "Les habits se disent al-malâbis.",
+      "« Il repasse » se dit yakwî. Le fer à repasser se dit mikwâ.",
+      "L'enseignant rappelle aussi les mots « il lave » et « la vaisselle », vus au dialogue précédent."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Il conseille d'apprendre ces petites phrases par cœur pour mettre en pratique le vocabulaire, la grammaire et la conjugaison. En parallèle, il faut écouter le plus possible d'exhortations, de cours et même d'informations en arabe, avec un sous-titrage français si possible, pour s'habituer à reconnaître les mots. Il recommande aussi la lecture, en particulier celle du Coran : lire une page en français puis en arabe, ou l'inverse."
+    }
+   ]
+  },
+  {
+   "title": "Le dialogue",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ce dialogue est le dernier du thème de la vie quotidienne. Il peut être imprimé."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Ādil",
+       "مَتَى تَسْتَيْقِظُ يَوْمَ الْعُطْلَةِ؟",
+       "matâ tastayqiẓu yawma l-ʿuṭla ?",
+       "Quand te réveilles-tu le jour de vacances ?"
+      ],
+      [
+       "Fayṣal",
+       "أَسْتَيْقِظُ مُبَكِّرًا.",
+       "astayqiẓu mubakkiran.",
+       "Je me réveille tôt."
+      ],
+      [
+       "Fayṣal",
+       "وَمَتَى تَسْتَيْقِظُ أَنْتَ؟",
+       "wa matâ tastayqiẓu anta ?",
+       "Et toi, quand te réveilles-tu ?"
+      ],
+      [
+       "Ādil",
+       "أَسْتَيْقِظُ مُتَأَخِّرًا.",
+       "astayqiẓu mutaʾakhkhiran.",
+       "Je me réveille tard."
+      ],
+      [
+       "Fayṣal",
+       "مَاذَا تَفْعَلُ فِي الصَّبَاحِ؟",
+       "mâdhâ tafʿalu fi ṣ-ṣabâḥ ?",
+       "Que fais-tu le matin ?"
+      ],
+      [
+       "Ādil",
+       "أُشَاهِدُ التِّلْفَازَ.",
+       "ushâhidu t-tilfâz.",
+       "Je regarde la télévision."
+      ],
+      [
+       "Ādil",
+       "وَمَاذَا تَفْعَلُ أَنْتَ؟",
+       "wa mâdhâ tafʿalu anta ?",
+       "Et toi, que fais-tu ?"
+      ],
+      [
+       "Fayṣal",
+       "أَقْرَأُ صَحِيفَةً أَوْ كِتَابًا.",
+       "aqraʾu ṣaḥîfatan aw kitâban.",
+       "Je lis un journal ou un livre."
+      ],
+      [
+       "Ādil",
+       "أَيْنَ تُصَلِّي الْجُمُعَةَ؟",
+       "ayna tuṣallî l-jumuʿa ?",
+       "Où pries-tu le vendredi (la prière du vendredi) ?"
+      ],
+      [
+       "Fayṣal",
+       "أُصَلِّي الْجُمُعَةَ فِي الْمَسْجِدِ الْكَبِيرِ.",
+       "uṣallî l-jumuʿata fi l-masjidi l-kabîr.",
+       "Je prie le vendredi dans la grande mosquée."
+      ],
+      [
+       "Fayṣal",
+       "وَأَيْنَ تُصَلِّي أَنْتَ؟",
+       "wa ayna tuṣallî anta ?",
+       "Et toi, où pries-tu ?"
+      ],
+      [
+       "Ādil",
+       "أُصَلِّي فِي الْمَسْجِدِ الْكَبِيرِ أَيْضًا.",
+       "uṣallî fi l-masjidi l-kabîri ayḍan.",
+       "Je prie dans la grande mosquée moi aussi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "Le jour de vacances",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans yawma l-ʿuṭla, le mot yawm est suivi d'un complément : le jour de quoi ? C'est une construction muḍâf, muḍâf ilayhi. Le mot qui suit prend donc une kasra : al-ʿuṭlati. Matâ signifie « quand »."
+    }
+   ]
+  },
+  {
+   "title": "Tu et je dans la conjugaison",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le dialogue oppose la deuxième et la première personne du présent. Avec « tu », le verbe commence par un tâʾ. Avec « je », il commence par une hamza."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tu",
+      "Je",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "تَسْتَيْقِظُ tastayqiẓu",
+       "أَسْتَيْقِظُ astayqiẓu",
+       "se réveiller"
+      ],
+      [
+       "تَأْكُلُ taʾkulu",
+       "آكُلُ âkulu",
+       "manger"
+      ],
+      [
+       "تَتَكَلَّمُ tatakallamu",
+       "أَتَكَلَّمُ atakallamu",
+       "parler"
+      ],
+      [
+       "تَفْعَلُ tafʿalu",
+       "أَفْعَلُ afʿalu",
+       "faire"
+      ],
+      [
+       "تُصَلِّي tuṣallî",
+       "أُصَلِّي uṣallî",
+       "prier"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ushâhidu désigne l'action de regarder : « je regarde ». Aqraʾu signifie « je lis »."
+    }
+   ]
+  },
+  {
+   "title": "Tôt et tard",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Mubakkiran signifie « tôt » et mutaʾakhkhiran « tard ». L'enseignant insiste sur cette paire."
+    }
+   ]
+  },
+  {
+   "title": "Insister sur la personne",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On pourrait dire simplement wa mâdhâ tafʿalu ? (et que fais-tu ?). L'ajout de anta appuie sur la personne à qui l'on parle : « et toi ? »."
+    }
+   ]
+  },
+  {
+   "title": "La prière du vendredi et la grande mosquée",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Al-jumuʿa prend ici une fatha. L'enseignant indique qu'il s'agit d'une règle qui sera vue plus tard. Les cas de la kasra et de la ḍamma (pour le mubtadaʾ et le fâʿil) ont déjà été vus, celui de la fatha pas encore en détail."
+    },
+    {
+     "type": "p",
+     "text": "Dans fi l-masjidi l-kabîri, al-masjidi prend une kasra à cause de fî. Le qualificatif al-kabîri suit le mot qu'il qualifie et prend la même terminaison : c'est la règle du naʿt et du manʿût."
+    },
+    {
+     "type": "p",
+     "text": "Ayḍan signifie « aussi ». Dans la dernière réplique, il se traduit par « moi aussi »."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَذَا يَوْمُ الْعُطْلَةِ",
+   "tr": "hâdhâ yawmu l-ʿuṭla",
+   "fr": "C'est le jour de vacances"
+  },
+  {
+   "ar": "مَاذَا سَتَفْعَلُ يَا طَارِقُ؟",
+   "tr": "mâdhâ sa-tafʿalu yâ Ṭâriq ?",
+   "fr": "Que feras-tu, Ṭâriq ?"
+  },
+  {
+   "ar": "مَاذَا سَتَفْعَلِينَ يَا فَاطِمَةُ؟",
+   "tr": "mâdhâ sa-tafʿalîna yâ Fâṭima ?",
+   "fr": "Que feras-tu, Fâṭima ?"
+  },
+  {
+   "ar": "كِتَابٌ",
+   "tr": "kitâbun",
+   "fr": "un livre"
+  },
+  {
+   "ar": "صَحِيفَةٌ",
+   "tr": "ṣaḥîfatun",
+   "fr": "un journal"
+  },
+  {
+   "ar": "التِّلْفَاز",
+   "tr": "at-tilfâz",
+   "fr": "la télévision"
+  },
+  {
+   "ar": "الصَّبَاح",
+   "tr": "aṣ-ṣabâḥ",
+   "fr": "le matin"
+  },
+  {
+   "ar": "كَبِير",
+   "tr": "kabîr",
+   "fr": "grand"
+  },
+  {
+   "ar": "مُبَكِّرًا / مُتَأَخِّرًا",
+   "tr": "mubakkiran / mutaʾakhkhiran",
+   "fr": "tôt / tard"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-ʿuṭla",
+   "ar": "الْعُطْلَة",
+   "fr": "les vacances"
+  },
+  {
+   "term": "istayqaẓa, yastayqiẓu",
+   "ar": "اِسْتَيْقَظَ، يَسْتَيْقِظُ",
+   "fr": "se réveiller"
+  },
+  {
+   "term": "mubakkiran",
+   "ar": "مُبَكِّرًا",
+   "fr": "tôt"
+  },
+  {
+   "term": "mutaʾakhkhiran",
+   "ar": "مُتَأَخِّرًا",
+   "fr": "tard"
+  },
+  {
+   "term": "ṣaḥîfa",
+   "ar": "صَحِيفَة",
+   "fr": "journal"
+  },
+  {
+   "term": "al-malâbis",
+   "ar": "الْمَلَابِس",
+   "fr": "les habits"
+  },
+  {
+   "term": "yakwî / mikwâ",
+   "ar": "يَكْوِي / مِكْوَاة",
+   "fr": "il repasse / fer à repasser"
+  },
+  {
+   "term": "ayḍan",
+   "ar": "أَيْضًا",
+   "fr": "aussi"
+  },
+  {
+   "term": "naʿt, manʿût",
+   "ar": "نَعْت، مَنْعُوت",
+   "fr": "qualificatif, mot qualifié"
+  }
+ ],
+ "keyPoints": [
+  "Le sîn placé devant le verbe au présent marque le futur : sa-tafʿalu, « tu feras ».",
+  "Quand on s'adresse à une femme, le verbe au présent se termine par yâʾ et nûn : tafʿalîna.",
+  "Au présent, « tu » commence par un tâʾ et « je » par une hamza : tastayqiẓu, astayqiẓu.",
+  "Mubakkiran veut dire « tôt » et mutaʾakhkhiran « tard ».",
+  "Après fî, le nom prend une kasra, et le qualificatif prend la même terminaison que le nom qualifié."
+ ],
+ "cards": [
+  {
+   "term": "mubakkiran",
+   "ar": "مُبَكِّرًا",
+   "fr": "tôt"
+  },
+  {
+   "term": "mikwâ",
+   "ar": "مِكْوَاة",
+   "fr": "fer à repasser"
+  },
+  {
+   "term": "aṣ-ṣabâḥ",
+   "ar": "الصَّبَاح",
+   "fr": "le matin"
+  },
+  {
+   "term": "mubakkiran / mutaʾakhkhiran",
+   "ar": "مُبَكِّرًا / مُتَأَخِّرًا",
+   "fr": "tôt / tard"
+  },
+  {
+   "term": "ayḍan",
+   "ar": "أَيْضًا",
+   "fr": "aussi"
+  },
+  {
+   "term": "manʿût",
+   "ar": "مَنْعُوت",
+   "fr": "mot qualifié"
+  },
+  {
+   "term": "yakwî",
+   "ar": "يَكْوِي",
+   "fr": "il repasse"
+  },
+  {
+   "term": "mâdhâ sa-tafʿalu yâ Ṭâriq ?",
+   "ar": "مَاذَا سَتَفْعَلُ يَا طَارِقُ؟",
+   "fr": "Que feras-tu, Ṭâriq ?"
+  },
+  {
+   "term": "naʿt",
+   "ar": "نَعْت",
+   "fr": "qualificatif"
+  },
+  {
+   "term": "mâdhâ sa-tafʿalîna yâ Fâṭima ?",
+   "ar": "مَاذَا سَتَفْعَلِينَ يَا فَاطِمَةُ؟",
+   "fr": "Que feras-tu, Fâṭima ?"
+  },
+  {
+   "term": "kabîr",
+   "ar": "كَبِير",
+   "fr": "grand"
+  },
+  {
+   "term": "ṣaḥîfa",
+   "ar": "صَحِيفَة",
+   "fr": "journal"
+  },
+  {
+   "term": "al-malâbis",
+   "ar": "الْمَلَابِس",
+   "fr": "les habits"
+  },
+  {
+   "term": "mutaʾakhkhiran",
+   "ar": "مُتَأَخِّرًا",
+   "fr": "tard"
+  },
+  {
+   "term": "kitâbun",
+   "ar": "كِتَابٌ",
+   "fr": "un livre"
+  },
+  {
+   "term": "istayqaẓa, yastayqiẓu",
+   "ar": "اِسْتَيْقَظَ، يَسْتَيْقِظُ",
+   "fr": "se réveiller"
+  },
+  {
+   "term": "hâdhâ yawmu l-ʿuṭla",
+   "ar": "هَذَا يَوْمُ الْعُطْلَةِ",
+   "fr": "C'est le jour de vacances"
+  },
+  {
+   "term": "at-tilfâz",
+   "ar": "التِّلْفَاز",
+   "fr": "la télévision"
+  },
+  {
+   "term": "al-ʿuṭla",
+   "ar": "الْعُطْلَة",
+   "fr": "les vacances"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "مَاذَا سَتَفْعَلُ يَا طَارِقُ؟",
+   "choices": [
+    "se réveiller",
+    "tôt / tard",
+    "C'est le jour de vacances",
+    "Que feras-tu, Ṭâriq ?"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُتَأَخِّرًا",
+   "choices": [
+    "tôt",
+    "tard",
+    "fer à repasser",
+    "il repasse"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "اِسْتَيْقَظَ، يَسْتَيْقِظُ",
+   "choices": [
+    "la télévision",
+    "se réveiller",
+    "tôt / tard",
+    "les habits"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَنْعُوت",
+   "choices": [
+    "le matin",
+    "journal",
+    "aussi",
+    "mot qualifié"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "كَبِير",
+   "choices": [
+    "grand",
+    "le matin",
+    "il repasse",
+    "mot qualifié"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "la télévision",
+   "choices": [
+    "مُبَكِّرًا",
+    "نَعْت",
+    "التِّلْفَاز",
+    "مُتَأَخِّرًا"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "le matin",
+   "choices": [
+    "مُتَأَخِّرًا",
+    "نَعْت",
+    "الصَّبَاح",
+    "مُبَكِّرًا"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "mot qualifié",
+   "choices": [
+    "مَنْعُوت",
+    "أَيْضًا",
+    "مُتَأَخِّرًا",
+    "مِكْوَاة"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "mubakkiran / mutaʾakhkhiran",
+   "choices": [
+    "هَذَا يَوْمُ الْعُطْلَةِ",
+    "مُبَكِّرًا / مُتَأَخِّرًا",
+    "التِّلْفَاز",
+    "الصَّبَاح"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "aṣ-ṣabâḥ",
+   "choices": [
+    "كَبِير",
+    "صَحِيفَةٌ",
+    "الصَّبَاح",
+    "التِّلْفَاز"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "kabîr",
+   "choices": [
+    "صَحِيفَةٌ",
+    "كَبِير",
+    "كِتَابٌ",
+    "الصَّبَاح"
+   ],
+   "answer": 1
+  }
+ ]
+}

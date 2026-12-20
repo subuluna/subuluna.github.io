@@ -1,0 +1,592 @@
+{
+ "n": 4,
+ "slug": "cours-3-1-2-l-article-et-la-phrase-nominale",
+ "title": "Cours 3 (1/2) : l'article al- et la phrase nominale",
+ "summary": "Ce cours présente l'article défini al- (ḥarf at-taʿrîf), qui rend un nom défini et lui fait perdre son tanwîn. Il introduit la phrase nominale, formée d'un mubtadaʾ défini terminé par -u et d'un khabar indéfini terminé par -un. Les exercices entraînent à retrouver les terminaisons de mots écrits sans voyelles.",
+ "sections": [
+  {
+   "title": "Révision du cours 2",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La révision porte sur هَذَا (proche) et ذَلِكَ (éloigné). Il faut traduire vers l'arabe : هَذَا مَسْجِدٌ (une mosquée proche), ذَلِكَ بَيْتٌ (une maison éloignée), هَذَا حِصَانٌ, ذَلِكَ حِمَارٌ, أَذَلِكَ كَلْبٌ ؟ لَا، ذَلِكَ قِطٌّ, مَا هَذَا ؟, هَذَا سَرِيرٌ ou ذَلِكَ سَرِيرٌ selon la distance, مَنْ هَذَا وَمَنْ ذَلِكَ ؟. Puis le vocabulaire : ḥajarun, sukkarun, labanun, baʿîdun, qarîbun. Celui qui a de petites lacunes peut avancer. Celui qui en a de grosses doit réviser le cours 2."
+    }
+   ]
+  },
+  {
+   "title": "L'article défini al-",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant précise qu'on ne voit pas encore les prépositions (ḥurûf al-jarr) mais l'article défini, حَرْفُ التَّعْرِيفِ (ḥarf at-taʿrîf). C'est le alif et le lâm, ال."
+    },
+    {
+     "type": "p",
+     "text": "Un nom sans al- est indéfini (nakira) : بَيْتٌ, « une maison », on ne sait pas laquelle. Avec al-, il devient défini (maʿrifa) : الْبَيْتُ, « la maison ». L'enseignant rapproche le al- arabe du « le, la » français, qui commence aussi par un l."
+    },
+    {
+     "type": "p",
+     "text": "Quand on ajoute al-, le nom perd son tanwîn. Au lieu de finir par -un, il finit par une simple ḍamma (-u). C'est comme si l'article avait « mangé » le tanwîn."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Indéfini (nakira)",
+      "Sens",
+      "Défini (maʿrifa)",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "بَيْتٌ (baytun)",
+       "une maison",
+       "الْبَيْتُ (al-baytu)",
+       "la maison"
+      ],
+      [
+       "كِتَابٌ (kitâbun)",
+       "un livre",
+       "الْكِتَابُ (al-kitâbu)",
+       "le livre"
+      ],
+      [
+       "قَلَمٌ (qalamun)",
+       "un crayon",
+       "الْقَلَمُ (al-qalamu)",
+       "le crayon"
+      ],
+      [
+       "جَمَلٌ (jamalun)",
+       "un chameau",
+       "الْجَمَلُ (al-jamalu)",
+       "le chameau"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Cette opposition entre indéfini et défini revient dans presque chaque phrase."
+    }
+   ]
+  },
+  {
+   "title": "La phrase nominale",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La phrase الْقَلَمُ مَكْسُورٌ, « le crayon est cassé », est une phrase nominale (jumla ismiyya). Savoir si l'on est dans une phrase nominale ou verbale, où est le sujet, où est le complément, est essentiel pour ne pas faire d'erreur. Les règles ne sont pas toujours les mêmes qu'en français."
+    },
+    {
+     "type": "p",
+     "text": "La phrase nominale a deux parties :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le mubtadaʾ (الْمُبْتَدَأُ) est le nom qui commence la phrase, celui sur lequel porte l'intérêt de la phrase. Il est défini et porte la ḍamma : on dit qu'il est marfûʿ.",
+      "Le khabar (الْخَبَرُ) est l'information donnée sur le mubtadaʾ. Avec lui, la phrase est complète. Quand c'est un nom, il est indéfini, porte la ḍamma (ici avec tanwîn, -un) et vient après le mubtadaʾ."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "« Le crayon » seul n'est pas une phrase. « Le crayon est cassé » en est une. Le verbe « être » au présent est sous-entendu : il n'apparaît pas en arabe."
+    },
+    {
+     "type": "p",
+     "text": "Cette règle sert à lire sans voyelles. Devant « القلم مكسور » écrit sans voyelles, on reconnaît un nom défini au début de la phrase. C'est un mubtadaʾ, donc il finit par -u : al-qalamu. Le khabar n'a pas al-, il est indéfini, donc il finit par -un : maksûrun."
+    }
+   ]
+  },
+  {
+   "title": "Écriture et hamzat al-waṣl",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "C'est une autre façon d'écrire le mîm, à reconnaître.",
+      "Quand al- se trouve entre deux mots, par exemple après وَ, son alif porte le signe de la hamza de liaison (hamzat al-waṣl). On ne prononce pas la hamza, on fait la liaison : on dit « wal-qalamu » et non « wa al-qalamu ». Selon l'enseignant, c'est aussi plus beau à entendre."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Phrases du texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le texte présente d'abord trois exemples : الْقَلَمُ مَكْسُورٌ, الْبَابُ مَفْتُوحٌ, puis الْوَلَدُ جَالِسٌ وَالْمُدَرِّسُ وَاقِفٌ. Viennent ensuite dix phrases nominales, toutes sur le même modèle. Elles sont reprises dans le tableau des exemples."
+    }
+   ]
+  },
+  {
+   "title": "Exercices",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Exercice 1, « اقْرَأْ وَاكْتُبْ مَعَ ضَبْطِ أَوَاخِرِ الْكَلِمَاتِ » : lis et écris en précisant la fin des mots. Les mots sont donnés sans voyelles finales. S'il y a al-, le mot est défini et finit par -u. Sinon il est indéfini et finit par -un : مَسْجِدٌ / الْمَسْجِدُ, الْمَاءُ / مَاءٌ, الْبَيْتُ, بَابٌ, قَلَمٌ / الْقَلَمُ, الْكَلْبُ / كَلْبٌ, قَمِيصٌ, وَلَدٌ / الْوَلَدُ, الْحَجَرُ, حِمَارٌ / الْحِمَارُ, الْحِصَانُ / حِصَانٌ. L'enseignant conseille de recopier les mots : écrire mobilise un sens de plus et aide à retenir. Il cite les tablettes encore utilisées au Maghreb et en Afrique pour mémoriser le Coran.",
+      "Exercice 2, lis et écris : dix phrases nominales presque sans voyelles, à analyser (mubtadaʾ, khabar, jumla ismiyya).",
+      "Exercice 3, « امْلَأِ الْفَرَاغَ… » : compléter six phrases avec le mot qui convient dans une liste (jamîl, wasikh, maftûḥ, ḥârr, thaqîl, khafîf). Réponses : الْحَجَرُ ثَقِيلٌ, الْبَابُ مَفْتُوحٌ, الْقَمَرُ جَمِيلٌ, الْوَرَقُ خَفِيفٌ, الْمِنْدِيلُ وَسِخٌ, اللَّبَنُ حَارٌّ. L'enseignant corrige au passage « الْبَابٌ » : avec al-, on dit الْبَابُ.",
+      "Exercice 4 : on donne le khabar et il faut trouver un mubtadaʾ. Plusieurs réponses sont possibles : الْمِنْدِيلُ نَظِيفٌ, الْقَلَمُ مَكْسُورٌ, الْمَاءُ بَارِدٌ, الْمَسْجِدُ قَرِيبٌ, الْبَيْتُ بَعِيدٌ, الْوَلَدُ وَاقِفٌ, الْمُدَرِّسُ جَالِسٌ, الْحِصَانُ كَبِيرٌ, الْكِتَابُ قَدِيمٌ, الْكِتَابُ جَدِيدٌ."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le cours 3 n'est pas terminé. L'enseignant s'arrête là pour laisser le temps de réviser l'indéfini et le défini, la phrase nominale et tout le vocabulaire."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "الْقَلَمُ مَكْسُورٌ",
+   "tr": "al-qalamu maksûrun",
+   "fr": "Le crayon est cassé"
+  },
+  {
+   "ar": "الْبَابُ مَفْتُوحٌ",
+   "tr": "al-bâbu maftûḥun",
+   "fr": "La porte est ouverte"
+  },
+  {
+   "ar": "الْوَلَدُ جَالِسٌ وَالْمُدَرِّسُ وَاقِفٌ",
+   "tr": "al-waladu jâlisun wal-mudarrisu wâqifun",
+   "fr": "L'enfant est assis et l'instituteur est debout"
+  },
+  {
+   "ar": "الْكِتَابُ جَدِيدٌ وَالْقَلَمُ قَدِيمٌ",
+   "tr": "al-kitâbu jadîdun wal-qalamu qadîmun",
+   "fr": "Le livre est nouveau et le crayon est ancien"
+  },
+  {
+   "ar": "الْحِمَارُ صَغِيرٌ وَالْحِصَانُ كَبِيرٌ",
+   "tr": "al-ḥimâru ṣaghîrun wal-ḥiṣânu kabîrun",
+   "fr": "L'âne est petit et le cheval est grand"
+  },
+  {
+   "ar": "الْكُرْسِيُّ مَكْسُورٌ",
+   "tr": "al-kursiyyu maksûrun",
+   "fr": "La chaise est cassée"
+  },
+  {
+   "ar": "الْمِنْدِيلُ وَسِخٌ",
+   "tr": "al-mindîlu wasikhun",
+   "fr": "Le mouchoir est sale"
+  },
+  {
+   "ar": "الْمَاءُ بَارِدٌ",
+   "tr": "al-mâʾu bâridun",
+   "fr": "L'eau est froide"
+  },
+  {
+   "ar": "الْقَمَرُ جَمِيلٌ",
+   "tr": "al-qamaru jamîlun",
+   "fr": "La lune est belle"
+  },
+  {
+   "ar": "الْبَيْتُ قَرِيبٌ وَالْمَسْجِدُ بَعِيدٌ",
+   "tr": "al-baytu qarîbun wal-masjidu baʿîdun",
+   "fr": "La maison est proche et la mosquée est loin"
+  },
+  {
+   "ar": "الْحَجَرُ ثَقِيلٌ وَالْوَرَقُ خَفِيفٌ",
+   "tr": "al-ḥajaru thaqîlun wal-waraqu khafîfun",
+   "fr": "La pierre est lourde et la feuille est légère"
+  },
+  {
+   "ar": "اللَّبَنُ حَارٌّ",
+   "tr": "al-labanu ḥârrun",
+   "fr": "Le lait (fermenté) est chaud"
+  },
+  {
+   "ar": "الْقَمِيصُ نَظِيفٌ",
+   "tr": "al-qamîṣu naẓîfun",
+   "fr": "Le qamîṣ est propre"
+  },
+  {
+   "ar": "الْمَكْتَبُ مَكْسُورٌ",
+   "tr": "al-maktabu maksûrun",
+   "fr": "Le bureau est cassé"
+  },
+  {
+   "ar": "الْمُدَرِّسُ جَدِيدٌ",
+   "tr": "al-mudarrisu jadîdun",
+   "fr": "L'enseignant est nouveau"
+  },
+  {
+   "ar": "الْقَمِيصُ وَسِخٌ",
+   "tr": "al-qamîṣu wasikhun",
+   "fr": "Le qamîṣ est sale"
+  },
+  {
+   "ar": "الْمَسْجِدُ مَفْتُوحٌ",
+   "tr": "al-masjidu maftûḥun",
+   "fr": "La mosquée est ouverte"
+  },
+  {
+   "ar": "الْحَجَرُ كَبِيرٌ",
+   "tr": "al-ḥajaru kabîrun",
+   "fr": "La pierre est grande"
+  },
+  {
+   "ar": "اللَّبَنُ بَارِدٌ وَالْمَاءُ حَارٌّ",
+   "tr": "al-labanu bâridun wal-mâʾu ḥârrun",
+   "fr": "Le lait est froid et l'eau est chaude"
+  },
+  {
+   "ar": "الْإِمَامُ جَالِسٌ وَالْمُدَرِّسُ وَاقِفٌ",
+   "tr": "al-imâmu jâlisun wal-mudarrisu wâqifun",
+   "fr": "L'imam est assis et l'enseignant est debout"
+  },
+  {
+   "ar": "الْقَمَرُ بَعِيدٌ",
+   "tr": "al-qamaru baʿîdun",
+   "fr": "La lune est loin"
+  },
+  {
+   "ar": "الْمِنْدِيلُ نَظِيفٌ",
+   "tr": "al-mindîlu naẓîfun",
+   "fr": "Le mouchoir est propre"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ḥarf at-taʿrîf",
+   "ar": "حَرْفُ التَّعْرِيفِ",
+   "fr": "article défini (al-)"
+  },
+  {
+   "term": "nakira / maʿrifa",
+   "ar": "نَكِرَة / مَعْرِفَة",
+   "fr": "indéfini / défini"
+  },
+  {
+   "term": "jumla ismiyya",
+   "ar": "جُمْلَة اسْمِيَّة",
+   "fr": "phrase nominale"
+  },
+  {
+   "term": "mubtadaʾ",
+   "ar": "مُبْتَدَأ",
+   "fr": "nom qui commence la phrase nominale"
+  },
+  {
+   "term": "khabar",
+   "ar": "خَبَر",
+   "fr": "information, attribut du mubtadaʾ"
+  },
+  {
+   "term": "marfûʿ",
+   "ar": "مَرْفُوع",
+   "fr": "qui porte la ḍamma"
+  },
+  {
+   "term": "hamzat al-waṣl",
+   "ar": "هَمْزَةُ الْوَصْلِ",
+   "fr": "hamza de liaison"
+  },
+  {
+   "term": "jadîd / qadîm",
+   "ar": "جَدِيد / قَدِيم",
+   "fr": "nouveau / ancien"
+  },
+  {
+   "term": "kabîr / ṣaghîr",
+   "ar": "كَبِير / صَغِير",
+   "fr": "grand / petit, aussi âgé / jeune"
+  },
+  {
+   "term": "naẓîf / wasikh",
+   "ar": "نَظِيف / وَسِخ",
+   "fr": "propre / sale"
+  },
+  {
+   "term": "ḥârr / bârid",
+   "ar": "حَارّ / بَارِد",
+   "fr": "chaud / froid"
+  },
+  {
+   "term": "thaqîl / khafîf",
+   "ar": "ثَقِيل / خَفِيف",
+   "fr": "lourd / léger"
+  },
+  {
+   "term": "maftûḥ / maksûr",
+   "ar": "مَفْتُوح / مَكْسُور",
+   "fr": "ouvert / cassé"
+  },
+  {
+   "term": "jâlis / wâqif",
+   "ar": "جَالِس / وَاقِف",
+   "fr": "assis / debout"
+  },
+  {
+   "term": "jamîl",
+   "ar": "جَمِيل",
+   "fr": "beau"
+  },
+  {
+   "term": "qamar, mâʾ, waraq, ḥalîb",
+   "ar": "قَمَر، مَاء، وَرَق، حَلِيب",
+   "fr": "lune, eau, feuille(s), lait"
+  }
+ ],
+ "keyPoints": [
+  "Al- rend un nom défini, et le nom perd alors son tanwîn : baytun devient al-baytu.",
+  "Une phrase nominale se compose d'un mubtadaʾ et d'un khabar. Le verbe « être » au présent est sous-entendu.",
+  "Dans les phrases du cours, le mubtadaʾ est défini et finit par -u, le khabar est indéfini et finit par -un.",
+  "Après وَ, le alif de al- ne se prononce pas : on dit wal-.",
+  "Ces règles permettent déjà de lire des mots sans voyelles finales."
+ ],
+ "cards": [
+  {
+   "term": "thaqîl",
+   "ar": "ثَقِيل",
+   "fr": "lourd"
+  },
+  {
+   "term": "naẓîf",
+   "ar": "نَظِيف",
+   "fr": "propre"
+  },
+  {
+   "term": "al-masjidu maftûḥun",
+   "ar": "الْمَسْجِدُ مَفْتُوحٌ",
+   "fr": "La mosquée est ouverte"
+  },
+  {
+   "term": "wasikh",
+   "ar": "وَسِخ",
+   "fr": "sale"
+  },
+  {
+   "term": "al-qamîṣu wasikhun",
+   "ar": "الْقَمِيصُ وَسِخٌ",
+   "fr": "Le qamîṣ est sale"
+  },
+  {
+   "term": "al-labanu ḥârrun",
+   "ar": "اللَّبَنُ حَارٌّ",
+   "fr": "Le lait (fermenté) est chaud"
+  },
+  {
+   "term": "ḥârr",
+   "ar": "حَارّ",
+   "fr": "chaud"
+  },
+  {
+   "term": "al-ḥimâru ṣaghîrun wal-ḥiṣânu kabîrun",
+   "ar": "الْحِمَارُ صَغِيرٌ وَالْحِصَانُ كَبِيرٌ",
+   "fr": "L'âne est petit et le cheval est grand"
+  },
+  {
+   "term": "al-qamîṣu naẓîfun",
+   "ar": "الْقَمِيصُ نَظِيفٌ",
+   "fr": "Le qamîṣ est propre"
+  },
+  {
+   "term": "mâʾ",
+   "ar": "مَاء",
+   "fr": "eau"
+  },
+  {
+   "term": "qamar",
+   "ar": "قَمَر",
+   "fr": "lune"
+  },
+  {
+   "term": "al-baytu qarîbun wal-masjidu baʿîdun",
+   "ar": "الْبَيْتُ قَرِيبٌ وَالْمَسْجِدُ بَعِيدٌ",
+   "fr": "La maison est proche et la mosquée est loin"
+  },
+  {
+   "term": "nakira",
+   "ar": "نَكِرَة",
+   "fr": "indéfini"
+  },
+  {
+   "term": "kabîr / ṣaghîr",
+   "ar": "كَبِير / صَغِير",
+   "fr": "grand / petit, aussi âgé / jeune"
+  },
+  {
+   "term": "al-imâmu jâlisun wal-mudarrisu wâqifun",
+   "ar": "الْإِمَامُ جَالِسٌ وَالْمُدَرِّسُ وَاقِفٌ",
+   "fr": "L'imam est assis et l'enseignant est debout"
+  },
+  {
+   "term": "al-kitâbu jadîdun wal-qalamu qadîmun",
+   "ar": "الْكِتَابُ جَدِيدٌ وَالْقَلَمُ قَدِيمٌ",
+   "fr": "Le livre est nouveau et le crayon est ancien"
+  },
+  {
+   "term": "ḥalîb",
+   "ar": "حَلِيب",
+   "fr": "lait"
+  },
+  {
+   "term": "khabar",
+   "ar": "خَبَر",
+   "fr": "information, attribut du mubtadaʾ"
+  },
+  {
+   "term": "maksûr",
+   "ar": "مَكْسُور",
+   "fr": "cassé"
+  },
+  {
+   "term": "khafîf",
+   "ar": "خَفِيف",
+   "fr": "léger"
+  },
+  {
+   "term": "al-labanu bâridun wal-mâʾu ḥârrun",
+   "ar": "اللَّبَنُ بَارِدٌ وَالْمَاءُ حَارٌّ",
+   "fr": "Le lait est froid et l'eau est chaude"
+  },
+  {
+   "term": "maftûḥ",
+   "ar": "مَفْتُوح",
+   "fr": "ouvert"
+  },
+  {
+   "term": "jamîl",
+   "ar": "جَمِيل",
+   "fr": "beau"
+  },
+  {
+   "term": "maʿrifa",
+   "ar": "مَعْرِفَة",
+   "fr": "défini"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "الْمُدَرِّسُ جَدِيدٌ",
+   "choices": [
+    "La chaise est cassée",
+    "La mosquée est ouverte",
+    "Le qamîṣ est sale",
+    "L'enseignant est nouveau"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "بَارِد",
+   "choices": [
+    "lourd",
+    "information, attribut du mubtadaʾ",
+    "froid",
+    "sale"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْكِتَابُ جَدِيدٌ وَالْقَلَمُ قَدِيمٌ",
+   "choices": [
+    "Le livre est nouveau et le crayon est ancien",
+    "La maison est proche et la mosquée est loin",
+    "Le lait est froid et l'eau est chaude",
+    "La pierre est lourde et la feuille est légère"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "قَدِيم",
+   "choices": [
+    "debout",
+    "léger",
+    "ancien",
+    "lourd"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "وَاقِف",
+   "choices": [
+    "léger",
+    "lune",
+    "beau",
+    "debout"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "article défini (al-)",
+   "choices": [
+    "حَرْفُ التَّعْرِيفِ",
+    "كَبِير / صَغِير",
+    "الْقَمِيصُ نَظِيفٌ",
+    "الْمُدَرِّسُ جَدِيدٌ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "nom qui commence la phrase nominale",
+   "choices": [
+    "مُبْتَدَأ",
+    "ثَقِيل",
+    "حَارّ",
+    "جَالِس"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "ancien",
+   "choices": [
+    "وَسِخ",
+    "جَمِيل",
+    "حَارّ",
+    "قَدِيم"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "al-qamîṣu naẓîfun",
+   "choices": [
+    "الْقَمَرُ جَمِيلٌ",
+    "الْقَمِيصُ نَظِيفٌ",
+    "الْمَسْجِدُ مَفْتُوحٌ",
+    "الْمِنْدِيلُ وَسِخٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "al-masjidu maftûḥun",
+   "choices": [
+    "الْمِنْدِيلُ نَظِيفٌ",
+    "الْمَسْجِدُ مَفْتُوحٌ",
+    "الْكُرْسِيُّ مَكْسُورٌ",
+    "الْقَمَرُ جَمِيلٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "al-kursiyyu maksûrun",
+   "choices": [
+    "الْقَمَرُ جَمِيلٌ",
+    "الْكُرْسِيُّ مَكْسُورٌ",
+    "الْمَسْجِدُ مَفْتُوحٌ",
+    "الْحَجَرُ كَبِيرٌ"
+   ],
+   "answer": 1
+  }
+ ]
+}

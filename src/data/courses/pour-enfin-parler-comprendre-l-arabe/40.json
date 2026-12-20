@@ -1,0 +1,627 @@
+{
+ "n": 40,
+ "slug": "cours-15-les-pronoms-de-la-deuxieme-et-de-la-premiere-personne-2-2",
+ "title": "Cours 15 (2/2) : les pronoms de la deuxième et de la première personne",
+ "summary": "Seconde partie de la leçon 15 du tome 1 de Médine. L'enseignant corrige les exercices 3 à 7, qui font choisir entre anta, anti, antum et antunna, entre les suffixes -ka, -ki, -kum et -kunna, puis entre anâ et naḥnu. Deux tableaux du livre récapitulent les pronoms isolés et suffixés. Le cours se termine par la lecture de phrases avec qabla et baʿda et par le vocabulaire de la leçon.",
+ "sections": [
+  {
+   "title": "Exercice 3 : passer du masculin pluriel au féminin pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On remplace le mîm de -kum par -kunna, et yâ ikhwân (ô frères) par yâ akhawât (ô sœurs). On ne change pas le nombre, seulement le genre."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Masculin",
+      "Féminin"
+     ],
+     "rows": [
+      [
+       "أَيْنَ بَيْتُكُمْ يَا إِخْوَانُ؟",
+       "أَيْنَ بَيْتُكُنَّ يَا أَخَوَاتُ؟"
+      ],
+      [
+       "أَيْنَ أَخُوكُمْ يَا إِخْوَانُ؟",
+       "أَيْنَ أَخُوكُنَّ يَا أَخَوَاتُ؟"
+      ],
+      [
+       "أَيْنَ مَدْرَسَتُكُمْ يَا إِخْوَانُ؟",
+       "أَيْنَ مَدْرَسَتُكُنَّ يَا أَخَوَاتُ؟"
+      ],
+      [
+       "مَتَى اخْتِبَارُكُمْ يَا إِخْوَانُ؟",
+       "مَتَى اخْتِبَارُكُنَّ يَا أَخَوَاتُ؟"
+      ],
+      [
+       "أَبَيْتُكُمْ قَرِيبٌ يَا إِخْوَانُ؟",
+       "أَبَيْتُكُنَّ قَرِيبٌ يَا أَخَوَاتُ؟"
+      ],
+      [
+       "فِي أَيِّ شَهْرٍ اخْتِبَارُكُمْ يَا إِخْوَانُ؟",
+       "فِي أَيِّ شَهْرٍ اخْتِبَارُكُنَّ يَا أَخَوَاتُ؟"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour la phrase 2, l'enseignant commence par mettre « frère » au pluriel (akhawâtukunna), puis se reprend : la consigne demande seulement de passer au féminin."
+    }
+   ]
+  },
+  {
+   "title": "Tableau : les pronoms de la deuxième personne",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Pronom isolé",
+      "Pronom suffixe",
+      "Exemple",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "أَنْتَ (toi, homme)",
+       "ـكَ",
+       "بَيْتُكَ",
+       "ta maison"
+      ],
+      [
+       "أَنْتِ (toi, femme)",
+       "ـكِ",
+       "بَيْتُكِ",
+       "ta maison"
+      ],
+      [
+       "أَنْتُمْ (vous, hommes)",
+       "ـكُمْ",
+       "بَيْتُكُمْ",
+       "votre maison"
+      ],
+      [
+       "أَنْتُنَّ (vous, femmes)",
+       "ـكُنَّ",
+       "بَيْتُكُنَّ",
+       "votre maison"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le verbe suit la même distinction : antum dhahabtum ilâ l-masjid (vous êtes partis à la mosquée), antunna dhahabtunna ilâ l-masjid (vous êtes parties à la mosquée)."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : choisir le pronom de la deuxième personne",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "أَأَنْتَ مُسْلِمٌ؟",
+       "Es-tu musulman ?"
+      ],
+      [
+       "أَأَنْتِ مَرِيضَةٌ؟",
+       "Es-tu malade ? (à une femme)"
+      ],
+      [
+       "أَأَنْتُنَّ طَبِيبَاتٌ؟",
+       "Êtes-vous médecins ? (à des femmes)"
+      ],
+      [
+       "أَأَنْتُمْ تُجَّارٌ؟",
+       "Êtes-vous des commerçants ?"
+      ],
+      [
+       "أَأَنْتِ بِنْتُ الْمُدَرِّسِ؟",
+       "Es-tu la fille de l'enseignant ?"
+      ],
+      [
+       "أَأَنْتُنَّ أَخَوَاتُ عَبَّاسٍ؟",
+       "Êtes-vous les sœurs d'Abbas ?"
+      ],
+      [
+       "أَأَنْتُمْ طُلَّابٌ؟",
+       "Êtes-vous des étudiants ?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le nom indique le pronom. Muslimun (sans -ûna) est singulier, donc anta. La tâʾ marbûṭa de marîḍatun marque le féminin, donc anti. Au masculin, marîḍun aurait appelé anta. Ṭabîbât est un féminin pluriel, donc antunna."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : choisir le suffixe -ka, -ki, -kum ou -kunna",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le suffixe -ka correspond à anta, -ki à anti, -kum à antum et -kunna à antunna."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "أَيْنَ بَيْتُكُمْ يَا إِخْوَانُ؟",
+       "Où est votre maison, ô frères ?"
+      ],
+      [
+       "أَهَذَا كِتَابُكَ يَا حَامِدُ؟",
+       "Est-ce ton livre, ô Hamid ?"
+      ],
+      [
+       "سَاعَتُكِ جَمِيلَةٌ يَا لَيْلَى",
+       "Ta montre est belle, ô Leïla."
+      ],
+      [
+       "مَنْ أَبُوكُنَّ يَا أَخَوَاتُ؟",
+       "Qui est votre père, ô sœurs ?"
+      ],
+      [
+       "مَا اسْمُكَ يَا أَخِي؟",
+       "Quel est ton nom, ô mon frère ?"
+      ],
+      [
+       "مَا اسْمُكِ يَا أُخْتِي؟",
+       "Quel est ton nom, ô ma sœur ?"
+      ],
+      [
+       "أَأُمُّكَ / أَأُمُّكِ / أَأُمُّكُمْ / أَأُمُّكُنَّ فِي الْبَيْتِ؟",
+       "Ta mère (votre mère) est-elle à la maison ?"
+      ],
+      [
+       "مَا أَسْمَاؤُكُمْ يَا إِخْوَانُ؟",
+       "Quels sont vos noms, ô frères ?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour la phrase 7, rien n'indique la personne. Les quatre suffixes sont possibles selon la personne à qui l'on parle."
+    }
+   ]
+  },
+  {
+   "title": "Tableau : les pronoms de la première personne",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre donne un tableau des pronoms de la première personne (aḍ-ḍamâʾir lil-mutakallim), isolés (munfaṣil) et suffixés (muttaṣil)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pronom isolé",
+      "Pronom suffixe",
+      "Exemple",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "أَنَا (je, moi)",
+       "ـي",
+       "بَيْتِي، أَبِي",
+       "ma maison, mon père"
+      ],
+      [
+       "نَحْنُ (nous)",
+       "ـنَا",
+       "بَيْتُنَا",
+       "notre maison"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "À la première personne, les pronoms sont les mêmes pour le masculin et le féminin. Un homme et une femme disent tous deux baytî. Un groupe d'hommes et un groupe de femmes disent tous deux baytunâ."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 6 : choisir anâ ou naḥnu",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "أَنَا مُسْلِمٌ",
+       "Je suis musulman."
+      ],
+      [
+       "نَحْنُ مُسْلِمُونَ",
+       "Nous sommes musulmans."
+      ],
+      [
+       "أَنَا مُسْلِمَةٌ",
+       "Je suis musulmane."
+      ],
+      [
+       "نَحْنُ مُسْلِمَاتٌ",
+       "Nous sommes musulmanes."
+      ],
+      [
+       "نَحْنُ بَنَاتُ الْمُدِيرِ",
+       "Nous sommes les filles du directeur."
+      ],
+      [
+       "أَنَا ابْنُ الْمُدَرِّسِ",
+       "Je suis le fils de l'enseignant."
+      ],
+      [
+       "نَحْنُ طُلَّابٌ",
+       "Nous sommes des étudiants."
+      ],
+      [
+       "أَنَا مَرِيضَةٌ",
+       "Je suis malade (femme)."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Anâ sert au singulier et naḥnu au pluriel. Seul l'attribut change de genre."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 7 : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "ذَهَبَ أَبِي إِلَى الْقَاهِرَةِ قَبْلَ أُسْبُوعٍ",
+       "Mon père est parti au Caire il y a une semaine."
+      ],
+      [
+       "مَتَى خَرَجْتَ مِنَ الْفَصْلِ يَا مُحَمَّدُ؟ خَرَجْتُ بَعْدَ الدَّرْسِ",
+       "Quand es-tu sorti de la classe, ô Mohamed ? Je suis sorti après le cours."
+      ],
+      [
+       "ذَهَبْتُ إِلَى الْمَسْجِدِ قَبْلَ الْأَذَانِ",
+       "Je suis allé à la mosquée avant l'appel à la prière."
+      ],
+      [
+       "(phrase 4, en français dans la transcription)",
+       "Quand ton oncle est-il parti ? Il est parti il y a un mois."
+      ],
+      [
+       "(phrase 5, en français dans la transcription)",
+       "Es-tu allé au restaurant avant la prière ? Non, j'y suis allé après la prière."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sans voyelles, خرجت peut se lire kharajat (elle est sortie), kharajta (tu es sorti) ou kharajtu (je suis sorti). Seul le contexte permet de choisir. Ici, on s'adresse à Mohamed, donc kharajta, et il répond kharajtu. Baʿda est un complément de temps (ẓarf zamân) : le nom qui suit prend une kasra."
+    }
+   ]
+  },
+  {
+   "title": "Mots nouveaux",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Usbûʿ, pl. asâbîʿ : semaine.",
+      "Dars, pl. durûs : cours, leçon. Ad-dars : le cours.",
+      "Ikhtibâr, pl. ikhtibârât : examen.",
+      "Adhân : l'appel à la prière. Il ne faut pas allonger la première voyelle. Âdhân, avec une voyelle longue au début, veut dire « les oreilles ». Une prolongation mal placée change complètement le sens.",
+      "Aḥad : un, l'un de (au masculin). Iḥdâ : l'une de (au féminin), par exemple l'une des sœurs.",
+      "Rajaʿa : revenir. Rajaʿtu : je suis revenu.",
+      "Qabla : avant."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant annonce pour le cours suivant le dialogue 8, avec une révision du dialogue 7."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "أَيْنَ أَخُوكُنَّ يَا أَخَوَاتُ؟",
+   "tr": "ayna akhûkunna yâ akhawâtu",
+   "fr": "Où est votre frère, ô sœurs ?"
+  },
+  {
+   "ar": "سَاعَتُكِ جَمِيلَةٌ يَا لَيْلَى",
+   "tr": "sâʿatuki jamîlatun yâ Laylâ",
+   "fr": "Ta montre est belle, ô Leïla."
+  },
+  {
+   "ar": "أَنْتُنَّ ذَهَبْتُنَّ إِلَى الْمَسْجِدِ",
+   "tr": "antunna dhahabtunna ilâ l-masjidi",
+   "fr": "Vous êtes parties à la mosquée."
+  },
+  {
+   "ar": "نَحْنُ مُسْلِمَاتٌ",
+   "tr": "naḥnu muslimâtun",
+   "fr": "Nous sommes musulmanes."
+  },
+  {
+   "ar": "خَرَجْتُ بَعْدَ الدَّرْسِ",
+   "tr": "kharajtu baʿda d-darsi",
+   "fr": "Je suis sorti après le cours."
+  },
+  {
+   "ar": "أَذَان / آذَان",
+   "tr": "adhân / âdhân",
+   "fr": "appel à la prière / oreilles"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ḍamîr, pl. ḍamâʾir",
+   "ar": "ضَمِير، ضَمَائِر",
+   "fr": "pronom"
+  },
+  {
+   "term": "munfaṣil",
+   "ar": "مُنْفَصِل",
+   "fr": "pronom isolé"
+  },
+  {
+   "term": "muttaṣil",
+   "ar": "مُتَّصِل",
+   "fr": "pronom suffixé"
+  },
+  {
+   "term": "mutakallim",
+   "ar": "مُتَكَلِّم",
+   "fr": "première personne (celui qui parle)"
+  },
+  {
+   "term": "sâʿa",
+   "ar": "سَاعَة",
+   "fr": "montre, heure"
+  },
+  {
+   "term": "dars, pl. durûs",
+   "ar": "دَرْس، دُرُوس",
+   "fr": "cours, leçon"
+  },
+  {
+   "term": "usbûʿ, pl. asâbîʿ",
+   "ar": "أُسْبُوع، أَسَابِيع",
+   "fr": "semaine"
+  },
+  {
+   "term": "ikhtibâr",
+   "ar": "اخْتِبَار",
+   "fr": "examen"
+  },
+  {
+   "term": "adhân",
+   "ar": "أَذَان",
+   "fr": "appel à la prière"
+  },
+  {
+   "term": "iḥdâ",
+   "ar": "إِحْدَى",
+   "fr": "l'une de"
+  },
+  {
+   "term": "al-Qâhira",
+   "ar": "الْقَاهِرَة",
+   "fr": "Le Caire"
+  }
+ ],
+ "keyPoints": [
+  "Première personne : anâ, -î (je, mon) et naḥnu, -nâ (nous, notre), identiques au masculin et au féminin.",
+  "Sans voyelles, c'est le contexte qui permet de lire un verbe comme خرجت.",
+  "Adhân (appel à la prière) et âdhân (oreilles) ne se distinguent que par la longueur de la première voyelle."
+ ],
+ "cards": [
+  {
+   "term": "naḥnu muslimâtun",
+   "ar": "نَحْنُ مُسْلِمَاتٌ",
+   "fr": "Nous sommes musulmanes."
+  },
+  {
+   "term": "sâʿa",
+   "ar": "سَاعَة",
+   "fr": "montre, heure"
+  },
+  {
+   "term": "dars",
+   "ar": "دَرْس",
+   "fr": "cours"
+  },
+  {
+   "term": "adhân",
+   "ar": "أَذَان",
+   "fr": "appel à la prière"
+  },
+  {
+   "term": "iḥdâ",
+   "ar": "إِحْدَى",
+   "fr": "l'une de"
+  },
+  {
+   "term": "antunna dhahabtunna ilâ l-masjidi",
+   "ar": "أَنْتُنَّ ذَهَبْتُنَّ إِلَى الْمَسْجِدِ",
+   "fr": "Vous êtes parties à la mosquée."
+  },
+  {
+   "term": "ikhtibâr",
+   "ar": "اخْتِبَار",
+   "fr": "examen"
+  },
+  {
+   "term": "munfaṣil",
+   "ar": "مُنْفَصِل",
+   "fr": "pronom isolé"
+  },
+  {
+   "term": "adhân / âdhân",
+   "ar": "أَذَان / آذَان",
+   "fr": "appel à la prière / oreilles"
+  },
+  {
+   "term": "pl. durûs",
+   "ar": "دُرُوس",
+   "fr": "leçon"
+  },
+  {
+   "term": "muttaṣil",
+   "ar": "مُتَّصِل",
+   "fr": "pronom suffixé"
+  },
+  {
+   "term": "mutakallim",
+   "ar": "مُتَكَلِّم",
+   "fr": "première personne (celui qui parle)"
+  },
+  {
+   "term": "sâʿatuki jamîlatun yâ Laylâ",
+   "ar": "سَاعَتُكِ جَمِيلَةٌ يَا لَيْلَى",
+   "fr": "Ta montre est belle, ô Leïla."
+  },
+  {
+   "term": "al-Qâhira",
+   "ar": "الْقَاهِرَة",
+   "fr": "Le Caire"
+  },
+  {
+   "term": "ayna akhûkunna yâ akhawâtu",
+   "ar": "أَيْنَ أَخُوكُنَّ يَا أَخَوَاتُ؟",
+   "fr": "Où est votre frère, ô sœurs ?"
+  },
+  {
+   "term": "usbûʿ, pl. asâbîʿ",
+   "ar": "أُسْبُوع، أَسَابِيع",
+   "fr": "semaine"
+  },
+  {
+   "term": "ḍamîr, pl. ḍamâʾir",
+   "ar": "ضَمِير، ضَمَائِر",
+   "fr": "pronom"
+  },
+  {
+   "term": "kharajtu baʿda d-darsi",
+   "ar": "خَرَجْتُ بَعْدَ الدَّرْسِ",
+   "fr": "Je suis sorti après le cours."
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "أَذَان / آذَان",
+   "choices": [
+    "Nous sommes musulmanes.",
+    "appel à la prière / oreilles",
+    "pronom",
+    "semaine"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "دَرْس",
+   "choices": [
+    "cours",
+    "examen",
+    "pronom isolé",
+    "Le Caire"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "ضَمِير، ضَمَائِر",
+   "choices": [
+    "Nous sommes musulmanes.",
+    "pronom",
+    "semaine",
+    "appel à la prière / oreilles"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "أُسْبُوع، أَسَابِيع",
+   "choices": [
+    "pronom",
+    "Nous sommes musulmanes.",
+    "semaine",
+    "appel à la prière / oreilles"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَيْنَ أَخُوكُنَّ يَا أَخَوَاتُ؟",
+   "choices": [
+    "Où est votre frère, ô sœurs ?",
+    "Vous êtes parties à la mosquée.",
+    "Ta montre est belle, ô Leïla.",
+    "Je suis sorti après le cours."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "première personne (celui qui parle)",
+   "choices": [
+    "مُتَكَلِّم",
+    "اخْتِبَار",
+    "أَذَان",
+    "إِحْدَى"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Ta montre est belle, ô Leïla.",
+   "choices": [
+    "أَنْتُنَّ ذَهَبْتُنَّ إِلَى الْمَسْجِدِ",
+    "أَيْنَ أَخُوكُنَّ يَا أَخَوَاتُ؟",
+    "خَرَجْتُ بَعْدَ الدَّرْسِ",
+    "سَاعَتُكِ جَمِيلَةٌ يَا لَيْلَى"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "pronom isolé",
+   "choices": [
+    "مُنْفَصِل",
+    "دَرْس",
+    "سَاعَة",
+    "مُتَكَلِّم"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "n": 34,
+ "slug": "cours-13-le-pluriel-4-5",
+ "title": "Cours 13 (4/5) : le pluriel",
+ "summary": "Quatrième partie de la leçon 13 du tome 1 de Médine, consacrée au pluriel féminin. L'enseignant corrige des exercices de mise au pluriel, de lecture et de transformation, présente la conjugaison du passé à la troisième personne du pluriel (dhahabû, dhahabna) et fait choisir le bon pronom entre huwa, hiya, hum et hunna.",
+ "sections": [
+  {
+   "title": "Rappel des termes",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le pluriel se dit al-jamʿ, le singulier al-mufrad, le schème al-wazn. On dit d'un mot qu'il a tel schème, telle base."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : mettre le mubtadaʾ au pluriel (féminin)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Hâdhihi devient hâʾulâʾi, comme hâdhâ. Le pluriel féminin régulier ajoute alif et tâʾ (-ât) à la base du mot."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel",
+      "Traduction du pluriel"
+     ],
+     "rows": [
+      [
+       "هَذِهِ بِنْتٌ",
+       "هَؤُلَاءِ بَنَاتٌ",
+       "Ce sont des filles."
+      ],
+      [
+       "هَذِهِ طَالِبَةٌ",
+       "هَؤُلَاءِ طَالِبَاتٌ",
+       "Ce sont des étudiantes."
+      ],
+      [
+       "هَذِهِ مُدَرِّسَةٌ",
+       "هَؤُلَاءِ مُدَرِّسَاتٌ",
+       "Ce sont des enseignantes."
+      ],
+      [
+       "هَذِهِ طَبِيبَةٌ",
+       "هَؤُلَاءِ طَبِيبَاتٌ",
+       "Ce sont des femmes médecins."
+      ],
+      [
+       "هَذِهِ مُسْلِمَةٌ",
+       "هَؤُلَاءِ مُسْلِمَاتٌ",
+       "Ce sont des musulmanes."
+      ],
+      [
+       "هَذِهِ زَوْجَةٌ",
+       "هَؤُلَاءِ زَوْجَاتٌ",
+       "Ce sont des épouses."
+      ],
+      [
+       "هَذِهِ أُخْتٌ",
+       "هَؤُلَاءِ أَخَوَاتٌ",
+       "Ce sont des sœurs."
+      ],
+      [
+       "هَذِهِ فَتَاةٌ",
+       "هَؤُلَاءِ فَتَيَاتٌ",
+       "Ce sont des jeunes filles."
+      ],
+      [
+       "هَذِهِ جَدِيدَةٌ",
+       "هَؤُلَاءِ جُدُدٌ",
+       "Celles-là sont nouvelles."
+      ],
+      [
+       "هَذِهِ كَبِيرَةٌ",
+       "هَؤُلَاءِ كِبَارٌ",
+       "Celles-là sont grandes."
+      ],
+      [
+       "هَذِهِ صَغِيرَةٌ",
+       "هَؤُلَاءِ صِغَارٌ",
+       "Celles-là sont petites."
+      ],
+      [
+       "هَذِهِ طَوِيلَةٌ",
+       "هَؤُلَاءِ طِوَالٌ",
+       "Celles-là sont grandes de taille."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Certains pluriels ne changent pas entre le masculin et le féminin : judud, kibâr, ṣighâr, ṭiwâl. On le retient par l'usage."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre mélange masculin et féminin pour apprendre à les distinguer."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "هَؤُلَاءِ إِخْوَتِي وَهَؤُلَاءِ أَخَوَاتِي",
+       "Ceux-là sont mes frères et celles-là mes sœurs."
+      ],
+      [
+       "مَنْ هَؤُلَاءِ الْفَتَيَاتُ؟ هَؤُلَاءِ بَنَاتُ الْمُدَرِّسَةِ",
+       "Qui sont ces jeunes filles ? Ce sont les filles de l'enseignante."
+      ],
+      [
+       "هَؤُلَاءِ الْفَتَيَاتُ زَمِيلَاتِي، أَبُوهُنَّ طَبِيبٌ وَأُمُّهُنَّ مُدَرِّسَةٌ",
+       "Ces jeunes filles sont mes amies. Leur père est médecin et leur mère enseignante."
+      ],
+      [
+       "أَيْنَ الطَّالِبَاتُ الْجُدُدُ؟ ذَهَبْنَ إِلَى الْمَكْتَبَةِ",
+       "Où sont les nouvelles étudiantes ? Elles sont parties à la bibliothèque."
+      ],
+      [
+       "أَيْنَ بَنَاتُكِ يَا عَمَّتِي؟ هُنَّ هُنَا فِي الْمَطْبَخِ",
+       "Où sont tes filles, ô ma tante ? Elles sont ici, dans la cuisine."
+      ],
+      [
+       "أَهَؤُلَاءِ الْمُمَرِّضَاتُ مُسْلِمَاتٌ؟ نَعَمْ",
+       "Ces infirmières sont-elles musulmanes ? Oui."
+      ],
+      [
+       "هَؤُلَاءِ طَبِيبَاتٌ، أَزْوَاجُهُنَّ مُدَرِّسُونَ",
+       "Ce sont des femmes médecins. Leurs époux sont enseignants."
+      ],
+      [
+       "مَنْ هَذِهِ الْمَرْأَةُ؟ هِيَ زَوْجَةُ الطَّبِيبِ الْجَدِيدِ",
+       "Qui est cette femme ? C'est l'épouse du nouveau médecin."
+      ],
+      [
+       "أَبَنَاتُكَ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ يَا أُسَامَةُ؟ بَعْضُهُنَّ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ وَبَعْضُهُنَّ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ",
+       "Tes filles sont-elles au lycée, ô Oussama ? Certaines sont au lycée et d'autres au collège."
+      ],
+      [
+       "أَلَكِ بَنَاتٌ يَا لَيْلَى؟ نَعَمْ، لِي بَنَاتٌ كِبَارٌ وَهُنَّ طَالِبَاتٌ بِالْجَامِعَةِ",
+       "As-tu des filles, ô Leïla ? Oui, j'ai de grandes filles et elles sont étudiantes à l'université."
+      ],
+      [
+       "مَنْ هَؤُلَاءِ النِّسَاءُ الطِّوَالُ؟ هُنَّ طَبِيبَاتٌ مِنْ أَمْرِيكَا",
+       "Qui sont ces grandes femmes ? Ce sont des médecins d'Amérique."
+      ],
+      [
+       "الطَّبِيبَاتُ خَرَجْنَ مِنَ الْمُسْتَشْفَى",
+       "Les femmes médecins sont sorties de l'hôpital."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données au fil de la lecture :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Ikhwatî (mes frères) s'oppose à akhawâtî (mes sœurs). Hâʾulâʾi ne change pas.",
+      "Pour dire « elles sont parties », on ajoute -na au verbe : dhahabna. Au masculin, on dit dhahabû. La conjugaison sera vue plus en détail plus tard.",
+      "Azwâj est le pluriel de zawj (époux). Azwâjuhunna veut dire « leurs époux » (à elles).",
+      "Dans zawjatu ṭ-ṭabîbi l-jadîdi, ṭ-ṭabîbi est complément du nom et prend la kasra. Al-jadîdi est un qualificatif (naʿt) et suit le nom qualifié.",
+      "Baʿḍuhunna veut dire « certaines d'entre elles ».",
+      "On s'adresse à Leïla au féminin : a-laki."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tableau : le verbe au passé",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre donne un tableau récapitulatif des formes du passé (l'accompli) vues jusque-là."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Personne",
+      "Exemple",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "il",
+       "مُحَمَّدٌ ذَهَبَ",
+       "Mohamed est parti."
+      ],
+      [
+       "ils",
+       "مُحَمَّدٌ وَحَامِدٌ وَعَلِيٌّ ذَهَبُوا",
+       "Mohamed, Hamid et Ali sont partis."
+      ],
+      [
+       "elle",
+       "مَرْيَمُ ذَهَبَتْ",
+       "Maryam est partie."
+      ],
+      [
+       "elles",
+       "مَرْيَمُ وَآمِنَةُ … ذَهَبْنَ",
+       "Maryam, Amina (et d'autres) sont parties."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : transformer au pluriel féminin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est de lire l'exemple puis de transformer les phrases de la même façon."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "زَيْنَبُ خَرَجَتْ مِنَ الْفَصْلِ",
+       "زَيْنَبُ وَآمِنَةُ وَمَرْيَمُ خَرَجْنَ مِنَ الْفَصْلِ"
+      ],
+      [
+       "الْمُدَرِّسَةُ ذَهَبَتْ إِلَى الْفَصْلِ",
+       "الْمُدَرِّسَاتُ ذَهَبْنَ إِلَى الْفَصْلِ"
+      ],
+      [
+       "الطَّالِبَةُ الْجَدِيدَةُ جَلَسَتْ فِي الْفَصْلِ",
+       "الطَّالِبَاتُ الْجُدُدُ جَلَسْنَ فِي الْفَصْلِ"
+      ],
+      [
+       "بِنْتُ مُحَمَّدٍ ذَهَبَتْ إِلَى الْمَدْرَسَةِ",
+       "بَنَاتُ مُحَمَّدٍ ذَهَبْنَ إِلَى الْمَدْرَسَةِ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tableau : les démonstratifs de proximité",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "",
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "masculin",
+       "هَذَا طَالِبٌ",
+       "هَؤُلَاءِ طُلَّابٌ"
+      ],
+      [
+       "féminin",
+       "هَذِهِ طَالِبَةٌ",
+       "هَؤُلَاءِ طَالِبَاتٌ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hâʾulâʾi ne change pas. Seul le nom change."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : désigner avec un démonstratif de proximité",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Avec le démonstratif"
+     ],
+     "rows": [
+      [
+       "أَخِي",
+       "هَذَا أَخِي"
+      ],
+      [
+       "أُخْتِي",
+       "هَذِهِ أُخْتِي"
+      ],
+      [
+       "رِجَالٌ",
+       "هَؤُلَاءِ رِجَالٌ"
+      ],
+      [
+       "مُدَرِّسُونَ",
+       "هَؤُلَاءِ مُدَرِّسُونَ"
+      ],
+      [
+       "طَالِبَاتٌ",
+       "هَؤُلَاءِ طَالِبَاتٌ"
+      ],
+      [
+       "أُمِّي",
+       "هَذِهِ أُمِّي"
+      ],
+      [
+       "أَبِي",
+       "هَذَا أَبِي"
+      ],
+      [
+       "طَالِبَةٌ",
+       "هَذِهِ طَالِبَةٌ"
+      ],
+      [
+       "طَبِيبَاتٌ",
+       "هَؤُلَاءِ طَبِيبَاتٌ"
+      ],
+      [
+       "تُجَّارٌ",
+       "هَؤُلَاءِ تُجَّارٌ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : choisir le pronom personnel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Huwa veut dire « lui », hiya « elle », hum « eux », hunna « elles »."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse"
+     ],
+     "rows": [
+      [
+       "مَنْ هَذَا الرَّجُلُ؟",
+       "هُوَ مُدَرِّسُنَا (c'est notre enseignant)"
+      ],
+      [
+       "أَيْنَ الطَّالِبَاتُ؟",
+       "هُنَّ فِي الْفَصْلِ"
+      ],
+      [
+       "مَنْ هَؤُلَاءِ الْفِتْيَةُ؟",
+       "هُمْ أَبْنَاءُ الْمُدَرِّسِ"
+      ],
+      [
+       "أَيْنَ الطَّالِبَةُ الْجَدِيدَةُ؟",
+       "هِيَ فِي الْمَكْتَبَةِ"
+      ],
+      [
+       "مَنْ هَؤُلَاءِ النَّاسُ؟",
+       "هُمْ حُجَّاجٌ مِنَ الْهِنْدِ"
+      ],
+      [
+       "أَيْنَ الطَّبِيبَاتُ؟",
+       "هُنَّ فِي مُسْتَشْفَى الْوِلَادَةِ (à la maternité)"
+      ],
+      [
+       "مَنْ هَذَا الْوَلَدُ الَّذِي خَرَجَ مِنْ بَيْتِكَ؟",
+       "هُوَ ابْنُ أَخِي"
+      ],
+      [
+       "مِنْ أَيْنَ هَؤُلَاءِ الضُّيُوفُ؟",
+       "هُمْ مِنَ الرِّيَاضِ"
+      ],
+      [
+       "مِنْ أَيْنَ هَؤُلَاءِ الْمُمَرِّضَاتُ؟",
+       "هُنَّ مِنَ الْفِلِبِّينِ"
+      ],
+      [
+       "مَنْ هَذِهِ الْفَتَاةُ؟",
+       "هِيَ بِنْتُ الْمُدَرِّسَةِ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour la troisième phrase, l'enseignant note qu'il s'agit de jeunes garçons, puisque le texte dit al-fitya et non al-fatayât."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَؤُلَاءِ بَنَاتٌ",
+   "tr": "hâʾulâʾi banâtun",
+   "fr": "Ce sont des filles."
+  },
+  {
+   "ar": "ذَهَبُوا / ذَهَبْنَ",
+   "tr": "dhahabû / dhahabna",
+   "fr": "ils sont partis / elles sont parties"
+  },
+  {
+   "ar": "أَزْوَاجُهُنَّ مُدَرِّسُونَ",
+   "tr": "azwâjuhunna mudarrisûna",
+   "fr": "Leurs époux sont enseignants."
+  },
+  {
+   "ar": "بَعْضُهُنَّ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ",
+   "tr": "baʿḍuhunna fî l-madrasati l-mutawassiṭati",
+   "fr": "Certaines d'entre elles sont au collège."
+  },
+  {
+   "ar": "الطَّبِيبَاتُ خَرَجْنَ مِنَ الْمُسْتَشْفَى",
+   "tr": "aṭ-ṭabîbâtu kharajna mina l-mustashfâ",
+   "fr": "Les femmes médecins sont sorties de l'hôpital."
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "bint, pl. banât",
+   "ar": "بِنْت، بَنَات",
+   "fr": "fille"
+  },
+  {
+   "term": "ukht, pl. akhawât",
+   "ar": "أُخْت، أَخَوَات",
+   "fr": "sœur"
+  },
+  {
+   "term": "zawja, pl. zawjât",
+   "ar": "زَوْجَة، زَوْجَات",
+   "fr": "épouse"
+  },
+  {
+   "term": "zawj, pl. azwâj",
+   "ar": "زَوْج، أَزْوَاج",
+   "fr": "époux"
+  },
+  {
+   "term": "mumarriḍa",
+   "ar": "مُمَرِّضَة",
+   "fr": "infirmière"
+  },
+  {
+   "term": "maṭbakh",
+   "ar": "مَطْبَخ",
+   "fr": "cuisine"
+  },
+  {
+   "term": "mustashfâ",
+   "ar": "مُسْتَشْفًى",
+   "fr": "hôpital"
+  },
+  {
+   "term": "mustashfâ l-wilâda",
+   "ar": "مُسْتَشْفَى الْوِلَادَة",
+   "fr": "maternité"
+  },
+  {
+   "term": "ʿamma",
+   "ar": "عَمَّة",
+   "fr": "tante paternelle"
+  },
+  {
+   "term": "hunna",
+   "ar": "هُنَّ",
+   "fr": "elles"
+  }
+ ],
+ "keyPoints": [
+  "Le pluriel féminin régulier ajoute -ât : ṭâlibatun, ṭâlibâtun.",
+  "Judud, kibâr, ṣighâr et ṭiwâl servent au masculin comme au féminin.",
+  "Au passé, « ils sont partis » se dit dhahabû et « elles sont parties » dhahabna.",
+  "Huwa, hiya, hum, hunna : lui, elle, eux, elles."
+ ],
+ "cards": [
+  {
+   "term": "mumarriḍa",
+   "ar": "مُمَرِّضَة",
+   "fr": "infirmière"
+  },
+  {
+   "term": "mustashfâ l-wilâda",
+   "ar": "مُسْتَشْفَى الْوِلَادَة",
+   "fr": "maternité"
+  },
+  {
+   "term": "aṭ-ṭabîbâtu kharajna mina l-mustashfâ",
+   "ar": "الطَّبِيبَاتُ خَرَجْنَ مِنَ الْمُسْتَشْفَى",
+   "fr": "Les femmes médecins sont sorties de l'hôpital."
+  },
+  {
+   "term": "zawja, pl. zawjât",
+   "ar": "زَوْجَة، زَوْجَات",
+   "fr": "épouse"
+  },
+  {
+   "term": "hunna",
+   "ar": "هُنَّ",
+   "fr": "elles"
+  },
+  {
+   "term": "ʿamma",
+   "ar": "عَمَّة",
+   "fr": "tante paternelle"
+  },
+  {
+   "term": "baʿḍuhunna fî l-madrasati l-mutawassiṭati",
+   "ar": "بَعْضُهُنَّ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ",
+   "fr": "Certaines d'entre elles sont au collège."
+  },
+  {
+   "term": "bint, pl. banât",
+   "ar": "بِنْت، بَنَات",
+   "fr": "fille"
+  },
+  {
+   "term": "hâʾulâʾi banâtun",
+   "ar": "هَؤُلَاءِ بَنَاتٌ",
+   "fr": "Ce sont des filles."
+  },
+  {
+   "term": "ukht, pl. akhawât",
+   "ar": "أُخْت، أَخَوَات",
+   "fr": "sœur"
+  },
+  {
+   "term": "zawj, pl. azwâj",
+   "ar": "زَوْج، أَزْوَاج",
+   "fr": "époux"
+  },
+  {
+   "term": "maṭbakh",
+   "ar": "مَطْبَخ",
+   "fr": "cuisine"
+  },
+  {
+   "term": "dhahabû / dhahabna",
+   "ar": "ذَهَبُوا / ذَهَبْنَ",
+   "fr": "ils sont partis / elles sont parties"
+  },
+  {
+   "term": "azwâjuhunna mudarrisûna",
+   "ar": "أَزْوَاجُهُنَّ مُدَرِّسُونَ",
+   "fr": "Leurs époux sont enseignants."
+  },
+  {
+   "term": "mustashfâ",
+   "ar": "مُسْتَشْفًى",
+   "fr": "hôpital"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "زَوْج، أَزْوَاج",
+   "choices": [
+    "époux",
+    "sœur",
+    "maternité",
+    "fille"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "هُنَّ",
+   "choices": [
+    "elles",
+    "cuisine",
+    "infirmière",
+    "hôpital"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَؤُلَاءِ بَنَاتٌ",
+   "choices": [
+    "épouse",
+    "maternité",
+    "Ce sont des filles.",
+    "sœur"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "بَعْضُهُنَّ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ",
+   "choices": [
+    "épouse",
+    "Certaines d'entre elles sont au collège.",
+    "fille",
+    "sœur"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُمَرِّضَة",
+   "choices": [
+    "infirmière",
+    "tante paternelle",
+    "elles",
+    "cuisine"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "époux",
+   "choices": [
+    "زَوْج، أَزْوَاج",
+    "هَؤُلَاءِ بَنَاتٌ",
+    "بِنْت، بَنَات",
+    "أُخْت، أَخَوَات"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "hôpital",
+   "choices": [
+    "عَمَّة",
+    "مَطْبَخ",
+    "مُسْتَشْفًى",
+    "هُنَّ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "infirmière",
+   "choices": [
+    "مُمَرِّضَة",
+    "مُسْتَشْفًى",
+    "عَمَّة",
+    "مَطْبَخ"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,784 @@
+{
+ "n": 47,
+ "slug": "cours-19-les-nombres-de-3-a-10-avec-un-nom-masculin",
+ "title": "Cours 19 : les nombres de 3 à 10 avec un nom masculin",
+ "summary": "La leçon 19 du tome 1 de Médine ouvre l'étude des nombres, que l'enseignant traitera par étapes sur plusieurs leçons. Elle pose deux règles pour les nombres de 3 à 10 : le nombre et le nom compté forment une iḍâfa, et ils s'opposent en genre. Ce cours ne traite que du cas où le nom compté est masculin, donc le nombre au féminin (thalâthatu ṭullâbin). Les nombres 1 et 2 s'accordent au contraire avec le nom et se placent après lui.",
+ "sections": [
+  {
+   "title": "Révision : kam et le duel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Arabe"
+     ],
+     "rows": [
+      [
+       "Combien de livres as-tu ?",
+       "كَمْ كِتَابًا لَكَ؟"
+      ],
+      [
+       "J'ai deux livres",
+       "لِي كِتَابَانِ"
+      ],
+      [
+       "Deux mosquées",
+       "مَسْجِدَانِ"
+      ],
+      [
+       "Combien de sœurs as-tu, Laylâ ?",
+       "كَمْ أُخْتًا لَكِ يَا لَيْلَى؟"
+      ],
+      [
+       "Combien d'hôtels y a-t-il dans la rue ?",
+       "كَمْ فُنْدُقًا فِي الشَّارِعِ؟"
+      ],
+      [
+       "Deux hôtels",
+       "فُنْدُقَانِ"
+      ],
+      [
+       "Un homme, deux hommes",
+       "رَجُلٌ، رَجُلَانِ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Après kam, le nom prend la terminaison an. Il ne faut pas la confondre avec le duel -âni."
+    }
+   ]
+  },
+  {
+   "title": "Les règles des nombres de 3 à 10",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant prévient que le sujet n'est pas difficile à comprendre, mais qu'il faut s'y habituer. Au début, c'est une gymnastique de l'esprit. Ensuite, cela devient automatique. La leçon 19 traite des nombres de 3 à 10, ainsi que de 1 et 2. Les nombres de 11 à 20 obéissent à d'autres règles, vues plus tard."
+    },
+    {
+     "type": "p",
+     "text": "Le livre donne la règle suivante. De 3 à 10, le numéral (al-ʿadad) et le dénombré (al-maʿdûd) se construisent comme une iḍâfa. Le dénombré est au pluriel (al-jamʿ) et en opposition de genre avec le numéral. Quand le dénombré est masculin (mudhakkar), le numéral porte la marque du féminin."
+    }
+   ]
+  },
+  {
+   "title": "Première règle : l'iḍâfa",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le nombre fonctionne comme un muḍâf. On attend un complément : trois quoi ? Le nom compté, au pluriel, est muḍâf ilayhi et prend une ou deux kasras : -i ou -in."
+    }
+   ]
+  },
+  {
+   "title": "Deuxième règle : l'opposition de genre",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le nombre et le nom compté s'opposent en genre. Si le nom compté est masculin, le nombre est au féminin. Si le nom compté est féminin, le nombre est au masculin. Ce cours ne voit que la première situation."
+    }
+   ]
+  },
+  {
+   "title": "Les nombres de 3 à 10 au féminin",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Nombre",
+      "Arabe",
+      "Translittération"
+     ],
+     "rows": [
+      [
+       "3",
+       "ثَلَاثَةٌ",
+       "thalâthatun"
+      ],
+      [
+       "4",
+       "أَرْبَعَةٌ",
+       "arbaʿatun"
+      ],
+      [
+       "5",
+       "خَمْسَةٌ",
+       "khamsatun"
+      ],
+      [
+       "6",
+       "سِتَّةٌ",
+       "sittatun"
+      ],
+      [
+       "7",
+       "سَبْعَةٌ",
+       "sabʿatun"
+      ],
+      [
+       "8",
+       "ثَمَانِيَةٌ",
+       "thamâniyatun"
+      ],
+      [
+       "9",
+       "تِسْعَةٌ",
+       "tisʿatun"
+      ],
+      [
+       "10",
+       "عَشَرَةٌ",
+       "ʿasharatun"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans une iḍâfa, le nombre perd son tanwîn : thalâthatun devient thalâthatu. L'enseignant compare avec masjidu Muḥammadin."
+    }
+   ]
+  },
+  {
+   "title": "Exemples",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Trois étudiants : ṭâlib est masculin, donc le nombre est au féminin. ثَلَاثَةُ طُلَّابٍ, thalâthatu ṭullâbin.",
+      "Huit livres : kitâb est masculin. ثَمَانِيَةُ كُتُبٍ, thamâniyatu kutubin."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Les nombres 1 et 2",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Wâḥid et ithnân ne suivent pas la règle de 3 à 10. Ils s'accordent toujours en genre avec le nom, prennent la même terminaison et se placent après lui. Ils servent de qualificatif (naʿt) ou de confirmatif (tawkîd), pour insister : min baladin wâḥidin, d'un seul et même pays. Pour deux, on emploie directement le duel : ṭâlibâni."
+    }
+   ]
+  },
+  {
+   "title": "Le texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Le directeur",
+       "كَمْ طَالِبًا جَدِيدًا فِي فَصْلِكَ يَا شَيْخُ؟",
+       "Combien de nouveaux étudiants y a-t-il dans ta classe, cheikh ?"
+      ],
+      [
+       "L'enseignant",
+       "فِيهِ عَشَرَةُ طُلَّابٍ جُدُدٍ.",
+       "Il y a dix nouveaux étudiants."
+      ],
+      [
+       "Le directeur",
+       "مِنْ أَيْنَ هُمْ؟ أَكُلُّهُمْ مِنْ بَلَدٍ وَاحِدٍ؟",
+       "D'où sont-ils ? Sont-ils tous d'un même pays ?"
+      ],
+      [
+       "L'enseignant",
+       "لَا، هُمْ مِنْ بِلَادٍ مُخْتَلِفَةٍ. مِنْهُمْ ثَلَاثَةُ طُلَّابٍ مِنَ الْفِلِبِّينِ، وَأَرْبَعَةُ طُلَّابٍ مِنَ الْيَابَانِ، وَطَالِبَانِ مِنَ الصِّينِ، وَطَالِبٌ وَاحِدٌ مِنْ مَالِيزِيَا.",
+       "Non, ils sont de pays différents. Parmi eux, trois étudiants des Philippines, quatre du Japon, deux de Chine et un seul de Malaisie."
+      ],
+      [
+       "Le directeur",
+       "أَفِي فَصْلِكَ طُلَّابٌ مِنْ أَمْرِيكَا؟",
+       "Y a-t-il dans ta classe des étudiants d'Amérique ?"
+      ],
+      [
+       "L'enseignant",
+       "نَعَمْ، فِيهِ سَبْعَةُ طُلَّابٍ مِنْ أَمْرِيكَا.",
+       "Oui, il y a sept étudiants d'Amérique."
+      ],
+      [
+       "Le directeur",
+       "أَهُمْ جُدُدٌ؟",
+       "Sont-ils nouveaux ?"
+      ],
+      [
+       "L'enseignant",
+       "لَا، هُمْ قُدَمَاءُ.",
+       "Non, ce sont des anciens."
+      ],
+      [
+       "Le directeur",
+       "كَمْ طَالِبًا فِيهِ مِنْ أُورُوبَّا؟",
+       "Combien d'étudiants d'Europe y a-t-il ?"
+      ],
+      [
+       "L'enseignant",
+       "فِيهِ خَمْسَةُ طُلَّابٍ مِنْ إِنْكِلْتِرَا، وَثَمَانِيَةُ طُلَّابٍ مِنْ أَلْمَانِيَا، وَسِتَّةُ طُلَّابٍ مِنْ فَرَنْسَا، وَتِسْعَةُ طُلَّابٍ مِنَ الْيُونَانِ.",
+       "Il y a cinq étudiants d'Angleterre, huit d'Allemagne, six de France et neuf de Grèce."
+      ],
+      [
+       "Le directeur",
+       "شُكْرًا يَا شَيْخُ.",
+       "Merci, cheikh."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données au fil du texte :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ʿAsharatu ṭullâbin : ʿasharatun perd son tanwîn parce qu'il est suivi d'un complément. Ṭullâb est masculin, donc le nombre reste au féminin. Jududin, adjectif qualificatif, prend la même terminaison que ṭullâbin.",
+      "Kull signifie « tous ». A-kulluhum : sont-ils tous ?",
+      "Mukhtalifa signifie « différents ».",
+      "Qadîm veut dire ancien, son pluriel est qudamâʾ."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : lire et écrire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "ثَلَاثَةُ طُلَّابٍ",
+       "trois étudiants"
+      ],
+      [
+       "أَرْبَعَةُ طُلَّابٍ",
+       "quatre étudiants"
+      ],
+      [
+       "خَمْسَةُ طُلَّابٍ",
+       "cinq étudiants"
+      ],
+      [
+       "سِتَّةُ طُلَّابٍ",
+       "six étudiants"
+      ],
+      [
+       "سَبْعَةُ طُلَّابٍ",
+       "sept étudiants"
+      ],
+      [
+       "ثَمَانِيَةُ طُلَّابٍ",
+       "huit étudiants"
+      ],
+      [
+       "تِسْعَةُ طُلَّابٍ",
+       "neuf étudiants"
+      ],
+      [
+       "عَشَرَةُ طُلَّابٍ",
+       "dix étudiants"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : lire et écrire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "عِنْدِي خَمْسَةُ كُتُبٍ وَثَلَاثَةُ أَقْلَامٍ.",
+       "J'ai cinq livres et trois stylos."
+      ],
+      [
+       "خَالِدٌ لَهُ سِتَّةُ أَبْنَاءٍ.",
+       "Khâlid a six enfants."
+      ],
+      [
+       "كَمْ أَخًا لَكِ يَا آمِنَةُ؟ لِي أَرْبَعَةُ إِخْوَةٍ.",
+       "Combien de frères as-tu, Âmina ? J'ai quatre frères."
+      ],
+      [
+       "فِي الْأُسْبُوعِ سَبْعَةُ أَيَّامٍ.",
+       "Dans la semaine, il y a sept jours."
+      ],
+      [
+       "كَمْ رِيَالًا عِنْدَكَ الْآنَ يَا عَمَّارُ؟ عِنْدِي الْآنَ ثَمَانِيَةُ رِيَالَاتٍ.",
+       "Combien de riyâls as-tu maintenant, ʿAmmâr ? J'ai huit riyâls."
+      ],
+      [
+       "فِي هَذَا الْحَيِّ تِسْعَةُ بُيُوتٍ جَدِيدَةٍ.",
+       "Dans ce quartier, il y a neuf maisons nouvelles."
+      ],
+      [
+       "لِهَذِهِ السَّيَّارَةِ أَرْبَعَةُ أَبْوَابٍ.",
+       "Cette voiture a quatre portes."
+      ],
+      [
+       "كَمْ ثَمَنُ هَذَا الْكِتَابِ؟ ثَمَنُهُ سَبْعَةُ رِيَالَاتٍ وَنِصْفٌ.",
+       "Quel est le prix de ce livre ? Son prix est de sept riyâls et demi."
+      ],
+      [
+       "فِي هَذَا الْفَصْلِ عَشَرَةُ طُلَّابٍ قُدَمَاءَ وَأَرْبَعَةُ طُلَّابٍ جُدُدٍ.",
+       "Dans cette classe, il y a dix anciens étudiants et quatre nouveaux."
+      ],
+      [
+       "كَمْ قَمِيصًا عِنْدَكَ يَا إِبْرَاهِيمُ؟ عِنْدِي أَرْبَعَةُ قُمْصَانٍ.",
+       "Combien de chemises as-tu, Ibrâhîm ? J'ai quatre chemises."
+      ],
+      [
+       "عِنْدِي رِيَالَانِ وَخَمْسَةُ قُرُوشٍ.",
+       "J'ai deux riyâls et cinq piastres (centimes)."
+      ],
+      [
+       "فِي هَذِهِ الْحَافِلَةِ عَشَرَةُ رُكَّابٍ.",
+       "Dans ce bus, il y a dix passagers."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans fi l-usbûʿi, fî est un ḥarf jarr. Yawm est masculin, son pluriel est ayyâm, d'où sabʿatu ayyâmin. Âmina est une femme, d'où laki."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : répondre avec le nombre indiqué",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Nombre",
+      "Réponse"
+     ],
+     "rows": [
+      [
+       "كَمْ أَخًا لَكَ يَا حَامِدُ؟",
+       "5",
+       "لِي خَمْسَةُ إِخْوَةٍ."
+      ],
+      [
+       "كَمْ عَمًّا لَكِ يَا لَيْلَى؟",
+       "4",
+       "لِي أَرْبَعَةُ أَعْمَامٍ."
+      ],
+      [
+       "كَمِ ابْنًا لَكَ يَا شَيْخُ؟",
+       "6",
+       "لِي سِتَّةُ أَبْنَاءٍ."
+      ],
+      [
+       "كَمْ سُؤَالًا فِي هَذَا الدَّرْسِ؟",
+       "8",
+       "فِيهِ ثَمَانِيَةُ أَسْئِلَةٍ."
+      ],
+      [
+       "كَمْ رَاكِبًا فِي الْحَافِلَةِ؟",
+       "9",
+       "فِيهَا تِسْعَةُ رُكَّابٍ."
+      ],
+      [
+       "كَمْ رِيَالًا فِي جَيْبِكَ؟",
+       "7",
+       "فِيهِ سَبْعَةُ رِيَالَاتٍ."
+      ],
+      [
+       "كَمْ ثَمَنُ هَذَا الْكِتَابِ؟",
+       "10",
+       "ثَمَنُهُ عَشَرَةُ رِيَالَاتٍ."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Aʿmâm est le pluriel de ʿamm (oncle). Dans kami bnan, kam se termine normalement par un sukûn. Comme la lettre suivante porte aussi un sukûn (la hamzat al-waṣl de ibn), on donne une kasra à la première pour faire la liaison. C'est une règle d'écriture et de lecture que l'enseignant reverra. Jayb est la poche."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : compter de 3 à 10",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut écrire les nombres de 3 à 10 devant chacun des mots suivants : kitâb, qalam, tâjir, rajul, ṭâlib, riyâl, qirsh, akh, ibn. Tous sont masculins, donc le nombre est toujours au féminin."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel",
+      "Exemple"
+     ],
+     "rows": [
+      [
+       "كِتَابٌ",
+       "كُتُبٌ",
+       "ثَلَاثَةُ كُتُبٍ، أَرْبَعَةُ كُتُبٍ … عَشَرَةُ كُتُبٍ"
+      ],
+      [
+       "قَلَمٌ",
+       "أَقْلَامٌ",
+       "ثَلَاثَةُ أَقْلَامٍ … عَشَرَةُ أَقْلَامٍ"
+      ],
+      [
+       "تَاجِرٌ",
+       "تُجَّارٌ",
+       "ثَلَاثَةُ تُجَّارٍ … عَشَرَةُ تُجَّارٍ"
+      ],
+      [
+       "رَجُلٌ",
+       "رِجَالٌ",
+       "ثَلَاثَةُ رِجَالٍ … عَشَرَةُ رِجَالٍ"
+      ],
+      [
+       "طَالِبٌ",
+       "طُلَّابٌ",
+       "ثَلَاثَةُ طُلَّابٍ … عَشَرَةُ طُلَّابٍ"
+      ],
+      [
+       "رِيَالٌ",
+       "رِيَالَاتٌ",
+       "ثَلَاثَةُ رِيَالَاتٍ … عَشَرَةُ رِيَالَاتٍ"
+      ],
+      [
+       "قِرْشٌ",
+       "قُرُوشٌ",
+       "ثَلَاثَةُ قُرُوشٍ … عَشَرَةُ قُرُوشٍ"
+      ],
+      [
+       "أَخٌ",
+       "إِخْوَةٌ",
+       "ثَلَاثَةُ إِخْوَةٍ … عَشَرَةُ إِخْوَةٍ"
+      ],
+      [
+       "ابْنٌ",
+       "أَبْنَاءٌ",
+       "ثَلَاثَةُ أَبْنَاءٍ … عَشَرَةُ أَبْنَاءٍ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant conclut : le nombre féminin s'emploie quand le nom compté est masculin, pour les nombres de 3 à 10. Les nombres 1 et 2 s'accordent avec le nom et se placent après lui. La leçon 20 continuera sur les nombres."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "ثَلَاثَةُ طُلَّابٍ",
+   "tr": "thalâthatu ṭullâbin",
+   "fr": "trois étudiants"
+  },
+  {
+   "ar": "ثَمَانِيَةُ كُتُبٍ",
+   "tr": "thamâniyatu kutubin",
+   "fr": "huit livres"
+  },
+  {
+   "ar": "مِنْ بَلَدٍ وَاحِدٍ",
+   "tr": "min baladin wâḥidin",
+   "fr": "d'un seul pays"
+  },
+  {
+   "ar": "طَالِبَانِ مِنَ الصِّينِ",
+   "tr": "ṭâlibâni mina ṣ-ṣîn",
+   "fr": "deux étudiants de Chine"
+  },
+  {
+   "ar": "سَبْعَةُ أَيَّامٍ",
+   "tr": "sabʿatu ayyâmin",
+   "fr": "sept jours"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-ʿadad",
+   "ar": "الْعَدَد",
+   "fr": "le numéral, le nombre"
+  },
+  {
+   "term": "al-maʿdûd",
+   "ar": "الْمَعْدُود",
+   "fr": "le dénombré, le nom compté"
+  },
+  {
+   "term": "mudhakkar / muʾannath",
+   "ar": "مُذَكَّر / مُؤَنَّث",
+   "fr": "masculin / féminin"
+  },
+  {
+   "term": "iḍâfa",
+   "ar": "إِضَافَة",
+   "fr": "annexion, construction muḍâf et muḍâf ilayhi"
+  },
+  {
+   "term": "tawkîd",
+   "ar": "تَوْكِيد",
+   "fr": "confirmatif, mot qui renforce"
+  },
+  {
+   "term": "qadîm / qudamâʾ",
+   "ar": "قَدِيم / قُدَمَاء",
+   "fr": "ancien / anciens"
+  },
+  {
+   "term": "ḥâfila",
+   "ar": "حَافِلَة",
+   "fr": "bus"
+  },
+  {
+   "term": "râkib / rukkâb",
+   "ar": "رَاكِب / رُكَّاب",
+   "fr": "passager / passagers"
+  },
+  {
+   "term": "qirsh / qurûsh",
+   "ar": "قِرْش / قُرُوش",
+   "fr": "piastre, petite monnaie"
+  }
+ ],
+ "keyPoints": [
+  "De 3 à 10, le nombre et le nom compté forment une iḍâfa. Le nom compté est au pluriel et prend la kasra.",
+  "Le nombre s'oppose en genre au nom compté. Avec un nom masculin, le nombre est au féminin : thalâthatu ṭullâbin.",
+  "Pour savoir le genre, on regarde le singulier du nom compté : kitâb est masculin, donc thamâniyatu kutubin.",
+  "Les nombres 1 et 2 s'accordent avec le nom et se placent après lui : baladun wâḥidun, ou le duel."
+ ],
+ "cards": [
+  {
+   "term": "al-maʿdûd",
+   "ar": "الْمَعْدُود",
+   "fr": "le dénombré, le nom compté"
+  },
+  {
+   "term": "rukkâb",
+   "ar": "رُكَّاب",
+   "fr": "passagers"
+  },
+  {
+   "term": "thamâniyatu kutubin",
+   "ar": "ثَمَانِيَةُ كُتُبٍ",
+   "fr": "huit livres"
+  },
+  {
+   "term": "qudamâʾ",
+   "ar": "قُدَمَاء",
+   "fr": "anciens"
+  },
+  {
+   "term": "qadîm",
+   "ar": "قَدِيم",
+   "fr": "ancien"
+  },
+  {
+   "term": "mudhakkar",
+   "ar": "مُذَكَّر",
+   "fr": "masculin"
+  },
+  {
+   "term": "ṭâlibâni mina ṣ-ṣîn",
+   "ar": "طَالِبَانِ مِنَ الصِّينِ",
+   "fr": "deux étudiants de Chine"
+  },
+  {
+   "term": "al-ʿadad",
+   "ar": "الْعَدَد",
+   "fr": "le numéral, le nombre"
+  },
+  {
+   "term": "qirsh / qurûsh",
+   "ar": "قِرْش / قُرُوش",
+   "fr": "piastre, petite monnaie"
+  },
+  {
+   "term": "min baladin wâḥidin",
+   "ar": "مِنْ بَلَدٍ وَاحِدٍ",
+   "fr": "d'un seul pays"
+  },
+  {
+   "term": "tawkîd",
+   "ar": "تَوْكِيد",
+   "fr": "confirmatif, mot qui renforce"
+  },
+  {
+   "term": "râkib",
+   "ar": "رَاكِب",
+   "fr": "passager"
+  },
+  {
+   "term": "sabʿatu ayyâmin",
+   "ar": "سَبْعَةُ أَيَّامٍ",
+   "fr": "sept jours"
+  },
+  {
+   "term": "ḥâfila",
+   "ar": "حَافِلَة",
+   "fr": "bus"
+  },
+  {
+   "term": "iḍâfa",
+   "ar": "إِضَافَة",
+   "fr": "annexion, construction muḍâf et muḍâf ilayhi"
+  },
+  {
+   "term": "thalâthatu ṭullâbin",
+   "ar": "ثَلَاثَةُ طُلَّابٍ",
+   "fr": "trois étudiants"
+  },
+  {
+   "term": "muʾannath",
+   "ar": "مُؤَنَّث",
+   "fr": "féminin"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "حَافِلَة",
+   "choices": [
+    "le numéral, le nombre",
+    "bus",
+    "passagers",
+    "le dénombré, le nom compté"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "سَبْعَةُ أَيَّامٍ",
+   "choices": [
+    "trois étudiants",
+    "sept jours",
+    "huit livres",
+    "piastre, petite monnaie"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مِنْ بَلَدٍ وَاحِدٍ",
+   "choices": [
+    "d'un seul pays",
+    "deux étudiants de Chine",
+    "huit livres",
+    "sept jours"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْعَدَد",
+   "choices": [
+    "le numéral, le nombre",
+    "confirmatif, mot qui renforce",
+    "féminin",
+    "ancien"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْمَعْدُود",
+   "choices": [
+    "anciens",
+    "bus",
+    "le dénombré, le nom compté",
+    "annexion, construction muḍâf et muḍâf ilayhi"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "ancien",
+   "choices": [
+    "قَدِيم",
+    "مُذَكَّر",
+    "حَافِلَة",
+    "الْمَعْدُود"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "confirmatif, mot qui renforce",
+   "choices": [
+    "مُذَكَّر",
+    "تَوْكِيد",
+    "مُؤَنَّث",
+    "قَدِيم"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "deux étudiants de Chine",
+   "choices": [
+    "سَبْعَةُ أَيَّامٍ",
+    "مِنْ بَلَدٍ وَاحِدٍ",
+    "طَالِبَانِ مِنَ الصِّينِ",
+    "قِرْش / قُرُوش"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ṭâlibâni mina ṣ-ṣîn",
+   "choices": [
+    "طَالِبَانِ مِنَ الصِّينِ",
+    "ثَلَاثَةُ طُلَّابٍ",
+    "مِنْ بَلَدٍ وَاحِدٍ",
+    "سَبْعَةُ أَيَّامٍ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "thamâniyatu kutubin",
+   "choices": [
+    "ثَمَانِيَةُ كُتُبٍ",
+    "سَبْعَةُ أَيَّامٍ",
+    "مِنْ بَلَدٍ وَاحِدٍ",
+    "ثَلَاثَةُ طُلَّابٍ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "thalâthatu ṭullâbin",
+   "choices": [
+    "ثَمَانِيَةُ كُتُبٍ",
+    "طَالِبَانِ مِنَ الصِّينِ",
+    "ثَلَاثَةُ طُلَّابٍ",
+    "سَبْعَةُ أَيَّامٍ"
+   ],
+   "answer": 2
+  }
+ ]
+}

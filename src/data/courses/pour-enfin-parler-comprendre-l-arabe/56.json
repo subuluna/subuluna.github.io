@@ -1,0 +1,465 @@
+{
+ "n": 56,
+ "slug": "dialogue-12-le-travail",
+ "title": "Dialogue 12 : le travail",
+ "summary": "L'enseignant révise le dialogue 11 sur la prière, puis présente le dialogue 12 entre ʿUṯmân et ʿAlî, qui parlent de leur métier, de leur lieu de travail et de leurs horaires. C'est le dernier dialogue du niveau 2, et l'enseignant clôt le niveau par un bilan et un encouragement.",
+ "sections": [
+  {
+   "title": "Révision du dialogue 11",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "Citer les cinq prières en commençant par aẓ-ẓuhr",
+       "aẓ-ẓuhr, al-ʿaṣr, al-maġrib, al-ʿišâʾ, al-fajr"
+      ],
+      [
+       "Je prie dans la mosquée.",
+       "uṣallî fi l-masjidi. Pour « je », le verbe commence par une hamza."
+      ],
+      [
+       "Je ne peux pas.",
+       "lâ astaṭîʿu."
+      ],
+      [
+       "Je travaille la nuit.",
+       "aʿmalu fi l-layli. al-ʿamal est le travail."
+      ],
+      [
+       "C'est une bonne idée.",
+       "fikratun ṭayyibatun."
+      ],
+      [
+       "Pourquoi pries-tu le fajr à la maison ?",
+       "li-mâḏâ tuṣallî l-fajra fi l-bayti ? « Pourquoi » se dit li-mâḏâ. Pour « tu », le verbe commence par un tâʾ. Après fî, le nom prend une kasra."
+      ],
+      [
+       "Le réveil.",
+       "munabbih, al-munabbih."
+      ],
+      [
+       "À côté de toi.",
+       "bi-jânibika."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le dialogue 12",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "ʿUṯmân",
+       "أَعْمَلُ طَبِيبًا، مَاذَا تَعْمَلُ أَنْتَ؟",
+       "aʿmalu ṭabîban, mâḏâ taʿmalu anta ?",
+       "Je travaille comme médecin. Et toi, quel est ton travail ?"
+      ],
+      [
+       "ʿAlî",
+       "أَعْمَلُ مُهَنْدِسًا",
+       "aʿmalu muhandisan",
+       "Je suis ingénieur"
+      ],
+      [
+       "ʿUṯmân",
+       "أَيْنَ تَعْمَلُ؟",
+       "ayna taʿmalu ?",
+       "Où travailles-tu ?"
+      ],
+      [
+       "ʿAlî",
+       "أَعْمَلُ فِي شَرِكَةٍ. وَأَيْنَ تَعْمَلُ أَنْتَ؟",
+       "aʿmalu fî šarikatin. wa ayna taʿmalu anta ?",
+       "Je travaille dans une entreprise. Et toi, où travailles-tu ?"
+      ],
+      [
+       "ʿUṯmân",
+       "أَعْمَلُ فِي الْمُسْتَشْفَى",
+       "aʿmalu fi l-mustašfâ",
+       "Je travaille à l'hôpital"
+      ],
+      [
+       "ʿAlî",
+       "كَمْ سَاعَةً تَعْمَلُ فِي الْيَوْمِ؟",
+       "kam sâʿatan taʿmalu fi l-yawmi ?",
+       "Combien d'heures travailles-tu par jour ?"
+      ],
+      [
+       "ʿUṯmân",
+       "أَعْمَلُ ثَمَانِي سَاعَاتٍ فِي الْيَوْمِ. وَكَمْ سَاعَةً تَعْمَلُ أَنْتَ؟",
+       "aʿmalu ṯamânî sâʿâtin fi l-yawmi. wa kam sâʿatan taʿmalu anta ?",
+       "Je travaille huit heures par jour. Et toi, combien d'heures travailles-tu ?"
+      ],
+      [
+       "ʿAlî",
+       "أَعْمَلُ سَبْعَ سَاعَاتٍ",
+       "aʿmalu sabʿa sâʿâtin",
+       "Je travaille sept heures"
+      ],
+      [
+       "ʿUṯmân",
+       "هَلْ تُحِبُّ عَمَلَكَ؟",
+       "hal tuḥibbu ʿamalaka ?",
+       "Est-ce que tu aimes ton travail ?"
+      ],
+      [
+       "ʿAlî",
+       "نَعَمْ، أُحِبُّ عَمَلِي",
+       "naʿam, uḥibbu ʿamalî",
+       "Oui, j'aime mon travail"
+      ],
+      [
+       "ʿUṯmân",
+       "وَأَنَا أُحِبُّ عَمَلِي أَيْضًا",
+       "wa anâ uḥibbu ʿamalî ayḍan",
+       "Et moi aussi, j'aime mon travail"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "aʿmalu ṭabîban, aʿmalu muhandisan : « je travaille en tant que médecin, en tant qu'ingénieur ». C'est la façon de présenter son métier.",
+      "mâḏâ signifie « qu'est-ce que ». mâḏâ taʿmalu anta ? demande le métier de l'autre.",
+      "kam signifie « combien ». kam sâʿatan : combien d'heures.",
+      "fi l-yawmi : après le ḥarf jarr fî, le nom prend une kasra.",
+      "ṯamânî sâʿâtin, sabʿa sâʿâtin : de 3 à 10, le dénombré est au pluriel.",
+      "La possession : kitâbî (mon livre), hâtifî (mon téléphone), ʿamalî (mon travail).",
+      "ayḍan signifie « aussi ».",
+      "Dans hal tuḥibbu ʿamalaka ?, on dit ʿamalaka et non ʿamaluka parce que le mot est complément d'objet direct. Ce point sera vu au niveau suivant.",
+      "Pour « il », le verbe commence souvent par yâʾ : yuḥibbu (il aime), yaʾkulu (il mange), yaʿmalu (il travaille)."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Mots illustrés sous le dialogue : mustašfâ (hôpital, déjà vu dans les cours), šarika (entreprise), ṭabîb (médecin), yuḥibbu (il aime), sâʿa (montre ou heure)."
+    }
+   ]
+  },
+  {
+   "title": "Fin du niveau 2",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le niveau 1 était l'apprentissage de la lecture et de l'écriture. Le niveau 2, qui s'achève ici, s'est appuyé sur le premier tome de Médine et sur les dialogues d'al-ʿArabiyya bayna yadayk. La suite viendra avec la permission d'Allah. L'enseignant espère que l'on commence à formuler et à comprendre des phrases et de petits dialogues, et invite à lui faire des retours. Il décrit l'arabe comme la clé de la compréhension de la religion et du Coran, qu'il est important de maîtriser au moins un minimum."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "أُصَلِّي فِي الْمَسْجِدِ",
+   "tr": "uṣallî fi l-masjidi",
+   "fr": "je prie dans la mosquée"
+  },
+  {
+   "ar": "أَعْمَلُ فِي اللَّيْلِ",
+   "tr": "aʿmalu fi l-layli",
+   "fr": "je travaille la nuit"
+  },
+  {
+   "ar": "لِمَاذَا تُصَلِّي الْفَجْرَ فِي الْبَيْتِ؟",
+   "tr": "li-mâḏâ tuṣallî l-fajra fi l-bayti ?",
+   "fr": "pourquoi pries-tu le fajr à la maison ?"
+  },
+  {
+   "ar": "كِتَابِي، هَاتِفِي، عَمَلِي",
+   "tr": "kitâbî, hâtifî, ʿamalî",
+   "fr": "mon livre, mon téléphone, mon travail"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ʿamal",
+   "ar": "عَمَل",
+   "fr": "travail"
+  },
+  {
+   "term": "aʿmalu, taʿmalu, yaʿmalu",
+   "ar": "أَعْمَلُ، تَعْمَلُ، يَعْمَلُ",
+   "fr": "je travaille, tu travailles, il travaille"
+  },
+  {
+   "term": "ṭabîb",
+   "ar": "طَبِيب",
+   "fr": "médecin"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِس",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "šarika",
+   "ar": "شَرِكَة",
+   "fr": "entreprise"
+  },
+  {
+   "term": "mustašfâ",
+   "ar": "مُسْتَشْفَى",
+   "fr": "hôpital"
+  },
+  {
+   "term": "sâʿa, sâʿât",
+   "ar": "سَاعَة، سَاعَات",
+   "fr": "heure, montre"
+  },
+  {
+   "term": "kam",
+   "ar": "كَمْ",
+   "fr": "combien"
+  },
+  {
+   "term": "mâḏâ",
+   "ar": "مَاذَا",
+   "fr": "qu'est-ce que"
+  },
+  {
+   "term": "li-mâḏâ",
+   "ar": "لِمَاذَا",
+   "fr": "pourquoi"
+  },
+  {
+   "term": "yawm",
+   "ar": "يَوْم",
+   "fr": "jour"
+  },
+  {
+   "term": "uḥibbu, yuḥibbu",
+   "ar": "أُحِبُّ، يُحِبُّ",
+   "fr": "j'aime, il aime"
+  },
+  {
+   "term": "ayḍan",
+   "ar": "أَيْضًا",
+   "fr": "aussi"
+  }
+ ],
+ "keyPoints": [
+  "aʿmalu suivi du métier à l'accusatif sert à se présenter : aʿmalu ṭabîban.",
+  "kam sâʿatan taʿmalu fi l-yawmi ? : combien d'heures travailles-tu par jour ?",
+  "De 3 à 10, le dénombré est au pluriel : ṯamânî sâʿâtin.",
+  "Le yâʾ final marque « mon » : ʿamalî.",
+  "Ce dialogue clôt le niveau 2."
+ ],
+ "cards": [
+  {
+   "term": "ayḍan",
+   "ar": "أَيْضًا",
+   "fr": "aussi"
+  },
+  {
+   "term": "yaʿmalu",
+   "ar": "يَعْمَلُ",
+   "fr": "il travaille"
+  },
+  {
+   "term": "sâʿât",
+   "ar": "سَاعَات",
+   "fr": "montre"
+  },
+  {
+   "term": "aʿmalu fi l-layli",
+   "ar": "أَعْمَلُ فِي اللَّيْلِ",
+   "fr": "je travaille la nuit"
+  },
+  {
+   "term": "li-mâḏâ tuṣallî l-fajra fi l-bayti ?",
+   "ar": "لِمَاذَا تُصَلِّي الْفَجْرَ فِي الْبَيْتِ؟",
+   "fr": "pourquoi pries-tu le fajr à la maison ?"
+  },
+  {
+   "term": "yawm",
+   "ar": "يَوْم",
+   "fr": "jour"
+  },
+  {
+   "term": "kitâbî, hâtifî, ʿamalî",
+   "ar": "كِتَابِي، هَاتِفِي، عَمَلِي",
+   "fr": "mon livre, mon téléphone, mon travail"
+  },
+  {
+   "term": "mâḏâ",
+   "ar": "مَاذَا",
+   "fr": "qu'est-ce que"
+  },
+  {
+   "term": "ʿamal",
+   "ar": "عَمَل",
+   "fr": "travail"
+  },
+  {
+   "term": "uḥibbu",
+   "ar": "أُحِبُّ",
+   "fr": "j'aime"
+  },
+  {
+   "term": "yuḥibbu",
+   "ar": "يُحِبُّ",
+   "fr": "il aime"
+  },
+  {
+   "term": "taʿmalu",
+   "ar": "تَعْمَلُ",
+   "fr": "tu travailles"
+  },
+  {
+   "term": "li-mâḏâ",
+   "ar": "لِمَاذَا",
+   "fr": "pourquoi"
+  },
+  {
+   "term": "uṣallî fi l-masjidi",
+   "ar": "أُصَلِّي فِي الْمَسْجِدِ",
+   "fr": "je prie dans la mosquée"
+  },
+  {
+   "term": "sâʿa",
+   "ar": "سَاعَة",
+   "fr": "heure"
+  },
+  {
+   "term": "ṭabîb",
+   "ar": "طَبِيب",
+   "fr": "médecin"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِس",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "šarika",
+   "ar": "شَرِكَة",
+   "fr": "entreprise"
+  },
+  {
+   "term": "kam",
+   "ar": "كَمْ",
+   "fr": "combien"
+  },
+  {
+   "term": "aʿmalu",
+   "ar": "أَعْمَلُ",
+   "fr": "je travaille"
+  },
+  {
+   "term": "mustašfâ",
+   "ar": "مُسْتَشْفَى",
+   "fr": "hôpital"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "أَعْمَلُ",
+   "choices": [
+    "je travaille",
+    "hôpital",
+    "médecin",
+    "qu'est-ce que"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "يَعْمَلُ",
+   "choices": [
+    "ingénieur",
+    "il travaille",
+    "hôpital",
+    "aussi"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "كَمْ",
+   "choices": [
+    "ingénieur",
+    "combien",
+    "tu travailles",
+    "il travaille"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُسْتَشْفَى",
+   "choices": [
+    "médecin",
+    "jour",
+    "il travaille",
+    "hôpital"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "يُحِبُّ",
+   "choices": [
+    "ingénieur",
+    "travail",
+    "combien",
+    "il aime"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "ingénieur",
+   "choices": [
+    "مُهَنْدِس",
+    "يَعْمَلُ",
+    "لِمَاذَا",
+    "شَرِكَة"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "combien",
+   "choices": [
+    "كَمْ",
+    "تَعْمَلُ",
+    "يُحِبُّ",
+    "مُسْتَشْفَى"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "heure",
+   "choices": [
+    "لِمَاذَا",
+    "سَاعَة",
+    "عَمَل",
+    "كَمْ"
+   ],
+   "answer": 1
+  }
+ ]
+}

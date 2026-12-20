@@ -1,0 +1,710 @@
+{
+ "n": 9,
+ "slug": "lettres-dhal-sad-dad-za",
+ "title": "Lettres dhâl, ṣâd, ḍâd et ẓâʾ",
+ "summary": "Dernier cours consacré aux lettres, il présente le dhâl, le ṣâd, le ḍâd et le ẓâʾ. L'enseignant insiste sur les lettres qui « remplissent la bouche » et sur les confusions à éviter, avec des exemples tirés de la Fâtiḥa. Il donne aussi la règle de prononciation du nom d'Allah et termine par des conseils pour la suite de l'apprentissage.",
+ "sections": [
+  {
+   "title": "Présentation du cours",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avec ce cours, toutes les lettres de l'alphabet ont été vues. Elles ont été présentées dans un ordre différent de l'ordre alphabétique (alif, bâʾ, tâʾ, thâʾ, jîm, ḥâʾ, khâʾ…), affiché lors du premier cours. Cette méthode doit aider l'élève à se familiariser avec les lettres sans s'embrouiller. Celui qui a bien suivi et révisé doit pouvoir commencer à lire doucement des mots qui réunissent toutes les lettres apprises."
+    },
+    {
+     "type": "p",
+     "text": "La suite annoncée est la suivante :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "L'élève les lit d'abord seul, met en pause, puis écoute la lecture des élèves et les corrections de l'enseignant. Elle dure environ 1 h 30 et peut se suivre en plusieurs fois.",
+      "Ensuite, beaucoup lire. Dès qu'on peut lire quelque chose, on le lit.",
+      "Cela permet à la fois de rendre la lecture plus fluide et de lire correctement le Coran.",
+      "Une étape suivante permettra de comprendre, parler et s'exprimer en arabe littéraire, avec des cours sur les tomes de Médine, les livres utilisés à l'université de Médine."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans ce cours, l'enseignant lit les mots un peu plus vite. La règle reste la même : pause, lecture seule, puis correction."
+    }
+   ]
+  },
+  {
+   "title": "La lettre dhâl (ذ)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le dhâl est la sœur du dâl. C'est la même lettre avec un point au-dessus. Il s'écrit comme le dâl au début, au milieu et à la fin du mot."
+    },
+    {
+     "type": "p",
+     "text": "Sa prononciation doit rester légère. Si l'on appuie trop, on tombe sur le thâʾ (ث), la lettre aux trois points."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "Courtes",
+       "dha, dhi, dhu"
+      ],
+      [
+       "Tanwîn",
+       "dhan, dhin, dhun"
+      ],
+      [
+       "Longues",
+       "dhâ, dhî, dhû"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Avec le dhâl, la liste des lettres qui ne s'attachent pas à la lettre suivante est complète : alif, wâw, dâl, dhâl, râʾ et zây."
+    }
+   ]
+  },
+  {
+   "title": "Rappels de lecture",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans ibtaʿid, le alif de liaison se lit i parce que la troisième lettre porte une fatha. La première prend alors la voyelle opposée, la kasra."
+    },
+    {
+     "type": "p",
+     "text": "Dans adh-dhunûb et an-nâr, l'article est suivi d'une lettre avec chadda. On ne prononce pas le lâm et l'on passe directement à la lettre. En liaison, fî an-nâri se lit fi n-nâri."
+    }
+   ]
+  },
+  {
+   "title": "La lettre ṣâd (ص)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le ṣâd ressemble au ṭâʾ, sans le bâton. Il s'écrit avec une boucle : on vient droit sur la ligne principale, puis on fait la boucle."
+    },
+    {
+     "type": "p",
+     "text": "On ne le confond pas avec le sîn. Pour le ṣâd, on remplit la bouche. L'enseignant compare avec le français : le « ç » de « souci » est un sîn, le son de ṣâd est plus plein. Il prend l'exemple de la prière, ṣalât, qui se dit avec un ṣâd et non un sîn."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "Courtes",
+       "ṣa, ṣi, ṣu"
+      ],
+      [
+       "Tanwîn",
+       "ṣan, ṣin, ṣun"
+      ],
+      [
+       "Longues",
+       "ṣâ, ṣî, ṣû"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans aṣ-ṣidqu, le trait de la voyelle est placé en haut de la lettre, mais sous la chadda. C'est donc une kasra et l'on lit i. Dans aṣ-ṣabru, le trait est au-dessus de la chadda : c'est une fatha."
+    }
+   ]
+  },
+  {
+   "title": "La lettre ḍâd (ض)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le ḍâd est la sœur du ṣâd. Il s'écrit de la même manière, avec un point au-dessus."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant met en garde contre une erreur fréquente dans la Fâtiḥa. Celui qui dit « wa la d-dâllîn » avec un dâl a changé une lettre du Coran et déformé sa lecture. La langue arabe est appelée la langue du ḍâd, parce que c'est la lettre la plus difficile à prononcer. Elle sort des côtés de la langue. La suite de l'explication est coupée dans la transcription."
+    },
+    {
+     "type": "p",
+     "text": "À l'inverse, il ne faut pas appuyer au point que le ḍâd devienne un ṭâʾ. Certains exagèrent et disent « wa la ṭ-ṭâllîn ». Le ḍâd garde une certaine légèreté."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "Courtes",
+       "ḍa, ḍi, ḍu"
+      ],
+      [
+       "Tanwîn",
+       "ḍan, ḍin, ḍun"
+      ],
+      [
+       "Longues",
+       "ḍâ, ḍî, ḍû"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La lettre ẓâʾ (ظ)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le ẓâʾ s'écrit comme le ṭâʾ avec un point au-dessus. Il a le même point de sortie que le dhâl, mais on remplit la bouche."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant regroupe les correspondances :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Lettre légère",
+      "Lettre pleine"
+     ],
+     "rows": [
+      [
+       "dhâl (ذ)",
+       "ẓâʾ (ظ)"
+      ],
+      [
+       "tâʾ (ت)",
+       "ṭâʾ (ط)"
+      ],
+      [
+       "sîn (س)",
+       "ṣâd (ص)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "La forme arrondie de ces lettres, qui fait penser à une baleine, rappelle qu'il s'agit de lettres « grosses » qui remplissent la bouche. Le livre précise qu'elles sont quatre à avoir cette qualité : ṣâd, ḍâd, ṭâʾ et ẓâʾ. Le ṣâd et le ḍâd ont une boucle, le ṭâʾ et le ẓâʾ ont un bâton, et dans chaque paire la seconde lettre porte un point."
+    },
+    {
+     "type": "p",
+     "text": "Dans iẓfar, le alif de liaison se lit i, parce que la troisième lettre porte une fatha."
+    },
+    {
+     "type": "p",
+     "text": "Dans al-imtiḥân, le hamza n'est pas écrit, mais on le déduit de la kasra."
+    }
+   ]
+  },
+  {
+   "title": "La prononciation du nom d'Allah",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant ajoute une remarque utile. Le nom d'Allah se prononce de deux manières :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Après une kasra (un i), on le prononce de manière fine : bismi Llâhi.",
+      "Après une fatha ou une damma (un a ou un u), on le prononce de manière pleine : qul huwa Llâhu aḥad."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans la phrase du cours, on dit donc ṭâʿati Llâh, avec un lâm fin."
+    }
+   ]
+  },
+  {
+   "title": "Conseils pour la suite",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant conseille d'abord d'apprendre à reconnaître rapidement les lettres. On peut reprendre le tableau de l'alphabet et faire de petits jeux pour distinguer ʿayn, fâʾ, ṭâʾ, tâʾ, khâʾ, qâf. Les lettres qui se ressemblent prêtent à confusion, mais à force de lire, la reconnaissance devient mécanique. L'œil « photographie » les lettres et la lecture devient fluide."
+    },
+    {
+     "type": "p",
+     "text": "Il recommande de demander l'aide d'Allah par l'invocation quand on apprend, de fournir des efforts et d'être régulier. Mieux vaut peu et régulièrement que beaucoup : dix minutes de lecture par jour suffisent au début, puis on augmente."
+    },
+    {
+     "type": "p",
+     "text": "Une fois la lecture acquise, il conseille d'apprendre les règles de tajwîd, puis l'arabe littéraire : le comprendre, le parler, et lire sans voyelles grâce à la grammaire et à la conjugaison."
+    }
+   ]
+  },
+  {
+   "title": "Versets et paroles cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Source",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+       "Coran 1:7 (fin du verset, évoquée pour le ḍâd)",
+       "non traduit"
+      ],
+      [
+       "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+       "Coran 1:1 (bismi Llâh, cité pour la prononciation du nom d'Allah)",
+       "non traduit"
+      ],
+      [
+       "قُلْ هُوَ اللَّهُ أَحَدٌ",
+       "Coran 112:1",
+       "non traduit"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "ذِرَاعٌ",
+   "tr": "dhirâʿun",
+   "fr": ""
+  },
+  {
+   "ar": "مَذْهَبٌ",
+   "tr": "madhhabun",
+   "fr": ""
+  },
+  {
+   "ar": "مُبَذِّرُونَ",
+   "tr": "mubadhdhirûna",
+   "fr": ""
+  },
+  {
+   "ar": "ذَوْقٌ",
+   "tr": "dhawqun",
+   "fr": ""
+  },
+  {
+   "ar": "ذَيْلٌ",
+   "tr": "dhaylun",
+   "fr": ""
+  },
+  {
+   "ar": "يَوْمَ الْعِيدِ يَذْبَحُ الْمُسْلِمُونَ غَنَمًا",
+   "tr": "yawma l-ʿîdi yadhbaḥu l-muslimûna ghanaman",
+   "fr": "al-muslimûn : les musulmans"
+  },
+  {
+   "ar": "ذَرَفَتْ … الْوَدَاعِ",
+   "tr": "dharafat … al-wadâʿi",
+   "fr": ""
+  },
+  {
+   "ar": "اِبْتَعِدْ عَنِ الذُّنُوبِ",
+   "tr": "ibtaʿid ʿani dh-dhunûbi",
+   "fr": ""
+  },
+  {
+   "ar": "شَذًى",
+   "tr": "chadhan",
+   "fr": ""
+  },
+  {
+   "ar": "صُنْدُوقٌ",
+   "tr": "ṣundûqun",
+   "fr": "une caisse"
+  },
+  {
+   "ar": "مَصْنُوعٌ",
+   "tr": "maṣnûʿun",
+   "fr": ""
+  },
+  {
+   "ar": "تَبَصَّرَ",
+   "tr": "tabaṣṣara",
+   "fr": ""
+  },
+  {
+   "ar": "صَوْتٌ",
+   "tr": "ṣawtun",
+   "fr": "un son"
+  },
+  {
+   "ar": "صَيْدٌ",
+   "tr": "ṣaydun",
+   "fr": ""
+  },
+  {
+   "ar": "أُصَلِّي خَمْسَ صَلَوَاتٍ فِي الْيَوْمِ بِحِرْصٍ",
+   "tr": "uṣallî khamsa ṣalawâtin fi l-yawmi bi-ḥirṣin",
+   "fr": "uṣallî : je prie, khamsa : cinq, ṣalawât : des prières"
+  },
+  {
+   "ar": "الصِّدْقُ وَالصَّبْرُ مِنَ الصِّفَاتِ الْحَمِيدَةِ",
+   "tr": "aṣ-ṣidqu wa ṣ-ṣabru mina ṣ-ṣifâti l-ḥamîdati",
+   "fr": ""
+  },
+  {
+   "ar": "اِرْحَمُوا الصَّغِيرَ",
+   "tr": "irḥamû ṣ-ṣaghîra",
+   "fr": ""
+  },
+  {
+   "ar": "حِرْصٌ",
+   "tr": "ḥirṣun",
+   "fr": ""
+  },
+  {
+   "ar": "مَضْمُونٌ",
+   "tr": "maḍmûnun",
+   "fr": ""
+  },
+  {
+   "ar": "عَضَّ",
+   "tr": "ʿaḍḍa",
+   "fr": ""
+  },
+  {
+   "ar": "ضَوْءٌ",
+   "tr": "ḍawʾun",
+   "fr": ""
+  },
+  {
+   "ar": "ضَيْفٌ",
+   "tr": "ḍayfun",
+   "fr": "un invité"
+  },
+  {
+   "ar": "التِّلْمِيذُ … لَا يَضْحَكُ فِي الْفَصْلِ",
+   "tr": "at-tilmîdhu … lâ yaḍḥaku fi l-faṣli",
+   "fr": "lâ yaḍḥaku : il ne rit pas"
+  },
+  {
+   "ar": "الْغَضَبُ ضَعْفٌ",
+   "tr": "al-ghaḍabu ḍaʿfun",
+   "fr": "al-ghaḍab : la colère"
+  },
+  {
+   "ar": "تَخْفِضُ الْمَرْأَةُ صَوْتَهَا",
+   "tr": "takhfiḍu l-marʾatu ṣawtahâ",
+   "fr": ""
+  },
+  {
+   "ar": "إِكْرَامُ الضَّيْفِ مِنْ حُسْنِ الْخُلُقِ",
+   "tr": "ikrâmu ḍ-ḍayfi min ḥusni l-khuluqi",
+   "fr": ""
+  },
+  {
+   "ar": "ظَرْفٌ",
+   "tr": "ẓarfun",
+   "fr": "une enveloppe"
+  },
+  {
+   "ar": "مَظْهَرٌ",
+   "tr": "maẓharun",
+   "fr": ""
+  },
+  {
+   "ar": "اِظْفَرْ بِالْمُحَافَظَةِ عَلَى طَاعَةِ اللهِ",
+   "tr": "iẓfar bi-l-muḥâfaẓati ʿalâ ṭâʿati Llâhi",
+   "fr": ""
+  },
+  {
+   "ar": "صَلَاةُ الظُّهْرِ",
+   "tr": "ṣalâtu ẓ-ẓuhri",
+   "fr": "la prière (de ẓuhr)"
+  },
+  {
+   "ar": "… ظَافِرًا فِي الِامْتِحَانِ مَنْ حَافَظَ عَلَى دُرُوسِهِ",
+   "tr": "… ẓâfiran fi l-imtiḥâni man ḥâfaẓa ʿalâ durûsihi",
+   "fr": ""
+  },
+  {
+   "ar": "حَفِظَ",
+   "tr": "ḥafiẓa",
+   "fr": ""
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "dhâl",
+   "ar": "ذَال",
+   "fr": "sœur du dâl, avec un point, prononciation légère"
+  },
+  {
+   "term": "ṣâd",
+   "ar": "صَاد",
+   "fr": "s emphatique, s'écrit avec une boucle"
+  },
+  {
+   "term": "ḍâd",
+   "ar": "ضَاد",
+   "fr": "sœur du ṣâd, avec un point, lettre la plus difficile"
+  },
+  {
+   "term": "ẓâʾ",
+   "ar": "ظَاء",
+   "fr": "sœur du ṭâʾ, avec un point, dh emphatique"
+  },
+  {
+   "term": "lughat aḍ-ḍâd",
+   "ar": "لُغَة الضَّاد",
+   "fr": "« la langue du ḍâd », nom donné à l'arabe"
+  },
+  {
+   "term": "tajwîd",
+   "ar": "تَجْوِيد",
+   "fr": "règles de récitation du Coran"
+  },
+  {
+   "term": "ṣalât",
+   "ar": "صَلَاة",
+   "fr": "la prière"
+  },
+  {
+   "term": "ghaḍab",
+   "ar": "غَضَب",
+   "fr": "la colère"
+  },
+  {
+   "term": "ẓulm",
+   "ar": "ظُلْم",
+   "fr": "l'injustice"
+  }
+ ],
+ "keyPoints": [
+  "Six lettres ne s'attachent jamais à la lettre suivante : alif, wâw, dâl, dhâl, râʾ et zây.",
+  "Le dhâl se prononce légèrement. Trop appuyé, il devient un thâʾ.",
+  "Quatre lettres remplissent la bouche : ṣâd, ḍâd, ṭâʾ et ẓâʾ. Elles ont chacune une correspondante légère.",
+  "Dire « wa la d-dâllîn » avec un dâl change une lettre du Coran.",
+  "Le nom d'Allah se prononce fin après une kasra, plein après une fatha ou une damma.",
+  "La lecture s'acquiert par la régularité, même avec dix minutes par jour."
+ ],
+ "cards": [
+  {
+   "term": "ḍâd",
+   "ar": "ضَاد",
+   "fr": "sœur du ṣâd, avec un point, lettre la plus difficile"
+  },
+  {
+   "term": "lughat aḍ-ḍâd",
+   "ar": "لُغَة الضَّاد",
+   "fr": "« la langue du ḍâd », nom donné à l'arabe"
+  },
+  {
+   "term": "ṣalâtu ẓ-ẓuhri",
+   "ar": "صَلَاةُ الظُّهْرِ",
+   "fr": "la prière (de ẓuhr)"
+  },
+  {
+   "term": "ẓarfun",
+   "ar": "ظَرْفٌ",
+   "fr": "une enveloppe"
+  },
+  {
+   "term": "ẓulm",
+   "ar": "ظُلْم",
+   "fr": "l'injustice"
+  },
+  {
+   "term": "tajwîd",
+   "ar": "تَجْوِيد",
+   "fr": "règles de récitation du Coran"
+  },
+  {
+   "term": "ẓâʾ",
+   "ar": "ظَاء",
+   "fr": "sœur du ṭâʾ, avec un point, dh emphatique"
+  },
+  {
+   "term": "ṣawtun",
+   "ar": "صَوْتٌ",
+   "fr": "un son"
+  },
+  {
+   "term": "ḍayfun",
+   "ar": "ضَيْفٌ",
+   "fr": "un invité"
+  },
+  {
+   "term": "dhâl",
+   "ar": "ذَال",
+   "fr": "sœur du dâl, avec un point, prononciation légère"
+  },
+  {
+   "term": "ṣundûqun",
+   "ar": "صُنْدُوقٌ",
+   "fr": "une caisse"
+  },
+  {
+   "term": "uṣallî khamsa ṣalawâtin fi l-yawmi bi-ḥirṣin",
+   "ar": "أُصَلِّي خَمْسَ صَلَوَاتٍ فِي الْيَوْمِ بِحِرْصٍ",
+   "fr": "uṣallî : je prie, khamsa : cinq, ṣalawât : des prières"
+  },
+  {
+   "term": "ṣalât",
+   "ar": "صَلَاة",
+   "fr": "la prière"
+  },
+  {
+   "term": "ghaḍab",
+   "ar": "غَضَب",
+   "fr": "la colère"
+  },
+  {
+   "term": "ṣâd",
+   "ar": "صَاد",
+   "fr": "s emphatique, s'écrit avec une boucle"
+  },
+  {
+   "term": "al-ghaḍabu ḍaʿfun",
+   "ar": "الْغَضَبُ ضَعْفٌ",
+   "fr": "al-ghaḍab : la colère"
+  },
+  {
+   "term": "yawma l-ʿîdi yadhbaḥu l-muslimûna ghanaman",
+   "ar": "يَوْمَ الْعِيدِ يَذْبَحُ الْمُسْلِمُونَ غَنَمًا",
+   "fr": "al-muslimûn : les musulmans"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "صَلَاةُ الظُّهْرِ",
+   "choices": [
+    "« la langue du ḍâd », nom donné à l'arabe",
+    "l'injustice",
+    "la prière (de ẓuhr)",
+    "al-ghaḍab : la colère"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "ظَرْفٌ",
+   "choices": [
+    "la colère",
+    "une enveloppe",
+    "s emphatique, s'écrit avec une boucle",
+    "une caisse"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "ظُلْم",
+   "choices": [
+    "l'injustice",
+    "un invité",
+    "la prière",
+    "un son"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْغَضَبُ ضَعْفٌ",
+   "choices": [
+    "« la langue du ḍâd », nom donné à l'arabe",
+    "al-ghaḍab : la colère",
+    "la prière (de ẓuhr)",
+    "un son"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "صُنْدُوقٌ",
+   "choices": [
+    "une caisse",
+    "sœur du ṣâd, avec un point, lettre la plus difficile",
+    "règles de récitation du Coran",
+    "la prière"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "un son",
+   "choices": [
+    "صَاد",
+    "صَوْتٌ",
+    "صَلَاة",
+    "ظُلْم"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "sœur du ṣâd, avec un point, lettre la plus difficile",
+   "choices": [
+    "صُنْدُوقٌ",
+    "ضَاد",
+    "ظَرْفٌ",
+    "تَجْوِيد"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "sœur du dâl, avec un point, prononciation légère",
+   "choices": [
+    "غَضَب",
+    "تَجْوِيد",
+    "ذَال",
+    "ظُلْم"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "dhaylun",
+   "choices": [
+    "ذَوْقٌ",
+    "ذَيْلٌ",
+    "حَفِظَ",
+    "صَوْتٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "tabaṣṣara",
+   "choices": [
+    "تَبَصَّرَ",
+    "حِرْصٌ",
+    "صُنْدُوقٌ",
+    "مَصْنُوعٌ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "maṣnûʿun",
+   "choices": [
+    "مَصْنُوعٌ",
+    "صَيْدٌ",
+    "تَبَصَّرَ",
+    "ضَيْفٌ"
+   ],
+   "answer": 0
+  }
+ ]
+}

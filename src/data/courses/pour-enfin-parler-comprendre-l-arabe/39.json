@@ -1,0 +1,700 @@
+{
+ "n": 39,
+ "slug": "cours-15-le-feminin-pluriel-antunna-et-kunna-1-2",
+ "title": "Cours 15 (1/2) : le féminin pluriel antunna et -kunna",
+ "summary": "Après une révision de la leçon 14, l'enseignant lit le texte de la leçon 15 du tome 1 de Médine. Des jeunes filles rendent visite à Zaynab. Le texte introduit antunna (vous, au féminin pluriel), le suffixe -kunna (votre, à vous femmes), l'interrogatif matâ (quand) et les mots de temps qabla et baʿda. Deux exercices font passer des phrases du masculin au féminin.",
+ "sections": [
+  {
+   "title": "Révision de la leçon 14",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Français",
+      "Arabe",
+      "Translittération"
+     ],
+     "rows": [
+      [
+       "Où est votre nouvelle maison ?",
+       "أَيْنَ بَيْتُكُمُ الْجَدِيدُ؟",
+       "ayna baytukumu l-jadîdu"
+      ],
+      [
+       "Notre nouvelle maison est proche de l'aéroport.",
+       "بَيْتُنَا الْجَدِيدُ قَرِيبٌ مِنَ الْمَطَارِ",
+       "baytunâ l-jadîdu qarîbun mina l-maṭâri"
+      ],
+      [
+       "Est-il musulman ?",
+       "أَمُسْلِمٌ هُوَ؟",
+       "a-muslimun huwa"
+      ],
+      [
+       "Non, il est chrétien.",
+       "لَا، هُوَ نَصْرَانِيٌّ",
+       "lâ, huwa naṣrâniyyun"
+      ],
+      [
+       "Dans quelle classe es-tu ?",
+       "فِي أَيِّ فَصْلٍ أَنْتَ؟",
+       "fî ayyi faṣlin anta"
+      ],
+      [
+       "le jour du samedi",
+       "يَوْمُ السَّبْتِ",
+       "yawmu s-sabti"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Rappels :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Bayt est masculin. On dit al-jadîd et non al-jadîda.",
+      "Min fait partie des prépositions, le nom qui suit prend une kasra.",
+      "Les suffixes de possession : baytuhâ (sa maison à elle), baytuhum (leur maison à eux).",
+      "Les interrogatifs : mâ pour les objets (mâ hâdhâ ? hâdhâ qalamun), man pour les êtres doués de raison (man hâdhâ ? hâdhâ rajulun), ayna pour le lieu, kayfa pour l'état (kayfa ḥâlukum ?), ayyu (quel), qui est muḍâf et variable (ayyu, ayya, ayyi).",
+      "Les noms propres non arabes (Wilyam, Idwârdu, Ibrâhîm, Ismâʿîl, Isḥâq) et les noms de lieux sans article ne prennent pas de tanwin : Bârîsu et non Bârîsun."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Vocabulaire révisé : shahr (mois), maṭâr (aéroport), aḥad (quelqu'un, l'un de), ziyâra (visite)."
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon 15",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Les jeunes filles",
+       "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
+       "Que la paix soit sur vous, ainsi que la miséricorde d'Allah et Sa bénédiction."
+      ],
+      [
+       "Zaynab",
+       "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ. مَنْ أَنْتُنَّ يَا أَخَوَاتُ؟",
+       "Et sur vous la paix… Qui êtes-vous, ô sœurs ?"
+      ],
+      [
+       "L'une d'elles",
+       "نَحْنُ بَنَاتُ الشَّيْخِ عَبَّاسٍ",
+       "Nous sommes les filles du cheikh Abbas."
+      ],
+      [
+       "Zaynab",
+       "أَهْلًا وَسَهْلًا وَمَرْحَبًا. أُمُّكُنَّ أُسْتَاذَتِي. كَيْفَ حَالُهَا؟",
+       "Bienvenue. Votre mère est mon enseignante. Comment va-t-elle ?"
+      ],
+      [
+       "L'une d'elles",
+       "هِيَ بِخَيْرٍ وَالْحَمْدُ لِلَّهِ",
+       "Elle va bien, louange à Allah."
+      ],
+      [
+       "Zaynab",
+       "أَيْنَ هِيَ الْآنَ؟",
+       "Où est-elle maintenant ?"
+      ],
+      [
+       "L'une d'elles",
+       "هِيَ الْآنَ فِي مَدِينَةِ الرِّيَاضِ",
+       "Elle est maintenant dans la ville de Riyad."
+      ],
+      [
+       "Zaynab",
+       "مَتَى ذَهَبَتْ؟",
+       "Quand est-elle partie ?"
+      ],
+      [
+       "Zaynab",
+       "مَنْ ذَهَبَ مَعَهَا؟",
+       "Qui est parti avec elle ?"
+      ],
+      [
+       "L'une d'elles",
+       "ذَهَبَ مَعَهَا أَخُونَا إِبْرَاهِيمُ",
+       "Notre frère Ibrahim est parti avec elle."
+      ],
+      [
+       "Zaynab",
+       "كَيْفَ حَالُكُنَّ؟",
+       "Comment allez-vous ?"
+      ],
+      [
+       "L'une d'elles",
+       "نَحْنُ بِخَيْرٍ وَالْحَمْدُ لِلَّهِ",
+       "Nous allons bien, louange à Allah."
+      ],
+      [
+       "Zaynab",
+       "فِي أَيِّ مَدْرَسَةٍ أَنْتُنَّ؟",
+       "Dans quelle école êtes-vous ?"
+      ],
+      [
+       "L'une d'elles",
+       "نَحْنُ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ",
+       "Nous sommes au collège."
+      ],
+      [
+       "Zaynab",
+       "مَتَى اخْتِبَارُكُنَّ؟",
+       "Quand est votre examen ?"
+      ],
+      [
+       "L'une d'elles",
+       "اخْتِبَارُنَا بَعْدَ شَهْرَيْنِ",
+       "Notre examen est dans deux mois."
+      ],
+      [
+       "Zaynab",
+       "أَذَهَبْتُنَّ إِلَى الْمَدْرَسَةِ الْيَوْمَ؟",
+       "Êtes-vous allées à l'école aujourd'hui ?"
+      ],
+      [
+       "L'une d'elles",
+       "نَعَمْ، ذَهَبْنَا وَرَجَعْنَا",
+       "Oui, nous y sommes allées et nous sommes revenues."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "Antunna et -kunna",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pour s'adresser à un groupe d'hommes, on dit antum (vous). L'enseignant note que l'arabe dialectal dit ntûma. Pour un groupe de femmes, on dit toujours antunna, avec une chadda et une fatha sur le nûn. Cette marque revient souvent dans les phrases au féminin."
+    },
+    {
+     "type": "p",
+     "text": "Le suffixe suit la même règle :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Masculin pluriel",
+      "Féminin pluriel",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "أُمُّكُمْ",
+       "أُمُّكُنَّ",
+       "votre mère"
+      ],
+      [
+       "بَيْتُكُمْ",
+       "بَيْتُكُنَّ",
+       "votre maison"
+      ],
+      [
+       "أَبُوكُمْ",
+       "أَبُوكُنَّ",
+       "votre père"
+      ],
+      [
+       "كَيْفَ حَالُكُمْ؟",
+       "كَيْفَ حَالُكُنَّ؟",
+       "comment allez-vous ?"
+      ],
+      [
+       "اخْتِبَارُكُمْ",
+       "اخْتِبَارُكُنَّ",
+       "votre examen"
+      ],
+      [
+       "أَذَهَبْتُمْ؟",
+       "أَذَهَبْتُنَّ؟",
+       "êtes-vous partis / parties ?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Naḥnu (nous) est le même au masculin et au féminin."
+    }
+   ]
+  },
+  {
+   "title": "Iḥdâhunna",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avant les répliques, le livre écrit iḥdâhunna, « l'une d'entre elles » (répond). Au masculin, on dit aḥadun mina l-ikhwa, l'un des frères."
+    }
+   ]
+  },
+  {
+   "title": "L'interrogatif matâ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Matâ veut dire « quand ». C'est un nom interrogatif (ism istifhâm) qui interroge sur le temps d'une action : matâ dhahabta ilâ l-masjid ? (quand es-tu allé à la mosquée ?). Matâ dhahaba ? veut dire « quand est-il parti ? », matâ dhahabat ? « quand est-elle partie ? ». Le tâʾ final marque le féminin."
+    }
+   ]
+  },
+  {
+   "title": "Qabla et baʿda",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Qabla veut dire « avant » et s'emploie aussi pour « il y a » : qabla usbûʿin, il y a une semaine. Baʿda veut dire « après » : baʿda shahrayni, dans deux mois. Comme amâma (devant) et khalfa (derrière), ces mots sont des ẓurûf, compléments de temps ou de lieu. Ils agissent comme un muḍâf et le nom qui suit prend une kasra : amâma l-masjidi, khalfa l-masjidi, qabla usbûʿin."
+    }
+   ]
+  },
+  {
+   "title": "Autres points",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Banâtu sh-shaykhi : le complément du nom prend la kasra.",
+      "Maʿahâ veut dire « avec elle ». Le sujet akhûnâ prend une ḍamma.",
+      "Al-ikhtibâr est l'examen, l'épreuve.",
+      "Rajaʿnâ veut dire « nous sommes revenus »."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : réponds aux questions",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "مَنْ أَنْتُنَّ؟",
+       "نَحْنُ بَنَاتُ الْمُدِيرَةِ",
+       "Qui êtes-vous ? Nous sommes les filles de la directrice."
+      ],
+      [
+       "أَيْنَ أُمُّكُنَّ؟",
+       "هِيَ فِي بَيْتِنَا",
+       "Où est votre mère ? Elle est dans notre maison."
+      ],
+      [
+       "أَيْنَ بَيْتُكُنَّ؟",
+       "هُوَ أَمَامَ الْمَسْجِدِ",
+       "Où est votre maison ? Elle est en face de la mosquée."
+      ],
+      [
+       "أَيْنَ أَخُوكُنَّ؟",
+       "هُوَ فِي الْمَدْرَسَةِ",
+       "Où est votre frère ? Il est à l'école."
+      ],
+      [
+       "أَيْنَ مَدْرَسَتُكُنَّ؟",
+       "هِيَ خَلْفَ الْمَسْجِدِ",
+       "Où est votre école ? Elle est derrière la mosquée."
+      ],
+      [
+       "أَذَهَبْتُنَّ إِلَى الْمَدْرَسَةِ الْيَوْمَ؟",
+       "نَعَمْ، ذَهَبْنَا وَرَجَعْنَا",
+       "Êtes-vous allées à l'école aujourd'hui ? Oui, nous y sommes allées et revenues."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Al-mudîr est le directeur. Au féminin, on ajoute la tâʾ marbûṭa : al-mudîra. Comme complément du nom, on dit al-mudîrati. Bayt est masculin en arabe, d'où le pronom huwa pour la maison."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : mettre la phrase au féminin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On remplace le mîm de antum par -nna, et le nom passe au féminin pluriel."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Masculin",
+      "Féminin"
+     ],
+     "rows": [
+      [
+       "أَأَنْتُمْ طُلَّابٌ؟",
+       "أَأَنْتُنَّ طَالِبَاتٌ؟"
+      ],
+      [
+       "أَأَنْتُمْ مُدَرِّسُونَ؟",
+       "أَأَنْتُنَّ مُدَرِّسَاتٌ؟"
+      ],
+      [
+       "أَأَنْتُمْ أَطِبَّاءُ؟",
+       "أَأَنْتُنَّ طَبِيبَاتٌ؟"
+      ],
+      [
+       "أَأَنْتُمْ إِخْوَةُ حَامِدٍ؟",
+       "أَأَنْتُنَّ أَخَوَاتُ حَامِدٍ؟"
+      ],
+      [
+       "أَأَنْتُمْ مُسْلِمُونَ؟",
+       "أَأَنْتُنَّ مُسْلِمَاتٌ؟"
+      ],
+      [
+       "أَأَنْتُمْ أَعْمَامُ مَحْمُودٍ؟",
+       "أَأَنْتُنَّ عَمَّاتُ مَحْمُودٍ؟"
+      ],
+      [
+       "أَأَنْتُمْ أَبْنَاءُ الْمُدِيرِ؟",
+       "أَأَنْتُنَّ بَنَاتُ الْمُدِيرَةِ؟"
+      ],
+      [
+       "أَأَنْتُمْ آبَاءُ الطُّلَّابِ؟",
+       "أَأَنْتُنَّ أُمَّهَاتُ الطُّلَّابِ؟"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ṭâlibatun (une étudiante) a pour pluriel ṭâlibâtun, ṭâlibun (un étudiant) a pour pluriel ṭullâbun. Âbâʾ est le pluriel de ab (père), ummahât celui de umm (mère)."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant traite chaque leçon en deux épisodes pour garder des cours légers. Les exercices 3 à 6 viennent dans la seconde partie."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "مَنْ أَنْتُنَّ يَا أَخَوَاتُ؟",
+   "tr": "man antunna yâ akhawâtu",
+   "fr": "Qui êtes-vous, ô sœurs ?"
+  },
+  {
+   "ar": "إِحْدَاهُنَّ",
+   "tr": "iḥdâhunna",
+   "fr": "l'une d'entre elles"
+  },
+  {
+   "ar": "أُمُّكُنَّ أُسْتَاذَتِي",
+   "tr": "ummukunna ustâdhatî",
+   "fr": "Votre mère est mon enseignante."
+  },
+  {
+   "ar": "اخْتِبَارُنَا بَعْدَ شَهْرَيْنِ",
+   "tr": "ikhtibârunâ baʿda shahrayni",
+   "fr": "Notre examen est dans deux mois."
+  },
+  {
+   "ar": "نَعَمْ، ذَهَبْنَا وَرَجَعْنَا",
+   "tr": "naʿam, dhahabnâ wa rajaʿnâ",
+   "fr": "Oui, nous sommes allées et revenues."
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "antunna",
+   "ar": "أَنْتُنَّ",
+   "fr": "vous (féminin pluriel)"
+  },
+  {
+   "term": "-kunna",
+   "ar": "ـكُنَّ",
+   "fr": "votre, vos (féminin pluriel)"
+  },
+  {
+   "term": "iḥdâhunna",
+   "ar": "إِحْدَاهُنَّ",
+   "fr": "l'une d'entre elles"
+  },
+  {
+   "term": "matâ",
+   "ar": "مَتَى",
+   "fr": "quand"
+  },
+  {
+   "term": "ism istifhâm",
+   "ar": "اسْم اسْتِفْهَام",
+   "fr": "nom interrogatif"
+  },
+  {
+   "term": "qabla / baʿda",
+   "ar": "قَبْلَ / بَعْدَ",
+   "fr": "avant, il y a / après, dans"
+  },
+  {
+   "term": "ẓarf, pl. ẓurûf",
+   "ar": "ظَرْف، ظُرُوف",
+   "fr": "complément de temps ou de lieu"
+  },
+  {
+   "term": "usbûʿ",
+   "ar": "أُسْبُوع",
+   "fr": "semaine"
+  },
+  {
+   "term": "ikhtibâr",
+   "ar": "اخْتِبَار",
+   "fr": "examen"
+  },
+  {
+   "term": "rajaʿa",
+   "ar": "رَجَعَ",
+   "fr": "revenir"
+  },
+  {
+   "term": "mudîra",
+   "ar": "مُدِيرَة",
+   "fr": "directrice"
+  },
+  {
+   "term": "ʿamma, pl. ʿammât",
+   "ar": "عَمَّة، عَمَّات",
+   "fr": "tante paternelle"
+  }
+ ],
+ "keyPoints": [
+  "Pour un groupe de femmes, « vous » se dit antunna et « votre » -kunna, avec une chadda sur le nûn.",
+  "Naḥnu (nous) et le suffixe -nâ servent au masculin comme au féminin.",
+  "Matâ interroge sur le moment d'une action.",
+  "Après qabla, baʿda, amâma et khalfa, le nom prend une kasra."
+ ],
+ "cards": [
+  {
+   "term": "ikhtibâr",
+   "ar": "اخْتِبَار",
+   "fr": "examen"
+  },
+  {
+   "term": "rajaʿa",
+   "ar": "رَجَعَ",
+   "fr": "revenir"
+  },
+  {
+   "term": "ʿamma, pl. ʿammât",
+   "ar": "عَمَّة، عَمَّات",
+   "fr": "tante paternelle"
+  },
+  {
+   "term": "man antunna yâ akhawâtu",
+   "ar": "مَنْ أَنْتُنَّ يَا أَخَوَاتُ؟",
+   "fr": "Qui êtes-vous, ô sœurs ?"
+  },
+  {
+   "term": "antunna",
+   "ar": "أَنْتُنَّ",
+   "fr": "vous (féminin pluriel)"
+  },
+  {
+   "term": "mudîra",
+   "ar": "مُدِيرَة",
+   "fr": "directrice"
+  },
+  {
+   "term": "iḥdâhunna",
+   "ar": "إِحْدَاهُنَّ",
+   "fr": "l'une d'entre elles"
+  },
+  {
+   "term": "usbûʿ",
+   "ar": "أُسْبُوع",
+   "fr": "semaine"
+  },
+  {
+   "term": "ikhtibârunâ baʿda shahrayni",
+   "ar": "اخْتِبَارُنَا بَعْدَ شَهْرَيْنِ",
+   "fr": "Notre examen est dans deux mois."
+  },
+  {
+   "term": "baʿda",
+   "ar": "بَعْدَ",
+   "fr": "après, dans"
+  },
+  {
+   "term": "matâ",
+   "ar": "مَتَى",
+   "fr": "quand"
+  },
+  {
+   "term": "naʿam, dhahabnâ wa rajaʿnâ",
+   "ar": "نَعَمْ، ذَهَبْنَا وَرَجَعْنَا",
+   "fr": "Oui, nous sommes allées et revenues."
+  },
+  {
+   "term": "ism istifhâm",
+   "ar": "اسْم اسْتِفْهَام",
+   "fr": "nom interrogatif"
+  },
+  {
+   "term": "ummukunna ustâdhatî",
+   "ar": "أُمُّكُنَّ أُسْتَاذَتِي",
+   "fr": "Votre mère est mon enseignante."
+  },
+  {
+   "term": "qabla",
+   "ar": "قَبْلَ",
+   "fr": "avant, il y a"
+  },
+  {
+   "term": "-kunna",
+   "ar": "ـكُنَّ",
+   "fr": "votre, vos (féminin pluriel)"
+  },
+  {
+   "term": "ẓarf, pl. ẓurûf",
+   "ar": "ظَرْف، ظُرُوف",
+   "fr": "complément de temps ou de lieu"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "مَنْ أَنْتُنَّ يَا أَخَوَاتُ؟",
+   "choices": [
+    "nom interrogatif",
+    "Notre examen est dans deux mois.",
+    "Oui, nous sommes allées et revenues.",
+    "Qui êtes-vous, ô sœurs ?"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "أُسْبُوع",
+   "choices": [
+    "après, dans",
+    "semaine",
+    "quand",
+    "votre, vos (féminin pluriel)"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "ـكُنَّ",
+   "choices": [
+    "votre, vos (féminin pluriel)",
+    "semaine",
+    "avant, il y a",
+    "examen"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُدِيرَة",
+   "choices": [
+    "quand",
+    "avant, il y a",
+    "directrice",
+    "semaine"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "رَجَعَ",
+   "choices": [
+    "votre, vos (féminin pluriel)",
+    "semaine",
+    "après, dans",
+    "revenir"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "semaine",
+   "choices": [
+    "أُسْبُوع",
+    "أَنْتُنَّ",
+    "قَبْلَ",
+    "اخْتِبَار"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "l'une d'entre elles",
+   "choices": [
+    "اخْتِبَار",
+    "أُسْبُوع",
+    "بَعْدَ",
+    "إِحْدَاهُنَّ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "avant, il y a",
+   "choices": [
+    "اخْتِبَار",
+    "مَتَى",
+    "قَبْلَ",
+    "أَنْتُنَّ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "man antunna yâ akhawâtu",
+   "choices": [
+    "إِحْدَاهُنَّ",
+    "مَنْ أَنْتُنَّ يَا أَخَوَاتُ؟",
+    "أُمُّكُنَّ أُسْتَاذَتِي",
+    "نَعَمْ، ذَهَبْنَا وَرَجَعْنَا"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ummukunna ustâdhatî",
+   "choices": [
+    "إِحْدَاهُنَّ",
+    "نَعَمْ، ذَهَبْنَا وَرَجَعْنَا",
+    "أُمُّكُنَّ أُسْتَاذَتِي",
+    "مَنْ أَنْتُنَّ يَا أَخَوَاتُ؟"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "naʿam, dhahabnâ wa rajaʿnâ",
+   "choices": [
+    "نَعَمْ، ذَهَبْنَا وَرَجَعْنَا",
+    "أُمُّكُنَّ أُسْتَاذَتِي",
+    "مَنْ أَنْتُنَّ يَا أَخَوَاتُ؟",
+    "إِحْدَاهُنَّ"
+   ],
+   "answer": 0
+  }
+ ]
+}

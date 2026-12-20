@@ -1,0 +1,641 @@
+{
+ "n": 22,
+ "slug": "dialogue-4-le-logement-1-4",
+ "title": "Dialogue 4 (1/4) : le logement",
+ "summary": "Ce dialogue porte sur le logement (as-sakan). Une première conversation entre Aḥmad et Ḥasan apprend à demander où l'on habite et à parler de sa maison ou de son appartement. Une seconde met en scène un locataire qui visite un appartement. L'enseignant en profite pour introduire les pronoms possessifs attachés (-ka, -ki, -hu, -hâ) et le préfixe de la conjugaison au présent (a- pour « je », ya- pour « il »).",
+ "sections": [
+  {
+   "title": "Méthode",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ces dialogues reprennent des situations fréquentes de la vie courante. L'enseignant les combine avec la méthode des tomes de Médine pour faire parler rapidement. Le but est de les apprendre par cœur et de savoir les traduire du français vers l'arabe."
+    },
+    {
+     "type": "p",
+     "text": "Il demande ensuite de s'entraîner à deux (entre époux, avec les enfants, des amis), ou seul en s'enregistrant. Au prochain dialogue, il interrogera sur ces deux textes."
+    }
+   ]
+  },
+  {
+   "title": "Premier dialogue : Aḥmad et Ḥasan",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Aḥmad",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Ḥasan",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa-ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "Aḥmad",
+       "أَيْنَ تَسْكُنُ؟",
+       "ayna taskunu ?",
+       "Où habites-tu ?"
+      ],
+      [
+       "Ḥasan",
+       "أَسْكُنُ فِي حَيِّ الْمَطَارِ، وَأَيْنَ تَسْكُنُ أَنْتَ؟",
+       "askunu fî ḥayyi l-maṭâri, wa-ayna taskunu anta ?",
+       "J'habite dans le quartier de l'aéroport. Et toi, où habites-tu ?"
+      ],
+      [
+       "Aḥmad",
+       "(réponse non transcrite)",
+       "",
+       ""
+      ],
+      [
+       "Ḥasan",
+       "هَلْ تَسْكُنُ فِي بَيْتٍ؟",
+       "hal taskunu fî baytin ?",
+       "Habites-tu dans une maison ?"
+      ],
+      [
+       "Aḥmad",
+       "نَعَمْ، أَسْكُنُ فِي بَيْتٍ. وَهَلْ تَسْكُنُ فِي بَيْتٍ؟",
+       "naʿam, askunu fî baytin. wa-hal taskunu fî baytin ?",
+       "Oui, j'habite dans une maison. Et toi, habites-tu dans une maison ?"
+      ],
+      [
+       "Ḥasan",
+       "لَا، أَسْكُنُ فِي شَقَّةٍ",
+       "lâ, askunu fî šaqqatin",
+       "Non, j'habite dans un appartement"
+      ],
+      [
+       "Aḥmad",
+       "مَا رَقْمُ شَقَّتِكَ؟",
+       "mâ raqmu šaqqatika ?",
+       "Quel est le numéro de ton appartement ?"
+      ],
+      [
+       "Ḥasan",
+       "(le numéro 5), وَأَنْتَ، مَا رَقْمُ بَيْتِكَ؟",
+       "(…) wa-anta, mâ raqmu baytika ?",
+       "(Le numéro 5.) Et toi, quel est le numéro de ta maison ?"
+      ],
+      [
+       "Aḥmad",
+       "(le numéro 9)",
+       "",
+       "(Le numéro 9.)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "ayna taskunu, « où habites-tu ». En général, on ne prononce pas la dernière voyelle quand on s'arrête : on dit couramment « ayna taskun ». On peut la prononcer en parlant, mais l'arrêt sans voyelle est la règle surtout dans le Coran.",
+      "Pour dire « je » au présent, le verbe commence par une hamza avec « a » : askunu (j'habite), aqûlu (je dis), atawaḍḍaʾu (je fais les ablutions). Le but est de prendre l'habitude de conjuguer de manière naturelle, presque mécanique.",
+      "fî ḥayyi l-maṭâri : fî est un ḥarf jarr, et ḥayyu l-maṭâri, « le quartier de l'aéroport », est une annexion (muḍâf, muḍâf ilayhi). Exemple : ayna anta ? anâ fî l-maṭâr, « où es-tu ? je suis à l'aéroport ».",
+      "L'interrogation se fait avec hal ou avec a- : hal taskunu fî baytin ? ou a-taskunu fî baytin ? Après fî, baytun devient baytin.",
+      "Deux mots du logement : bayt, la maison, et šaqqa, l'appartement. Après fî, šaqqatun devient šaqqatin.",
+      "mâ raqmu šaqqatika ? raqm signifie « numéro ». raqmu est suivi d'un muḍâf ilayhi qui prend la kasra : šaqqati. Le -ka final signifie « ton, ta »."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Les pronoms possessifs attachés",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant explique ce -ka sur l'exemple de bayt. Il précise que ce point reviendra dans les cours."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "بَيْتِي",
+       "baytî",
+       "ma maison"
+      ],
+      [
+       "بَيْتُكَ",
+       "baytuka",
+       "ta maison (à un homme)"
+      ],
+      [
+       "بَيْتُكِ",
+       "baytuki",
+       "ta maison (à une femme)"
+      ],
+      [
+       "بَيْتُهُ",
+       "baytuhu",
+       "sa maison (à lui)"
+      ],
+      [
+       "بَيْتُهَا",
+       "baytuhâ",
+       "sa maison (à elle)"
+      ],
+      [
+       "بَيْتُكُمْ",
+       "baytukum",
+       "votre maison"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Je, il : a- et ya-",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pour dire « il » au présent, on met un yâʾ au début du verbe à la place de la hamza :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Je",
+      "Il",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "askunu",
+       "yaskunu",
+       "habiter"
+      ],
+      [
+       "âkulu",
+       "yaʾkulu",
+       "manger"
+      ],
+      [
+       "atakallamu",
+       "yatakallamu",
+       "parler"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Mots du premier texte : bayt (maison), šaqqa (appartement), raqm (numéro), ḥayy (quartier), yaskunu (il habite), al-maṭâr (l'aéroport), al-jâmiʿa (l'université)."
+    }
+   ]
+  },
+  {
+   "title": "Second dialogue : le locataire et le bailleur",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le second dialogue (al-ḥiwâr aṯ-ṯânî) se passe entre al-mustaʾjir, celui qui veut louer, et al-muʾajjir, celui qui met en location."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Le locataire",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Le bailleur",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa-ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "Le locataire",
+       "أُرِيدُ شَقَّةً مِنْ فَضْلِكَ",
+       "urîdu šaqqatan min faḍlika",
+       "Je veux un appartement, s'il te plaît"
+      ],
+      [
+       "Le bailleur",
+       "لَدَيْنَا شَقَّةٌ جَمِيلَةٌ",
+       "ladaynâ šaqqatun jamîlatun",
+       "Nous avons un bel appartement"
+      ],
+      [
+       "Le locataire",
+       "كَمْ غُرْفَةً فِي الشَّقَّةِ؟",
+       "kam ġurfatan fî š-šaqqati ?",
+       "Combien de chambres dans l'appartement ?"
+      ],
+      [
+       "Le bailleur",
+       "فِي الشَّقَّةِ خَمْسُ غُرَفٍ",
+       "fî š-šaqqati ḫamsu ġurafin",
+       "Dans l'appartement, il y a cinq chambres"
+      ],
+      [
+       "Le locataire",
+       "فِي أَيِّ دَوْرٍ الشَّقَّةُ؟",
+       "fî ayyi dawrin aš-šaqqatu ?",
+       "À quel étage est l'appartement ?"
+      ],
+      [
+       "Le bailleur",
+       "الشَّقَّةُ فِي الدَّوْرِ الْخَامِسِ",
+       "aš-šaqqatu fî d-dawri l-ḫâmisi",
+       "L'appartement est au cinquième étage"
+      ],
+      [
+       "Le locataire",
+       "أُرِيدُ مُشَاهَدَةَ الشَّقَّةِ",
+       "urîdu mušâhadata š-šaqqati",
+       "Je veux voir l'appartement"
+      ],
+      [
+       "Le bailleur",
+       "تَفَضَّلْ، اُدْخُلْ، هَذَا بَابُ الشَّقَّةِ",
+       "tafaḍḍal, udḫul, hâḏâ bâbu š-šaqqati",
+       "Après toi, entre. Voici la porte de l'appartement"
+      ],
+      [
+       "Le locataire",
+       "هَذِهِ شَقَّةٌ جَمِيلَةٌ",
+       "hâḏihi šaqqatun jamîlatun",
+       "C'est un bel appartement"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "min faḍlika est une formule de politesse, « s'il te plaît ».",
+      "La terminaison « -an » de šaqqatan relève d'une règle importante qui n'a pas encore été vue. Elle sera traitée plus tard.",
+      "ladaynâ (ou ʿindanâ) signifie « nous avons », au sens de « nous l'avons en notre possession, il est disponible ».",
+      "kam signifie « combien ». ġurfa (chambre) a pour pluriel ġuraf. Avec « cinq », il y en a plusieurs, donc on emploie le pluriel.",
+      "fî ayyi, « dans quel ». dawr signifie « étage ». Le même mot sert aussi pour « le tour », par exemple « c'est mon tour ».",
+      "fî d-dawri l-ḫâmisi : après fî, ad-dawr prend la kasra. On attend une précision, quel étage, et le qualificatif al-ḫâmis prend aussi la kasra.",
+      "urîdu, « je veux ». Exemple : urîdu an aqraʾa l-qurʾân, « je veux lire le Coran ». mušâhada désigne le fait de voir, souvent en étant présent.",
+      "tafaḍḍal est une expression pour dire « après toi ».",
+      "udḫul, « entre ». Dans les dialectes marocain et algérien, on dit autrement, mais en arabe c'est udḫul.",
+      "bâbu š-šaqqati, « la porte de l'appartement », est une annexion."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L'impératif et le présent",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "udḫul est un impératif (al-amr), un ordre, comme kul (mange), qul (dis) ou takallam (parle). Pour dire « il entre », on ajoute le yâʾ : yadḫulu, yaqûlu. Pour dire « j'entre », on commence par la hamza : adḫulu, aqûlu."
+    },
+    {
+     "type": "p",
+     "text": "Mots du second texte : dawr (étage), jamîla (belle), ġuraf (des chambres), tafaḍḍal (après toi), mušâhada (le fait de voir), urîdu (je veux), al-ḫâmis (le cinquième), yadḫulu (il entre), bâb (porte)."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "أَيْنَ أَنْتَ؟ أَنَا فِي الْمَطَارِ",
+   "tr": "ayna anta ? anâ fî l-maṭâri",
+   "fr": "Où es-tu ? Je suis à l'aéroport"
+  },
+  {
+   "ar": "أُرِيدُ أَنْ أَقْرَأَ الْقُرْآنَ",
+   "tr": "urîdu an aqraʾa l-qurʾâna",
+   "fr": "Je veux lire le Coran"
+  },
+  {
+   "ar": "أَتَسْكُنُ فِي بَيْتٍ؟",
+   "tr": "a-taskunu fî baytin ?",
+   "fr": "Habites-tu dans une maison ?"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "sakan",
+   "ar": "سَكَن",
+   "fr": "habitation, logement"
+  },
+  {
+   "term": "bayt",
+   "ar": "بَيْت",
+   "fr": "maison"
+  },
+  {
+   "term": "šaqqa",
+   "ar": "شَقَّة",
+   "fr": "appartement"
+  },
+  {
+   "term": "raqm",
+   "ar": "رَقْم",
+   "fr": "numéro"
+  },
+  {
+   "term": "ḥayy",
+   "ar": "حَيّ",
+   "fr": "quartier"
+  },
+  {
+   "term": "al-maṭâr",
+   "ar": "الْمَطَار",
+   "fr": "l'aéroport"
+  },
+  {
+   "term": "al-jâmiʿa",
+   "ar": "الْجَامِعَة",
+   "fr": "l'université"
+  },
+  {
+   "term": "ġurfa, ġuraf",
+   "ar": "غُرْفَة، غُرَف",
+   "fr": "chambre, chambres"
+  },
+  {
+   "term": "dawr",
+   "ar": "دَوْر",
+   "fr": "étage, tour"
+  },
+  {
+   "term": "mustaʾjir",
+   "ar": "مُسْتَأْجِر",
+   "fr": "celui qui loue (locataire)"
+  },
+  {
+   "term": "muʾajjir",
+   "ar": "مُؤَجِّر",
+   "fr": "celui qui met en location (bailleur)"
+  },
+  {
+   "term": "min faḍlika",
+   "ar": "مِنْ فَضْلِكَ",
+   "fr": "s'il te plaît"
+  },
+  {
+   "term": "ladaynâ",
+   "ar": "لَدَيْنَا",
+   "fr": "nous avons (en possession)"
+  },
+  {
+   "term": "kam",
+   "ar": "كَمْ",
+   "fr": "combien"
+  },
+  {
+   "term": "mušâhada",
+   "ar": "مُشَاهَدَة",
+   "fr": "le fait de voir, en étant présent"
+  },
+  {
+   "term": "tafaḍḍal",
+   "ar": "تَفَضَّلْ",
+   "fr": "après toi"
+  },
+  {
+   "term": "al-amr",
+   "ar": "الْأَمْر",
+   "fr": "l'impératif"
+  }
+ ],
+ "keyPoints": [
+  "ayna taskunu ? askunu fî… : demander et dire où l'on habite.",
+  "Au présent, « je » commence par a- (askunu) et « il » par ya- (yaskunu).",
+  "Les pronoms attachés marquent la possession : baytî, baytuka, baytuki, baytuhu, baytuhâ, baytukum.",
+  "Après fî ou un muḍâf, le nom prend la kasra : fî baytin, raqmu šaqqatika.",
+  "bayt est la maison, šaqqa l'appartement, ġurfa la chambre, dawr l'étage."
+ ],
+ "cards": [
+  {
+   "term": "al-maṭâr",
+   "ar": "الْمَطَار",
+   "fr": "l'aéroport"
+  },
+  {
+   "term": "al-amr",
+   "ar": "الْأَمْر",
+   "fr": "l'impératif"
+  },
+  {
+   "term": "ḥayy",
+   "ar": "حَيّ",
+   "fr": "quartier"
+  },
+  {
+   "term": "ladaynâ",
+   "ar": "لَدَيْنَا",
+   "fr": "nous avons (en possession)"
+  },
+  {
+   "term": "ġuraf",
+   "ar": "غُرَف",
+   "fr": "chambres"
+  },
+  {
+   "term": "kam",
+   "ar": "كَمْ",
+   "fr": "combien"
+  },
+  {
+   "term": "dawr",
+   "ar": "دَوْر",
+   "fr": "étage, tour"
+  },
+  {
+   "term": "sakan",
+   "ar": "سَكَن",
+   "fr": "habitation, logement"
+  },
+  {
+   "term": "urîdu an aqraʾa l-qurʾâna",
+   "ar": "أُرِيدُ أَنْ أَقْرَأَ الْقُرْآنَ",
+   "fr": "Je veux lire le Coran"
+  },
+  {
+   "term": "mustaʾjir",
+   "ar": "مُسْتَأْجِر",
+   "fr": "celui qui loue (locataire)"
+  },
+  {
+   "term": "al-jâmiʿa",
+   "ar": "الْجَامِعَة",
+   "fr": "l'université"
+  },
+  {
+   "term": "muʾajjir",
+   "ar": "مُؤَجِّر",
+   "fr": "celui qui met en location (bailleur)"
+  },
+  {
+   "term": "mušâhada",
+   "ar": "مُشَاهَدَة",
+   "fr": "le fait de voir, en étant présent"
+  },
+  {
+   "term": "tafaḍḍal",
+   "ar": "تَفَضَّلْ",
+   "fr": "après toi"
+  },
+  {
+   "term": "min faḍlika",
+   "ar": "مِنْ فَضْلِكَ",
+   "fr": "s'il te plaît"
+  },
+  {
+   "term": "raqm",
+   "ar": "رَقْم",
+   "fr": "numéro"
+  },
+  {
+   "term": "ayna anta ? anâ fî l-maṭâri",
+   "ar": "أَيْنَ أَنْتَ؟ أَنَا فِي الْمَطَارِ",
+   "fr": "Où es-tu ? Je suis à l'aéroport"
+  },
+  {
+   "term": "bayt",
+   "ar": "بَيْت",
+   "fr": "maison"
+  },
+  {
+   "term": "ġurfa",
+   "ar": "غُرْفَة",
+   "fr": "chambre"
+  },
+  {
+   "term": "šaqqa",
+   "ar": "شَقَّة",
+   "fr": "appartement"
+  },
+  {
+   "term": "a-taskunu fî baytin ?",
+   "ar": "أَتَسْكُنُ فِي بَيْتٍ؟",
+   "fr": "Habites-tu dans une maison ?"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "لَدَيْنَا",
+   "choices": [
+    "nous avons (en possession)",
+    "combien",
+    "quartier",
+    "étage, tour"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْجَامِعَة",
+   "choices": [
+    "chambres",
+    "l'université",
+    "appartement",
+    "numéro"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "بَيْت",
+   "choices": [
+    "étage, tour",
+    "combien",
+    "celui qui met en location (bailleur)",
+    "maison"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "غُرْفَة",
+   "choices": [
+    "après toi",
+    "l'impératif",
+    "chambre",
+    "appartement"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "رَقْم",
+   "choices": [
+    "nous avons (en possession)",
+    "numéro",
+    "l'impératif",
+    "celui qui met en location (bailleur)"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "appartement",
+   "choices": [
+    "بَيْت",
+    "شَقَّة",
+    "لَدَيْنَا",
+    "غُرَف"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "l'impératif",
+   "choices": [
+    "دَوْر",
+    "الْأَمْر",
+    "الْمَطَار",
+    "شَقَّة"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "numéro",
+   "choices": [
+    "رَقْم",
+    "الْجَامِعَة",
+    "تَفَضَّلْ",
+    "بَيْت"
+   ],
+   "answer": 0
+  }
+ ]
+}

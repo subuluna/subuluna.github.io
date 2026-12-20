@@ -1,0 +1,422 @@
+{
+ "n": 3,
+ "slug": "cours-2-dhalika",
+ "title": "Cours 2 : dhâlika, le démonstratif de l'éloigné",
+ "summary": "Après une révision du vocabulaire du cours 1, l'enseignant présente ذَلِكَ, qui désigne ce qui est masculin, singulier et éloigné. On l'emploie dans l'affirmation comme dans la question, avec mâ, man et a-. Le cours se termine par quatre nouveaux mots et les chiffres arabes de 1 à 20.",
+ "sections": [
+  {
+   "title": "Révision : traduire du français vers l'arabe",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant ouvrira désormais chaque cours par une révision. Il préfère ce sens de traduction, plus difficile : celui qui sait dire un mot en arabe sait aussi le reconnaître. Celui qui répond sans avoir besoin de la pause peut être rassuré et avancer."
+    },
+    {
+     "type": "p",
+     "text": "Les questions portent sur le vocabulaire et les phrases du cours 1 : une maison (baytun), une étoile (najmun), un homme (rajulun), un âne (ḥimârun), une clé (miftâḥun), un médecin (ṭabîbun), un crayon (qalamun), une porte (bâbun), un enfant (waladun). Puis : « Qu'est-ce que cela ? » pour un objet, « Qui est celui-là ? » pour une personne, « Est-ce que cela est une mosquée ? » et « Non, cela est une maison » (لَا، هَذَا بَيْتٌ)."
+    }
+   ]
+  },
+  {
+   "title": "Le démonstratif ذَلِكَ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "هَذَا désigne ce qui est masculin, singulier et proche. Pour ce qui est masculin et singulier mais éloigné, on emploie ذَلِكَ (dhâlika), « cela », « celui-là ». Pour un stylo proche on dit هَذَا قَلَمٌ, pour un stylo éloigné ذَلِكَ قَلَمٌ."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Démonstratif",
+      "Genre",
+      "Nombre",
+      "Distance"
+     ],
+     "rows": [
+      [
+       "هَذَا (hâdhâ)",
+       "masculin",
+       "singulier",
+       "proche (qarîb)"
+      ],
+      [
+       "ذَلِكَ (dhâlika)",
+       "masculin",
+       "singulier",
+       "éloigné (baʿîd)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Comme pour هَذَا, on n'écrit pas la prolongation après le dhâl, mais on la prononce légèrement. C'est une règle à retenir."
+    },
+    {
+     "type": "p",
+     "text": "« Proche » se dit قَرِيبٌ (qarîbun) et « loin » بَعِيدٌ (baʿîdun). Les deux mots existent aussi dans le dialecte. On peut déjà les employer dans des phrases : مُحَمَّدٌ بَعِيدٌ, « Muhammad est loin », الْبَيْتُ بَعِيدٌ, « la maison est loin »."
+    }
+   ]
+  },
+  {
+   "title": "Questions avec ذَلِكَ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les formes interrogatives sont les mêmes qu'avec هَذَا :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "مَا ذَلِكَ ؟ « Qu'est-ce que cela ? » pour un objet éloigné.",
+      "مَنْ ذَلِكَ ؟ « Qui est celui-là ? » pour une personne éloignée.",
+      "أَذَلِكَ… ؟ « Est-ce que cela est… ? ». Celui qui entend أَذَلِكَ كَلْبٌ ؟ comprend que le chien est loin."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On répond avec le même démonstratif. On peut aussi opposer les deux dans une phrase : هَذَا مَسْجِدٌ وَذَلِكَ بَيْتٌ, « Ceci est une mosquée et cela est une maison », dit par quelqu'un qui est près de la mosquée."
+    },
+    {
+     "type": "p",
+     "text": "Les mots restent indéfinis (imâmun, mudarrisun) : « un imam », on ne sait pas lequel."
+    }
+   ]
+  },
+  {
+   "title": "Prononcer les lettres",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant insiste pour bien prononcer chaque lettre : sarîrun et non « sariroun » à la française. Il conseille de prononcer aussi les prénoms arabes avec leurs vraies lettres quand on appelle un frère, un ami ou un enfant : Karîm, Rashîd avec un vrai râʾ, Ḥamîd avec un ḥâʾ. Cela entraîne à bien articuler."
+    }
+   ]
+  },
+  {
+   "title": "Exercice : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exercice « اقْرَأْ وَاكْتُبْ » demande de lire puis de recopier quatre phrases. La conjugaison sera vue plus tard."
+    }
+   ]
+  },
+  {
+   "title": "Les chiffres arabes",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant affiche les chiffres arabes de 1 à 20 et demande de les apprendre par cœur. Le 5 est un petit rond, à ne pas confondre avec le point qui note le 0. Le 10 s'écrit avec un trait et un point, le 11 avec deux traits. Ces chiffres servent pour les exercices, les livres en arabe et les exemplaires du Coran entièrement en arabe."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "مَا ذَلِكَ ؟ ذَلِكَ نَجْمٌ",
+   "tr": "mâ dhâlika ? dhâlika najmun",
+   "fr": "Qu'est-ce que cela ? Cela est une étoile"
+  },
+  {
+   "ar": "هَذَا مَسْجِدٌ وَذَلِكَ بَيْتٌ",
+   "tr": "hâdhâ masjidun wa-dhâlika baytun",
+   "fr": "Cela est une mosquée et cela est une maison"
+  },
+  {
+   "ar": "هَذَا حِصَانٌ وَذَلِكَ حِمَارٌ",
+   "tr": "hâdhâ ḥiṣânun wa-dhâlika ḥimârun",
+   "fr": "Cela est un cheval et cela (là-bas) est un âne"
+  },
+  {
+   "ar": "أَذَلِكَ كَلْبٌ ؟ لَا، ذَلِكَ قِطٌّ",
+   "tr": "a-dhâlika kalbun ? lâ, dhâlika qiṭṭun",
+   "fr": "Est-ce que cela est un chien ? Non, cela est un chat"
+  },
+  {
+   "ar": "مَا ذَلِكَ ؟ ذَلِكَ سَرِيرٌ",
+   "tr": "mâ dhâlika ? dhâlika sarîrun",
+   "fr": "Qu'est-ce que cela ? Cela est un lit"
+  },
+  {
+   "ar": "مَنْ هَذَا وَمَنْ ذَلِكَ ؟ هَذَا مُدَرِّسٌ وَذَلِكَ إِمَامٌ",
+   "tr": "man hâdhâ wa-man dhâlika ? hâdhâ mudarrisun wa-dhâlika imâmun",
+   "fr": "Qui est celui-ci et qui est celui-là ? Celui-ci est un instituteur et celui-là est un imam"
+  },
+  {
+   "ar": "مَا ذَلِكَ ؟ ذَلِكَ حَجَرٌ",
+   "tr": "mâ dhâlika ? dhâlika ḥajarun",
+   "fr": "Qu'est-ce que cela ? C'est une pierre"
+  },
+  {
+   "ar": "هَذَا سُكَّرٌ وَذَلِكَ لَبَنٌ",
+   "tr": "hâdhâ sukkarun wa-dhâlika labanun",
+   "fr": "Cela est du sucre et cela est du lait (fermenté)"
+  },
+  {
+   "ar": "مَنْ ذَلِكَ ؟ ذَلِكَ إِمَامٌ",
+   "tr": "man dhâlika ? dhâlika imâmun",
+   "fr": "Qui est celui-là ? Celui-là est un imam"
+  },
+  {
+   "ar": "أَذَلِكَ قِطٌّ ؟ لَا، ذَلِكَ كَلْبٌ",
+   "tr": "a-dhâlika qiṭṭun ? lâ, dhâlika kalbun",
+   "fr": "Est-ce que cela est un chat ? Non, cela est un chien"
+  },
+  {
+   "ar": "مَا هَذَا ؟ هَذَا حَجَرٌ",
+   "tr": "mâ hâdhâ ? hâdhâ ḥajarun",
+   "fr": "Qu'est-ce que cela ? Cela est une pierre"
+  },
+  {
+   "ar": "مُحَمَّدٌ بَعِيدٌ",
+   "tr": "muḥammadun baʿîdun",
+   "fr": "Muhammad est loin"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ad-darsu th-thânî",
+   "ar": "الدَّرْسُ الثَّانِي",
+   "fr": "le deuxième cours"
+  },
+  {
+   "term": "dhâlika",
+   "ar": "ذَلِكَ",
+   "fr": "cela, celui-là (masculin, singulier, éloigné)"
+  },
+  {
+   "term": "baʿîd",
+   "ar": "بَعِيد",
+   "fr": "loin, éloigné"
+  },
+  {
+   "term": "imâm",
+   "ar": "إِمَام",
+   "fr": "imam"
+  },
+  {
+   "term": "ḥajar",
+   "ar": "حَجَر",
+   "fr": "pierre"
+  },
+  {
+   "term": "sukkar",
+   "ar": "سُكَّر",
+   "fr": "sucre (avec shadda sur le kâf)"
+  },
+  {
+   "term": "laban",
+   "ar": "لَبَن",
+   "fr": "lait, lait fermenté selon l'enseignant"
+  },
+  {
+   "term": "al-kalimât al-jadîda",
+   "ar": "الْكَلِمَاتُ الْجَدِيدَةُ",
+   "fr": "les nouveaux mots"
+  }
+ ],
+ "keyPoints": [
+  "ذَلِكَ désigne ce qui est masculin, singulier et éloigné, هَذَا ce qui est proche.",
+  "La prolongation de ذَلِكَ, comme celle de هَذَا, se prononce mais ne s'écrit pas.",
+  "Les questions se construisent de la même façon : مَا ذَلِكَ ؟ مَنْ ذَلِكَ ؟ أَذَلِكَ… ؟",
+  "On répond avec le même démonstratif que la question.",
+  "Il faut savoir lire les chiffres arabes de 1 à 20."
+ ],
+ "cards": [
+  {
+   "term": "a-dhâlika kalbun ? lâ, dhâlika qiṭṭun",
+   "ar": "أَذَلِكَ كَلْبٌ ؟ لَا، ذَلِكَ قِطٌّ",
+   "fr": "Est-ce que cela est un chien ? Non, cela est un chat"
+  },
+  {
+   "term": "laban",
+   "ar": "لَبَن",
+   "fr": "lait, lait fermenté selon l'enseignant"
+  },
+  {
+   "term": "man hâdhâ wa-man dhâlika ? hâdhâ mudarrisun wa-dhâlika imâmun",
+   "ar": "مَنْ هَذَا وَمَنْ ذَلِكَ ؟ هَذَا مُدَرِّسٌ وَذَلِكَ إِمَامٌ",
+   "fr": "Qui est celui-ci et qui est celui-là ? Celui-ci est un instituteur et celui-là est un imam"
+  },
+  {
+   "term": "mâ dhâlika ? dhâlika najmun",
+   "ar": "مَا ذَلِكَ ؟ ذَلِكَ نَجْمٌ",
+   "fr": "Qu'est-ce que cela ? Cela est une étoile"
+  },
+  {
+   "term": "hâdhâ masjidun wa-dhâlika baytun",
+   "ar": "هَذَا مَسْجِدٌ وَذَلِكَ بَيْتٌ",
+   "fr": "Cela est une mosquée et cela est une maison"
+  },
+  {
+   "term": "ad-darsu th-thânî",
+   "ar": "الدَّرْسُ الثَّانِي",
+   "fr": "le deuxième cours"
+  },
+  {
+   "term": "mâ dhâlika ? dhâlika sarîrun",
+   "ar": "مَا ذَلِكَ ؟ ذَلِكَ سَرِيرٌ",
+   "fr": "Qu'est-ce que cela ? Cela est un lit"
+  },
+  {
+   "term": "hâdhâ sukkarun wa-dhâlika labanun",
+   "ar": "هَذَا سُكَّرٌ وَذَلِكَ لَبَنٌ",
+   "fr": "Cela est du sucre et cela est du lait (fermenté)"
+  },
+  {
+   "term": "mâ dhâlika ? dhâlika ḥajarun",
+   "ar": "مَا ذَلِكَ ؟ ذَلِكَ حَجَرٌ",
+   "fr": "Qu'est-ce que cela ? C'est une pierre"
+  },
+  {
+   "term": "dhâlika",
+   "ar": "ذَلِكَ",
+   "fr": "cela, celui-là (masculin, singulier, éloigné)"
+  },
+  {
+   "term": "hâdhâ ḥiṣânun wa-dhâlika ḥimârun",
+   "ar": "هَذَا حِصَانٌ وَذَلِكَ حِمَارٌ",
+   "fr": "Cela est un cheval et cela (là-bas) est un âne"
+  },
+  {
+   "term": "al-kalimât al-jadîda",
+   "ar": "الْكَلِمَاتُ الْجَدِيدَةُ",
+   "fr": "les nouveaux mots"
+  },
+  {
+   "term": "muḥammadun baʿîdun",
+   "ar": "مُحَمَّدٌ بَعِيدٌ",
+   "fr": "Muhammad est loin"
+  },
+  {
+   "term": "man dhâlika ? dhâlika imâmun",
+   "ar": "مَنْ ذَلِكَ ؟ ذَلِكَ إِمَامٌ",
+   "fr": "Qui est celui-là ? Celui-là est un imam"
+  },
+  {
+   "term": "sukkar",
+   "ar": "سُكَّر",
+   "fr": "sucre (avec shadda sur le kâf)"
+  },
+  {
+   "term": "imâm",
+   "ar": "إِمَام",
+   "fr": "imam"
+  },
+  {
+   "term": "ḥajar",
+   "ar": "حَجَر",
+   "fr": "pierre"
+  },
+  {
+   "term": "baʿîd",
+   "ar": "بَعِيد",
+   "fr": "loin, éloigné"
+  },
+  {
+   "term": "mâ hâdhâ ? hâdhâ ḥajarun",
+   "ar": "مَا هَذَا ؟ هَذَا حَجَرٌ",
+   "fr": "Qu'est-ce que cela ? Cela est une pierre"
+  },
+  {
+   "term": "a-dhâlika qiṭṭun ? lâ, dhâlika kalbun",
+   "ar": "أَذَلِكَ قِطٌّ ؟ لَا، ذَلِكَ كَلْبٌ",
+   "fr": "Est-ce que cela est un chat ? Non, cela est un chien"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "هَذَا سُكَّرٌ وَذَلِكَ لَبَنٌ",
+   "choices": [
+    "Cela est du sucre et cela est du lait (fermenté)",
+    "le deuxième cours",
+    "Qui est celui-là ? Celui-là est un imam",
+    "les nouveaux mots"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُحَمَّدٌ بَعِيدٌ",
+   "choices": [
+    "imam",
+    "les nouveaux mots",
+    "le deuxième cours",
+    "Muhammad est loin"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "الدَّرْسُ الثَّانِي",
+   "choices": [
+    "le deuxième cours",
+    "Muhammad est loin",
+    "les nouveaux mots",
+    "pierre"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَا ذَلِكَ ؟ ذَلِكَ حَجَرٌ",
+   "choices": [
+    "Qu'est-ce que cela ? C'est une pierre",
+    "Muhammad est loin",
+    "Qui est celui-là ? Celui-là est un imam",
+    "les nouveaux mots"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا حِصَانٌ وَذَلِكَ حِمَارٌ",
+   "choices": [
+    "Cela est un cheval et cela (là-bas) est un âne",
+    "Muhammad est loin",
+    "les nouveaux mots",
+    "Qui est celui-là ? Celui-là est un imam"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Qu'est-ce que cela ? Cela est une pierre",
+   "choices": [
+    "الْكَلِمَاتُ الْجَدِيدَةُ",
+    "الدَّرْسُ الثَّانِي",
+    "مَا هَذَا ؟ هَذَا حَجَرٌ",
+    "مَنْ ذَلِكَ ؟ ذَلِكَ إِمَامٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Qui est celui-là ? Celui-là est un imam",
+   "choices": [
+    "الْكَلِمَاتُ الْجَدِيدَةُ",
+    "مَنْ ذَلِكَ ؟ ذَلِكَ إِمَامٌ",
+    "مَا ذَلِكَ ؟ ذَلِكَ نَجْمٌ",
+    "الدَّرْسُ الثَّانِي"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "sucre (avec shadda sur le kâf)",
+   "choices": [
+    "لَبَن",
+    "سُكَّر",
+    "حَجَر",
+    "ذَلِكَ"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,607 @@
+{
+ "n": 46,
+ "slug": "cours-18-2-2-exercices-sur-le-duel-et-kam",
+ "title": "Cours 18 (2/2) : exercices sur le duel et kam",
+ "summary": "Cette seconde partie termine la leçon 18 du tome 1 de Médine. Les exercices 3 à 6 font pratiquer le nom compté après kam, le duel du mubtadaʾ et des démonstratifs, puis la formation du duel de mots isolés. L'enseignant lit ensuite le tableau récapitulatif des démonstratifs et le vocabulaire nouveau de la leçon.",
+ "sections": [
+  {
+   "title": "Rappel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pour former le duel, on ajoute alif et nûn au singulier. Le nûn porte toujours une kasra. Après kam, le nom compté est singulier, indéfini et au cas direct (manṣûb) : il se termine par a ou an."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : compléter après kam",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est de mettre un distinctif (tamyîz) après kam et d'ajuster sa terminaison. Les exemples du livre sont كَمْ أُخْتًا لَكَ؟, كَمْ قَلَمًا عِنْدَكَ؟ et كَمْ سَيَّارَةً فِي الْجَامِعَةِ؟ (combien de voitures y a-t-il à l'université ?)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase complétée",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "كَمْ كِتَابًا عِنْدَكَ؟",
+       "Combien de livres as-tu ?"
+      ],
+      [
+       "كَمْ أَخًا لَكَ؟ (à une femme : لَكِ)",
+       "Combien de frères as-tu ?"
+      ],
+      [
+       "كَمْ فُنْدُقًا فِي هَذَا الشَّارِعِ؟",
+       "Combien d'hôtels y a-t-il dans cette rue ?"
+      ],
+      [
+       "كَمْ مَسْجِدًا فِي قَرْيَتِكَ؟",
+       "Combien de mosquées y a-t-il dans ton village ?"
+      ],
+      [
+       "كَمْ طَالِبًا فِي فَصْلِكُمْ؟",
+       "Combien d'étudiants y a-t-il dans votre classe ?"
+      ],
+      [
+       "كَمْ يَوْمًا فِي السَّنَةِ؟",
+       "Combien de jours y a-t-il dans l'année ?"
+      ],
+      [
+       "كَمْ عَجَلَةً لِلدَّرَّاجَةِ؟",
+       "Combien de roues a le vélo ?"
+      ],
+      [
+       "كَمْ سَرِيرًا فِي غُرْفَتِكَ؟",
+       "Combien de lits y a-t-il dans ta chambre ?"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant insiste : kitâban n'est pas le duel kitâbâni. C'est simplement kitâbun qui prend la terminaison an à cause de kam."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : mettre le mubtadaʾ au duel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exemple est هَذَا كِتَابٌ → هَذَانِ كِتَابَانِ. On ajoute alif et nûn au démonstratif comme au nom. Pour hâdhihi, le duel est hâtâni."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Duel"
+     ],
+     "rows": [
+      [
+       "هَذَا قَلَمٌ",
+       "هَذَانِ قَلَمَانِ"
+      ],
+      [
+       "هَذِهِ مِسْطَرَةٌ",
+       "هَاتَانِ مِسْطَرَتَانِ"
+      ],
+      [
+       "هَذَا طَالِبٌ",
+       "هَذَانِ طَالِبَانِ"
+      ],
+      [
+       "هَذِهِ طَالِبَةٌ",
+       "هَاتَانِ طَالِبَتَانِ"
+      ],
+      [
+       "هَذَا الرَّجُلُ مُدَرِّسٌ",
+       "هَذَانِ الرَّجُلَانِ مُدَرِّسَانِ"
+      ],
+      [
+       "هَذَا الطَّالِبُ مِنَ الْهِنْدِ",
+       "هَذَانِ الطَّالِبَانِ مِنَ الْهِنْدِ"
+      ],
+      [
+       "هَذِهِ السَّاعَةُ مِنَ الْيَابَانِ",
+       "هَاتَانِ السَّاعَتَانِ مِنَ الْيَابَانِ"
+      ],
+      [
+       "هَذِهِ السَّيَّارَةُ لِلْمُدِيرِ",
+       "هَاتَانِ السَّيَّارَتَانِ لِلْمُدِيرِ"
+      ],
+      [
+       "لِمَنْ هَذَا الْمِفْتَاحُ؟",
+       "لِمَنْ هَذَانِ الْمِفْتَاحَانِ؟"
+      ],
+      [
+       "لِمَنْ هَذِهِ الْمِلْعَقَةُ؟",
+       "لِمَنْ هَاتَانِ الْمِلْعَقَتَانِ؟"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant : le mot de base ne change pas, on ajoute seulement la terminaison (sayyâra devient sayyâratâni). Miftâḥ (clé) est masculin en arabe. Milʿaqa (cuillère) est féminin, d'où hâtâni."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : lire en précisant les terminaisons",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Duel",
+      "Singulier",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "كَلْبَانِ",
+       "كَلْبٌ",
+       "deux chiens"
+      ],
+      [
+       "مَكْتَبَانِ",
+       "مَكْتَبٌ",
+       "deux bureaux"
+      ],
+      [
+       "قَمِيصَانِ",
+       "قَمِيصٌ",
+       "deux chemises"
+      ],
+      [
+       "أَخَوَانِ",
+       "أَخٌ",
+       "deux frères"
+      ],
+      [
+       "مِنْدِيلَانِ",
+       "مِنْدِيلٌ",
+       "deux mouchoirs"
+      ],
+      [
+       "مِسْطَرَتَانِ",
+       "مِسْطَرَةٌ",
+       "deux règles"
+      ],
+      [
+       "أُخْتَانِ",
+       "أُخْتٌ",
+       "deux sœurs"
+      ],
+      [
+       "امْرَأَتَانِ",
+       "امْرَأَةٌ",
+       "deux femmes"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le nûn du duel porte toujours une kasra."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 6 : mettre au duel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Duel",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "سَيَّارَةٌ",
+       "سَيَّارَتَانِ",
+       "voiture"
+      ],
+      [
+       "طَبِيبَةٌ",
+       "طَبِيبَتَانِ",
+       "femme médecin"
+      ],
+      [
+       "وَلَدٌ",
+       "وَلَدَانِ",
+       "enfant, garçon"
+      ],
+      [
+       "لُغَةٌ",
+       "لُغَتَانِ",
+       "langue"
+      ],
+      [
+       "صَدِيقٌ",
+       "صَدِيقَانِ",
+       "camarade, ami"
+      ],
+      [
+       "تَاجِرٌ",
+       "تَاجِرَانِ",
+       "commerçant"
+      ],
+      [
+       "مِلْعَقَةٌ",
+       "مِلْعَقَتَانِ",
+       "cuillère"
+      ],
+      [
+       "مُدَرِّسٌ",
+       "مُدَرِّسَانِ",
+       "enseignant"
+      ],
+      [
+       "بَابٌ",
+       "بَابَانِ",
+       "porte"
+      ],
+      [
+       "هَذَا",
+       "هَذَانِ",
+       "celui-ci, ces deux-ci"
+      ],
+      [
+       "هَذِهِ",
+       "هَاتَانِ",
+       "celle-ci, ces deux-ci (féminin)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tableau récapitulatif des démonstratifs de proximité",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "هَذَا طَالِبٌ",
+       "Celui-ci est un étudiant."
+      ],
+      [
+       "هَذِهِ طَالِبَةٌ",
+       "Celle-ci est une étudiante."
+      ],
+      [
+       "هَذَانِ طَالِبَانِ",
+       "Ces deux-ci sont deux étudiants."
+      ],
+      [
+       "هَاتَانِ طَالِبَتَانِ",
+       "Ces deux-ci sont deux étudiantes."
+      ],
+      [
+       "هَؤُلَاءِ طُلَّابٌ",
+       "Ceux-ci sont des étudiants."
+      ],
+      [
+       "هَؤُلَاءِ طَالِبَاتٌ",
+       "Celles-ci sont des étudiantes."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hâʾulâʾi ne change pas entre le masculin et le féminin."
+    }
+   ]
+  },
+  {
+   "title": "Mots nouveaux de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel ou duel",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "كَمْ",
+       "",
+       "combien"
+      ],
+      [
+       "حَيٌّ",
+       "أَحْيَاءٌ",
+       "quartier"
+      ],
+      [
+       "رَكْعَةٌ",
+       "رَكَعَاتٌ",
+       "unité de prière"
+      ],
+      [
+       "مِسْطَرَةٌ",
+       "مَسَاطِرُ",
+       "règle"
+      ],
+      [
+       "سَنَةٌ",
+       "سَنَوَاتٌ",
+       "année"
+      ],
+      [
+       "عِيدٌ",
+       "أَعْيَادٌ, duel عِيدَانِ",
+       "fête"
+      ],
+      [
+       "عَجَلَةٌ",
+       "عَجَلَاتٌ",
+       "roue"
+      ],
+      [
+       "رِيَالٌ",
+       "رِيَالَاتٌ",
+       "riyâl (monnaie, comme l'euro ou le dirham)"
+      ],
+      [
+       "مَتْجَرٌ",
+       "",
+       "commerce"
+      ],
+      [
+       "عِيدُ الْفِطْرِ",
+       "",
+       "fête de la rupture du jeûne"
+      ],
+      [
+       "عِيدُ الْأَضْحَى",
+       "",
+       "fête du sacrifice"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle qu'en islam il y a deux grandes fêtes, ʿîd al-fiṭr et ʿîd al-aḍḥâ, d'où ʿîdâni. Une prière ne compte pas une seule rakʿa mais plusieurs rakaʿât."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "كَمْ كِتَابًا عِنْدَكَ؟",
+   "tr": "kam kitâban ʿindaka ?",
+   "fr": "Combien de livres as-tu ?"
+  },
+  {
+   "ar": "كَمْ يَوْمًا فِي السَّنَةِ؟",
+   "tr": "kam yawman fi s-sanati ?",
+   "fr": "Combien de jours dans l'année ?"
+  },
+  {
+   "ar": "هَذَانِ الرَّجُلَانِ مُدَرِّسَانِ",
+   "tr": "hâdhâni r-rajulâni mudarrisâni",
+   "fr": "Ces deux hommes sont deux enseignants"
+  },
+  {
+   "ar": "هَاتَانِ السَّيَّارَتَانِ لِلْمُدِيرِ",
+   "tr": "hâtâni s-sayyâratâni li-l-mudîr",
+   "fr": "Ces deux voitures sont au directeur"
+  },
+  {
+   "ar": "امْرَأَتَانِ",
+   "tr": "imraʾatâni",
+   "fr": "deux femmes"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "muthannâ",
+   "ar": "مُثَنَّى",
+   "fr": "duel"
+  },
+  {
+   "term": "tamyîz",
+   "ar": "تَمْيِيز",
+   "fr": "distinctif après kam"
+  },
+  {
+   "term": "miftâḥ",
+   "ar": "مِفْتَاح",
+   "fr": "clé"
+  },
+  {
+   "term": "milʿaqa",
+   "ar": "مِلْعَقَة",
+   "fr": "cuillère"
+  },
+  {
+   "term": "misṭara",
+   "ar": "مِسْطَرَة",
+   "fr": "règle (instrument)"
+  },
+  {
+   "term": "imraʾa",
+   "ar": "امْرَأَة",
+   "fr": "femme"
+  },
+  {
+   "term": "jâmiʿa",
+   "ar": "جَامِعَة",
+   "fr": "université"
+  }
+ ],
+ "keyPoints": [
+  "Après kam, le nom compté prend la terminaison an : kam kitâban. Ce n'est pas le duel.",
+  "Le duel d'un démonstratif suit celui du nom : hâdhâni kitâbâni, hâtâni misṭaratâni.",
+  "Le nûn du duel porte toujours une kasra : -âni.",
+  "Hâʾulâʾi sert au pluriel des doués de raison, masculin et féminin."
+ ],
+ "cards": [
+  {
+   "term": "kam yawman fi s-sanati ?",
+   "ar": "كَمْ يَوْمًا فِي السَّنَةِ؟",
+   "fr": "Combien de jours dans l'année ?"
+  },
+  {
+   "term": "tamyîz",
+   "ar": "تَمْيِيز",
+   "fr": "distinctif après kam"
+  },
+  {
+   "term": "hâtâni s-sayyâratâni li-l-mudîr",
+   "ar": "هَاتَانِ السَّيَّارَتَانِ لِلْمُدِيرِ",
+   "fr": "Ces deux voitures sont au directeur"
+  },
+  {
+   "term": "imraʾa",
+   "ar": "امْرَأَة",
+   "fr": "femme"
+  },
+  {
+   "term": "miftâḥ",
+   "ar": "مِفْتَاح",
+   "fr": "clé"
+  },
+  {
+   "term": "jâmiʿa",
+   "ar": "جَامِعَة",
+   "fr": "université"
+  },
+  {
+   "term": "muthannâ",
+   "ar": "مُثَنَّى",
+   "fr": "duel"
+  },
+  {
+   "term": "milʿaqa",
+   "ar": "مِلْعَقَة",
+   "fr": "cuillère"
+  },
+  {
+   "term": "misṭara",
+   "ar": "مِسْطَرَة",
+   "fr": "règle (instrument)"
+  },
+  {
+   "term": "hâdhâni r-rajulâni mudarrisâni",
+   "ar": "هَذَانِ الرَّجُلَانِ مُدَرِّسَانِ",
+   "fr": "Ces deux hommes sont deux enseignants"
+  },
+  {
+   "term": "kam kitâban ʿindaka ?",
+   "ar": "كَمْ كِتَابًا عِنْدَكَ؟",
+   "fr": "Combien de livres as-tu ?"
+  },
+  {
+   "term": "imraʾatâni",
+   "ar": "امْرَأَتَانِ",
+   "fr": "deux femmes"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "مِسْطَرَة",
+   "choices": [
+    "clé",
+    "université",
+    "cuillère",
+    "règle (instrument)"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مِفْتَاح",
+   "choices": [
+    "règle (instrument)",
+    "femme",
+    "clé",
+    "cuillère"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَاتَانِ السَّيَّارَتَانِ لِلْمُدِيرِ",
+   "choices": [
+    "Ces deux voitures sont au directeur",
+    "règle (instrument)",
+    "duel",
+    "Combien de livres as-tu ?"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "كَمْ يَوْمًا فِي السَّنَةِ؟",
+   "choices": [
+    "Ces deux hommes sont deux enseignants",
+    "cuillère",
+    "Combien de jours dans l'année ?",
+    "clé"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَانِ الرَّجُلَانِ مُدَرِّسَانِ",
+   "choices": [
+    "distinctif après kam",
+    "Combien de livres as-tu ?",
+    "cuillère",
+    "Ces deux hommes sont deux enseignants"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "université",
+   "choices": [
+    "مِسْطَرَة",
+    "امْرَأَة",
+    "جَامِعَة",
+    "امْرَأَتَانِ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "clé",
+   "choices": [
+    "امْرَأَة",
+    "مُثَنَّى",
+    "مِفْتَاح",
+    "جَامِعَة"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "duel",
+   "choices": [
+    "جَامِعَة",
+    "مِفْتَاح",
+    "مِسْطَرَة",
+    "مُثَنَّى"
+   ],
+   "answer": 3
+  }
+ ]
+}

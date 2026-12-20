@@ -1,0 +1,545 @@
+{
+ "n": 2,
+ "slug": "cours-1-hadha-ma-et-man",
+ "title": "Cours 1 : hâdhâ, mâ et man",
+ "summary": "Premier cours du tome 1 de Médine. On apprend à désigner un objet ou une personne avec hâdhâ, à poser une question avec mâ, man ou a- et à répondre par naʿam ou lâ. Le cours se termine par une série d'exercices et une liste de vocabulaire à apprendre par cœur.",
+ "sections": [
+  {
+   "title": "Le titre et l'écriture de hâdhâ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le titre de la leçon est الدَّرْسُ الأَوَّلُ (ad-darsu l-awwalu), « le premier cours ». الدَّرْسُ signifie « le cours » et الأَوَّلُ « le premier »."
+    },
+    {
+     "type": "p",
+     "text": "Dans هَذَا, on n'écrit pas d'alif de prolongation après le hâʾ. On met un petit alif au-dessus pour indiquer qu'on prononce la voyelle longue sans l'écrire. L'enseignant exagère parfois la prolongation pour l'apprentissage, comme un professeur de tajwîd. Dans la conversation, la prolongation reste légère."
+    }
+   ]
+  },
+  {
+   "title": "Le démonstratif hâdhâ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "هَذَا (hâdhâ) se traduit par « ceci », « cela » ou « celui-ci ». C'est un nom démonstratif (ism ishâra). Il sert à désigner un être ou un objet sans le nommer. On l'emploie quand ce qui est désigné remplit trois conditions :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Terme",
+      "Arabe",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "mufrad",
+       "مُفْرَد",
+       "singulier"
+      ],
+      [
+       "mudhakkar",
+       "مُذَكَّر",
+       "masculin"
+      ],
+      [
+       "qarîb",
+       "قَرِيب",
+       "proche"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Par exemple, pour un stylo proche de soi, on dit هَذَا قَلَمٌ (hâdhâ qalamun). Pour le féminin, on n'emploie pas hâdhâ mais هَذِهِ (hâdhihi), qui sera vu plus tard. Pour une chose éloignée, on emploie un autre démonstratif, vu plus tard aussi. Le pluriel se dit jamʿ."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant note que beaucoup de mots du dialecte maghrébin ressemblent à l'arabe littéraire, ce qui aide les Maghrébins. Le dialecte les « compresse » : en marocain on dit qrîb, en arabe littéraire qarîb. On dit « Moḥamed qrîb » en dialecte et مُحَمَّدٌ قَرِيبٌ (muḥammadun qarîbun) en arabe littéraire, plus éloquent."
+    }
+   ]
+  },
+  {
+   "title": "Poser une question : mâ, man et a-",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "مَا (mâ) interroge sur ce qui n'est pas doué de raison (ghayr ʿâqil) : un objet ou un animal. مَا هَذَا ؟ signifie « Qu'est-ce que c'est que cela ? ». C'est un nom interrogatif (ism istifhâm).",
+      "مَنْ (man) interroge sur un être doué de raison (ʿâqil), par exemple un être humain. مَنْ هَذَا ؟ signifie « Qui est celui-là ? »."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Comme en français, on ne dit pas « qu'est-ce que c'est que cela ? » en parlant d'une personne. Si la réponse est هَذَا رَجُلٌ (« celui-là est un homme »), la question devait être posée avec man."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "أَ (a-), placé devant la phrase, en fait une question fermée : أَهَذَا بَيْتٌ ؟ « Est-ce que cela est une maison ? ». L'enseignant rapproche cette hamza initiale du « est-ce que » français, qui ouvre lui aussi la question."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On répond à une question fermée par نَعَمْ (naʿam), « oui », ou لَا (lâ), « non »."
+    },
+    {
+     "type": "p",
+     "text": "On peut aussi ajouter وَ (wa), « et », devant la question : وَمَا هَذَا ؟ « Et qu'est-ce que c'est que cela ? ». On dit de même « Muḥammad wa Karîm », « Muhammad et Karim »."
+    }
+   ]
+  },
+  {
+   "title": "Mots indéfinis en -un",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La plupart des mots du cours se terminent par le tanwîn -un : كُرْسِيٌّ, بَيْتٌ, قَلَمٌ. Cette terminaison indique un mot indéfini : « une chaise », on ne sait pas laquelle. « Un livre » et « le livre » sont différents en arabe aussi. La distinction entre défini et indéfini sera traitée dans un autre cours."
+    }
+   ]
+  },
+  {
+   "title": "Masculin en arabe, féminin en français",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Certains mots sont masculins en arabe alors qu'ils sont féminins en français. On dit هَذَا بَابٌ (une porte), هَذَا بَيْتٌ (une maison), هَذَا كُرْسِيٌّ (une chaise), هَذَا مَسْجِدٌ (une mosquée), avec hâdhâ et non hâdhihi. L'enseignant préfère que cela s'acquière par la pratique : à force de lire « hâdhâ bâbun », « hâdhihi bâbun » finira par sonner faux."
+    }
+   ]
+  },
+  {
+   "title": "Remarques sur la langue",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "La prononciation compte : on dit qalamun et non qalâmun. Prolonger là où il ne faut pas, ou ne pas prolonger là où il faut, est une erreur fréquente. Il faut aussi bien distinguer sîn et ṣâd, dâl et ḍâd, qui changent le sens des mots.",
+      "Un même objet peut avoir plusieurs noms. Pour « maison », on dit بَيْتٌ (baytun), مَنْزِلٌ (manzilun) ou دَارٌ (dârun). Le lion a, lui aussi, de nombreux noms en arabe.",
+      "L'enseignant, l'instituteur, se dit مُدَرِّسٌ (mudarrisun), مُعَلِّمٌ (muʿallimun) ou أُسْتَاذٌ (ustâdhun).",
+      "Le mot français « toubib » vient de طَبِيبٌ (ṭabîbun). Beaucoup de mots français et espagnols viennent de l'arabe. L'enseignant annonce une expression courante à apprendre à chaque cours.",
+      "Il faut connaître les chiffres arabes de 0 à 10, utilisés dans les livres et le muṣḥaf. Le point d'interrogation arabe est inversé (؟)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercices",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut prononcer les phrases pour « dénouer la langue », sinon on comprendra mais on restera bloqué pour parler."
+    },
+    {
+     "type": "p",
+     "text": "Le tamrîn (exercice) 1 demande de répondre à مَا هَذَا ؟ : clé, livre, stylo, porte, maison, chaise. Le tamrîn 2 pose des questions en a- (maison, clé, qamîṣ, étoile), avec réponse par naʿam ou lâ. Le tamrîn 3, « اقْرَأْ وَاكْتُبْ » (lis et écris), fait lire puis recopier des phrases. Les phrases sont reprises dans le tableau des exemples. L'enseignant demande de réécrire les exercices à la maison."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "مَا هَذَا ؟ هَذَا بَيْتٌ",
+   "tr": "mâ hâdhâ ? hâdhâ baytun",
+   "fr": "Qu'est-ce que c'est que cela ? Cela est une maison"
+  },
+  {
+   "ar": "أَهَذَا بَيْتٌ ؟ نَعَمْ، هَذَا بَيْتٌ",
+   "tr": "a-hâdhâ baytun ? naʿam, hâdhâ baytun",
+   "fr": "Est-ce que cela est une maison ? Oui, cela est une maison"
+  },
+  {
+   "ar": "مَا هَذَا ؟ هَذَا قَمِيصٌ",
+   "tr": "mâ hâdhâ ? hâdhâ qamîṣun",
+   "fr": "Cela est un qamîṣ (tunique, chemise)"
+  },
+  {
+   "ar": "أَهَذَا سَرِيرٌ ؟ لَا، هَذَا كُرْسِيٌّ",
+   "tr": "a-hâdhâ sarîrun ? lâ, hâdhâ kursiyyun",
+   "fr": "Est-ce que cela est un lit ? Non, cela est une chaise"
+  },
+  {
+   "ar": "أَهَذَا مِفْتَاحٌ ؟ لَا، هَذَا قَلَمٌ",
+   "tr": "a-hâdhâ miftâḥun ? lâ, hâdhâ qalamun",
+   "fr": "Est-ce que cela est une clé ? Non, cela est un stylo"
+  },
+  {
+   "ar": "مَا هَذَا ؟ هَذَا نَجْمٌ",
+   "tr": "mâ hâdhâ ? hâdhâ najmun",
+   "fr": "Cela est une étoile"
+  },
+  {
+   "ar": "هَذَا مِفْتَاحٌ / هَذَا كِتَابٌ / هَذَا بَابٌ",
+   "tr": "hâdhâ miftâḥun / kitâbun / bâbun",
+   "fr": "Cela est une clé / un livre / une porte"
+  },
+  {
+   "ar": "أَهَذَا بَيْتٌ ؟ لَا، هَذَا مَسْجِدٌ",
+   "tr": "a-hâdhâ baytun ? lâ, hâdhâ masjidun",
+   "fr": "Est-ce que cela est une maison ? Non, cela est une mosquée"
+  },
+  {
+   "ar": "هَذَا مَكْتَبٌ",
+   "tr": "hâdhâ maktabun",
+   "fr": "Cela est un bureau"
+  },
+  {
+   "ar": "مَنْ هَذَا ؟ هَذَا طَبِيبٌ",
+   "tr": "man hâdhâ ? hâdhâ ṭabîbun",
+   "fr": "Qui est celui-là ? Celui-là est un médecin"
+  },
+  {
+   "ar": "مَنْ هَذَا ؟ هَذَا وَلَدٌ",
+   "tr": "man hâdhâ ? hâdhâ waladun",
+   "fr": "Celui-là est un enfant"
+  },
+  {
+   "ar": "مَنْ هَذَا ؟ هَذَا طَالِبٌ",
+   "tr": "man hâdhâ ? hâdhâ ṭâlibun",
+   "fr": "Celui-là est un étudiant"
+  },
+  {
+   "ar": "أَهَذَا وَلَدٌ ؟ لَا، هَذَا رَجُلٌ",
+   "tr": "a-hâdhâ waladun ? lâ, hâdhâ rajulun",
+   "fr": "Est-ce un enfant ? Non, celui-là est un homme"
+  },
+  {
+   "ar": "مَنْ هَذَا ؟ هَذَا تَاجِرٌ",
+   "tr": "man hâdhâ ? hâdhâ tâjirun",
+   "fr": "Celui-là est un commerçant"
+  },
+  {
+   "ar": "هَذَا كَلْبٌ / أَهَذَا كَلْبٌ ؟ لَا، هَذَا قِطٌّ",
+   "tr": "hâdhâ kalbun / a-hâdhâ kalbun ? lâ, hâdhâ qiṭṭun",
+   "fr": "Celui-là est un chien / Est-ce un chien ? Non, c'est un chat"
+  },
+  {
+   "ar": "أَهَذَا حِمَارٌ ؟ لَا، هَذَا حِصَانٌ",
+   "tr": "a-hâdhâ ḥimârun ? lâ, hâdhâ ḥiṣânun",
+   "fr": "Est-ce un âne ? Non, cela est un cheval"
+  },
+  {
+   "ar": "وَمَا هَذَا ؟ هَذَا دِيكٌ",
+   "tr": "wa-mâ hâdhâ ? hâdhâ dîkun",
+   "fr": "Et qu'est-ce que c'est que cela ? Cela est un coq"
+  },
+  {
+   "ar": "مَنْ هَذَا ؟ هَذَا مُدَرِّسٌ",
+   "tr": "man hâdhâ ? hâdhâ mudarrisun",
+   "fr": "Celui-là est un enseignant"
+  },
+  {
+   "ar": "أَهَذَا قَمِيصٌ ؟ لَا، هَذَا مِنْدِيلٌ",
+   "tr": "a-hâdhâ qamîṣun ? lâ, hâdhâ mindîlun",
+   "fr": "Est-ce un qamîṣ ? Non, cela est un mouchoir"
+  },
+  {
+   "ar": "هَذَا جَمَلٌ",
+   "tr": "hâdhâ jamalun",
+   "fr": "Cela est un chameau"
+  },
+  {
+   "ar": "مَنْ هَذَا ؟ هَذَا رَجُلٌ",
+   "tr": "man hâdhâ ? hâdhâ rajulun",
+   "fr": "Qui est celui-là ? Celui-là est un homme"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ad-darsu l-awwalu",
+   "ar": "الدَّرْسُ الأَوَّلُ",
+   "fr": "le premier cours"
+  },
+  {
+   "term": "tamrîn",
+   "ar": "تَمْرِين",
+   "fr": "exercice"
+  },
+  {
+   "term": "ism ishâra",
+   "ar": "اسْم إِشَارَة",
+   "fr": "nom démonstratif"
+  },
+  {
+   "term": "ism istifhâm",
+   "ar": "اسْم اسْتِفْهَام",
+   "fr": "nom interrogatif"
+  },
+  {
+   "term": "ʿâqil / ghayr ʿâqil",
+   "ar": "عَاقِل / غَيْر عَاقِل",
+   "fr": "doué de raison / non doué de raison"
+  },
+  {
+   "term": "mufrad, mudhakkar, qarîb",
+   "ar": "مُفْرَد، مُذَكَّر، قَرِيب",
+   "fr": "singulier, masculin, proche"
+  },
+  {
+   "term": "jawâb",
+   "ar": "جَوَاب",
+   "fr": "réponse"
+  },
+  {
+   "term": "naʿam / lâ",
+   "ar": "نَعَمْ / لَا",
+   "fr": "oui / non"
+  },
+  {
+   "term": "bayt, bâb, masjid, kitâb",
+   "ar": "بَيْت، بَاب، مَسْجِد، كِتَاب",
+   "fr": "maison, porte, mosquée, livre"
+  },
+  {
+   "term": "qalam, miftâḥ, kursiyy, sarîr",
+   "ar": "قَلَم، مِفْتَاح، كُرْسِيّ، سَرِير",
+   "fr": "stylo, clé, chaise, lit"
+  },
+  {
+   "term": "maktab, qamîṣ, mindîl, najm",
+   "ar": "مَكْتَب، قَمِيص، مِنْدِيل، نَجْم",
+   "fr": "bureau, tunique, mouchoir, étoile"
+  },
+  {
+   "term": "ṭabîb, ṭâlib, tâjir, mudarris",
+   "ar": "طَبِيب، طَالِب، تَاجِر، مُدَرِّس",
+   "fr": "médecin, étudiant, commerçant, enseignant"
+  },
+  {
+   "term": "walad, rajul",
+   "ar": "وَلَد، رَجُل",
+   "fr": "enfant (garçon), homme"
+  },
+  {
+   "term": "kalb, qiṭṭ, ḥimâr, ḥiṣân, dîk, jamal",
+   "ar": "كَلْب، قِطّ، حِمَار، حِصَان، دِيك، جَمَل",
+   "fr": "chien, chat, âne, cheval, coq, chameau"
+  }
+ ],
+ "keyPoints": [
+  "هَذَا désigne ce qui est singulier, masculin et proche.",
+  "مَا interroge sur un objet ou un animal, مَنْ sur une personne.",
+  "أَ devant une phrase en fait une question fermée, à laquelle on répond par نَعَمْ ou لَا.",
+  "La terminaison -un marque en général un mot indéfini.",
+  "Certains mots féminins en français sont masculins en arabe (bâb, bayt, kursiyy, masjid).",
+  "Il faut apprendre tout le vocabulaire, dans les deux sens, avant de passer au cours suivant."
+ ],
+ "cards": [
+  {
+   "term": "jawâb",
+   "ar": "جَوَاب",
+   "fr": "réponse"
+  },
+  {
+   "term": "man hâdhâ ? hâdhâ waladun",
+   "ar": "مَنْ هَذَا ؟ هَذَا وَلَدٌ",
+   "fr": "Celui-là est un enfant"
+  },
+  {
+   "term": "a-hâdhâ qamîṣun ? lâ, hâdhâ mindîlun",
+   "ar": "أَهَذَا قَمِيصٌ ؟ لَا، هَذَا مِنْدِيلٌ",
+   "fr": "Est-ce un qamîṣ ? Non, cela est un mouchoir"
+  },
+  {
+   "term": "masjid",
+   "ar": "مَسْجِد",
+   "fr": "mosquée"
+  },
+  {
+   "term": "man hâdhâ ? hâdhâ ṭâlibun",
+   "ar": "مَنْ هَذَا ؟ هَذَا طَالِبٌ",
+   "fr": "Celui-là est un étudiant"
+  },
+  {
+   "term": "ism istifhâm",
+   "ar": "اسْم اسْتِفْهَام",
+   "fr": "nom interrogatif"
+  },
+  {
+   "term": "qalam",
+   "ar": "قَلَم",
+   "fr": "stylo"
+  },
+  {
+   "term": "hâdhâ miftâḥun / kitâbun / bâbun",
+   "ar": "هَذَا مِفْتَاحٌ / هَذَا كِتَابٌ / هَذَا بَابٌ",
+   "fr": "Cela est une clé / un livre / une porte"
+  },
+  {
+   "term": "rajul",
+   "ar": "رَجُل",
+   "fr": "homme"
+  },
+  {
+   "term": "hâdhâ kalbun / a-hâdhâ kalbun ? lâ, hâdhâ qiṭṭun",
+   "ar": "هَذَا كَلْبٌ / أَهَذَا كَلْبٌ ؟ لَا، هَذَا قِطٌّ",
+   "fr": "Celui-là est un chien / Est-ce un chien ? Non, c'est un chat"
+  },
+  {
+   "term": "man hâdhâ ? hâdhâ ṭabîbun",
+   "ar": "مَنْ هَذَا ؟ هَذَا طَبِيبٌ",
+   "fr": "Qui est celui-là ? Celui-là est un médecin"
+  },
+  {
+   "term": "ʿâqil",
+   "ar": "عَاقِل",
+   "fr": "doué de raison"
+  },
+  {
+   "term": "walad",
+   "ar": "وَلَد",
+   "fr": "enfant (garçon)"
+  },
+  {
+   "term": "mudarris",
+   "ar": "مُدَرِّس",
+   "fr": "enseignant"
+  },
+  {
+   "term": "ghayr ʿâqil",
+   "ar": "غَيْر عَاقِل",
+   "fr": "non doué de raison"
+  },
+  {
+   "term": "tamrîn",
+   "ar": "تَمْرِين",
+   "fr": "exercice"
+  },
+  {
+   "term": "ḥiṣân",
+   "ar": "حِصَان",
+   "fr": "cheval"
+  },
+  {
+   "term": "a-hâdhâ baytun ? lâ, hâdhâ masjidun",
+   "ar": "أَهَذَا بَيْتٌ ؟ لَا، هَذَا مَسْجِدٌ",
+   "fr": "Est-ce que cela est une maison ? Non, cela est une mosquée"
+  },
+  {
+   "term": "bâb",
+   "ar": "بَاب",
+   "fr": "porte"
+  },
+  {
+   "term": "man hâdhâ ? hâdhâ rajulun",
+   "ar": "مَنْ هَذَا ؟ هَذَا رَجُلٌ",
+   "fr": "Qui est celui-là ? Celui-là est un homme"
+  },
+  {
+   "term": "ad-darsu l-awwalu",
+   "ar": "الدَّرْسُ الأَوَّلُ",
+   "fr": "le premier cours"
+  },
+  {
+   "term": "kitâb",
+   "ar": "كِتَاب",
+   "fr": "livre"
+  },
+  {
+   "term": "man hâdhâ ? hâdhâ mudarrisun",
+   "ar": "مَنْ هَذَا ؟ هَذَا مُدَرِّسٌ",
+   "fr": "Celui-là est un enseignant"
+  },
+  {
+   "term": "mufrad",
+   "ar": "مُفْرَد",
+   "fr": "singulier"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "وَمَا هَذَا ؟ هَذَا دِيكٌ",
+   "choices": [
+    "Qui est celui-là ? Celui-là est un homme",
+    "le premier cours",
+    "Et qu'est-ce que c'est que cela ? Cela est un coq",
+    "non doué de raison"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "دِيك",
+   "choices": [
+    "coq",
+    "mosquée",
+    "exercice",
+    "étoile"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "اسْم اسْتِفْهَام",
+   "choices": [
+    "nom interrogatif",
+    "nom démonstratif",
+    "Cela est un chameau",
+    "non doué de raison"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "غَيْر عَاقِل",
+   "choices": [
+    "nom démonstratif",
+    "nom interrogatif",
+    "Cela est un chameau",
+    "non doué de raison"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "طَبِيب",
+   "choices": [
+    "médecin",
+    "clé",
+    "singulier",
+    "doué de raison"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "doué de raison",
+   "choices": [
+    "كَلْب",
+    "عَاقِل",
+    "مَكْتَب",
+    "لَا"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Cela est un bureau",
+   "choices": [
+    "الدَّرْسُ الأَوَّلُ",
+    "هَذَا مَكْتَبٌ",
+    "اسْم إِشَارَة",
+    "غَيْر عَاقِل"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "nom interrogatif",
+   "choices": [
+    "هَذَا جَمَلٌ",
+    "الدَّرْسُ الأَوَّلُ",
+    "اسْم اسْتِفْهَام",
+    "غَيْر عَاقِل"
+   ],
+   "answer": 2
+  }
+ ]
+}

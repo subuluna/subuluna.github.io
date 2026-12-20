@@ -1,0 +1,768 @@
+{
+ "n": 8,
+ "slug": "lettres-zay-ta-ayn-ghayn",
+ "title": "Lettres zây, ṭâʾ, ʿayn et ghayn",
+ "summary": "Ce cours présente quatre nouvelles lettres : zây, ṭâʾ, ʿayn et ghayn. Pour chacune, l'enseignant montre sa forme, sa prononciation et ses lettres sœurs, puis fait lire la lettre avec les voyelles courtes et longues, des mots et de petites phrases. Il rappelle en chemin plusieurs règles déjà vues : l'article devant une lettre solaire, le alif de liaison et la pause sur le tâʾ marbûṭa.",
+ "sections": [
+  {
+   "title": "Rappel et méthode",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le cours précédent portait sur la lettre fâʾ, qui ressemble au qâf. Le fâʾ a un point au-dessus, le qâf en a deux."
+    },
+    {
+     "type": "p",
+     "text": "La méthode reste la même. L'enseignant lit chaque mot. À ce stade, l'enseignant lit les mots d'un trait, doucement, pour habituer l'élève à enchaîner les lettres. Il recommande aussi de s'entraîner à écrire les lettres et les mots, avec le livre du cours ou des supports trouvés sur internet."
+    }
+   ]
+  },
+  {
+   "title": "La lettre zây (ز)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le zây se prononce comme le z français. Il s'écrit comme le râʾ, avec un point au-dessus. Les lettres ont souvent des « sœurs » qui leur ressemblent, et le râʾ est la sœur du zây."
+    },
+    {
+     "type": "p",
+     "text": "Le zây ne s'attache jamais à la lettre qui suit. C'est la cinquième lettre de ce type vue dans le cours, après le alif, le wâw, le dâl et le râʾ."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "Courtes",
+       "za, zu, zi"
+      ],
+      [
+       "Tanwîn",
+       "zan, zun, zin"
+      ],
+      [
+       "Longues",
+       "zâ, zû, zî"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L'article devant une lettre solaire",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Quand la lettre qui suit l'article al- porte une chadda, le lâm ne se prononce pas : la lettre fait partie des lettres solaires et l'on passe directement sur elle. On lit donc az-zaytu et non al-zaytu. S'il n'y a pas de chadda, on prononce le lâm : al-insânu, al-qiyâmati."
+    }
+   ]
+  },
+  {
+   "title": "La pause sur une voyelle longue",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Quand on s'arrête sur une voyelle longue, comme dans at-taqwâ, on ne termine pas par un hamza. On laisse partir le son. L'enseignant renvoie le détail aux règles de tajwîd."
+    }
+   ]
+  },
+  {
+   "title": "Alif maqṣûra et lâm-alif",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans yujzâ, la dernière lettre est un alif maqṣûra (sans points) et se lit â. Avec deux points dessous, ce serait un yâʾ. L'enseignant rappelle aussi que le lâm suivi du alif peut s'écrire sous une forme liée (لا)."
+    }
+   ]
+  },
+  {
+   "title": "La lettre ṭâʾ (ط)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le ṭâʾ a le même point d'articulation que le tâʾ (ت), ou un point très proche, mais on « remplit la bouche ». Le son est plus fermé. Il ne faut pas confondre ṭa et ta, ṭi et ti. L'enseignant insiste sur l'importance de bien prononcer les lettres et renvoie au tajwîd pour l'étude des points de sortie."
+    },
+    {
+     "type": "p",
+     "text": "Le ṭâʾ fait partie d'un groupe de quatre lettres qui se ressemblent : le ṭâʾ, le ẓâʾ (même forme avec un point), le ṣâd et le ḍâd. Comme pour jîm, ḥâʾ et khâʾ, il faut bien les distinguer."
+    },
+    {
+     "type": "p",
+     "text": "Pour l'écrire, on trace une sorte de ventre, « on dirait une baleine », on revient droit sur la ligne, puis on ajoute le bâton vertical."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "Courtes",
+       "ṭa, ṭi, ṭu"
+      ],
+      [
+       "Tanwîn",
+       "ṭan, ṭin, ṭun"
+      ],
+      [
+       "Longues",
+       "ṭâ, ṭû, ṭî"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans ṭayyibun, la kasra est placée juste sous la chadda, au-dessus de la lettre. Elle se lit i et non a."
+    },
+    {
+     "type": "p",
+     "text": "Dans aṭlaqahu, le ṭâʾ sans voyelle s'entend à peine en lecture simple. En tajwîd, on le fait résonner pour qu'il s'entende. L'enseignant précise que ce point relève du tajwîd et non de la lecture."
+    },
+    {
+     "type": "p",
+     "text": "Pour bi-l-amsi, le alif de l'article est collé au bâʾ. On fait la liaison directement : bil-amsi."
+    }
+   ]
+  },
+  {
+   "title": "La lettre ʿayn (ع)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le ʿayn sort du milieu de la gorge. Les non-arabophones ont souvent du mal à le prononcer, mais c'est un travail à faire."
+    },
+    {
+     "type": "p",
+     "text": "Sa forme change selon sa place dans le mot. L'enseignant s'est d'abord trompé, puis s'est corrigé :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Position",
+      "Forme décrite dans le cours"
+     ],
+     "rows": [
+      [
+       "Isolé",
+       "la forme complète, écrite en rouge (ع)"
+      ],
+      [
+       "Début de mot",
+       "un demi-cercle, comme un crochet ouvert (عـ)"
+      ],
+      [
+       "Milieu de mot, attaché des deux côtés",
+       "une boucle fermée (ـعـ)"
+      ],
+      [
+       "Milieu de mot, après une lettre qui ne s'attache pas",
+       "même forme qu'en début de mot (دعوة)"
+      ],
+      [
+       "Fin de mot, attaché à la lettre précédente",
+       "la boucle du milieu avec un crochet en bas (ـع)"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "Courtes",
+       "ʿa, ʿi, ʿu"
+      ],
+      [
+       "Tanwîn",
+       "ʿan, ʿin, ʿun"
+      ],
+      [
+       "Longues",
+       "ʿâ, ʿî, ʿû (et non hû ou ḥû)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le tâʾ marbûṭa à la pause",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le prénom ʿÂʾicha s'écrit avec un tâʾ marbûṭa. Quand on s'arrête dessus sans prononcer la dernière voyelle, il devient un hâʾ : ʿÂʾicha. En lecture complète, on dit ʿÂʾichatu. L'enseignant note que dans les dialectes marocain et algérien, on dit souvent « Aïcha », sans le hamza, et souligne le rôle du hamza."
+    }
+   ]
+  },
+  {
+   "title": "Le alif de liaison",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le mot udʿu commence par un alif portant le signe de liaison (hamzat al-waṣl). On le lit a, i ou u selon la troisième lettre du mot. Si la troisième lettre porte une fatha, la première prend une kasra. Si elle porte une damma, la première prend aussi une damma. D'où udʿu. Dans udʿu Llâha, on fait la liaison avec le nom d'Allah, marqué d'un petit alif."
+    }
+   ]
+  },
+  {
+   "title": "La lettre ghayn (غ)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le ghayn est la sœur du ʿayn. Il s'écrit de la même manière au début, au milieu et à la fin du mot, avec un point au-dessus. Son point de sortie est plus haut que celui du ʿayn. Il ne faut pas glisser vers un r ni vers un kh. L'enseignant cite la fin de la Fâtiḥa, où l'on prononce un ghayn : ghayri l-maghḍûbi ʿalayhim wa la ḍ-ḍâllîn."
+    },
+    {
+     "type": "p",
+     "text": "Avec la chadda, comme dans raghghaba, il faut appuyer sans que le ghayn devienne un khâʾ."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "Courtes",
+       "gha, ghi, ghu"
+      ],
+      [
+       "Tanwîn",
+       "ghan, ghin, ghun"
+      ],
+      [
+       "Longues",
+       "ghâ, ghî, ghû"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Sans le point, on lirait ʿa, ʿi, ʿu."
+    },
+    {
+     "type": "p",
+     "text": "Quand on voit un alif surmonté d'une « vague » (madda), comme dans âthâr, cela indique une prolongation de deux temps."
+    }
+   ]
+  },
+  {
+   "title": "Versets et paroles cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Source",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+       "Coran 1:7 (fin du verset)",
+       "non traduit, cité pour la prononciation du ghayn"
+      ],
+      [
+       "فَإِنَّ خَيْرَ الزَّادِ التَّقْوَىٰ",
+       "Coran 2:197 (fragment, lu comme phrase d'exercice sans être présenté comme verset)",
+       "non traduit"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "زَيْتُونٌ",
+   "tr": "zaytûnun",
+   "fr": ""
+  },
+  {
+   "ar": "مِزْمَارٌ",
+   "tr": "mizmârun",
+   "fr": ""
+  },
+  {
+   "ar": "جَزَّارٌ",
+   "tr": "jazzârun",
+   "fr": ""
+  },
+  {
+   "ar": "زَوْجٌ",
+   "tr": "zawjun",
+   "fr": ""
+  },
+  {
+   "ar": "الزَّيْتُ",
+   "tr": "az-zaytu",
+   "fr": ""
+  },
+  {
+   "ar": "خَيْرُ الزَّادِ التَّقْوَى",
+   "tr": "khayru z-zâdi t-taqwâ",
+   "fr": ""
+  },
+  {
+   "ar": "مَاءُ زَمْزَمَ مُبَارَكٌ",
+   "tr": "mâʾu zamzama mubârakun",
+   "fr": "l'eau de Zamzam est bénie"
+  },
+  {
+   "ar": "يُجْزَى الْإِنْسَانُ يَوْمَ الْقِيَامَةِ وَفْقًا لِمَا جَهَّزَ",
+   "tr": "yujzâ l-insânu yawma l-qiyâmati wafqan limâ jahhaza",
+   "fr": "al-insân : l'être humain"
+  },
+  {
+   "ar": "جَهَّزَ",
+   "tr": "jahhaza",
+   "fr": ""
+  },
+  {
+   "ar": "طَائِرَةٌ",
+   "tr": "ṭâʾiratun",
+   "fr": "un avion"
+  },
+  {
+   "ar": "خُطْبَةٌ",
+   "tr": "khuṭbatun",
+   "fr": "une khuṭba"
+  },
+  {
+   "ar": "مَحَطَّةٌ",
+   "tr": "maḥaṭṭatun",
+   "fr": ""
+  },
+  {
+   "ar": "طَوْقٌ",
+   "tr": "ṭawqun",
+   "fr": ""
+  },
+  {
+   "ar": "طَيْرٌ",
+   "tr": "ṭayrun",
+   "fr": ""
+  },
+  {
+   "ar": "رَأَيْتُ طَائِرَةً فِي الْمَطَارِ",
+   "tr": "raʾaytu ṭâʾiratan fi l-maṭâri",
+   "fr": ""
+  },
+  {
+   "ar": "بِالْأَمْسِ نَزَلَ الْمَطَرُ",
+   "tr": "bil-amsi nazala l-maṭaru",
+   "fr": ""
+  },
+  {
+   "ar": "مُدَّةً طَوِيلَةً",
+   "tr": "muddatan ṭawîlatan",
+   "fr": ""
+  },
+  {
+   "ar": "طَيِّبٌ",
+   "tr": "ṭayyibun",
+   "fr": ""
+  },
+  {
+   "ar": "رَبَطَ الْجَمَّالُ… ثُمَّ أَطْلَقَهُ",
+   "tr": "rabaṭa l-jammâlu… thumma aṭlaqahu",
+   "fr": ""
+  },
+  {
+   "ar": "رَبَطَ",
+   "tr": "rabaṭa",
+   "fr": ""
+  },
+  {
+   "ar": "عَلَمٌ",
+   "tr": "ʿalamun",
+   "fr": "un drapeau"
+  },
+  {
+   "ar": "دَعْوَةٌ",
+   "tr": "daʿwatun",
+   "fr": "un appel"
+  },
+  {
+   "ar": "نَعَسَ",
+   "tr": "naʿasa",
+   "fr": ""
+  },
+  {
+   "ar": "عَوْدَةٌ",
+   "tr": "ʿawdatun",
+   "fr": ""
+  },
+  {
+   "ar": "عَيْبٌ",
+   "tr": "ʿaybun",
+   "fr": ""
+  },
+  {
+   "ar": "عَائِشَةُ تَعِيشُ سَعِيدَةً",
+   "tr": "ʿÂʾichatu taʿîchu saʿîdatan",
+   "fr": "taʿîchu : elle vit, saʿîda : heureuse"
+  },
+  {
+   "ar": "عُثْمَانُ يُطِيعُ وَالِدَيْهِ",
+   "tr": "ʿUthmânu yuṭîʿu wâlidayhi",
+   "fr": ""
+  },
+  {
+   "ar": "يَجْتَمِعُ الْحُجَّاجُ فِي عَرَفَةَ",
+   "tr": "yajtamiʿu l-ḥujjâju fî ʿArafata",
+   "fr": ""
+  },
+  {
+   "ar": "اُدْعُ اللهَ لِمَنْ عَلَّمَكَ",
+   "tr": "udʿu Llâha liman ʿallamaka",
+   "fr": "invoque Allah pour celui qui t'a enseigné"
+  },
+  {
+   "ar": "سَعِيدٌ",
+   "tr": "saʿîdun",
+   "fr": ""
+  },
+  {
+   "ar": "غَمَامٌ",
+   "tr": "ghamâmun",
+   "fr": ""
+  },
+  {
+   "ar": "مَغْرِبٌ",
+   "tr": "maghribun",
+   "fr": ""
+  },
+  {
+   "ar": "رَغَّبَ",
+   "tr": "raghghaba",
+   "fr": ""
+  },
+  {
+   "ar": "غَوْثٌ",
+   "tr": "ghawthun",
+   "fr": ""
+  },
+  {
+   "ar": "غَيْمٌ",
+   "tr": "ghaymun",
+   "fr": ""
+  },
+  {
+   "ar": "طَغَى مَنْ غَلَبَتْ عَلَيْهِ آثَارُ الزَّيْغِ",
+   "tr": "ṭaghâ man ghalabat ʿalayhi âthâru z-zaygh",
+   "fr": ""
+  },
+  {
+   "ar": "غِرْبَالٌ",
+   "tr": "ghirbâlun",
+   "fr": ""
+  },
+  {
+   "ar": "زَيْغٌ",
+   "tr": "zayghun",
+   "fr": ""
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "zây",
+   "ar": "زَاي",
+   "fr": "lettre z, s'écrit comme le râʾ avec un point"
+  },
+  {
+   "term": "ṭâʾ",
+   "ar": "طَاء",
+   "fr": "t emphatique, « on remplit la bouche »"
+  },
+  {
+   "term": "ʿayn",
+   "ar": "عَيْن",
+   "fr": "consonne qui sort du milieu de la gorge"
+  },
+  {
+   "term": "ghayn",
+   "ar": "غَيْن",
+   "fr": "sœur du ʿayn, avec un point au-dessus"
+  },
+  {
+   "term": "chadda",
+   "ar": "شَدَّة",
+   "fr": "signe de redoublement, on appuie sur la lettre"
+  },
+  {
+   "term": "sukûn",
+   "ar": "سُكُون",
+   "fr": "absence de voyelle"
+  },
+  {
+   "term": "tanwîn",
+   "ar": "تَنْوِين",
+   "fr": "voyelle doublée qui ajoute un n"
+  },
+  {
+   "term": "alif maqṣûra",
+   "ar": "أَلِف مَقْصُورَة",
+   "fr": "alif final en forme de yâʾ sans points, se lit â"
+  },
+  {
+   "term": "tâʾ marbûṭa",
+   "ar": "تَاء مَرْبُوطَة",
+   "fr": "« tâʾ fermé », devient h à la pause"
+  },
+  {
+   "term": "hamzat al-waṣl",
+   "ar": "هَمْزَة الْوَصْل",
+   "fr": "alif de liaison en début de mot"
+  },
+  {
+   "term": "al-ḥurûf ach-chamsiyya",
+   "ar": "الْحُرُوف الشَّمْسِيَّة",
+   "fr": "lettres solaires, devant lesquelles le lâm de l'article ne se prononce pas"
+  }
+ ],
+ "keyPoints": [
+  "Le zây s'écrit comme le râʾ avec un point et ne s'attache jamais à la lettre suivante. Cinq lettres sont dans ce cas à ce stade : alif, wâw, dâl, râʾ et zây.",
+  "Le ṭâʾ se prononce comme un t en « remplissant la bouche ». Il ne faut pas le confondre avec le tâʾ.",
+  "Le ʿayn sort du milieu de la gorge et change de forme selon sa place dans le mot. Le ghayn s'écrit pareil avec un point.",
+  "Devant une lettre qui porte la chadda après l'article, le lâm ne se prononce pas.",
+  "Le alif de liaison se lit u si la troisième lettre porte une damma, i si elle porte une fatha.",
+  "Le tâʾ marbûṭa se prononce h quand on s'arrête dessus."
+ ],
+ "cards": [
+  {
+   "term": "yujzâ l-insânu yawma l-qiyâmati wafqan limâ jahhaza",
+   "ar": "يُجْزَى الْإِنْسَانُ يَوْمَ الْقِيَامَةِ وَفْقًا لِمَا جَهَّزَ",
+   "fr": "al-insân : l'être humain"
+  },
+  {
+   "term": "tâʾ marbûṭa",
+   "ar": "تَاء مَرْبُوطَة",
+   "fr": "« tâʾ fermé », devient h à la pause"
+  },
+  {
+   "term": "daʿwatun",
+   "ar": "دَعْوَةٌ",
+   "fr": "un appel"
+  },
+  {
+   "term": "chadda",
+   "ar": "شَدَّة",
+   "fr": "signe de redoublement, on appuie sur la lettre"
+  },
+  {
+   "term": "sukûn",
+   "ar": "سُكُون",
+   "fr": "absence de voyelle"
+  },
+  {
+   "term": "khuṭbatun",
+   "ar": "خُطْبَةٌ",
+   "fr": "une khuṭba"
+  },
+  {
+   "term": "ʿÂʾichatu taʿîchu saʿîdatan",
+   "ar": "عَائِشَةُ تَعِيشُ سَعِيدَةً",
+   "fr": "taʿîchu : elle vit, saʿîda : heureuse"
+  },
+  {
+   "term": "alif maqṣûra",
+   "ar": "أَلِف مَقْصُورَة",
+   "fr": "alif final en forme de yâʾ sans points, se lit â"
+  },
+  {
+   "term": "mâʾu zamzama mubârakun",
+   "ar": "مَاءُ زَمْزَمَ مُبَارَكٌ",
+   "fr": "l'eau de Zamzam est bénie"
+  },
+  {
+   "term": "ʿayn",
+   "ar": "عَيْن",
+   "fr": "consonne qui sort du milieu de la gorge"
+  },
+  {
+   "term": "tanwîn",
+   "ar": "تَنْوِين",
+   "fr": "voyelle doublée qui ajoute un n"
+  },
+  {
+   "term": "hamzat al-waṣl",
+   "ar": "هَمْزَة الْوَصْل",
+   "fr": "alif de liaison en début de mot"
+  },
+  {
+   "term": "al-ḥurûf ach-chamsiyya",
+   "ar": "الْحُرُوف الشَّمْسِيَّة",
+   "fr": "lettres solaires, devant lesquelles le lâm de l'article ne se prononce pas"
+  },
+  {
+   "term": "ghayn",
+   "ar": "غَيْن",
+   "fr": "sœur du ʿayn, avec un point au-dessus"
+  },
+  {
+   "term": "ṭâʾ",
+   "ar": "طَاء",
+   "fr": "t emphatique, « on remplit la bouche »"
+  },
+  {
+   "term": "zây",
+   "ar": "زَاي",
+   "fr": "lettre z, s'écrit comme le râʾ avec un point"
+  },
+  {
+   "term": "ʿalamun",
+   "ar": "عَلَمٌ",
+   "fr": "un drapeau"
+  },
+  {
+   "term": "ṭâʾiratun",
+   "ar": "طَائِرَةٌ",
+   "fr": "un avion"
+  },
+  {
+   "term": "udʿu Llâha liman ʿallamaka",
+   "ar": "اُدْعُ اللهَ لِمَنْ عَلَّمَكَ",
+   "fr": "invoque Allah pour celui qui t'a enseigné"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "طَاء",
+   "choices": [
+    "un appel",
+    "lettre z, s'écrit comme le râʾ avec un point",
+    "t emphatique, « on remplit la bouche »",
+    "un avion"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "عَيْن",
+   "choices": [
+    "t emphatique, « on remplit la bouche »",
+    "absence de voyelle",
+    "sœur du ʿayn, avec un point au-dessus",
+    "consonne qui sort du milieu de la gorge"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَلِف مَقْصُورَة",
+   "choices": [
+    "un drapeau",
+    "alif final en forme de yâʾ sans points, se lit â",
+    "lettres solaires, devant lesquelles le lâm de l'article ne se prononce pas",
+    "« tâʾ fermé », devient h à la pause"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "تَاء مَرْبُوطَة",
+   "choices": [
+    "lettres solaires, devant lesquelles le lâm de l'article ne se prononce pas",
+    "« tâʾ fermé », devient h à la pause",
+    "un appel",
+    "alif final en forme de yâʾ sans points, se lit â"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَاءُ زَمْزَمَ مُبَارَكٌ",
+   "choices": [
+    "taʿîchu : elle vit, saʿîda : heureuse",
+    "l'eau de Zamzam est bénie",
+    "alif de liaison en début de mot",
+    "« tâʾ fermé », devient h à la pause"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "sœur du ʿayn, avec un point au-dessus",
+   "choices": [
+    "غَيْن",
+    "تَنْوِين",
+    "عَيْن",
+    "عَلَمٌ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "signe de redoublement, on appuie sur la lettre",
+   "choices": [
+    "شَدَّة",
+    "عَلَمٌ",
+    "دَعْوَةٌ",
+    "غَيْن"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "lettres solaires, devant lesquelles le lâm de l'article ne se prononce pas",
+   "choices": [
+    "الْحُرُوف الشَّمْسِيَّة",
+    "أَلِف مَقْصُورَة",
+    "دَعْوَةٌ",
+    "تَاء مَرْبُوطَة"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "naʿasa",
+   "choices": [
+    "جَهَّزَ",
+    "نَعَسَ",
+    "غِرْبَالٌ",
+    "جَزَّارٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "jahhaza",
+   "choices": [
+    "طَيِّبٌ",
+    "زَيْغٌ",
+    "جَهَّزَ",
+    "سَعِيدٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "bil-amsi nazala l-maṭaru",
+   "choices": [
+    "عُثْمَانُ يُطِيعُ وَالِدَيْهِ",
+    "مَاءُ زَمْزَمَ مُبَارَكٌ",
+    "بِالْأَمْسِ نَزَلَ الْمَطَرُ",
+    "عَائِشَةُ تَعِيشُ سَعِيدَةً"
+   ],
+   "answer": 2
+  }
+ ]
+}

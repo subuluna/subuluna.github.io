@@ -1,0 +1,531 @@
+{
+ "n": 18,
+ "slug": "cours-9-1-4-le-qualificatif",
+ "title": "Cours 9 (1/4) : le qualificatif",
+ "summary": "Après une révision de la leçon 8, l'enseignant présente la leçon 9 des tomes de Médine, consacrée au qualificatif (an-naʿt). Le qualificatif précise le nom qu'il qualifie (al-manʿût) et prend la même terminaison et le même genre que lui. Il lit le texte de la leçon, signale le cas de kaslân, qui ne prend pas le tanwîn, et corrige un exercice de lecture.",
+ "sections": [
+  {
+   "title": "Révision de la leçon 8",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle sa règle : celui qui n'arrive pas à répondre à la révision n'est pas prêt pour la suite et doit encore réviser. Il faut apprendre par cœur le vocabulaire et les dialogues, au point de pouvoir traduire du français vers l'arabe."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question en français",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "L'hôpital",
+       "الْمُسْتَشْفَى (al-mustashfâ), défini par l'article (ḥarf at-taʿrîf)"
+      ],
+      [
+       "Devant, derrière",
+       "أَمَامَ (amâma), خَلْفَ (khalfa)"
+      ],
+      [
+       "S'asseoir",
+       "جَلَسَ (jalasa)"
+      ],
+      [
+       "Celui-là est un nouvel étudiant",
+       "هَذَا طَالِبٌ جَدِيدٌ (hâdhâ ṭâlibun jadîdun)"
+      ],
+      [
+       "ʿAbd Allâh est parti d'Allemagne en France",
+       "ذَهَبَ عَبْدُ اللَّهِ مِنْ أَلْمَانِيَا إِلَى فَرَنْسَا (dhahaba ʿAbdu Llâhi min Almâniyâ ilâ Faransâ)"
+      ],
+      [
+       "Ce livre appartient à ʿÎsâ",
+       "هَذَا الْكِتَابُ لِعِيسَى (hâdhâ l-kitâbu li-ʿÎsâ)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant redit qu'il vaut mieux, en arabe, commencer la phrase par le verbe : dhahaba ʿAbdu Llâhi plutôt que ʿAbdu Llâhi dhahaba. Dans ʿAbdu Llâhi, Allâh est muḍâf ilayh et prend la kasra. Il interroge aussi sur le lieu où l'imam dirige la prière et sur le mot France."
+    }
+   ]
+  },
+  {
+   "title": "Le qualificatif (an-naʿt)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il est utile de retenir les termes de grammaire, mais le plus important est de reconnaître la règle et de savoir l'appliquer."
+    },
+    {
+     "type": "p",
+     "text": "Le qualificatif (an-naʿt) exprime une qualité de l'être ou de l'objet qu'il qualifie. Le nom qualifié s'appelle al-manʿût. Le qualificatif n'est pas indispensable au sens de la phrase : il vient la préciser. Il s'accorde avec le nom qualifié en genre et prend la même terminaison que lui."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Analyse",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "الْوَلَدُ طَالِبٌ (al-waladu ṭâlibun)",
+       "phrase complète",
+       "L'enfant est un élève"
+      ],
+      [
+       "الْوَلَدُ طَالِبٌ مُجْتَهِدٌ (al-waladu ṭâlibun mujtahidun)",
+       "mujtahidun qualifie ṭâlibun, masculin",
+       "L'enfant est un élève studieux"
+      ],
+      [
+       "الْبِنْتُ طَالِبَةٌ مُجْتَهِدَةٌ (al-bintu ṭâlibatun mujtahidatun)",
+       "mujtahidatun qualifie ṭâlibatun, féminin",
+       "La fille est une élève studieuse"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le tâʾ marbûṭa reste la marque du féminin : ṭâlibun et ṭâlibatun, mumarriḍun (infirmier) et mumarriḍatun (infirmière)."
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant conseille de lire et de traduire seul avant de se corriger avec lui."
+    },
+    {
+     "type": "ol",
+     "items": [
+      "مَنْ هَذَا الرَّجُلُ ؟ هُوَ عَبَّاسٌ. عَبَّاسٌ تَاجِرٌ غَنِيٌّ : qui est cet homme ? C'est ʿAbbâs. ʿAbbâs est un commerçant riche. Ghaniyyun n'est pas indispensable, c'est un naʿt.",
+      "حَامِدٌ مُدَرِّسٌ جَدِيدٌ : Ḥâmid est un nouvel enseignant.",
+      "مَا هَذَا ؟ هَذَا تُفَّاحٌ. التُّفَّاحُ فَاكِهَةٌ لَذِيذَةٌ : qu'est-ce que c'est ? Ce sont des pommes. La pomme est un fruit délicieux. Fâkihatun se termine par -atun, donc son qualificatif aussi.",
+      "مَا ذَلِكَ ؟ ذَلِكَ عُصْفُورٌ. الْعُصْفُورُ طَائِرٌ صَغِيرٌ : qu'est-ce que c'est, là-bas ? C'est un moineau. Le moineau est un petit oiseau.",
+      "الْعَرَبِيَّةُ لُغَةٌ سَهْلَةٌ : l'arabe est une langue facile. Avec l'article, al-ʿarabiyyatu se termine par -u et non -un.",
+      "الْعَرَبِيَّةُ لُغَةٌ جَمِيلَةٌ : l'arabe est une belle langue.",
+      "عَمَّارٌ طَالِبٌ مُجْتَهِدٌ وَمَحْمُودٌ طَالِبٌ كَسْلَانُ : ʿAmmâr est un étudiant studieux et Maḥmûd un étudiant paresseux.",
+      "مَنْ أَنْتَ ؟ أَنَا طَالِبٌ : qui es-tu ? Je suis étudiant.",
+      "أَأَنْتَ طَالِبٌ جَدِيدٌ ؟ : es-tu un nouvel étudiant ? La particule a- forme la question à partir de l'affirmation anta."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Quelques remarques accompagnent la lecture :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le point d'interrogation s'écrit à l'envers en arabe (؟) par rapport au français.",
+      "L'article mange le tanwîn : tuffâḥun devient at-tuffâḥu.",
+      "Dans le livre, le nom Maḥmûd s'écrit avec le mîm et le ḥâʾ liés. C'est une règle d'écriture qu'on retrouve dans le Coran. L'enseignant avait d'abord lu Muḥammad.",
+      "Avec les règles connues, on peut lire sans voyelles. Le khabar prend le tanwîn, et le naʿt qui le suit le prend aussi."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le cas de kaslân",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Kaslânu (paresseux) qualifie ṭâlibun mais ne prend pas le tanwîn. Il fait partie des mots appelés mamnûʿ min aṣ-ṣarf, qui ne prennent jamais le tanwîn et se terminent par -u au lieu de -un. Kaslân suit le schème (wazn) faʿlân. Ce point sera étudié plus tard."
+    }
+   ]
+  },
+  {
+   "title": "Exercice : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant conseille de mettre pause, de lire avec les voyelles et d'écrire chaque phrase."
+    },
+    {
+     "type": "ol",
+     "items": [
+      "مُحَمَّدٌ طَالِبٌ قَدِيمٌ : Muḥammad est un ancien étudiant.",
+      "أَذَلِكَ الرَّجُلُ مُدَرِّسٌ جَدِيدٌ ؟ لَا، هُوَ طَبِيبٌ جَدِيدٌ : cet homme-là est-il un nouvel enseignant ? Non, c'est un nouveau médecin. En français on dit « un nouveau médecin », en arabe le qualificatif vient après le nom.",
+      "هَذَا دَرْسٌ سَهْلٌ : c'est une leçon facile. Darsun est masculin, on ne dit pas sahlatun.",
+      "عَبَّاسٌ تَاجِرٌ شَهِيرٌ : ʿAbbâs est un commerçant célèbre.",
+      "بِلَالٌ مُهَنْدِسٌ كَبِيرٌ : Bilâl est un grand ingénieur. Muhandisun est le khabar et kabîrun le naʿt.",
+      "الْإِنْكِلِيزِيَّةُ لُغَةٌ صَعْبَةٌ : l'anglais est une langue difficile. Lugha est féminin en arabe comme en français.",
+      "أَأَنْتَ رَجُلٌ غَنِيٌّ ؟ لَا، أَنَا رَجُلٌ فَقِيرٌ : es-tu un homme riche ? Non, je suis un homme pauvre.",
+      "الْقَاهِرَةُ مَدِينَةٌ كَبِيرَةٌ : Le Caire est une grande ville.",
+      "أَأَنْتَ مُدَرِّسٌ قَدِيمٌ ؟ لَا، أَنَا مُدَرِّسٌ جَدِيدٌ : es-tu un ancien enseignant ? Non, je suis un nouvel enseignant.",
+      "أَحَامِدٌ طَالِبٌ كَسْلَانُ ؟ لَا، هُوَ طَالِبٌ مُجْتَهِدٌ : Ḥâmid est-il un étudiant paresseux ? Non, c'est un étudiant studieux."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Qadîm et qâdim",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Une prolongation ou une chadda peut changer le sens. Qadîm (voyelle longue après le dâl) veut dire ancien, comme dans le dialecte maghrébin. Qâdim (voyelle longue après le qâf) veut dire prochain, comme dans naltaqî fî l-khuṭbati l-qâdima, nous nous retrouverons au prochain sermon."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant conseille aussi d'apprendre les chiffres arabes. La leçon 9 se poursuivra au cours suivant. Les leçons sont en général découpées en deux cours, parfois trois quand elles sont longues."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "الْوَلَدُ طَالِبٌ مُجْتَهِدٌ",
+   "tr": "al-waladu ṭâlibun mujtahidun",
+   "fr": "L'enfant est un élève studieux"
+  },
+  {
+   "ar": "الْبِنْتُ طَالِبَةٌ مُجْتَهِدَةٌ",
+   "tr": "al-bintu ṭâlibatun mujtahidatun",
+   "fr": "La fille est une élève studieuse"
+  },
+  {
+   "ar": "عَبَّاسٌ تَاجِرٌ غَنِيٌّ",
+   "tr": "ʿAbbâsun tâjirun ghaniyyun",
+   "fr": "ʿAbbâs est un commerçant riche"
+  },
+  {
+   "ar": "التُّفَّاحُ فَاكِهَةٌ لَذِيذَةٌ",
+   "tr": "at-tuffâḥu fâkihatun ladhîdhatun",
+   "fr": "La pomme est un fruit délicieux"
+  },
+  {
+   "ar": "الْعُصْفُورُ طَائِرٌ صَغِيرٌ",
+   "tr": "al-ʿuṣfûru ṭâʾirun ṣaghîrun",
+   "fr": "Le moineau est un petit oiseau"
+  },
+  {
+   "ar": "الْعَرَبِيَّةُ لُغَةٌ جَمِيلَةٌ",
+   "tr": "al-ʿarabiyyatu lughatun jamîlatun",
+   "fr": "L'arabe est une belle langue"
+  },
+  {
+   "ar": "مَحْمُودٌ طَالِبٌ كَسْلَانُ",
+   "tr": "Maḥmûdun ṭâlibun kaslânu",
+   "fr": "Maḥmûd est un étudiant paresseux"
+  },
+  {
+   "ar": "الْقَاهِرَةُ مَدِينَةٌ كَبِيرَةٌ",
+   "tr": "al-Qâhiratu madînatun kabîratun",
+   "fr": "Le Caire est une grande ville"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "an-naʿt",
+   "ar": "النَّعْتُ",
+   "fr": "qualificatif"
+  },
+  {
+   "term": "al-manʿût",
+   "ar": "الْمَنْعُوتُ",
+   "fr": "nom qualifié"
+  },
+  {
+   "term": "ḥarf at-taʿrîf",
+   "ar": "حَرْفُ التَّعْرِيفِ",
+   "fr": "article défini (al-)"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوعٌ مِنَ الصَّرْفِ",
+   "fr": "nom qui ne prend pas le tanwîn"
+  },
+  {
+   "term": "wazn",
+   "ar": "وَزْنٌ",
+   "fr": "schème"
+  },
+  {
+   "term": "mujtahid",
+   "ar": "مُجْتَهِدٌ",
+   "fr": "studieux, appliqué"
+  },
+  {
+   "term": "kaslân",
+   "ar": "كَسْلَانُ",
+   "fr": "paresseux"
+  },
+  {
+   "term": "ghanî, faqîr",
+   "ar": "غَنِيٌّ، فَقِيرٌ",
+   "fr": "riche, pauvre"
+  },
+  {
+   "term": "sahl, ṣaʿb",
+   "ar": "سَهْلٌ، صَعْبٌ",
+   "fr": "facile, difficile"
+  },
+  {
+   "term": "shahîr",
+   "ar": "شَهِيرٌ",
+   "fr": "célèbre"
+  },
+  {
+   "term": "lugha",
+   "ar": "لُغَةٌ",
+   "fr": "langue"
+  },
+  {
+   "term": "fâkiha",
+   "ar": "فَاكِهَةٌ",
+   "fr": "fruit"
+  },
+  {
+   "term": "ladhîdh",
+   "ar": "لَذِيذٌ",
+   "fr": "délicieux"
+  },
+  {
+   "term": "ʿuṣfûr",
+   "ar": "عُصْفُورٌ",
+   "fr": "moineau, petit oiseau"
+  },
+  {
+   "term": "ṭâʾir",
+   "ar": "طَائِرٌ",
+   "fr": "oiseau"
+  },
+  {
+   "term": "madîna",
+   "ar": "مَدِينَةٌ",
+   "fr": "ville"
+  },
+  {
+   "term": "qâdim",
+   "ar": "قَادِمٌ",
+   "fr": "prochain"
+  }
+ ],
+ "keyPoints": [
+  "Le naʿt précise un nom (al-manʿût) et vient après lui.",
+  "Il s'accorde en genre avec le nom qualifié et prend la même terminaison : ṭâlibun mujtahidun, ṭâlibatun mujtahidatun.",
+  "Certains mots comme kaslân ne prennent pas le tanwîn (mamnûʿ min aṣ-ṣarf).",
+  "Qadîm (ancien) et qâdim (prochain) ne se distinguent que par la place de la voyelle longue."
+ ],
+ "cards": [
+  {
+   "term": "ladhîdh",
+   "ar": "لَذِيذٌ",
+   "fr": "délicieux"
+  },
+  {
+   "term": "al-bintu ṭâlibatun mujtahidatun",
+   "ar": "الْبِنْتُ طَالِبَةٌ مُجْتَهِدَةٌ",
+   "fr": "La fille est une élève studieuse"
+  },
+  {
+   "term": "qâdim",
+   "ar": "قَادِمٌ",
+   "fr": "prochain"
+  },
+  {
+   "term": "at-tuffâḥu fâkihatun ladhîdhatun",
+   "ar": "التُّفَّاحُ فَاكِهَةٌ لَذِيذَةٌ",
+   "fr": "La pomme est un fruit délicieux"
+  },
+  {
+   "term": "wazn",
+   "ar": "وَزْنٌ",
+   "fr": "schème"
+  },
+  {
+   "term": "al-manʿût",
+   "ar": "الْمَنْعُوتُ",
+   "fr": "nom qualifié"
+  },
+  {
+   "term": "al-waladu ṭâlibun mujtahidun",
+   "ar": "الْوَلَدُ طَالِبٌ مُجْتَهِدٌ",
+   "fr": "L'enfant est un élève studieux"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوعٌ مِنَ الصَّرْفِ",
+   "fr": "nom qui ne prend pas le tanwîn"
+  },
+  {
+   "term": "Maḥmûdun ṭâlibun kaslânu",
+   "ar": "مَحْمُودٌ طَالِبٌ كَسْلَانُ",
+   "fr": "Maḥmûd est un étudiant paresseux"
+  },
+  {
+   "term": "an-naʿt",
+   "ar": "النَّعْتُ",
+   "fr": "qualificatif"
+  },
+  {
+   "term": "ṣaʿb",
+   "ar": "صَعْبٌ",
+   "fr": "difficile"
+  },
+  {
+   "term": "ʿAbbâsun tâjirun ghaniyyun",
+   "ar": "عَبَّاسٌ تَاجِرٌ غَنِيٌّ",
+   "fr": "ʿAbbâs est un commerçant riche"
+  },
+  {
+   "term": "kaslân",
+   "ar": "كَسْلَانُ",
+   "fr": "paresseux"
+  },
+  {
+   "term": "faqîr",
+   "ar": "فَقِيرٌ",
+   "fr": "pauvre"
+  },
+  {
+   "term": "fâkiha",
+   "ar": "فَاكِهَةٌ",
+   "fr": "fruit"
+  },
+  {
+   "term": "al-ʿarabiyyatu lughatun jamîlatun",
+   "ar": "الْعَرَبِيَّةُ لُغَةٌ جَمِيلَةٌ",
+   "fr": "L'arabe est une belle langue"
+  },
+  {
+   "term": "ʿuṣfûr",
+   "ar": "عُصْفُورٌ",
+   "fr": "moineau, petit oiseau"
+  },
+  {
+   "term": "ḥarf at-taʿrîf",
+   "ar": "حَرْفُ التَّعْرِيفِ",
+   "fr": "article défini (al-)"
+  },
+  {
+   "term": "madîna",
+   "ar": "مَدِينَةٌ",
+   "fr": "ville"
+  },
+  {
+   "term": "al-Qâhiratu madînatun kabîratun",
+   "ar": "الْقَاهِرَةُ مَدِينَةٌ كَبِيرَةٌ",
+   "fr": "Le Caire est une grande ville"
+  },
+  {
+   "term": "ṭâʾir",
+   "ar": "طَائِرٌ",
+   "fr": "oiseau"
+  },
+  {
+   "term": "shahîr",
+   "ar": "شَهِيرٌ",
+   "fr": "célèbre"
+  },
+  {
+   "term": "al-ʿuṣfûru ṭâʾirun ṣaghîrun",
+   "ar": "الْعُصْفُورُ طَائِرٌ صَغِيرٌ",
+   "fr": "Le moineau est un petit oiseau"
+  },
+  {
+   "term": "ghanî",
+   "ar": "غَنِيٌّ",
+   "fr": "riche"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "مُجْتَهِدٌ",
+   "choices": [
+    "langue",
+    "paresseux",
+    "qualificatif",
+    "studieux, appliqué"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "كَسْلَانُ",
+   "choices": [
+    "langue",
+    "qualificatif",
+    "paresseux",
+    "schème"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "التُّفَّاحُ فَاكِهَةٌ لَذِيذَةٌ",
+   "choices": [
+    "La fille est une élève studieuse",
+    "La pomme est un fruit délicieux",
+    "Le moineau est un petit oiseau",
+    "Maḥmûd est un étudiant paresseux"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "طَائِرٌ",
+   "choices": [
+    "délicieux",
+    "ville",
+    "oiseau",
+    "nom qualifié"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "حَرْفُ التَّعْرِيفِ",
+   "choices": [
+    "article défini (al-)",
+    "nom qui ne prend pas le tanwîn",
+    "moineau, petit oiseau",
+    "paresseux"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "moineau, petit oiseau",
+   "choices": [
+    "الْمَنْعُوتُ",
+    "عُصْفُورٌ",
+    "كَسْلَانُ",
+    "صَعْبٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "prochain",
+   "choices": [
+    "لُغَةٌ",
+    "قَادِمٌ",
+    "طَائِرٌ",
+    "فَقِيرٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "ʿAbbâs est un commerçant riche",
+   "choices": [
+    "الْعُصْفُورُ طَائِرٌ صَغِيرٌ",
+    "عَبَّاسٌ تَاجِرٌ غَنِيٌّ",
+    "الْبِنْتُ طَالِبَةٌ مُجْتَهِدَةٌ",
+    "التُّفَّاحُ فَاكِهَةٌ لَذِيذَةٌ"
+   ],
+   "answer": 1
+  }
+ ]
+}

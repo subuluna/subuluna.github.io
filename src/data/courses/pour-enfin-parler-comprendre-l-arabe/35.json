@@ -1,0 +1,683 @@
+{
+ "n": 35,
+ "slug": "cours-13-le-pluriel-5-5",
+ "title": "Cours 13 (5/5) : le pluriel",
+ "summary": "Dernière partie de la leçon 13 du tome 1 de Médine. L'enseignant corrige un exercice de formation du pluriel, commente une remarque du livre sur l'emploi coranique de zawj et imraʾa, puis lit le troisième texte, qui introduit le démonstratif d'éloignement au pluriel ulâʾika. Il termine par des exercices sur dhâlika, tilka et ulâʾika et par une révision des pluriels sans tanwin.",
+ "sections": [
+  {
+   "title": "Exercice 6 : former le pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "أُخْتٌ (sœur)",
+       "أَخَوَاتٌ"
+      ],
+      [
+       "بِنْتٌ (fille)",
+       "بَنَاتٌ"
+      ],
+      [
+       "مُسْلِمَةٌ (musulmane)",
+       "مُسْلِمَاتٌ"
+      ],
+      [
+       "طَبِيبَةٌ (femme médecin)",
+       "طَبِيبَاتٌ"
+      ],
+      [
+       "زَوْجَةٌ (épouse)",
+       "زَوْجَاتٌ"
+      ],
+      [
+       "فَتَاةٌ (jeune fille)",
+       "فَتَيَاتٌ"
+      ],
+      [
+       "كَبِيرَةٌ (grande)",
+       "كِبَارٌ"
+      ],
+      [
+       "طَوِيلَةٌ (grande de taille)",
+       "طِوَالٌ"
+      ],
+      [
+       "جَدِيدَةٌ (nouvelle)",
+       "جُدُدٌ"
+      ],
+      [
+       "أَخٌ (frère)",
+       "إِخْوَةٌ"
+      ],
+      [
+       "كَبِيرٌ (grand)",
+       "كِبَارٌ"
+      ],
+      [
+       "جَدِيدٌ (nouveau)",
+       "جُدُدٌ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mots nouveaux",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Az-zawj, pl. azwâj : l'époux, des époux.",
+      "Imraʾa (sans article) : une femme. Al-marʾa : la femme. Le pluriel est nisâʾ, an-nisâʾ.",
+      "Qarîb : proche.",
+      "Ukht, pl. akhawât : sœur. Bint, pl. banât : fille."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Une remarque utile : zawj et imraʾa dans le Coran",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre donne une fâʾida, c'est-à-dire une information utile. Selon cette remarque, le Coran fait une nuance entre zawj et imraʾa pour désigner l'épouse. Zawj ne serait employé que pour les gens de foi. L'enseignant cite le verset où Allah promet aux croyants « des épouses pures » (azwâj) et non « des femmes »."
+    },
+    {
+     "type": "p",
+     "text": "Pour des personnes qui ne sont pas croyantes, le Coran emploie imraʾa. L'enseignant cite la sourate al-Masad : « Que périssent les deux mains d'Abû Lahab et que lui-même périsse », puis plus loin « et sa femme, la porteuse de bois ». Le mot est imraʾatuhu et non zawjatuhu."
+    },
+    {
+     "type": "p",
+     "text": "L'explication donnée est que le mot zawj met en avant la ressemblance, la nature commune et l'affinité entre les deux personnes. Imraʾa est plus neutre. Il indique qu'il n'y a pas cette affinité dans une croyance saine."
+    }
+   ]
+  },
+  {
+   "title": "Le troisième texte : le démonstratif d'éloignement ulâʾika",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "هَؤُلَاءِ إِخْوَتِي وَأُولَئِكَ أَصْدِقَائِي",
+       "hâʾulâʾi ikhwatî wa ulâʾika aṣdiqâʾî",
+       "Ceux-ci sont mes frères et ceux-là mes camarades."
+      ],
+      [
+       "مَنْ أُولَئِكَ الرِّجَالُ الطِّوَالُ؟ هُمْ أَطِبَّاءُ مِنْ أَمْرِيكَا",
+       "man ulâʾika r-rijâlu ṭ-ṭiwâlu ? hum aṭibbâʾu min Amrîkâ",
+       "Qui sont ces grands hommes là-bas ? Ce sont des médecins d'Amérique."
+      ],
+      [
+       "مَنْ أُولَئِكَ النِّسَاءُ؟ هُنَّ أُمَّهَاتُ الطُّلَّابِ",
+       "man ulâʾika n-nisâʾu ? hunna ummahâtu ṭ-ṭullâbi",
+       "Qui sont ces femmes-là ? Ce sont les mères des étudiants."
+      ],
+      [
+       "آبَاءُ الطُّلَّابِ عِنْدَ الْمُدِيرِ",
+       "âbâʾu ṭ-ṭullâbi ʿinda l-mudîri",
+       "Les pères des étudiants sont chez le directeur."
+      ],
+      [
+       "أَأُولَئِكَ النِّسَاءُ خَالَاتُكِ يَا مَرْيَمُ؟ لَا، هُنَّ عَمَّاتِي",
+       "a-ulâʾika n-nisâʾu khâlâtuki yâ Maryamu ? lâ, hunna ʿammâtî",
+       "Ces femmes sont-elles tes tantes maternelles, ô Maryam ? Non, ce sont mes tantes paternelles."
+      ],
+      [
+       "هَؤُلَاءِ أَطِبَّاءُ وَأُولَئِكَ مُهَنْدِسُونَ",
+       "hâʾulâʾi aṭibbâʾu wa ulâʾika muhandisûna",
+       "Ceux-ci sont des médecins et ceux-là des ingénieurs."
+      ],
+      [
+       "هَؤُلَاءِ الرِّجَالُ فُقَرَاءُ وَأُولَئِكَ أَغْنِيَاءُ",
+       "hâʾulâʾi r-rijâlu fuqarâʾu wa ulâʾika aghniyâʾu",
+       "Ces hommes-ci sont pauvres et ceux-là riches."
+      ],
+      [
+       "هَؤُلَاءِ الطُّلَّابُ ضِعَافٌ",
+       "hâʾulâʾi ṭ-ṭullâbu ḍiʿâfun",
+       "Ces étudiants sont faibles."
+      ],
+      [
+       "مَنْ أُولَئِكَ الرِّجَالُ؟ هُمْ وُزَرَاءُ",
+       "man ulâʾika r-rijâlu ? hum wuzarâʾu",
+       "Qui sont ces hommes-là ? Ce sont des ministres."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données au fil de la lecture :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Ummahât est le pluriel de umm (mère).",
+      "Al-khâla est la tante du côté de la mère, al-ʿamma la tante du côté du père.",
+      "Ḍiʿâf est le pluriel de ḍaʿîf (faible)."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hâʾulâʾi désigne un groupe proche, d'hommes ou de femmes. Ulâʾika désigne un groupe éloigné, d'hommes ou de femmes."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : mettre au pluriel avec ulâʾika",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Au singulier, hâdhâ désigne ce qui est proche et dhâlika ce qui est éloigné. Au pluriel éloigné, on emploie ulâʾika."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "ذَلِكَ الرَّجُلُ مُدَرِّسٌ",
+       "أُولَئِكَ الرِّجَالُ مُدَرِّسُونَ"
+      ],
+      [
+       "مَنْ ذَلِكَ الْفَتَى؟",
+       "مَنْ أُولَئِكَ الْفِتْيَةُ؟"
+      ],
+      [
+       "مِنْ أَيْنَ ذَلِكَ الْمُدَرِّسُ؟",
+       "مِنْ أَيْنَ أُولَئِكَ الْمُدَرِّسُونَ؟"
+      ],
+      [
+       "تِلْكَ الْفَتَاةُ بِنْتُ الطَّبِيبِ",
+       "أُولَئِكَ الْفَتَيَاتُ بَنَاتُ الطَّبِيبِ"
+      ],
+      [
+       "هَذَا الطَّالِبُ مِنْ إِنْجِلْتِرَا وَذَلِكَ مِنْ فَرَنْسَا",
+       "هَؤُلَاءِ الطُّلَّابُ مِنْ إِنْجِلْتِرَا وَأُولَئِكَ مِنْ فَرَنْسَا"
+      ],
+      [
+       "أَذَلِكَ الْمُهَنْدِسُ مُسْلِمٌ؟",
+       "أَأُولَئِكَ الْمُهَنْدِسُونَ مُسْلِمُونَ؟"
+      ],
+      [
+       "هَذِهِ الْمَرْأَةُ مُمَرِّضَةٌ وَتِلْكَ طَبِيبَةٌ",
+       "هَؤُلَاءِ النِّسَاءُ مُمَرِّضَاتٌ وَأُولَئِكَ طَبِيبَاتٌ"
+      ],
+      [
+       "مَنْ هَذَا الْوَلَدُ الطَّوِيلُ؟",
+       "مَنْ هَؤُلَاءِ الْأَوْلَادُ الطِّوَالُ؟"
+      ],
+      [
+       "تِلْكَ الْفَتَاةُ الصَّغِيرَةُ أُخْتُ حَامِدٍ",
+       "أُولَئِكَ الْفَتَيَاتُ الصِّغَارُ أَخَوَاتُ حَامِدٍ"
+      ],
+      [
+       "تِلْكَ الْمَرْأَةُ أُمُّ الطَّالِبَةِ",
+       "أُولَئِكَ النِّسَاءُ أُمَّهَاتُ الطَّالِبَاتِ"
+      ],
+      [
+       "ذَلِكَ الرَّجُلُ عَالِمٌ كَبِيرٌ",
+       "أُولَئِكَ الرِّجَالُ عُلَمَاءُ كِبَارٌ مِنَ الْمَمْلَكَةِ الْعَرَبِيَّةِ السُّعُودِيَّةِ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tableau : les démonstratifs d'éloignement",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "",
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "masculin",
+       "ذَلِكَ طَالِبٌ",
+       "أُولَئِكَ طُلَّابٌ"
+      ],
+      [
+       "féminin",
+       "تِلْكَ طَالِبَةٌ",
+       "أُولَئِكَ طَالِبَاتٌ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dhâlika sert pour le masculin singulier, tilka pour le féminin singulier, ulâʾika pour le pluriel des deux genres."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : choisir le démonstratif d'éloignement",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Avec le démonstratif"
+     ],
+     "rows": [
+      [
+       "طَالِبٌ",
+       "ذَلِكَ طَالِبٌ"
+      ],
+      [
+       "تُجَّارٌ",
+       "أُولَئِكَ تُجَّارٌ"
+      ],
+      [
+       "مُدَرِّسَاتٌ",
+       "أُولَئِكَ مُدَرِّسَاتٌ"
+      ],
+      [
+       "طَبِيبَةٌ جَدِيدَةٌ",
+       "تِلْكَ طَبِيبَةٌ جَدِيدَةٌ"
+      ],
+      [
+       "أُمَّهَاتُ الطَّالِبَاتِ",
+       "أُولَئِكَ أُمَّهَاتُ الطَّالِبَاتِ"
+      ],
+      [
+       "آبَاءُ الطُّلَّابِ",
+       "أُولَئِكَ آبَاءُ الطُّلَّابِ"
+      ],
+      [
+       "فَلَّاحٌ",
+       "ذَلِكَ فَلَّاحٌ"
+      ],
+      [
+       "أُمُّ مُحَمَّدٍ",
+       "تِلْكَ أُمُّ مُحَمَّدٍ"
+      ],
+      [
+       "صَدِيقِي",
+       "ذَلِكَ صَدِيقِي"
+      ],
+      [
+       "أَخَوَاتِي",
+       "أُولَئِكَ أَخَوَاتِي"
+      ],
+      [
+       "إِخْوَتِي",
+       "أُولَئِكَ إِخْوَتِي"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice suivant : donner le pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "أُمٌّ (mère)",
+       "أُمَّهَاتٌ"
+      ],
+      [
+       "أَبٌ (père)",
+       "آبَاءٌ"
+      ],
+      [
+       "امْرَأَةٌ (femme)",
+       "نِسَاءٌ"
+      ],
+      [
+       "عَمَّةٌ (tante paternelle)",
+       "عَمَّاتٌ"
+      ],
+      [
+       "ضَعِيفٌ (faible)",
+       "ضِعَافٌ"
+      ],
+      [
+       "وَزِيرٌ (ministre)",
+       "وُزَرَاءُ"
+      ],
+      [
+       "اسْمٌ (nom)",
+       "أَسْمَاءٌ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Révision : les pluriels sans tanwin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exercice de lecture réunit des pluriels de schème fuʿalâʾu et afʿilâʾu, qui sont mamnûʿ min aṣ-ṣarf : aṣdiqâʾu, aghniyâʾu, aqwiyâʾu (forts), aṭibbâʾu, fuqarâʾu, zumalâʾu, wuzarâʾu, ʿulamâʾu (savants). On dit ʿulamâʾu et jamais ʿulamâʾun. L'usage installera ces formes, mais il est bon de connaître les schèmes."
+    }
+   ]
+  },
+  {
+   "title": "Mots nouveaux de la fin du livre",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ḍaʿîf, pl. ḍiʿâf ou ḍuʿafâʾ (faible, les deux pluriels sont corrects). Umm, pl. ummahât (mère). Qawiyy, pl. aqwiyâʾ (fort). ʿÂlim, pl. ʿulamâʾ (savant). Wazîr, pl. wuzarâʾ (ministre). Al-mamlaka al-ʿarabiyya as-saʿûdiyya (le royaume d'Arabie saoudite). Ab, pl. âbâʾ (père)."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant conclut la leçon 13, la plus longue du tome 1 de Médine : pluriels masculin et féminin, pronoms huwa, hiya, hum, hunna. Le prochain cours sera un nouveau dialogue, avec une révision du précédent sur l'activité d'une journée."
+    }
+   ]
+  },
+  {
+   "title": "Versets cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Référence",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "وَلَهُمْ فِيهَا أَزْوَاجٌ مُطَهَّرَةٌ",
+       "Coran 2:25 (formule également en 4:57), cité sans référence",
+       "Ils auront là des épouses pures."
+      ],
+      [
+       "تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ",
+       "Coran 111:1",
+       "Que périssent les deux mains d'Abû Lahab et que lui-même périsse."
+      ],
+      [
+       "وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ",
+       "Coran 111:4",
+       "De même que sa femme, la porteuse de bois."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَؤُلَاءِ إِخْوَتِي وَأُولَئِكَ أَصْدِقَائِي",
+   "tr": "hâʾulâʾi ikhwatî wa ulâʾika aṣdiqâʾî",
+   "fr": "Ceux-ci sont mes frères et ceux-là mes camarades."
+  },
+  {
+   "ar": "أُمَّهَاتُ الْمُؤْمِنِينَ",
+   "tr": "ummahâtu l-muʾminîna",
+   "fr": "les mères des croyants"
+  },
+  {
+   "ar": "أُولَئِكَ الرِّجَالُ عُلَمَاءُ كِبَارٌ",
+   "tr": "ulâʾika r-rijâlu ʿulamâʾu kibârun",
+   "fr": "Ces hommes-là sont de grands savants."
+  },
+  {
+   "ar": "امْرَأَةٌ / الْمَرْأَةُ / نِسَاءٌ",
+   "tr": "imraʾatun / al-marʾatu / nisâʾun",
+   "fr": "une femme / la femme / des femmes"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ulâʾika",
+   "ar": "أُولَئِكَ",
+   "fr": "ceux-là, celles-là (éloignement, pluriel)"
+  },
+  {
+   "term": "tilka",
+   "ar": "تِلْكَ",
+   "fr": "celle-là (éloignement, féminin)"
+  },
+  {
+   "term": "fâʾida",
+   "ar": "فَائِدَة",
+   "fr": "remarque utile, bénéfice"
+  },
+  {
+   "term": "zawj, pl. azwâj",
+   "ar": "زَوْج، أَزْوَاج",
+   "fr": "époux, épouse"
+  },
+  {
+   "term": "imraʾa, pl. nisâʾ",
+   "ar": "امْرَأَة، نِسَاء",
+   "fr": "femme"
+  },
+  {
+   "term": "khâla / ʿamma",
+   "ar": "خَالَة / عَمَّة",
+   "fr": "tante maternelle / tante paternelle"
+  },
+  {
+   "term": "ʿâlim, pl. ʿulamâʾ",
+   "ar": "عَالِم، عُلَمَاء",
+   "fr": "savant"
+  },
+  {
+   "term": "wazîr, pl. wuzarâʾ",
+   "ar": "وَزِير، وُزَرَاء",
+   "fr": "ministre"
+  },
+  {
+   "term": "qawiyy, pl. aqwiyâʾ",
+   "ar": "قَوِيّ، أَقْوِيَاء",
+   "fr": "fort"
+  },
+  {
+   "term": "ḍaʿîf, pl. ḍiʿâf, ḍuʿafâʾ",
+   "ar": "ضَعِيف، ضِعَاف، ضُعَفَاء",
+   "fr": "faible"
+  }
+ ],
+ "keyPoints": [
+  "Ulâʾika est le démonstratif d'éloignement au pluriel, pour le masculin et le féminin.",
+  "Dhâlika (masculin) et tilka (féminin) servent au singulier éloigné.",
+  "Imraʾa a pour pluriel nisâʾ, umm a pour pluriel ummahât, ab a pour pluriel âbâʾ.",
+  "Les pluriels de schème fuʿalâʾu et afʿilâʾu ne prennent pas de tanwin : ʿulamâʾu, wuzarâʾu."
+ ],
+ "cards": [
+  {
+   "term": "ulâʾika r-rijâlu ʿulamâʾu kibârun",
+   "ar": "أُولَئِكَ الرِّجَالُ عُلَمَاءُ كِبَارٌ",
+   "fr": "Ces hommes-là sont de grands savants."
+  },
+  {
+   "term": "ummahâtu l-muʾminîna",
+   "ar": "أُمَّهَاتُ الْمُؤْمِنِينَ",
+   "fr": "les mères des croyants"
+  },
+  {
+   "term": "imraʾa, pl. nisâʾ",
+   "ar": "امْرَأَة، نِسَاء",
+   "fr": "femme"
+  },
+  {
+   "term": "fâʾida",
+   "ar": "فَائِدَة",
+   "fr": "remarque utile, bénéfice"
+  },
+  {
+   "term": "ʿamma",
+   "ar": "عَمَّة",
+   "fr": "tante paternelle"
+  },
+  {
+   "term": "imraʾatun / al-marʾatu / nisâʾun",
+   "ar": "امْرَأَةٌ / الْمَرْأَةُ / نِسَاءٌ",
+   "fr": "une femme / la femme / des femmes"
+  },
+  {
+   "term": "hâʾulâʾi ikhwatî wa ulâʾika aṣdiqâʾî",
+   "ar": "هَؤُلَاءِ إِخْوَتِي وَأُولَئِكَ أَصْدِقَائِي",
+   "fr": "Ceux-ci sont mes frères et ceux-là mes camarades."
+  },
+  {
+   "term": "pl. azwâj",
+   "ar": "أَزْوَاج",
+   "fr": "épouse"
+  },
+  {
+   "term": "tilka",
+   "ar": "تِلْكَ",
+   "fr": "celle-là (éloignement, féminin)"
+  },
+  {
+   "term": "ulâʾika",
+   "ar": "أُولَئِكَ",
+   "fr": "ceux-là, celles-là (éloignement, pluriel)"
+  },
+  {
+   "term": "zawj",
+   "ar": "زَوْج",
+   "fr": "époux"
+  },
+  {
+   "term": "wazîr, pl. wuzarâʾ",
+   "ar": "وَزِير، وُزَرَاء",
+   "fr": "ministre"
+  },
+  {
+   "term": "khâla",
+   "ar": "خَالَة",
+   "fr": "tante maternelle"
+  },
+  {
+   "term": "ḍaʿîf, pl. ḍiʿâf, ḍuʿafâʾ",
+   "ar": "ضَعِيف، ضِعَاف، ضُعَفَاء",
+   "fr": "faible"
+  },
+  {
+   "term": "ʿâlim, pl. ʿulamâʾ",
+   "ar": "عَالِم، عُلَمَاء",
+   "fr": "savant"
+  },
+  {
+   "term": "qawiyy, pl. aqwiyâʾ",
+   "ar": "قَوِيّ، أَقْوِيَاء",
+   "fr": "fort"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "أَزْوَاج",
+   "choices": [
+    "épouse",
+    "tante maternelle",
+    "remarque utile, bénéfice",
+    "ceux-là, celles-là (éloignement, pluriel)"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "خَالَة",
+   "choices": [
+    "épouse",
+    "tante maternelle",
+    "celle-là (éloignement, féminin)",
+    "remarque utile, bénéfice"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "ضَعِيف، ضِعَاف، ضُعَفَاء",
+   "choices": [
+    "Ces hommes-là sont de grands savants.",
+    "faible",
+    "fort",
+    "une femme / la femme / des femmes"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "قَوِيّ، أَقْوِيَاء",
+   "choices": [
+    "savant",
+    "fort",
+    "femme",
+    "ministre"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "وَزِير، وُزَرَاء",
+   "choices": [
+    "fort",
+    "les mères des croyants",
+    "savant",
+    "ministre"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Ces hommes-là sont de grands savants.",
+   "choices": [
+    "وَزِير، وُزَرَاء",
+    "أُولَئِكَ الرِّجَالُ عُلَمَاءُ كِبَارٌ",
+    "امْرَأَةٌ / الْمَرْأَةُ / نِسَاءٌ",
+    "ضَعِيف، ضِعَاف، ضُعَفَاء"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "les mères des croyants",
+   "choices": [
+    "امْرَأَة، نِسَاء",
+    "عَالِم، عُلَمَاء",
+    "أُمَّهَاتُ الْمُؤْمِنِينَ",
+    "وَزِير، وُزَرَاء"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "tante maternelle",
+   "choices": [
+    "أَزْوَاج",
+    "خَالَة",
+    "فَائِدَة",
+    "تِلْكَ"
+   ],
+   "answer": 1
+  }
+ ]
+}

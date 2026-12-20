@@ -1,0 +1,782 @@
+{
+ "n": 24,
+ "slug": "cours-10-2-3-les-pronoms-personnels",
+ "title": "Cours 10 (2/3) : les pronoms personnels",
+ "summary": "Cette deuxième partie de la leçon 10 enchaîne six exercices sur les pronoms suffixés. On répond à des questions personnelles (ton nom, ta langue, ton père), on choisit entre -hu et -hâ, on pose des questions avec ʿindaka, et on attache les pronoms à une série de noms. L'enseignant insiste sur la différence entre ʿindî (pour les choses) et lî (pour les personnes).",
+ "sections": [
+  {
+   "title": "Rappel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les pronoms sont soit isolés (aḍ-ḍamâʾir al-munfaṣila), soit attachés au mot (aḍ-ḍamâʾir al-muttaṣila). anâ devient -î (baytî, ma maison), anta devient -ka (baytuka), anti devient -ki (baytuki), huwa devient -hu (baytuhu) et hiya devient -hâ (baytuhâ)."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : répondre aux questions",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut apprendre à poser ces questions de base et à y répondre avec ses propres informations."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Exemples de réponses"
+     ],
+     "rows": [
+      [
+       "mâ smuka ? (ou mâ smuki ? à une femme) Quel est ton nom ?",
+       "ismî Rašîd, ismî Fayṣal, ismî Ḫadîja"
+      ],
+      [
+       "min ayna anta ? D'où es-tu ?",
+       "anâ min Faransâ, anâ min Bârîs, anâ mina l-Qâhira (je suis du Caire)"
+      ],
+      [
+       "mâ luġatuka ? Quelle est ta langue ?",
+       "luġatî l-ʿarabiyya, luġatî l-faransiyya"
+      ],
+      [
+       "ayna abûka ? Où est ton père ?",
+       "abî fî Faransâ, abî fî l-Maġrib (au Maroc), abî fî s-Siniġâl"
+      ],
+      [
+       "ayna ummuka ? Où est ta mère ?",
+       "ummî fî l-bayt, ummî fî l-ġurfa, ummî fî Bârîs"
+      ],
+      [
+       "a-laka aḫun ? As-tu un frère ?",
+       "naʿam, lî aḫun wâḥidun (oui, j'ai un seul frère)"
+      ],
+      [
+       "a-laka uḫtun ? As-tu une sœur ?",
+       "naʿam, lî uḫtun wâḥidatun"
+      ],
+      [
+       "a-ʿindaka sayyâratun ? As-tu une voiture ?",
+       "naʿam, ʿindî sayyâratun ou lâ, mâ ʿindî sayyâratun"
+      ],
+      [
+       "a-ʿindaka darrâjatun ? As-tu un vélo ?",
+       "lâ, mâ ʿindî darrâjatun"
+      ],
+      [
+       "a-ʿindaka qalamun ? As-tu un crayon ?",
+       "naʿam, ʿindî qalamun"
+      ],
+      [
+       "a-ʿindaka daftarun ? As-tu un cahier ?",
+       "naʿam, ʿindî daftarun"
+      ],
+      [
+       "a-abûka tâjirun ? Ton père est-il commerçant ?",
+       "naʿam, abî tâjirun, ou avec un qualificatif abî tâjirun šahîrun"
+      ],
+      [
+       "min ayna Muḥammadun ? D'où est Muḥammad ?",
+       "Muḥammadun min Faransâ, mina l-Maġrib"
+      ],
+      [
+       "mâ luġatuhu ? Quelle est sa langue ?",
+       "luġatuhu l-urdiyya, luġatuhu l-faransiyya"
+      ],
+      [
+       "ayna abûhu ? Où est son père ?",
+       "abûhu fî l-Kuwayt, fî l-Maġrib, fî l-Jazâʾir"
+      ],
+      [
+       "ayna ummuhu ? Où est sa mère ?",
+       "hiya ayḍan fî l-Jazâʾir"
+      ],
+      [
+       "min ayna Ḥamza ? D'où est Ḥamza ?",
+       "huwa mina l-Yâbân, huwa min Faransâ"
+      ],
+      [
+       "mâ luġatuhu ? Quelle est sa langue ?",
+       "luġatuhu l-inglîziyya (l'anglais)"
+      ],
+      [
+       "ayna abûhu ? Où est son père ?",
+       "abûhu fî l-Yâbân"
+      ],
+      [
+       "ayna Zaynab ? Où est Zaynab ?",
+       "hiya fî l-ʿIrâq, hiya fî Bârîs"
+      ],
+      [
+       "ayna zawjuhâ ? Où est son époux ?",
+       "zawjuhâ fî Faransâ"
+      ],
+      [
+       "a-zawjuhâ mudarrisun ? Son époux est-il enseignant ?",
+       "lâ, huwa muhandisun (non, il est ingénieur)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Dans mâ smuka, la hamza est une hamzat al-waṣl. On fait la liaison et on ne dit pas « mâ ismuka ».",
+      "Pour les personnes, on ne dit pas a-ʿindaka mais a-laka. On répond lî et non ʿindî. Pour une seule sœur, wâḥid passe au féminin : wâḥida.",
+      "Pour les choses, on dit a-ʿindaka. Pour répondre par la négative, on dit mâ ʿindî. Le dialecte maghrébin dit « ma ʿandich » ou « ʿandek », formes proches mais plus « broyées ».",
+      "daftar est un cahier, à ne pas confondre avec kitâb, le livre.",
+      "L'interrogation se fait en mettant la particule a- en tête : a-abûka tâjirun ?",
+      "Quand min est suivi d'un mot avec alif-lâm, on dit mina pour faire la liaison : mina l-Maġrib. Sans article, on dit min Faransâ.",
+      "Dans zawjuhâ, le -hâ montre qu'on parle de l'époux d'une femme."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : -hu ou -hâ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut compléter avec le pronom qui convient : -hu pour huwa (le masculin, al-muḏakkar) ou -hâ pour hiya (le féminin, al-muʾannaṯ)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Pronom"
+     ],
+     "rows": [
+      [
+       "hâḏihi bintun ṭâlibatun, ismuhâ Zaynab. Cette fille est une étudiante, son nom est Zaynab.",
+       "-hâ, on parle d'une fille"
+      ],
+      [
+       "Muḥammadun ṭabîbun wa-bnuhu muhandisun. Muḥammad est médecin et son fils est ingénieur.",
+       "-hu"
+      ],
+      [
+       "hâḏâ r-rajulu tâjirun kabîrun, ismuhu ʿAbdullâhi. Cet homme est un grand commerçant, son nom est ʿAbd Allâh.",
+       "-hu"
+      ],
+      [
+       "Âmina fî l-ġurfati wa-ummuhâ fî l-maṭbaḫi. Âmina est dans la chambre et sa mère dans la cuisine.",
+       "-hâ"
+      ],
+      [
+       "ʿÂʾišatu ṭabîbatun wa-uḫtuhâ mumarriḍatun. ʿÂʾiša est médecin et sa sœur est infirmière.",
+       "-hâ"
+      ],
+      [
+       "ḫaraja Muḥammadun mina l-faṣli wa-ḫaraja maʿahu zamîluhu. Muḥammad est sorti de la classe et son camarade est sorti avec lui.",
+       "-hu (deux fois)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant fait trois remarques :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "On peut maintenant lire sans voyelles : dans hâḏâ r-rajulu tâjirun kabîrun, kabîr est le qualificatif (naʿt) de tâjir.",
+      "ʿAbd Allâh signifie « serviteur d'Allah ». C'est une annexion : ʿabd attend un complément, « serviteur de qui ? ».",
+      "En arabe, il est préférable de commencer la phrase par le verbe. Au lieu de « Muḥammadun ḫaraja », on dit « ḫaraja Muḥammadun »."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercices 3 et 4 : as-tu… ?",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exercice 3 demande cinq questions et réponses positives sur le modèle a-ʿindaka qalamun ? naʿam, ʿindî qalamun. L'exercice 4 demande cinq questions et réponses négatives."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse positive (ex. 3) ou négative (ex. 4)"
+     ],
+     "rows": [
+      [
+       "a-ʿindaka sayyâratun ? As-tu une voiture ?",
+       "naʿam, ʿindî sayyâratun"
+      ],
+      [
+       "a-ʿindaka darrâjatun ? As-tu un vélo ?",
+       "naʿam, ʿindî darrâjatun"
+      ],
+      [
+       "a-ʿindaka ḥaqîbatun ? As-tu un sac, un cartable ?",
+       "naʿam, ʿindî ḥaqîbatun"
+      ],
+      [
+       "a-ʿindaka daftarun ? As-tu un cahier ?",
+       "naʿam, ʿindî daftarun"
+      ],
+      [
+       "a-ʿindaka ʿuṣfûrun ? As-tu un petit oiseau ?",
+       "naʿam, ʿindî ʿuṣfûrun"
+      ],
+      [
+       "a-ʿindaka kitâbun ? As-tu un livre ?",
+       "lâ, mâ ʿindî kitâbun"
+      ],
+      [
+       "a-ʿindaka kalbun ? As-tu un chien ?",
+       "lâ, mâ ʿindî kalbun"
+      ],
+      [
+       "a-ʿindaka kursiyyun ? As-tu une chaise ?",
+       "lâ, mâ ʿindî kursiyyun"
+      ],
+      [
+       "a-ʿindaka mindîlun ? As-tu un mouchoir ?",
+       "lâ, mâ ʿindî mindîlun"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le livre rappelle ensuite, avec le dessin d'une maison, les formes baytun, baytî, baytuka, baytuhu, baytuhâ. L'enseignant estime qu'elles doivent maintenant être bien assimilées."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : annexer les pronoms",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut attacher aux noms les pronoms de la première, deuxième et troisième personne, sur le modèle hâḏâ qalamî, hâḏâ qalamuka, hâḏâ qalamuhu, hâḏâ qalamuhâ. On garde le mot, on enlève la dernière voyelle (le tanwîn) et on ajoute le pronom."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Mon",
+      "Ton",
+      "Son (à lui)",
+      "Son (à elle)"
+     ],
+     "rows": [
+      [
+       "qalamun, crayon",
+       "hâḏâ qalamî",
+       "hâḏâ qalamuka",
+       "hâḏâ qalamuhu",
+       "hâḏâ qalamuhâ"
+      ],
+      [
+       "kitâbun, livre",
+       "hâḏâ kitâbî",
+       "hâḏâ kitâbuka",
+       "hâḏâ kitâbuhu",
+       "hâḏâ kitâbuhâ"
+      ],
+      [
+       "sarîrun, lit",
+       "hâḏâ sarîrî",
+       "hâḏâ sarîruka",
+       "hâḏâ sarîruhu",
+       "hâḏâ sarîruhâ"
+      ],
+      [
+       "ismun, nom",
+       "hâḏâ smî",
+       "hâḏâ smuka",
+       "hâḏâ smuhu",
+       "hâḏâ smuhâ"
+      ],
+      [
+       "mindîlun, mouchoir",
+       "hâḏâ mindîlî",
+       "hâḏâ mindîluka",
+       "hâḏâ mindîluhu",
+       "hâḏâ mindîluhâ"
+      ],
+      [
+       "ibnun, fils",
+       "hâḏâ bnî",
+       "hâḏâ bnuka",
+       "hâḏâ bnuhu",
+       "hâḏâ bnuhâ"
+      ],
+      [
+       "sayyâratun, voiture",
+       "hâḏihi sayyâratî",
+       "hâḏihi sayyâratuka",
+       "hâḏihi sayyâratuhu",
+       "hâḏihi sayyâratuhâ"
+      ],
+      [
+       "miftâḥun, clé",
+       "hâḏâ miftâḥî",
+       "hâḏâ miftâḥuka",
+       "hâḏâ miftâḥuhu",
+       "hâḏâ miftâḥuhâ"
+      ],
+      [
+       "yadun, main",
+       "hâḏihi yadî",
+       "hâḏihi yaduka",
+       "hâḏihi yaduhu",
+       "hâḏihi yaduhâ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Avec hâḏâ, il faut vérifier si le nom est masculin ou féminin. sayyâra porte la tâʾ marbûṭa, on dit donc hâḏihi. yad (la main) est féminin en arabe, on dit aussi hâḏihi. Pour yaduka, on part de yadun, on ajoute -ka et le « un » devient « u »."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 6 : lire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le lâm marque l'appartenance : lî (à moi), laka (à toi), lahu (à lui), lahâ (à elle)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "lî uḫtun wâḥidatun",
+       "J'ai une seule sœur"
+      ],
+      [
+       "a-laka aḫun ? lâ, mâ lî aḫun",
+       "As-tu un frère ? Non, je n'ai pas de frère"
+      ],
+      [
+       "uḫtî lahâ ṭiflun ṣaġîrun",
+       "Ma sœur a un petit enfant"
+      ],
+      [
+       "zamîlî lahu aḫun wa-uḫtun",
+       "Mon camarade a un frère et une sœur"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour la réponse négative à « as-tu un frère ? », on ne dit pas mâ ʿindî mais mâ lî, parce qu'il s'agit d'une personne. Un mot qui finit par « un » est indéfini : aḫun, un frère."
+    },
+    {
+     "type": "p",
+     "text": "Le livre met en évidence la différence dans un encadré : on dit ʿindî kitâbun (j'ai un livre) et lî aḫun (j'ai un frère), on ne dit pas ʿindî aḫun."
+    },
+    {
+     "type": "p",
+     "text": "La leçon reprendra avec l'exercice 7."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "مَا اسْمُكَ؟ اسْمِي فَيْصَلٌ",
+   "tr": "mâ smuka ? ismî Fayṣalun",
+   "fr": "Quel est ton nom ? Mon nom est Fayṣal"
+  },
+  {
+   "ar": "أَنَا مِنَ الْقَاهِرَةِ",
+   "tr": "anâ mina l-qâhirati",
+   "fr": "Je suis du Caire"
+  },
+  {
+   "ar": "أَلَكَ أُخْتٌ؟ نَعَمْ، لِي أُخْتٌ وَاحِدَةٌ",
+   "tr": "a-laka uḫtun ? naʿam, lî uḫtun wâḥidatun",
+   "fr": "As-tu une sœur ? Oui, j'ai une seule sœur"
+  },
+  {
+   "ar": "أَعِنْدَكَ سَيَّارَةٌ؟ لَا، مَا عِنْدِي سَيَّارَةٌ",
+   "tr": "a-ʿindaka sayyâratun ? lâ, mâ ʿindî sayyâratun",
+   "fr": "As-tu une voiture ? Non, je n'ai pas de voiture"
+  },
+  {
+   "ar": "أَبُوهُ فِي الْجَزَائِرِ",
+   "tr": "abûhu fî l-jazâʾiri",
+   "fr": "Son père est en Algérie"
+  },
+  {
+   "ar": "هَذِهِ بِنْتٌ طَالِبَةٌ، اسْمُهَا زَيْنَبُ",
+   "tr": "hâḏihi bintun ṭâlibatun, ismuhâ Zaynabu",
+   "fr": "Cette fille est une étudiante, son nom est Zaynab"
+  },
+  {
+   "ar": "آمِنَةُ فِي الْغُرْفَةِ وَأُمُّهَا فِي الْمَطْبَخِ",
+   "tr": "Âminatu fî l-ġurfati wa-ummuhâ fî l-maṭbaḫi",
+   "fr": "Âmina est dans la chambre et sa mère dans la cuisine"
+  },
+  {
+   "ar": "عَائِشَةُ طَبِيبَةٌ وَأُخْتُهَا مُمَرِّضَةٌ",
+   "tr": "ʿÂʾišatu ṭabîbatun wa-uḫtuhâ mumarriḍatun",
+   "fr": "ʿÂʾiša est médecin et sa sœur infirmière"
+  },
+  {
+   "ar": "خَرَجَ مُحَمَّدٌ مِنَ الْفَصْلِ وَخَرَجَ مَعَهُ زَمِيلُهُ",
+   "tr": "ḫaraja Muḥammadun mina l-faṣli wa-ḫaraja maʿahu zamîluhu",
+   "fr": "Muḥammad est sorti de la classe et son camarade est sorti avec lui"
+  },
+  {
+   "ar": "هَذِهِ يَدِي، هَذِهِ يَدُكَ",
+   "tr": "hâḏihi yadî, hâḏihi yaduka",
+   "fr": "Ceci est ma main, ceci est ta main"
+  },
+  {
+   "ar": "أُخْتِي لَهَا طِفْلٌ صَغِيرٌ",
+   "tr": "uḫtî lahâ ṭiflun ṣaġîrun",
+   "fr": "Ma sœur a un petit enfant"
+  },
+  {
+   "ar": "عِنْدِي كِتَابٌ، لِي أَخٌ",
+   "tr": "ʿindî kitâbun, lî aḫun",
+   "fr": "J'ai un livre, j'ai un frère"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-muḏakkar",
+   "ar": "الْمُذَكَّر",
+   "fr": "le masculin"
+  },
+  {
+   "term": "al-muʾannaṯ",
+   "ar": "الْمُؤَنَّث",
+   "fr": "le féminin"
+  },
+  {
+   "term": "ʿindî",
+   "ar": "عِنْدِي",
+   "fr": "j'ai (pour une chose)"
+  },
+  {
+   "term": "lî",
+   "ar": "لِي",
+   "fr": "j'ai (pour une personne), à moi"
+  },
+  {
+   "term": "daftar",
+   "ar": "دَفْتَر",
+   "fr": "cahier"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَة",
+   "fr": "sac, cartable, bagage"
+  },
+  {
+   "term": "ʿuṣfûr",
+   "ar": "عُصْفُور",
+   "fr": "petit oiseau"
+  },
+  {
+   "term": "kalb",
+   "ar": "كَلْب",
+   "fr": "chien"
+  },
+  {
+   "term": "kursiyy",
+   "ar": "كُرْسِيّ",
+   "fr": "chaise"
+  },
+  {
+   "term": "mindîl",
+   "ar": "مِنْدِيل",
+   "fr": "mouchoir"
+  },
+  {
+   "term": "miftâḥ",
+   "ar": "مِفْتَاح",
+   "fr": "clé"
+  },
+  {
+   "term": "yad",
+   "ar": "يَد",
+   "fr": "main (féminin)"
+  },
+  {
+   "term": "maṭbaḫ",
+   "ar": "مَطْبَخ",
+   "fr": "cuisine"
+  },
+  {
+   "term": "mumarriḍa",
+   "ar": "مُمَرِّضَة",
+   "fr": "infirmière"
+  },
+  {
+   "term": "ṭifl",
+   "ar": "طِفْل",
+   "fr": "enfant"
+  }
+ ],
+ "keyPoints": [
+  "Pour une chose, on dit ʿindî (j'ai) et mâ ʿindî (je n'ai pas). Pour une personne, on dit lî et mâ lî.",
+  "Pour attacher un pronom, on retire le tanwîn et on ajoute -î, -ka, -ki, -hu ou -hâ.",
+  "Avec un nom féminin (sayyâra, yad), le démonstratif est hâḏihi.",
+  "min devient mina devant l'article : mina l-Maġrib.",
+  "L'enseignant recommande de commencer la phrase par le verbe : ḫaraja Muḥammadun."
+ ],
+ "cards": [
+  {
+   "term": "daftar",
+   "ar": "دَفْتَر",
+   "fr": "cahier"
+  },
+  {
+   "term": "mindîl",
+   "ar": "مِنْدِيل",
+   "fr": "mouchoir"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَة",
+   "fr": "sac, cartable, bagage"
+  },
+  {
+   "term": "hâḏihi yadî, hâḏihi yaduka",
+   "ar": "هَذِهِ يَدِي، هَذِهِ يَدُكَ",
+   "fr": "Ceci est ma main, ceci est ta main"
+  },
+  {
+   "term": "ḫaraja Muḥammadun mina l-faṣli wa-ḫaraja maʿahu zamîluhu",
+   "ar": "خَرَجَ مُحَمَّدٌ مِنَ الْفَصْلِ وَخَرَجَ مَعَهُ زَمِيلُهُ",
+   "fr": "Muḥammad est sorti de la classe et son camarade est sorti avec lui"
+  },
+  {
+   "term": "anâ mina l-qâhirati",
+   "ar": "أَنَا مِنَ الْقَاهِرَةِ",
+   "fr": "Je suis du Caire"
+  },
+  {
+   "term": "abûhu fî l-jazâʾiri",
+   "ar": "أَبُوهُ فِي الْجَزَائِرِ",
+   "fr": "Son père est en Algérie"
+  },
+  {
+   "term": "al-muʾannaṯ",
+   "ar": "الْمُؤَنَّث",
+   "fr": "le féminin"
+  },
+  {
+   "term": "a-ʿindaka sayyâratun ? lâ, mâ ʿindî sayyâratun",
+   "ar": "أَعِنْدَكَ سَيَّارَةٌ؟ لَا، مَا عِنْدِي سَيَّارَةٌ",
+   "fr": "As-tu une voiture ? Non, je n'ai pas de voiture"
+  },
+  {
+   "term": "ʿuṣfûr",
+   "ar": "عُصْفُور",
+   "fr": "petit oiseau"
+  },
+  {
+   "term": "al-muḏakkar",
+   "ar": "الْمُذَكَّر",
+   "fr": "le masculin"
+  },
+  {
+   "term": "ṭifl",
+   "ar": "طِفْل",
+   "fr": "enfant"
+  },
+  {
+   "term": "uḫtî lahâ ṭiflun ṣaġîrun",
+   "ar": "أُخْتِي لَهَا طِفْلٌ صَغِيرٌ",
+   "fr": "Ma sœur a un petit enfant"
+  },
+  {
+   "term": "mâ smuka ? ismî Fayṣalun",
+   "ar": "مَا اسْمُكَ؟ اسْمِي فَيْصَلٌ",
+   "fr": "Quel est ton nom ? Mon nom est Fayṣal"
+  },
+  {
+   "term": "maṭbaḫ",
+   "ar": "مَطْبَخ",
+   "fr": "cuisine"
+  },
+  {
+   "term": "kalb",
+   "ar": "كَلْب",
+   "fr": "chien"
+  },
+  {
+   "term": "ʿindî",
+   "ar": "عِنْدِي",
+   "fr": "j'ai (pour une chose)"
+  },
+  {
+   "term": "ʿindî kitâbun, lî aḫun",
+   "ar": "عِنْدِي كِتَابٌ، لِي أَخٌ",
+   "fr": "J'ai un livre, j'ai un frère"
+  },
+  {
+   "term": "kursiyy",
+   "ar": "كُرْسِيّ",
+   "fr": "chaise"
+  },
+  {
+   "term": "yad",
+   "ar": "يَد",
+   "fr": "main (féminin)"
+  },
+  {
+   "term": "ʿÂʾišatu ṭabîbatun wa-uḫtuhâ mumarriḍatun",
+   "ar": "عَائِشَةُ طَبِيبَةٌ وَأُخْتُهَا مُمَرِّضَةٌ",
+   "fr": "ʿÂʾiša est médecin et sa sœur infirmière"
+  },
+  {
+   "term": "miftâḥ",
+   "ar": "مِفْتَاح",
+   "fr": "clé"
+  },
+  {
+   "term": "a-laka uḫtun ? naʿam, lî uḫtun wâḥidatun",
+   "ar": "أَلَكَ أُخْتٌ؟ نَعَمْ، لِي أُخْتٌ وَاحِدَةٌ",
+   "fr": "As-tu une sœur ? Oui, j'ai une seule sœur"
+  },
+  {
+   "term": "Âminatu fî l-ġurfati wa-ummuhâ fî l-maṭbaḫi",
+   "ar": "آمِنَةُ فِي الْغُرْفَةِ وَأُمُّهَا فِي الْمَطْبَخِ",
+   "fr": "Âmina est dans la chambre et sa mère dans la cuisine"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "كُرْسِيّ",
+   "choices": [
+    "le féminin",
+    "j'ai (pour une chose)",
+    "petit oiseau",
+    "chaise"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذِهِ بِنْتٌ طَالِبَةٌ، اسْمُهَا زَيْنَبُ",
+   "choices": [
+    "Cette fille est une étudiante, son nom est Zaynab",
+    "Quel est ton nom ? Mon nom est Fayṣal",
+    "As-tu une sœur ? Oui, j'ai une seule sœur",
+    "Âmina est dans la chambre et sa mère dans la cuisine"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "عِنْدِي",
+   "choices": [
+    "clé",
+    "chien",
+    "main (féminin)",
+    "j'ai (pour une chose)"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "عَائِشَةُ طَبِيبَةٌ وَأُخْتُهَا مُمَرِّضَةٌ",
+   "choices": [
+    "Quel est ton nom ? Mon nom est Fayṣal",
+    "Ceci est ma main, ceci est ta main",
+    "J'ai un livre, j'ai un frère",
+    "ʿÂʾiša est médecin et sa sœur infirmière"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "آمِنَةُ فِي الْغُرْفَةِ وَأُمُّهَا فِي الْمَطْبَخِ",
+   "choices": [
+    "As-tu une voiture ? Non, je n'ai pas de voiture",
+    "Âmina est dans la chambre et sa mère dans la cuisine",
+    "As-tu une sœur ? Oui, j'ai une seule sœur",
+    "Muḥammad est sorti de la classe et son camarade est sorti avec lui"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Ma sœur a un petit enfant",
+   "choices": [
+    "هَذِهِ يَدِي، هَذِهِ يَدُكَ",
+    "عِنْدِي كِتَابٌ، لِي أَخٌ",
+    "مَا اسْمُكَ؟ اسْمِي فَيْصَلٌ",
+    "أُخْتِي لَهَا طِفْلٌ صَغِيرٌ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Je suis du Caire",
+   "choices": [
+    "عِنْدِي كِتَابٌ، لِي أَخٌ",
+    "هَذِهِ يَدِي، هَذِهِ يَدُكَ",
+    "أَبُوهُ فِي الْجَزَائِرِ",
+    "أَنَا مِنَ الْقَاهِرَةِ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "sac, cartable, bagage",
+   "choices": [
+    "كُرْسِيّ",
+    "حَقِيبَة",
+    "يَد",
+    "عُصْفُور"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "uḫtî lahâ ṭiflun ṣaġîrun",
+   "choices": [
+    "هَذِهِ يَدِي، هَذِهِ يَدُكَ",
+    "أُخْتِي لَهَا طِفْلٌ صَغِيرٌ",
+    "عِنْدِي كِتَابٌ، لِي أَخٌ",
+    "مَا اسْمُكَ؟ اسْمِي فَيْصَلٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "abûhu fî l-jazâʾiri",
+   "choices": [
+    "أَبُوهُ فِي الْجَزَائِرِ",
+    "مَا اسْمُكَ؟ اسْمِي فَيْصَلٌ",
+    "أَنَا مِنَ الْقَاهِرَةِ",
+    "عِنْدِي كِتَابٌ، لِي أَخٌ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "anâ mina l-qâhirati",
+   "choices": [
+    "أُخْتِي لَهَا طِفْلٌ صَغِيرٌ",
+    "عِنْدِي كِتَابٌ، لِي أَخٌ",
+    "أَنَا مِنَ الْقَاهِرَةِ",
+    "أَبُوهُ فِي الْجَزَائِرِ"
+   ],
+   "answer": 2
+  }
+ ]
+}

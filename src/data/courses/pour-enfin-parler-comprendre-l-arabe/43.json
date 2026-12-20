@@ -1,0 +1,757 @@
+{
+ "n": 43,
+ "slug": "cours-17-l-accord-avec-le-pluriel-des-non-doues-de-raison",
+ "title": "Cours 17 : l'accord avec le pluriel des non doués de raison",
+ "summary": "La leçon 17 du tome 1 de Médine prolonge la précédente. Après une révision des démonstratifs, l'enseignant montre que l'adjectif et le khabar qui se rapportent à un pluriel de non doués de raison se mettent au féminin singulier : al-abwâbu maftûḥatun. Le texte et quatre exercices font travailler cet accord et les pluriels des mots déjà vus.",
+ "sections": [
+  {
+   "title": "Révision des démonstratifs",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant fait traduire des phrases pour revoir la leçon 16 (asmâʾ al-ishâra li-l-qarîb wa li-l-baʿîd, les démonstratifs de proximité et d'éloignement)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Arabe"
+     ],
+     "rows": [
+      [
+       "Celui-ci est un étudiant (proche)",
+       "هَذَا طَالِبٌ"
+      ],
+      [
+       "Ce sont des étudiants (proches)",
+       "هَؤُلَاءِ طُلَّابٌ"
+      ],
+      [
+       "Ce sont des étudiantes (proches)",
+       "هَؤُلَاءِ طَالِبَاتٌ"
+      ],
+      [
+       "Celui-là est un étudiant (éloigné)",
+       "ذَلِكَ طَالِبٌ"
+      ],
+      [
+       "Celle-là est une étudiante (éloignée)",
+       "تِلْكَ طَالِبَةٌ"
+      ],
+      [
+       "Ce sont des étudiants (éloignés)",
+       "أُولَئِكَ طُلَّابٌ"
+      ],
+      [
+       "Ce sont des étudiantes (éloignées)",
+       "أُولَئِكَ طَالِبَاتٌ"
+      ],
+      [
+       "C'est un livre (proche)",
+       "هَذَا كِتَابٌ"
+      ],
+      [
+       "Ce sont des livres (proches)",
+       "هَذِهِ كُتُبٌ"
+      ],
+      [
+       "Ce sont des livres (éloignés)",
+       "تِلْكَ كُتُبٌ"
+      ],
+      [
+       "Ce sont des maisons (éloignées)",
+       "تِلْكَ بُيُوتٌ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour un pluriel d'objets, on garde la marque du féminin singulier, que les objets soient proches ou éloignés."
+    }
+   ]
+  },
+  {
+   "title": "Le texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "أَبْوَابُ الْمَسْجِدِ مَفْتُوحَةٌ.",
+       "abwâbu l-masjidi maftûḥatun.",
+       "Les portes de la mosquée sont ouvertes."
+      ],
+      [
+       "لِمَنْ هَذِهِ الْبُيُوتُ الْجَدِيدَةُ؟ هِيَ لِمُدِيرِ الشَّرِكَةِ.",
+       "liman hâdhihi l-buyûtu l-jadîda ? hiya li-mudîri sh-sharika.",
+       "À qui sont ces nouvelles maisons ? Elles sont au directeur de l'entreprise."
+      ],
+      [
+       "النُّجُومُ جَمِيلَةٌ.",
+       "an-nujûmu jamîlatun.",
+       "Les étoiles sont belles."
+      ],
+      [
+       "هَذِهِ الدُّرُوسُ سَهْلَةٌ.",
+       "hâdhihi d-durûsu sahlatun.",
+       "Ces cours sont faciles."
+      ],
+      [
+       "فِي الْهِنْدِ لُغَاتٌ كَثِيرَةٌ.",
+       "fi l-hindi lughâtun kathîra.",
+       "En Inde, il y a beaucoup de langues."
+      ],
+      [
+       "أَيْنَ الْكُتُبُ الْجَدِيدَةُ؟ هِيَ فِي الْمَكْتَبَةِ.",
+       "ayna l-kutubu l-jadîda ? hiya fi l-maktaba.",
+       "Où sont les nouveaux livres ? Ils sont dans la maktaba."
+      ],
+      [
+       "تِلْكَ السُّرُرُ مَكْسُورَةٌ.",
+       "tilka s-sururu maksûratun.",
+       "Ces lits-là sont cassés."
+      ],
+      [
+       "السَّاعَةُ الْيَابَانِيَّةُ رَخِيصَةٌ.",
+       "as-sâʿatu l-yâbâniyya rakhîṣa.",
+       "La montre japonaise est bon marché."
+      ],
+      [
+       "هَذِهِ الْحَمِيرُ لِلْفَلَّاحِ.",
+       "hâdhihi l-ḥamîru li-l-fallâḥ.",
+       "Ces ânes sont au paysan."
+      ],
+      [
+       "أَيْنَ كُتُبُكُنَّ يَا أَخَوَاتُ؟ هِيَ فِي الْفَصْلِ.",
+       "ayna kutubukunna yâ akhawât ? hiya fi l-faṣl.",
+       "Où sont vos livres, ô sœurs ? Ils sont dans la classe."
+      ],
+      [
+       "هَذِهِ كُتُبِي وَتِلْكَ كُتُبُ أُخْتِي.",
+       "hâdhihi kutubî wa tilka kutubu ukhtî.",
+       "Ce sont mes livres, et ceux-là sont les livres de ma sœur."
+      ],
+      [
+       "هَذِهِ مَكَاتِبُ الطُّلَّابِ.",
+       "hâdhihi makâtibu ṭ-ṭullâb.",
+       "Ce sont les bureaux des étudiants."
+      ],
+      [
+       "فِي هَذَا الشَّارِعِ فَنَادِقُ كَبِيرَةٌ.",
+       "fî hâdhâ sh-shâriʿi fanâdiqu kabîra.",
+       "Dans cette rue, il y a de grands hôtels."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données au fil du texte :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Abwâbu l-masjidi est une construction muḍâf, muḍâf ilayhi : les portes de quoi ? D'où la kasra sur al-masjidi.",
+      "Li marque l'appartenance : li-mudîri sh-sharika, « au directeur de l'entreprise ».",
+      "Durûs est le pluriel de dars.",
+      "Tilka s-sururu désigne plusieurs lits éloignés.",
+      "Rakhîṣ signifie « peu coûteux ». L'enseignant note qu'on dit aussi rakhîṣ en darija.",
+      "Al-fallâḥ est le paysan.",
+      "Kutubukunna : quand on s'adresse à un groupe de femmes, on emploie le nûn avec chadda et fatha. Pour des hommes, on dirait kutubukum. Al-faṣl est la classe."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : répondre aux questions",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "أَيْنَ الْكُتُبُ الْجَدِيدَةُ؟",
+       "هِيَ فِي الْمَكْتَبَةِ."
+      ],
+      [
+       "لِمَنْ هَذِهِ الْبُيُوتُ الْجَدِيدَةُ؟",
+       "هِيَ لِمُدِيرِ الشَّرِكَةِ."
+      ],
+      [
+       "أَأَبْوَابُ السَّيَّارَةِ مَفْتُوحَةٌ؟ (Les portes de la voiture sont-elles ouvertes ?)",
+       "لَا، هِيَ مُغْلَقَةٌ. (Non, elles sont fermées.)"
+      ],
+      [
+       "أَيْنَ أَقْلَامُ الْمُدَرِّسِ؟",
+       "هِيَ فِي الْحَقِيبَةِ. (Ils sont dans le cartable.)"
+      ],
+      [
+       "أَيْنَ الْكِلَابُ؟",
+       "هِيَ فِي الشَّارِعِ. (Ils sont dans la rue.)"
+      ],
+      [
+       "أَيْنَ الْحَمِيرُ؟",
+       "هِيَ فِي الْحُقُولِ. (Ils sont dans les champs.)"
+      ],
+      [
+       "أَيْنَ كُتُبُكِ يَا مَرْيَمُ؟",
+       "هِيَ فِي الْفَصْلِ."
+      ],
+      [
+       "أَيْنَ دَفَاتِرُ الطُّلَّابِ؟",
+       "هِيَ فِي مَكَاتِبِهِمْ. (Ils sont sur leurs bureaux.)"
+      ],
+      [
+       "أَيْنَ الْفَنَادِقُ؟",
+       "هِيَ أَمَامَ الْمَسْجِدِ. (Ils sont devant la mosquée.)"
+      ],
+      [
+       "لِمَنْ هَذِهِ الْأَقْلَامُ الْجَدِيدَةُ؟",
+       "هِيَ لِلْمُدِيرِ. (Ils sont au directeur.)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Dans la troisième question, le a initial est l'istifhâm. Maftûḥ signifie « ouvert » et mughlaq « fermé ».",
+      "Al-ḥaqîba (le cartable, le sac) est un mot nouveau. Après fî, ḥarf jarr, il prend une kasra.",
+      "Dans kutubuki yâ Maryam, on s'adresse à une seule femme.",
+      "Amâma (devant), comme khalfa (derrière), est un complément circonstanciel de lieu. Le mot qui suit prend une kasra, comme après un muḍâf."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : mettre le mubtadaʾ au pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant part de l'exemple الْبَابُ مَفْتُوحٌ. Bâb est masculin (on dit hâdhâ l-bâb), donc l'adjectif est au masculin. Au pluriel, abwâb est un pluriel de non doués de raison. L'adjectif prend donc la marque du féminin singulier : الْأَبْوَابُ مَفْتُوحَةٌ."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "هَذَا قَلَمٌ جَدِيدٌ",
+       "هَذِهِ أَقْلَامٌ جَدِيدَةٌ"
+      ],
+      [
+       "النَّجْمُ جَمِيلٌ",
+       "النُّجُومُ جَمِيلَةٌ"
+      ],
+      [
+       "ذَلِكَ كِتَابٌ قَدِيمٌ",
+       "تِلْكَ كُتُبٌ قَدِيمَةٌ"
+      ],
+      [
+       "ذَلِكَ الْبَيْتُ جَمِيلٌ",
+       "تِلْكَ الْبُيُوتُ جَمِيلَةٌ"
+      ],
+      [
+       "هَذَا الدَّرْسُ سَهْلٌ",
+       "هَذِهِ الدُّرُوسُ سَهْلَةٌ"
+      ],
+      [
+       "ذَلِكَ الْجَبَلُ بَعِيدٌ",
+       "تِلْكَ الْجِبَالُ بَعِيدَةٌ"
+      ],
+      [
+       "هَذَا الْمَكْتَبُ مَكْسُورٌ",
+       "هَذِهِ الْمَكَاتِبُ مَكْسُورَةٌ"
+      ],
+      [
+       "هَذَا مَسْجِدٌ جَمِيلٌ",
+       "هَذِهِ الْمَسَاجِدُ جَمِيلَةٌ"
+      ],
+      [
+       "هَذِهِ السَّاعَةُ رَخِيصَةٌ",
+       "هَذِهِ السَّاعَاتُ رَخِيصَةٌ"
+      ],
+      [
+       "تِلْكَ الطَّائِرَةُ كَبِيرَةٌ",
+       "تِلْكَ الطَّائِرَاتُ كَبِيرَةٌ"
+      ],
+      [
+       "هَذَا طَالِبٌ جَدِيدٌ",
+       "هَؤُلَاءِ طُلَّابٌ جُدُدٌ"
+      ],
+      [
+       "هَذَا النَّهْرُ كَبِيرٌ",
+       "هَذِهِ الْأَنْهَارُ كَبِيرَةٌ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans tous ces cas, la marque reste celle du féminin singulier, jamais celle du féminin pluriel. Pour les doués de raison (étudiants, hommes), on emploie hâʾulâʾi ou ulâʾika et le pluriel de l'adjectif : jududun, ʿulamâʾu kibârun. ʿÂlim signifie « savant » et a pour pluriel ʿulamâʾ. Kibâr est le pluriel de kabîr."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : compléter par le khabar",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "الْبَيْتُ جَمِيلٌ",
+       "La maison est belle."
+      ],
+      [
+       "النُّجُومُ بَعِيدَةٌ",
+       "Les étoiles sont loin."
+      ],
+      [
+       "الْبَابُ مَكْسُورٌ",
+       "La porte est cassée (au masculin, car bâb est masculin)."
+      ],
+      [
+       "الْقَلَمُ رَخِيصٌ",
+       "Le stylo est peu cher."
+      ],
+      [
+       "الْبُيُوتُ كَبِيرَةٌ",
+       "Les maisons sont grandes."
+      ],
+      [
+       "الْأَبْوَابُ مَفْتُوحَةٌ",
+       "Les portes sont ouvertes."
+      ],
+      [
+       "السَّيَّارَاتُ سَرِيعَةٌ",
+       "Les voitures sont rapides."
+      ],
+      [
+       "الْمِنْدِيلُ صَغِيرٌ",
+       "Le mouchoir est petit."
+      ],
+      [
+       "الْفَنَادِقُ كَثِيرَةٌ",
+       "Les hôtels sont nombreux."
+      ],
+      [
+       "الطُّلَّابُ جُدُدٌ",
+       "Les étudiants sont nouveaux."
+      ],
+      [
+       "الْقُمْصَانُ وَسِخَةٌ",
+       "Les chemises sont sales."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour un pluriel de non doués de raison, le khabar prend la marque du féminin : sarîʿ devient sarîʿa, kathîr devient kathîra, wasikh devient wasikha."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : donner le pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant demande d'apprendre ces mots par cœur, au singulier et au pluriel."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "بَابٌ",
+       "أَبْوَابٌ",
+       "porte"
+      ],
+      [
+       "بَيْتٌ",
+       "بُيُوتٌ",
+       "maison"
+      ],
+      [
+       "نَجْمٌ",
+       "نُجُومٌ",
+       "étoile"
+      ],
+      [
+       "قَلَمٌ",
+       "أَقْلَامٌ",
+       "crayon, stylo"
+      ],
+      [
+       "حِمَارٌ",
+       "حَمِيرٌ ou حُمُرٌ",
+       "âne (les deux pluriels sont acceptés)"
+      ],
+      [
+       "سَرِيرٌ",
+       "سُرُرٌ",
+       "lit"
+      ],
+      [
+       "نَهْرٌ",
+       "أَنْهَارٌ",
+       "rivière"
+      ],
+      [
+       "سَيَّارَةٌ",
+       "سَيَّارَاتٌ",
+       "voiture"
+      ],
+      [
+       "كَلْبٌ",
+       "كِلَابٌ",
+       "chien"
+      ],
+      [
+       "طَائِرَةٌ",
+       "طَائِرَاتٌ",
+       "avion"
+      ],
+      [
+       "دَرْسٌ",
+       "دُرُوسٌ",
+       "cours, leçon"
+      ],
+      [
+       "كِتَابٌ",
+       "كُتُبٌ",
+       "livre"
+      ],
+      [
+       "قَمِيصٌ",
+       "قُمْصَانٌ",
+       "chemise (qamîṣ)"
+      ],
+      [
+       "دَرَّاجَةٌ",
+       "دَرَّاجَاتٌ",
+       "vélo"
+      ],
+      [
+       "حَقْلٌ",
+       "حُقُولٌ",
+       "champ"
+      ],
+      [
+       "جَبَلٌ",
+       "جِبَالٌ",
+       "montagne"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Les mots nouveaux du livre sont sharika (entreprise, société) et rakhîṣ (peu coûteux, pas cher)."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant conseille d'accumuler du vocabulaire : plus on connaît de mots, plus on comprend facilement les discours et les exhortations en arabe."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "الْأَبْوَابُ مَفْتُوحَةٌ",
+   "tr": "al-abwâbu maftûḥatun",
+   "fr": "Les portes sont ouvertes"
+  },
+  {
+   "ar": "هَذِهِ أَقْلَامٌ جَدِيدَةٌ",
+   "tr": "hâdhihi aqlâmun jadîdatun",
+   "fr": "Ce sont de nouveaux stylos"
+  },
+  {
+   "ar": "تِلْكَ الْبُيُوتُ جَمِيلَةٌ",
+   "tr": "tilka l-buyûtu jamîlatun",
+   "fr": "Ces maisons-là sont belles"
+  },
+  {
+   "ar": "هِيَ مُغْلَقَةٌ",
+   "tr": "hiya mughlaqatun",
+   "fr": "Elles sont fermées"
+  },
+  {
+   "ar": "هِيَ أَمَامَ الْمَسْجِدِ",
+   "tr": "hiya amâma l-masjidi",
+   "fr": "Ils sont devant la mosquée"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "khabar",
+   "ar": "خَبَر",
+   "fr": "attribut, information donnée sur le mubtadaʾ"
+  },
+  {
+   "term": "maftûḥ / mughlaq",
+   "ar": "مَفْتُوح / مُغْلَق",
+   "fr": "ouvert / fermé"
+  },
+  {
+   "term": "sharika",
+   "ar": "شَرِكَة",
+   "fr": "entreprise, société"
+  },
+  {
+   "term": "rakhîṣ",
+   "ar": "رَخِيص",
+   "fr": "peu coûteux, pas cher"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَة",
+   "fr": "cartable, sac"
+  },
+  {
+   "term": "fallâḥ",
+   "ar": "فَلَّاح",
+   "fr": "paysan"
+  },
+  {
+   "term": "ʿâlim / ʿulamâʾ",
+   "ar": "عَالِم / عُلَمَاء",
+   "fr": "savant / savants"
+  },
+  {
+   "term": "wasikh",
+   "ar": "وَسِخ",
+   "fr": "sale"
+  }
+ ],
+ "keyPoints": [
+  "L'adjectif ou le khabar d'un pluriel de non doués de raison se met au féminin singulier : al-buyûtu jamîlatun.",
+  "On ne passe pas au féminin pluriel, seulement au féminin singulier.",
+  "Pour les doués de raison, on garde le pluriel : ṭullâbun jududun, ʿulamâʾu kibârun.",
+  "Il faut apprendre chaque nom avec son pluriel, car les pluriels sont souvent irréguliers."
+ ],
+ "cards": [
+  {
+   "term": "mughlaq",
+   "ar": "مُغْلَق",
+   "fr": "fermé"
+  },
+  {
+   "term": "ʿulamâʾ",
+   "ar": "عُلَمَاء",
+   "fr": "savants"
+  },
+  {
+   "term": "hâdhihi aqlâmun jadîdatun",
+   "ar": "هَذِهِ أَقْلَامٌ جَدِيدَةٌ",
+   "fr": "Ce sont de nouveaux stylos"
+  },
+  {
+   "term": "hiya mughlaqatun",
+   "ar": "هِيَ مُغْلَقَةٌ",
+   "fr": "Elles sont fermées"
+  },
+  {
+   "term": "sharika",
+   "ar": "شَرِكَة",
+   "fr": "entreprise, société"
+  },
+  {
+   "term": "tilka l-buyûtu jamîlatun",
+   "ar": "تِلْكَ الْبُيُوتُ جَمِيلَةٌ",
+   "fr": "Ces maisons-là sont belles"
+  },
+  {
+   "term": "wasikh",
+   "ar": "وَسِخ",
+   "fr": "sale"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَة",
+   "fr": "cartable, sac"
+  },
+  {
+   "term": "al-abwâbu maftûḥatun",
+   "ar": "الْأَبْوَابُ مَفْتُوحَةٌ",
+   "fr": "Les portes sont ouvertes"
+  },
+  {
+   "term": "ʿâlim",
+   "ar": "عَالِم",
+   "fr": "savant"
+  },
+  {
+   "term": "khabar",
+   "ar": "خَبَر",
+   "fr": "attribut, information donnée sur le mubtadaʾ"
+  },
+  {
+   "term": "hiya amâma l-masjidi",
+   "ar": "هِيَ أَمَامَ الْمَسْجِدِ",
+   "fr": "Ils sont devant la mosquée"
+  },
+  {
+   "term": "fallâḥ",
+   "ar": "فَلَّاح",
+   "fr": "paysan"
+  },
+  {
+   "term": "rakhîṣ",
+   "ar": "رَخِيص",
+   "fr": "peu coûteux, pas cher"
+  },
+  {
+   "term": "maftûḥ",
+   "ar": "مَفْتُوح",
+   "fr": "ouvert"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "خَبَر",
+   "choices": [
+    "cartable, sac",
+    "entreprise, société",
+    "savant",
+    "attribut, information donnée sur le mubtadaʾ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَفْتُوح",
+   "choices": [
+    "ouvert",
+    "peu coûteux, pas cher",
+    "savants",
+    "paysan"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "شَرِكَة",
+   "choices": [
+    "paysan",
+    "ouvert",
+    "entreprise, société",
+    "savant"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "هِيَ مُغْلَقَةٌ",
+   "choices": [
+    "cartable, sac",
+    "sale",
+    "Elles sont fermées",
+    "peu coûteux, pas cher"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "عَالِم",
+   "choices": [
+    "ouvert",
+    "savant",
+    "paysan",
+    "peu coûteux, pas cher"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "peu coûteux, pas cher",
+   "choices": [
+    "خَبَر",
+    "عُلَمَاء",
+    "عَالِم",
+    "رَخِيص"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Ces maisons-là sont belles",
+   "choices": [
+    "مَفْتُوح",
+    "خَبَر",
+    "تِلْكَ الْبُيُوتُ جَمِيلَةٌ",
+    "رَخِيص"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Elles sont fermées",
+   "choices": [
+    "عُلَمَاء",
+    "هِيَ مُغْلَقَةٌ",
+    "شَرِكَة",
+    "رَخِيص"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "hiya amâma l-masjidi",
+   "choices": [
+    "الْأَبْوَابُ مَفْتُوحَةٌ",
+    "هِيَ أَمَامَ الْمَسْجِدِ",
+    "هَذِهِ أَقْلَامٌ جَدِيدَةٌ",
+    "تِلْكَ الْبُيُوتُ جَمِيلَةٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "tilka l-buyûtu jamîlatun",
+   "choices": [
+    "هَذِهِ أَقْلَامٌ جَدِيدَةٌ",
+    "هِيَ أَمَامَ الْمَسْجِدِ",
+    "تِلْكَ الْبُيُوتُ جَمِيلَةٌ",
+    "الْأَبْوَابُ مَفْتُوحَةٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "hâdhihi aqlâmun jadîdatun",
+   "choices": [
+    "الْأَبْوَابُ مَفْتُوحَةٌ",
+    "هِيَ أَمَامَ الْمَسْجِدِ",
+    "تِلْكَ الْبُيُوتُ جَمِيلَةٌ",
+    "هَذِهِ أَقْلَامٌ جَدِيدَةٌ"
+   ],
+   "answer": 3
+  }
+ ]
+}

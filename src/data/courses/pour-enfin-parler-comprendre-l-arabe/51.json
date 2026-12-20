@@ -1,0 +1,637 @@
+{
+ "n": 51,
+ "slug": "cours-21-1-2-mon-ecole-et-nombres-de-3-a-10",
+ "title": "Cours 21 (1/2) : mon école et les nombres de 3 à 10",
+ "summary": "L'enseignant révise la règle du numéral de 3 à 10, qui prend le genre opposé à celui du dénombré. Il lit et traduit ensuite le texte de la leçon 21, « Madrasatî » (mon école), écrit sans voyelles, en relevant les pronoms suffixes, le duel et l'accord du qualificatif. Il corrige enfin le premier exercice, douze questions sur le texte.",
+ "sections": [
+  {
+   "title": "Révision : le numéral de 3 à 10",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La leçon 20 portait sur le numéral (al-ʿadad) de 3 à 10. La règle est l'inverse du français pour le genre :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "si le dénombré (al-maʿdûd) est masculin, le numéral est au féminin, avec la tâʾ marbûṭa.",
+      "si le dénombré est féminin, le numéral est au masculin, sans tâʾ marbûṭa."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "De 3 à 10, le dénombré se met au pluriel. Ce qui vient au-delà de 10 sera vu plus tard."
+    },
+    {
+     "type": "p",
+     "text": "Dans une phrase, le numéral suivi du dénombré fonctionne comme un complément du nom (muḍâf, muḍâf ilayhi). Le numéral perd son tanwîn et le dénombré est majrûr, avec une kasra ou un tanwîn de kasra :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Dénombré",
+      "Genre",
+      "Exemple"
+     ],
+     "rows": [
+      [
+       "ṭâlib, pluriel ṭullâb (étudiant)",
+       "masculin",
+       "ṯalâṯatu ṭullâbin, ḫamsatu ṭullâbin"
+      ],
+      [
+       "kitâb, pluriel kutub (livre)",
+       "masculin",
+       "ṯamâniyatu kutubin"
+      ],
+      [
+       "ṭâliba, pluriel ṭâlibât (étudiante)",
+       "féminin",
+       "ṯalâṯu ṭâlibâtin"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant redemande aussi trois mots de la leçon précédente : muḫtalif (différent), Ûrubbâ (Europe), râkib (passager). Il conseille de s'entraîner à deux à traduire du français vers l'arabe, sens plus difficile et plus utile que l'inverse."
+    }
+   ]
+  },
+  {
+   "title": "Lire un texte sans voyelles",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le texte de la leçon 21 n'a aucune voyelle. Trouver les terminaisons est le but de la grammaire arabe."
+    },
+    {
+     "type": "p",
+     "text": "À force de voir les mêmes lettres, le cerveau reconnaît le mot sans voyelles. Devant m-d-r-s, on sait qu'il s'agit de madrasa et on ne lit pas « mudrisa ». Lire beaucoup de textes, d'abord vocalisés, est l'un des meilleurs exercices, et le Coran est le meilleur texte pour cela."
+    }
+   ]
+  },
+  {
+   "title": "Le pronom possessif de la 1re personne",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le titre, madrasatî, signifie « mon école ». Le yâʾ final indique la possession : abî (mon père), qalam / qalamî (un stylo / mon stylo), bayt / baytî (une maison / ma maison)."
+    }
+   ]
+  },
+  {
+   "title": "Le texte « Madrasatî »",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant lit le texte phrase par phrase et en tire les remarques suivantes."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "hiya qarîbatun mina l-masjidi : après le ḥarf jarr min, le nom finit par i.",
+      "hiya madrasatun kabîratun : le qualificatif (naʿt) prend la même terminaison que le nom qualifié (manʿût).",
+      "lahâ ṯalâṯatu abwâbin : bâb (porte) est masculin en arabe, donc le numéral est au féminin.",
+      "abwâbuhâ maftûḥatun al-âna : le suffixe -hâ renvoie à l'école.",
+      "fi l-madrasati fuṣûlun kaṯîratun, hâḏâ faṣlunâ : -nâ signifie « notre ».",
+      "fîhi nâfiḏatâni kabîratâni : le duel se forme en ajoutant alif et nûn (bayt, baytâni, nâfiḏa, nâfiḏatâni). Le qualificatif se met aussi au duel.",
+      "wa ḏâka kursiyyuhu : ḏâka sert, comme ḏâlika, à montrer l'éloignement. La nuance entre les deux sera vue plus tard.",
+      "fî faṣlinâ ʿašaratu ṭullâbin : ʿašara prend la marque du féminin parce que ṭullâb est masculin.",
+      "min Faransâ, mais mina l-Hindi : devant un nom qui commence par alif-lâm, on dit mina pour la liaison.",
+      "wa lâkin (mais) et l'idée que dînuhum, rabbuhum, nabiyyuhum sont « un » (wâḥid), et qiblatuhum wâḥida au féminin."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle au passage les pronoms isolés et suffixes (aḍ-ḍamâʾir al-munfaṣila wa l-muttaṣila) : anâ, anta, naḥnu, huwa, hiyâ, hunna."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : répondre aux questions",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est ajib ʿani l-asʾilati l-âtiya (réponds aux questions suivantes), d'après le texte."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "1. Où est cette école ?",
+       "hiya qarîbatun mina l-masjidi."
+      ],
+      [
+       "2. Combien de portes a-t-elle ?",
+       "lahâ ṯalâṯatu abwâbin."
+      ],
+      [
+       "3. Ses portes sont-elles fermées ou ouvertes maintenant ?",
+       "abwâbuhâ maftûḥatun. La particule a- sert à poser la question, comme dans a-ḏahabta ilâ l-masjid ? (es-tu allé à la mosquée ?)."
+      ],
+      [
+       "4. Combien de fenêtres dans cette classe ?",
+       "fîhi nâfiḏatâni kabîratâni. On dit fîhi car faṣl est masculin."
+      ],
+      [
+       "5. Combien d'étudiants dans cette classe ?",
+       "fîhi ʿašaratu ṭullâbin."
+      ],
+      [
+       "6. Sont-ils tous d'un même pays ?",
+       "Non, ils sont de pays différents."
+      ],
+      [
+       "7. D'où est Abû Bakr ?",
+       "huwa mina l-Yûnân (de Grèce)."
+      ],
+      [
+       "8. D'où est Aḥmad ?",
+       "huwa mina l-Yâbân (du Japon), selon la transcription."
+      ],
+      [
+       "9. D'où est Yûsuf ?",
+       "huwa min Amrîkâ, selon la transcription."
+      ],
+      [
+       "10. D'où est Muḥammad ?",
+       "huwa mina l-Yâbân."
+      ],
+      [
+       "11. Qui est leur enseignant ?",
+       "huwa š-šayḫu Bilâlun."
+      ],
+      [
+       "12. D'où est-il ?",
+       "huwa mina l-Madînati, avec mina devant l'alif-lâm."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant termine là."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "ثَلَاثَةُ طُلَّابٍ",
+   "tr": "ṯalâṯatu ṭullâbin",
+   "fr": "trois étudiants"
+  },
+  {
+   "ar": "ثَمَانِيَةُ كُتُبٍ",
+   "tr": "ṯamâniyatu kutubin",
+   "fr": "huit livres"
+  },
+  {
+   "ar": "ثَلَاثُ طَالِبَاتٍ",
+   "tr": "ṯalâṯu ṭâlibâtin",
+   "fr": "trois étudiantes"
+  },
+  {
+   "ar": "هَذِهِ مَدْرَسَتِي",
+   "tr": "hâḏihi madrasatî",
+   "fr": "ceci est mon école"
+  },
+  {
+   "ar": "هِيَ قَرِيبَةٌ مِنَ الْمَسْجِدِ",
+   "tr": "hiya qarîbatun mina l-masjidi",
+   "fr": "elle est proche de la mosquée"
+  },
+  {
+   "ar": "هِيَ مَدْرَسَةٌ كَبِيرَةٌ",
+   "tr": "hiya madrasatun kabîratun",
+   "fr": "c'est une grande école"
+  },
+  {
+   "ar": "لَهَا ثَلَاثَةُ أَبْوَابٍ",
+   "tr": "lahâ ṯalâṯatu abwâbin",
+   "fr": "elle a trois portes"
+  },
+  {
+   "ar": "أَبْوَابُهَا مَفْتُوحَةٌ الْآنَ",
+   "tr": "abwâbuhâ maftûḥatun al-âna",
+   "fr": "ses portes sont ouvertes maintenant"
+  },
+  {
+   "ar": "فِي الْمَدْرَسَةِ فُصُولٌ كَثِيرَةٌ",
+   "tr": "fi l-madrasati fuṣûlun kaṯîratun",
+   "fr": "dans l'école il y a beaucoup de classes"
+  },
+  {
+   "ar": "هَذَا فَصْلُنَا، وَهُوَ فَصْلٌ وَاسِعٌ",
+   "tr": "hâḏâ faṣlunâ, wa huwa faṣlun wâsiʿun",
+   "fr": "voici notre classe, c'est une grande classe"
+  },
+  {
+   "ar": "فِيهِ نَافِذَتَانِ كَبِيرَتَانِ",
+   "tr": "fîhi nâfiḏatâni kabîratâni",
+   "fr": "il y a dedans deux grandes fenêtres"
+  },
+  {
+   "ar": "وَفِيهِ مَكَاتِبُ وَكَرَاسِيُّ وَسَبُّورَةٌ كَبِيرَةٌ",
+   "tr": "wa fîhi makâtibu wa karâsiyyu wa sabbûratun kabîratun",
+   "fr": "il y a des bureaux, des chaises et un grand tableau"
+  },
+  {
+   "ar": "هَذَا مَكْتَبُ الْمُدَرِّسِ، وَذَاكَ كُرْسِيُّهُ",
+   "tr": "hâḏâ maktabu l-mudarrisi, wa ḏâka kursiyyuhu",
+   "fr": "voici le bureau de l'enseignant, et celle-là sa chaise"
+  },
+  {
+   "ar": "وَتِلْكَ مَكَاتِبُ الطُّلَّابِ وَكَرَاسِيُّهُمْ",
+   "tr": "wa tilka makâtibu ṭ-ṭullâbi wa karâsiyyuhum",
+   "fr": "ce sont les bureaux des étudiants et leurs chaises"
+  },
+  {
+   "ar": "مَكْتَبُ الْمُدَرِّسِ كَبِيرٌ، وَمَكَاتِبُ الطُّلَّابِ صَغِيرَةٌ",
+   "tr": "maktabu l-mudarrisi kabîrun, wa makâtibu ṭ-ṭullâbi ṣaġîratun",
+   "fr": "le bureau de l'enseignant est grand, les bureaux des étudiants sont petits"
+  },
+  {
+   "ar": "فِي فَصْلِنَا عَشَرَةُ طُلَّابٍ، وَهُمْ مِنْ بِلَادٍ مُخْتَلِفَةٍ",
+   "tr": "fî faṣlinâ ʿašaratu ṭullâbin, wa hum min bilâdin muḫtalifatin",
+   "fr": "dans notre classe il y a dix étudiants, ils sont de pays différents"
+  },
+  {
+   "ar": "هَذَا مُحَمَّدٌ وَهُوَ مِنَ الْيَابَانِ",
+   "tr": "hâḏâ Muḥammadun wa huwa mina l-Yâbâni",
+   "fr": "voici Muḥammad, il est du Japon"
+  },
+  {
+   "ar": "وَهَذَا خَالِدٌ وَهُوَ مِنَ الصِّينِ",
+   "tr": "wa hâḏâ Ḫâlidun wa huwa mina ṣ-Ṣîni",
+   "fr": "voici Ḫâlid, il est de Chine"
+  },
+  {
+   "ar": "وَهَذَا أَحْمَدُ وَهُوَ مِنَ الْهِنْدِ",
+   "tr": "wa hâḏâ Aḥmadu wa huwa mina l-Hindi",
+   "fr": "voici Aḥmad, il est d'Inde"
+  },
+  {
+   "ar": "أَنَا مِنْ فَرَنْسَا",
+   "tr": "anâ min Faransâ",
+   "fr": "je suis de France"
+  },
+  {
+   "ar": "وَلُغَاتُهُمْ مُخْتَلِفَةٌ، وَأَلْوَانُهُمْ مُخْتَلِفَةٌ",
+   "tr": "wa luġâtuhum muḫtalifatun, wa alwânuhum muḫtalifatun",
+   "fr": "leurs langues sont différentes, leurs couleurs sont différentes"
+  },
+  {
+   "ar": "وَلَكِنْ دِينُهُمْ وَاحِدٌ، وَرَبُّهُمْ وَاحِدٌ، وَنَبِيُّهُمْ وَاحِدٌ، وَقِبْلَتُهُمْ وَاحِدَةٌ",
+   "tr": "wa lâkin dînuhum wâḥidun, wa rabbuhum wâḥidun, wa nabiyyuhum wâḥidun, wa qiblatuhum wâḥidatun",
+   "fr": "mais leur religion est une, leur Seigneur est un, leur prophète est un, leur qibla est une"
+  },
+  {
+   "ar": "هُمْ مُسْلِمُونَ، وَالْمُسْلِمُونَ إِخْوَةٌ",
+   "tr": "hum muslimûna, wa l-muslimûna iḫwatun",
+   "fr": "ils sont musulmans, et les musulmans sont des frères"
+  },
+  {
+   "ar": "هَذَا مُدَرِّسُنَا، اسْمُهُ الشَّيْخُ بِلَالٌ، وَهُوَ مِنَ الْمَدِينَةِ",
+   "tr": "hâḏâ mudarrisunâ, smuhu š-šayḫu Bilâlun, wa huwa mina l-Madînati",
+   "fr": "voici notre enseignant, son nom est le cheikh Bilâl, il est de Médine"
+  },
+  {
+   "ar": "وَهُوَ رَجُلٌ صَالِحٌ، نَحْنُ نُحِبُّهُ كَثِيرًا",
+   "tr": "wa huwa rajulun ṣâliḥun, naḥnu nuḥibbuhu kaṯîran",
+   "fr": "c'est un homme vertueux, nous l'aimons beaucoup"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ʿadad",
+   "ar": "عَدَد",
+   "fr": "numéral"
+  },
+  {
+   "term": "maʿdûd",
+   "ar": "مَعْدُود",
+   "fr": "dénombré"
+  },
+  {
+   "term": "muḫtalif",
+   "ar": "مُخْتَلِف",
+   "fr": "différent"
+  },
+  {
+   "term": "Ûrubbâ",
+   "ar": "أُورُبَّا",
+   "fr": "Europe"
+  },
+  {
+   "term": "râkib",
+   "ar": "رَاكِب",
+   "fr": "passager"
+  },
+  {
+   "term": "faṣl, fuṣûl",
+   "ar": "فَصْل، فُصُول",
+   "fr": "classe, classes"
+  },
+  {
+   "term": "nâfiḏa",
+   "ar": "نَافِذَة",
+   "fr": "fenêtre"
+  },
+  {
+   "term": "sabbûra",
+   "ar": "سَبُّورَة",
+   "fr": "tableau"
+  },
+  {
+   "term": "lawn, alwân",
+   "ar": "لَوْن، أَلْوَان",
+   "fr": "couleur, couleurs"
+  },
+  {
+   "term": "luġa, luġât",
+   "ar": "لُغَة، لُغَات",
+   "fr": "langue, langues"
+  },
+  {
+   "term": "lâkin",
+   "ar": "لَكِنْ",
+   "fr": "mais"
+  },
+  {
+   "term": "ṣâliḥ",
+   "ar": "صَالِح",
+   "fr": "vertueux, pieux"
+  },
+  {
+   "term": "aḍ-ḍamâʾir al-munfaṣila / al-muttaṣila",
+   "ar": "الضَّمَائِر الْمُنْفَصِلَة / الْمُتَّصِلَة",
+   "fr": "pronoms isolés / suffixes"
+  },
+  {
+   "term": "naʿt, manʿût",
+   "ar": "نَعْت، مَنْعُوت",
+   "fr": "qualificatif, nom qualifié"
+  }
+ ],
+ "keyPoints": [
+  "De 3 à 10, le numéral prend le genre opposé à celui du dénombré, et le dénombré est au pluriel et au cas indirect.",
+  "Le yâʾ final marque « mon » : madrasatî, baytî, qalamî.",
+  "Le duel se forme avec alif et nûn, et le qualificatif s'accorde au duel.",
+  "Devant un nom à alif-lâm, min devient mina.",
+  "Lire beaucoup, d'abord avec voyelles, habitue à lire sans voyelles."
+ ],
+ "cards": [
+  {
+   "term": "faṣl",
+   "ar": "فَصْل",
+   "fr": "classe"
+  },
+  {
+   "term": "abwâbuhâ maftûḥatun al-âna",
+   "ar": "أَبْوَابُهَا مَفْتُوحَةٌ الْآنَ",
+   "fr": "ses portes sont ouvertes maintenant"
+  },
+  {
+   "term": "fîhi nâfiḏatâni kabîratâni",
+   "ar": "فِيهِ نَافِذَتَانِ كَبِيرَتَانِ",
+   "fr": "il y a dedans deux grandes fenêtres"
+  },
+  {
+   "term": "muḫtalif",
+   "ar": "مُخْتَلِف",
+   "fr": "différent"
+  },
+  {
+   "term": "fî faṣlinâ ʿašaratu ṭullâbin, wa hum min bilâdin muḫtalifatin",
+   "ar": "فِي فَصْلِنَا عَشَرَةُ طُلَّابٍ، وَهُمْ مِنْ بِلَادٍ مُخْتَلِفَةٍ",
+   "fr": "dans notre classe il y a dix étudiants, ils sont de pays différents"
+  },
+  {
+   "term": "lahâ ṯalâṯatu abwâbin",
+   "ar": "لَهَا ثَلَاثَةُ أَبْوَابٍ",
+   "fr": "elle a trois portes"
+  },
+  {
+   "term": "nâfiḏa",
+   "ar": "نَافِذَة",
+   "fr": "fenêtre"
+  },
+  {
+   "term": "luġa",
+   "ar": "لُغَة",
+   "fr": "langue"
+  },
+  {
+   "term": "ṯalâṯu ṭâlibâtin",
+   "ar": "ثَلَاثُ طَالِبَاتٍ",
+   "fr": "trois étudiantes"
+  },
+  {
+   "term": "ṯalâṯatu ṭullâbin",
+   "ar": "ثَلَاثَةُ طُلَّابٍ",
+   "fr": "trois étudiants"
+  },
+  {
+   "term": "hiya qarîbatun mina l-masjidi",
+   "ar": "هِيَ قَرِيبَةٌ مِنَ الْمَسْجِدِ",
+   "fr": "elle est proche de la mosquée"
+  },
+  {
+   "term": "wa tilka makâtibu ṭ-ṭullâbi wa karâsiyyuhum",
+   "ar": "وَتِلْكَ مَكَاتِبُ الطُّلَّابِ وَكَرَاسِيُّهُمْ",
+   "fr": "ce sont les bureaux des étudiants et leurs chaises"
+  },
+  {
+   "term": "râkib",
+   "ar": "رَاكِب",
+   "fr": "passager"
+  },
+  {
+   "term": "Ûrubbâ",
+   "ar": "أُورُبَّا",
+   "fr": "Europe"
+  },
+  {
+   "term": "naʿt",
+   "ar": "نَعْت",
+   "fr": "qualificatif"
+  },
+  {
+   "term": "manʿût",
+   "ar": "مَنْعُوت",
+   "fr": "nom qualifié"
+  },
+  {
+   "term": "al-muttaṣila",
+   "ar": "الْمُتَّصِلَة",
+   "fr": "suffixes"
+  },
+  {
+   "term": "maʿdûd",
+   "ar": "مَعْدُود",
+   "fr": "dénombré"
+  },
+  {
+   "term": "wa fîhi makâtibu wa karâsiyyu wa sabbûratun kabîratun",
+   "ar": "وَفِيهِ مَكَاتِبُ وَكَرَاسِيُّ وَسَبُّورَةٌ كَبِيرَةٌ",
+   "fr": "il y a des bureaux, des chaises et un grand tableau"
+  },
+  {
+   "term": "maktabu l-mudarrisi kabîrun, wa makâtibu ṭ-ṭullâbi ṣaġîratun",
+   "ar": "مَكْتَبُ الْمُدَرِّسِ كَبِيرٌ، وَمَكَاتِبُ الطُّلَّابِ صَغِيرَةٌ",
+   "fr": "le bureau de l'enseignant est grand, les bureaux des étudiants sont petits"
+  },
+  {
+   "term": "luġât",
+   "ar": "لُغَات",
+   "fr": "langues"
+  },
+  {
+   "term": "wa hâḏâ Aḥmadu wa huwa mina l-Hindi",
+   "ar": "وَهَذَا أَحْمَدُ وَهُوَ مِنَ الْهِنْدِ",
+   "fr": "voici Aḥmad, il est d'Inde"
+  },
+  {
+   "term": "lâkin",
+   "ar": "لَكِنْ",
+   "fr": "mais"
+  },
+  {
+   "term": "lawn",
+   "ar": "لَوْن",
+   "fr": "couleur"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "لُغَات",
+   "choices": [
+    "vertueux, pieux",
+    "couleurs",
+    "langue",
+    "langues"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "أُورُبَّا",
+   "choices": [
+    "mais",
+    "Europe",
+    "passager",
+    "langue"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "فَصْل",
+   "choices": [
+    "passager",
+    "classe",
+    "Europe",
+    "classes"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "لَوْن",
+   "choices": [
+    "qualificatif",
+    "numéral",
+    "couleur",
+    "passager"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذِهِ مَدْرَسَتِي",
+   "choices": [
+    "pronoms isolés",
+    "ceci est mon école",
+    "huit livres",
+    "trois étudiantes"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "c'est une grande école",
+   "choices": [
+    "لَهَا ثَلَاثَةُ أَبْوَابٍ",
+    "أَنَا مِنْ فَرَنْسَا",
+    "فِيهِ نَافِذَتَانِ كَبِيرَتَانِ",
+    "هِيَ مَدْرَسَةٌ كَبِيرَةٌ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "dénombré",
+   "choices": [
+    "لُغَة",
+    "مَعْدُود",
+    "نَعْت",
+    "فُصُول"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "mais",
+   "choices": [
+    "أَلْوَان",
+    "لَكِنْ",
+    "الْمُتَّصِلَة",
+    "فُصُول"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "anâ min Faransâ",
+   "choices": [
+    "هِيَ مَدْرَسَةٌ كَبِيرَةٌ",
+    "هَذِهِ مَدْرَسَتِي",
+    "أَنَا مِنْ فَرَنْسَا",
+    "لَهَا ثَلَاثَةُ أَبْوَابٍ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ṯalâṯatu ṭullâbin",
+   "choices": [
+    "هَذِهِ مَدْرَسَتِي",
+    "ثَلَاثُ طَالِبَاتٍ",
+    "ثَمَانِيَةُ كُتُبٍ",
+    "ثَلَاثَةُ طُلَّابٍ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "hâḏihi madrasatî",
+   "choices": [
+    "ثَلَاثَةُ طُلَّابٍ",
+    "ثَمَانِيَةُ كُتُبٍ",
+    "هَذِهِ مَدْرَسَتِي",
+    "ثَلَاثُ طَالِبَاتٍ"
+   ],
+   "answer": 2
+  }
+ ]
+}

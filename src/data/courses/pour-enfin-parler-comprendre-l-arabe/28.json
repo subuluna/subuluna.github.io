@@ -1,0 +1,697 @@
+{
+ "n": 28,
+ "slug": "cours-12-la-phrase-verbale-1-2",
+ "title": "Cours 12 (1/2) : la phrase verbale",
+ "summary": "Après une révision de la leçon 11, la leçon 12 présente un dialogue entre Suʿâd et une jeune fille. Il fait travailler la façon de s'adresser à une femme : -ki au lieu de -ka, anti au lieu de anta, allatî au lieu de allaḏî, et le tâʾ du féminin dans ḏahabat. Deux exercices font passer des phrases du masculin au féminin.",
+ "sections": [
+  {
+   "title": "Révision de la leçon 11",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse"
+     ],
+     "rows": [
+      [
+       "J'aime",
+       "uḥibbu"
+      ],
+      [
+       "Un prophète",
+       "nabiyyun"
+      ],
+      [
+       "La mosquée est belle",
+       "al-masjidu jamîlun"
+      ],
+      [
+       "Moi, je suis dans la mosquée",
+       "anâ fî l-masjidi. fî fait partie des ḥurûf al-jarr, le mot qui suit prend la kasra."
+      ],
+      [
+       "J'aime la mosquée",
+       "uḥibbu l-masjida. al-masjid subit l'action, c'est le cas direct (complément d'objet direct), il prend la fatḥa."
+      ],
+      [
+       "J'aime mon frère et ma sœur",
+       "uḥibbu aḫî wa-uḫtî"
+      ],
+      [
+       "J'aime mon père et ma mère",
+       "uḥibbu abî wa-ummî"
+      ],
+      [
+       "J'aime Allah",
+       "uḥibbu Llâha"
+      ],
+      [
+       "Qui est dans la maison ? Ḥâmid est dedans",
+       "man fî l-bayti ? fîhi Ḥâmidun"
+      ],
+      [
+       "Qui est dans la voiture ? Il y a dedans mon père et ma mère",
+       "man fî s-sayyârati ? fîhâ abî wa-ummî. sayyâra est féminin, d'où fîhâ."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Les textes des tomes de Médine, comme les dialogues, sont à apprendre par cœur. L'enseignant conseille de s'entraîner chez soi avec un enregistreur et de traduire dans les deux sens."
+    }
+   ]
+  },
+  {
+   "title": "Le texte : Suʿâd et la jeune fille",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Suʿâd",
+       "السَّلَامُ عَلَيْكِ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+       "as-salâmu ʿalayki wa-raḥmatu Llâhi wa-barakâtuhu",
+       "Que la paix soit sur toi, ainsi que la miséricorde d'Allah et Sa bénédiction"
+      ],
+      [
+       "La fille",
+       "وَعَلَيْكِ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+       "wa-ʿalayki s-salâmu wa-raḥmatu Llâhi wa-barakâtuhu",
+       "Et sur toi aussi la paix, la miséricorde d'Allah et Sa bénédiction"
+      ],
+      [
+       "Suʿâd",
+       "كَيْفَ حَالُكِ يَا بِنْتُ؟",
+       "kayfa ḥâluki yâ bintu ?",
+       "Comment vas-tu, ô fille ?"
+      ],
+      [
+       "La fille",
+       "أَنَا بِخَيْرٍ وَالْحَمْدُ لِلَّهِ",
+       "anâ bi-ḫayrin wa-l-ḥamdu li-Llâh",
+       "Je vais bien, louange à Allah"
+      ],
+      [
+       "Suʿâd",
+       "مِنْ أَيْنَ أَنْتِ؟",
+       "min ayna anti ?",
+       "D'où es-tu ?"
+      ],
+      [
+       "La fille",
+       "أَنَا مِنَ الرِّيَاضِ",
+       "anâ mina r-Riyâḍi",
+       "Je suis de Riyad"
+      ],
+      [
+       "Suʿâd",
+       "مَا اسْمُكِ؟",
+       "mâ smuki ?",
+       "Quel est ton nom ?"
+      ],
+      [
+       "La fille",
+       "اسْمِي آمِنَةُ",
+       "ismî Âminatu",
+       "Mon nom est Âmina"
+      ],
+      [
+       "Suʿâd",
+       "أَيْنَ أَبُوكِ؟",
+       "ayna abûki ?",
+       "Où est ton père ?"
+      ],
+      [
+       "La fille",
+       "أَبِي هُنَا فِي الْمَدِينَةِ الْمُنَوَّرَةِ، هُوَ مُوَجِّهٌ…",
+       "abî hunâ fî l-madînati l-munawwarati, huwa muwajjihun…",
+       "Mon père est ici à Médine, il est conseiller (dans un établissement scolaire, suite non transcrite)"
+      ],
+      [
+       "Suʿâd",
+       "وَأَيْنَ أُمُّكِ؟",
+       "wa-ayna ummuki ?",
+       "Et où est ta mère ?"
+      ],
+      [
+       "La fille",
+       "هِيَ أَيْضًا هُنَا، هِيَ طَبِيبَةٌ فِي مُسْتَشْفَى الْوِلَادَةِ",
+       "hiya ayḍan hunâ, hiya ṭabîbatun fî mustašfâ l-wilâdati",
+       "Elle aussi est ici, elle est médecin à la maternité"
+      ],
+      [
+       "Suʿâd",
+       "وَمَنْ هَذِهِ الْفَتَاةُ الَّتِي مَعَكِ؟ أَهِيَ أُخْتُكِ؟",
+       "wa-man hâḏihi l-fatâtu llatî maʿaki ? a-hiya uḫtuki ?",
+       "Et qui est cette jeune fille qui est avec toi ? Est-ce ta sœur ?"
+      ],
+      [
+       "La fille",
+       "لَا، هِيَ بِنْتُ (…)، اسْمُهَا فَاطِمَةُ",
+       "lâ, hiya bintu (…), ismuhâ Fâṭimatu",
+       "Non, c'est la fille de mon oncle, elle s'appelle Fâṭima"
+      ],
+      [
+       "Suʿâd",
+       "أَهِيَ زَمِيلَتُكِ؟",
+       "a-hiya zamîlatuki ?",
+       "Est-ce ta camarade ?"
+      ],
+      [
+       "La fille",
+       "لَا، أَنَا فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ وَهِيَ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ",
+       "lâ, anâ fî l-madrasati l-mutawassiṭati wa-hiya fî l-madrasati ṯ-ṯânawiyyati",
+       "Non, je suis au collège et elle est au lycée"
+      ],
+      [
+       "Suʿâd",
+       "أَلَكِ أُخْتٌ؟",
+       "a-laki uḫtun ?",
+       "As-tu une sœur ?"
+      ],
+      [
+       "La fille",
+       "لَا، مَا لِي أُخْتٌ",
+       "lâ, mâ lî uḫtun",
+       "Non, je n'ai pas de sœur"
+      ],
+      [
+       "Suʿâd",
+       "أَلَكِ أَخٌ؟",
+       "a-laki aḫun ?",
+       "As-tu un frère ?"
+      ],
+      [
+       "La fille",
+       "نَعَمْ، لِي أَخٌ كَبِيرٌ، وَهُوَ طَالِبٌ بِالْجَامِعَةِ",
+       "naʿam, lî aḫun kabîrun, wa-huwa ṭâlibun bi-l-jâmiʿati",
+       "Oui, j'ai un grand frère, il est étudiant à l'université"
+      ],
+      [
+       "Suʿâd",
+       "وَمَنْ هَذَا الطِّفْلُ الَّذِي مَعَكِ؟",
+       "wa-man hâḏâ ṭ-ṭiflu llaḏî maʿaki ?",
+       "Et qui est cet enfant qui est avec toi ?"
+      ],
+      [
+       "La fille",
+       "هُوَ ابْنُ أَخِي",
+       "huwa bnu aḫî",
+       "C'est le fils de mon frère"
+      ],
+      [
+       "Suʿâd",
+       "مَا اسْمُهُ؟",
+       "mâ smuhu ?",
+       "Quel est son nom ?"
+      ],
+      [
+       "La fille",
+       "اسْمُهُ سَعْدٌ",
+       "ismuhu Saʿdun",
+       "Son nom est Saʿd"
+      ],
+      [
+       "Suʿâd",
+       "أَأُمُّكِ فِي الْبَيْتِ الْآنَ؟",
+       "a-ummuki fî l-bayti l-âna ?",
+       "Ta mère est-elle à la maison maintenant ?"
+      ],
+      [
+       "La fille",
+       "لَا، ذَهَبَتْ إِلَى الْمُسْتَشْفَى",
+       "lâ, ḏahabat ilâ l-mustašfâ",
+       "Non, elle est partie à l'hôpital"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications du texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "as-salâmu ʿalayka s'adresse à un homme, as-salâmu ʿalayki à une femme (la kasra marque le féminin), as-salâmu ʿalaykum à un groupe.",
+      "kayfa signifie « comment », mais vise l'état de la personne. al-ḥâl est l'état. kayfa ḥâluka ? (à un homme), kayfa ḥâluki ? (à une femme), « comment vas-tu ? ».",
+      "yâ sert à interpeller. Le mot qui suit prend une ḍamma : yâ bintu.",
+      "anâ bi-ḫayrin : al-ḫayr est le bien. Après bi, ḫayr prend la kasra.",
+      "min ayna anti ? anti est le pronom féminin. Dans mâ smuki, la hamza de ism est une hamza de liaison : on dit mâ smuki plutôt que mâ ismuki.",
+      "abûka (ton père, à un homme) devient abûki à une femme.",
+      "al-madîna al-munawwara, « la ville illuminée », est un autre nom de Médine.",
+      "muwajjih signifie conseiller (dans l'enseignement).",
+      "mustašfâ l-wilâda, l'« hôpital de l'accouchement », est la maternité. mustašfâ finit par un alif maqṣûra et ne change pas, même après fî. al-wilâdati prend la kasra.",
+      "al-fatâ est l'adolescente, la jeune fille. allatî est la forme féminine du relatif allaḏî : huwa llaḏî faʿala hâḏâ, « c'est lui qui a fait ceci », mais hiya llatî faʿalat kaḏâ wa-kaḏâ pour une fille. L'enseignant cite un passage du Coran avec allaḏî : « C'est Lui qui a fait descendre sur toi le Livre. »",
+      "al-madrasa al-mutawassiṭa est le collège, al-madrasa aṯ-ṯânawiyya le lycée.",
+      "On dit a-laki et mâ lî, et non ʿindaki ou mâ ʿindî, parce qu'il s'agit de personnes. ʿinda est pour les choses.",
+      "bi- peut signifier « à » : ṭâlibun bi-l-jâmiʿati, « étudiant à l'université ».",
+      "ḏahaba (il est parti) devient ḏahabat pour une femme. Ce tâʾ final marque le féminin et reviendra souvent."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction et remarque"
+     ],
+     "rows": [
+      [
+       "kayfa ḥâluka yâ abî ?",
+       "Comment vas-tu, ô mon père ? On parle à un homme, donc -ka."
+      ],
+      [
+       "kayfa ḥâluki yâ ummî ?",
+       "Comment vas-tu, ô ma mère ? On parle à une femme, donc -ki."
+      ],
+      [
+       "ayna bnuki yâ Zaynabu ? ḏahaba ilâ l-masjidi",
+       "Où est ton fils, ô Zaynab ? Il est parti à la mosquée. ibnuka à un homme, ibnuki à une femme."
+      ],
+      [
+       "ayna bintuki yâ Âminatu ? ḏahabat ilâ l-madrasati",
+       "Où est ta fille, ô Âmina ? Elle est partie à l'école."
+      ],
+      [
+       "li-man hâḏihi s-sâʿatu l-jamîlatu ? a-hiya laki yâ Fâṭimatu ? naʿam, hiya lî…",
+       "À qui est cette belle montre ? Est-elle à toi, ô Fâṭima ? Oui, elle est à moi… (suite inaudible)"
+      ],
+      [
+       "a-hâḏâ qalamuka yâ Muḥammadu ? lâ, … qalamuka anta",
+       "Est-ce ton stylo, ô Muḥammad ? Non, … c'est ton stylo à toi. Ajouter anta est un renforcement (tawkîd), pour insister."
+      ],
+      [
+       "tilka s-sayyâratu l-jamîlatu llatî ḫarajat al-âna mina l-madrasati li-l-mudîri",
+       "Cette belle voiture, qui est sortie maintenant de l'école, est au directeur. li- marque l'appartenance."
+      ],
+      [
+       "a-anta muhandisun yâ aḫî ? lâ, anâ ṭabîbun",
+       "Es-tu ingénieur, ô mon frère ? Non, je suis médecin."
+      ],
+      [
+       "a-anti ṭabîbatun yâ uḫtî ? lâ, anâ mudarrisatun",
+       "Es-tu médecin, ô ma sœur ? Non, je suis enseignante. La tâʾ marbûṭa marque le féminin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : changer d'interlocuteur",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne demande de lire chaque phrase, puis de la relire en changeant la personne à qui l'on parle. Exemple : ayna qalamuka yâ abî ? devient ayna qalamuki yâ ummî ?"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Au masculin",
+      "Au féminin"
+     ],
+     "rows": [
+      [
+       "a-ʿindaka qalamun yâ Muḥammadu ?",
+       "a-ʿindaki qalamun yâ Âminatu ?"
+      ],
+      [
+       "ayna baytuka yâ ustâḏî ?",
+       "ayna baytuki yâ ustâḏatî ?"
+      ],
+      [
+       "a-hâḏâ d-daftaru laka yâ ʿAliyyu ?",
+       "a-hâḏâ d-daftaru laki yâ Fâṭimatu ?"
+      ],
+      [
+       "min ayna anta yâ aḫî ?",
+       "min ayna anti yâ uḫtî ?"
+      ],
+      [
+       "ayna abûka yâ Ḫâlidu ?",
+       "ayna abûki yâ Ḫadîjatu ?"
+      ],
+      [
+       "a-anta marîḍun yâ ḫâlî ?",
+       "a-anti marîḍatun yâ ḫâlatî ?"
+      ],
+      [
+       "ayna bintuka yâ ʿammî ?",
+       "ayna bintuki yâ ʿammatî ?"
+      ],
+      [
+       "a-laka aḫun yâ Ḥâmidu ?",
+       "a-laki uḫtun yâ Suʿâdu ? (ou a-laki aḫun)"
+      ],
+      [
+       "mâḏâ ʿindaka yâ aḫî ?",
+       "mâḏâ ʿindaki yâ uḫtî ?"
+      ],
+      [
+       "as-salâmu ʿalayka yâ abî",
+       "as-salâmu ʿalayki yâ ummî"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "ustâḏ devient ustâḏa au féminin, marîḍ (malade) devient marîḍa. Le cours traduit ḫâl et ʿamm par « oncle », ḫâla et ʿamma par « tante », sans les distinguer. mâḏâ ʿindaka ? signifie « qu'as-tu en ta possession ? »."
+    },
+    {
+     "type": "p",
+     "text": "La leçon 12 reprendra au prochain cours."
+    }
+   ]
+  },
+  {
+   "title": "Versets et paroles cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Source",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "هُوَ الَّذِي أَنْزَلَ عَلَيْكَ الْكِتَابَ",
+       "Coran 3:7 (évoqué en français, sans l'arabe)",
+       "C'est Lui qui a fait descendre sur toi le Livre"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "السَّلَامُ عَلَيْكَ، السَّلَامُ عَلَيْكِ، السَّلَامُ عَلَيْكُمْ",
+   "tr": "as-salâmu ʿalayka, ʿalayki, ʿalaykum",
+   "fr": "Que la paix soit sur toi (homme), sur toi (femme), sur vous"
+  },
+  {
+   "ar": "كَيْفَ حَالُكَ؟ كَيْفَ حَالُكِ؟",
+   "tr": "kayfa ḥâluka ? kayfa ḥâluki ?",
+   "fr": "Comment vas-tu ? (à un homme, à une femme)"
+  },
+  {
+   "ar": "هُوَ الَّذِي فَعَلَ هَذَا",
+   "tr": "huwa llaḏî faʿala hâḏâ",
+   "fr": "C'est lui qui a fait ceci"
+  },
+  {
+   "ar": "هِيَ الَّتِي فَعَلَتْ كَذَا وَكَذَا",
+   "tr": "hiya llatî faʿalat kaḏâ wa-kaḏâ",
+   "fr": "C'est elle qui a fait telle et telle chose"
+  },
+  {
+   "ar": "ذَهَبَ، ذَهَبَتْ",
+   "tr": "ḏahaba, ḏahabat",
+   "fr": "Il est parti, elle est partie"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "kayfa",
+   "ar": "كَيْفَ",
+   "fr": "comment (l'état)"
+  },
+  {
+   "term": "ḥâl",
+   "ar": "حَال",
+   "fr": "état"
+  },
+  {
+   "term": "bi-ḫayr",
+   "ar": "بِخَيْر",
+   "fr": "bien (je vais bien)"
+  },
+  {
+   "term": "muwajjih",
+   "ar": "مُوَجِّه",
+   "fr": "conseiller"
+  },
+  {
+   "term": "mustašfâ l-wilâda",
+   "ar": "مُسْتَشْفَى الْوِلَادَة",
+   "fr": "maternité"
+  },
+  {
+   "term": "fatâ",
+   "ar": "فَتَاة",
+   "fr": "jeune fille, adolescente"
+  },
+  {
+   "term": "allatî",
+   "ar": "الَّتِي",
+   "fr": "qui (relatif féminin)"
+  },
+  {
+   "term": "al-madrasa al-mutawassiṭa",
+   "ar": "الْمَدْرَسَة الْمُتَوَسِّطَة",
+   "fr": "collège"
+  },
+  {
+   "term": "marîḍ, marîḍa",
+   "ar": "مَرِيض، مَرِيضَة",
+   "fr": "malade"
+  },
+  {
+   "term": "ḫâl, ḫâla",
+   "ar": "خَال، خَالَة",
+   "fr": "oncle, tante (traduction du cours)"
+  },
+  {
+   "term": "ʿamm, ʿamma",
+   "ar": "عَمّ، عَمَّة",
+   "fr": "oncle, tante (traduction du cours)"
+  },
+  {
+   "term": "ustâḏa",
+   "ar": "أُسْتَاذَة",
+   "fr": "professeure"
+  },
+  {
+   "term": "tawkîd",
+   "ar": "تَوْكِيد",
+   "fr": "renforcement, insistance"
+  }
+ ],
+ "keyPoints": [
+  "À une femme, on dit -ki au lieu de -ka : ḥâluki, abûki, laki, ʿalayki.",
+  "anti remplace anta, allatî remplace allaḏî.",
+  "Au passé, le verbe prend un tâʾ final au féminin : ḏahabat.",
+  "Le féminin des noms et adjectifs se forme avec la tâʾ marbûṭa : mudarrisa, marîḍa, ustâḏa.",
+  "Ajouter le pronom isolé après le pronom suffixé (qalamuka anta) sert à insister."
+ ],
+ "cards": [
+  {
+   "term": "hiya llatî faʿalat kaḏâ wa-kaḏâ",
+   "ar": "هِيَ الَّتِي فَعَلَتْ كَذَا وَكَذَا",
+   "fr": "C'est elle qui a fait telle et telle chose"
+  },
+  {
+   "term": "marîḍ, marîḍa",
+   "ar": "مَرِيض، مَرِيضَة",
+   "fr": "malade"
+  },
+  {
+   "term": "as-salâmu ʿalayka, ʿalayki, ʿalaykum",
+   "ar": "السَّلَامُ عَلَيْكَ، السَّلَامُ عَلَيْكِ، السَّلَامُ عَلَيْكُمْ",
+   "fr": "Que la paix soit sur toi (homme), sur toi (femme), sur vous"
+  },
+  {
+   "term": "ḫâla",
+   "ar": "خَالَة",
+   "fr": "tante (traduction du cours)"
+  },
+  {
+   "term": "allatî",
+   "ar": "الَّتِي",
+   "fr": "qui (relatif féminin)"
+  },
+  {
+   "term": "ustâḏa",
+   "ar": "أُسْتَاذَة",
+   "fr": "professeure"
+  },
+  {
+   "term": "muwajjih",
+   "ar": "مُوَجِّه",
+   "fr": "conseiller"
+  },
+  {
+   "term": "kayfa",
+   "ar": "كَيْفَ",
+   "fr": "comment (l'état)"
+  },
+  {
+   "term": "mustašfâ l-wilâda",
+   "ar": "مُسْتَشْفَى الْوِلَادَة",
+   "fr": "maternité"
+  },
+  {
+   "term": "huwa llaḏî faʿala hâḏâ",
+   "ar": "هُوَ الَّذِي فَعَلَ هَذَا",
+   "fr": "C'est lui qui a fait ceci"
+  },
+  {
+   "term": "ḥâl",
+   "ar": "حَال",
+   "fr": "état"
+  },
+  {
+   "term": "al-madrasa al-mutawassiṭa",
+   "ar": "الْمَدْرَسَة الْمُتَوَسِّطَة",
+   "fr": "collège"
+  },
+  {
+   "term": "ʿamma",
+   "ar": "عَمَّة",
+   "fr": "tante (traduction du cours)"
+  },
+  {
+   "term": "fatâ",
+   "ar": "فَتَاة",
+   "fr": "jeune fille, adolescente"
+  },
+  {
+   "term": "ʿamm",
+   "ar": "عَمّ",
+   "fr": "oncle"
+  },
+  {
+   "term": "ḫâl",
+   "ar": "خَال",
+   "fr": "oncle"
+  },
+  {
+   "term": "bi-ḫayr",
+   "ar": "بِخَيْر",
+   "fr": "bien (je vais bien)"
+  },
+  {
+   "term": "kayfa ḥâluka ? kayfa ḥâluki ?",
+   "ar": "كَيْفَ حَالُكَ؟ كَيْفَ حَالُكِ؟",
+   "fr": "Comment vas-tu ? (à un homme, à une femme)"
+  },
+  {
+   "term": "tawkîd",
+   "ar": "تَوْكِيد",
+   "fr": "renforcement, insistance"
+  },
+  {
+   "term": "ḏahaba, ḏahabat",
+   "ar": "ذَهَبَ، ذَهَبَتْ",
+   "fr": "Il est parti, elle est partie"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "خَالَة",
+   "choices": [
+    "oncle",
+    "tante (traduction du cours)",
+    "bien (je vais bien)",
+    "conseiller"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُوَجِّه",
+   "choices": [
+    "conseiller",
+    "tante (traduction du cours)",
+    "oncle",
+    "renforcement, insistance"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "ذَهَبَ، ذَهَبَتْ",
+   "choices": [
+    "malade",
+    "maternité",
+    "collège",
+    "Il est parti, elle est partie"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "خَال",
+   "choices": [
+    "tante (traduction du cours)",
+    "oncle",
+    "professeure",
+    "comment (l'état)"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "بِخَيْر",
+   "choices": [
+    "bien (je vais bien)",
+    "tante (traduction du cours)",
+    "état",
+    "jeune fille, adolescente"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "oncle",
+   "choices": [
+    "بِخَيْر",
+    "كَيْفَ",
+    "خَال",
+    "خَالَة"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Il est parti, elle est partie",
+   "choices": [
+    "ذَهَبَ، ذَهَبَتْ",
+    "مَرِيض، مَرِيضَة",
+    "الْمَدْرَسَة الْمُتَوَسِّطَة",
+    "مُسْتَشْفَى الْوِلَادَة"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "C'est elle qui a fait telle et telle chose",
+   "choices": [
+    "هِيَ الَّتِي فَعَلَتْ كَذَا وَكَذَا",
+    "كَيْفَ حَالُكَ؟ كَيْفَ حَالُكِ؟",
+    "الْمَدْرَسَة الْمُتَوَسِّطَة",
+    "مُسْتَشْفَى الْوِلَادَة"
+   ],
+   "answer": 0
+  }
+ ]
+}

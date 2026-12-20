@@ -1,0 +1,343 @@
+{
+ "slug": "pour-enfin-parler-comprendre-l-arabe",
+ "bookId": "05-langue-arabe/pour-enfin-parler-comprendre-l-arabe",
+ "validatedOn": "2026-12-19",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction et préparation aux cours",
+   "cards": 10,
+   "quiz": 8
+  },
+  {
+   "n": 2,
+   "title": "Cours 1 : hâdhâ, mâ et man",
+   "cards": 24,
+   "quiz": 8
+  },
+  {
+   "n": 3,
+   "title": "Cours 2 : dhâlika, le démonstratif de l'éloigné",
+   "cards": 20,
+   "quiz": 8
+  },
+  {
+   "n": 4,
+   "title": "Cours 3 (1/2) : l'article al- et la phrase nominale",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 5,
+   "title": "Cours 3 (2/2) : lettres solaires et lettres lunaires",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 6,
+   "title": "Cours 4 (1/2) : les prépositions et les noms propres",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 7,
+   "title": "Cours 4 (2/2) : d'où es-tu ? Min, ilâ et deux verbes au passé",
+   "cards": 24,
+   "quiz": 8
+  },
+  {
+   "n": 8,
+   "title": "Cours 5 (1/2) : l'annexion (al-iḍâfa)",
+   "cards": 22,
+   "quiz": 11
+  },
+  {
+   "n": 9,
+   "title": "Cours 5 (2/2) : l'annexion (suite) et l'appel avec yâ",
+   "cards": 24,
+   "quiz": 8
+  },
+  {
+   "n": 10,
+   "title": "Dialogue 1 : salutations",
+   "cards": 18,
+   "quiz": 8
+  },
+  {
+   "n": 11,
+   "title": "Cours 6 (1/2) : la marque du féminin",
+   "cards": 24,
+   "quiz": 8
+  },
+  {
+   "n": 12,
+   "title": "Cours 6 (2/2) : la marque du féminin (suite)",
+   "cards": 21,
+   "quiz": 11
+  },
+  {
+   "n": 13,
+   "title": "Cours 7 : les démonstratifs",
+   "cards": 24,
+   "quiz": 8
+  },
+  {
+   "n": 14,
+   "title": "Dialogue 2 : la famille",
+   "cards": 17,
+   "quiz": 8
+  },
+  {
+   "n": 15,
+   "title": "Cours 8 (1/2) : le substitutif",
+   "cards": 20,
+   "quiz": 8
+  },
+  {
+   "n": 16,
+   "title": "Cours 8 (2/2) : le substitutif (suite)",
+   "cards": 18,
+   "quiz": 8
+  },
+  {
+   "n": 17,
+   "title": "Dialogue 3 : la prière",
+   "cards": 18,
+   "quiz": 8
+  },
+  {
+   "n": 18,
+   "title": "Cours 9 (1/4) : le qualificatif",
+   "cards": 24,
+   "quiz": 8
+  },
+  {
+   "n": 19,
+   "title": "Cours 9 (2/4) : le qualificatif (suite)",
+   "cards": 20,
+   "quiz": 8
+  },
+  {
+   "n": 20,
+   "title": "Cours 9 (3/4) : règles d'accord",
+   "cards": 20,
+   "quiz": 8
+  },
+  {
+   "n": 21,
+   "title": "Cours 9 (4/4) : règles d'accord",
+   "cards": 24,
+   "quiz": 8
+  },
+  {
+   "n": 22,
+   "title": "Dialogue 4 (1/4) : le logement",
+   "cards": 21,
+   "quiz": 8
+  },
+  {
+   "n": 23,
+   "title": "Cours 10 (1/3) : les pronoms personnels",
+   "cards": 16,
+   "quiz": 8
+  },
+  {
+   "n": 24,
+   "title": "Cours 10 (2/3) : les pronoms personnels",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 25,
+   "title": "Cours 10 (3/3) : les pronoms personnels",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 26,
+   "title": "Dialogue 5 (2/2) : le logement",
+   "cards": 19,
+   "quiz": 8
+  },
+  {
+   "n": 27,
+   "title": "Cours 11 : nom annexant",
+   "cards": 18,
+   "quiz": 11
+  },
+  {
+   "n": 28,
+   "title": "Cours 12 (1/2) : la phrase verbale",
+   "cards": 20,
+   "quiz": 8
+  },
+  {
+   "n": 29,
+   "title": "Cours 12 (2/2) : la phrase verbale",
+   "cards": 22,
+   "quiz": 8
+  },
+  {
+   "n": 30,
+   "title": "Dialogue 6 : la vie quotidienne",
+   "cards": 18,
+   "quiz": 8
+  },
+  {
+   "n": 31,
+   "title": "Cours 13 (1/5) : le pluriel",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 32,
+   "title": "Cours 13 (2/5) : le pluriel",
+   "cards": 17,
+   "quiz": 11
+  },
+  {
+   "n": 33,
+   "title": "Cours 13 (3/5) : le pluriel",
+   "cards": 17,
+   "quiz": 8
+  },
+  {
+   "n": 34,
+   "title": "Cours 13 (4/5) : le pluriel",
+   "cards": 15,
+   "quiz": 8
+  },
+  {
+   "n": 35,
+   "title": "Cours 13 (5/5) : le pluriel",
+   "cards": 16,
+   "quiz": 8
+  },
+  {
+   "n": 36,
+   "title": "Dialogue 7 : la vie quotidienne",
+   "cards": 17,
+   "quiz": 8
+  },
+  {
+   "n": 37,
+   "title": "Cours 14 (1/2) : le texte de la leçon et les pronoms -kum et -nâ",
+   "cards": 18,
+   "quiz": 8
+  },
+  {
+   "n": 38,
+   "title": "Cours 14 (2/2) : l'interrogatif ayyu et les noms propres sans tanwin",
+   "cards": 18,
+   "quiz": 8
+  },
+  {
+   "n": 39,
+   "title": "Cours 15 (1/2) : le féminin pluriel antunna et -kunna",
+   "cards": 17,
+   "quiz": 11
+  },
+  {
+   "n": 40,
+   "title": "Cours 15 (2/2) : les pronoms de la deuxième et de la première personne",
+   "cards": 18,
+   "quiz": 8
+  },
+  {
+   "n": 41,
+   "title": "Dialogue 8 : la vie quotidienne",
+   "cards": 19,
+   "quiz": 11
+  },
+  {
+   "n": 42,
+   "title": "Cours 16 : le pluriel des non doués de raison",
+   "cards": 20,
+   "quiz": 11
+  },
+  {
+   "n": 43,
+   "title": "Cours 17 : l'accord avec le pluriel des non doués de raison",
+   "cards": 15,
+   "quiz": 11
+  },
+  {
+   "n": 44,
+   "title": "Dialogue 9 (1/2) : nourriture et boisson",
+   "cards": 12,
+   "quiz": 8
+  },
+  {
+   "n": 45,
+   "title": "Cours 18 (1/2) : le duel et l'interrogatif kam",
+   "cards": 15,
+   "quiz": 11
+  },
+  {
+   "n": 46,
+   "title": "Cours 18 (2/2) : exercices sur le duel et kam",
+   "cards": 12,
+   "quiz": 8
+  },
+  {
+   "n": 47,
+   "title": "Cours 19 : les nombres de 3 à 10 avec un nom masculin",
+   "cards": 17,
+   "quiz": 11
+  },
+  {
+   "n": 48,
+   "title": "Dialogue 10 (2/2) : nourriture et boisson",
+   "cards": 15,
+   "quiz": 11
+  },
+  {
+   "n": 49,
+   "title": "Conjugaison",
+   "cards": 10,
+   "quiz": 11
+  },
+  {
+   "n": 50,
+   "title": "Cours 20 : les nombres de 3 à 10 avec un nom féminin",
+   "cards": 15,
+   "quiz": 11
+  },
+  {
+   "n": 51,
+   "title": "Cours 21 (1/2) : mon école et les nombres de 3 à 10",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 52,
+   "title": "Cours 21 (2/2) : exercices sur le texte et noms des pays",
+   "cards": 22,
+   "quiz": 8
+  },
+  {
+   "n": 53,
+   "title": "Cours 22 : les noms interdits de tanwîn",
+   "cards": 24,
+   "quiz": 8
+  },
+  {
+   "n": 54,
+   "title": "Cours 23 : la fatha des noms interdits de tanwîn au cas indirect",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 55,
+   "title": "Dialogue 11 : la prière",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 56,
+   "title": "Dialogue 12 : le travail",
+   "cards": 21,
+   "quiz": 8
+  }
+ ]
+}

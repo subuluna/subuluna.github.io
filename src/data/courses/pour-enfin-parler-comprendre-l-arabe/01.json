@@ -1,0 +1,346 @@
+{
+ "n": 1,
+ "slug": "introduction-et-preparation-aux-cours",
+ "title": "Introduction et préparation aux cours",
+ "summary": "Ce cours d'introduction présente la série, son public et sa méthode, fondée sur le tome 1 de Médine. L'enseignant explique pourquoi apprendre l'arabe, rappelle comment la grammaire a été codifiée, puis montre sur un verset que la terminaison des mots change le sens de la phrase.",
+ "sections": [
+  {
+   "title": "Public et objectifs de la série",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La série vise à apprendre à comprendre l'arabe, à le parler et à le lire sans voyelles. C'est un cours d'arabe littéraire. Pour le suivre, il faut déjà savoir lire l'arabe avec les voyelles et l'écrire, même si la lecture n'est pas fluide et l'écriture pas parfaite. Celui qui ne sait pas encore lire peut d'abord suivre la série de l'enseignant consacrée à la lecture de l'arabe. Il s'agit de passer du niveau débutant à un niveau intermédiaire."
+    },
+    {
+     "type": "p",
+     "text": "Le but n'est pas de devenir un arabophone très éloquent. L'enseignant décrit trois étapes :"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Lire l'arabe sans voyelles. La plupart des livres sont écrits sans voyelles, et on ne peut les lire qu'avec des bases en grammaire, en conjugaison et en vocabulaire.",
+      "Comprendre l'arabe, c'est-à-dire la quasi-totalité d'un cours, d'une exhortation, d'un sermon ou du sens premier du Coran. Pour le Coran, comprendre la langue ne suffit pas, il faut aussi une explication (tafsîr, sharḥ).",
+      "Parler l'arabe. C'est l'étape la plus difficile."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pourquoi apprendre l'arabe",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Apprendre l'arabe n'est pas une obligation pour tous les musulmans, et celui qui ne l'apprend pas n'est pas pécheur. Il y a cependant un minimum obligatoire : réciter la Fâtiḥa en arabe pour la prière et connaître certaines évocations et invocations."
+    },
+    {
+     "type": "p",
+     "text": "L'arabe reste très important. Il permet de comprendre la parole d'Allah, un cours ou un sermon du vendredi sans passer par une traduction. Une traduction fait perdre une partie du sens et de l'effet direct du texte. L'arabe est une langue très riche, et certains mots demandent plusieurs mots, voire plusieurs phrases, pour être traduits."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle aussi les priorités. Le plus important dans la vie du musulman n'est pas de parler arabe, car on trouve aujourd'hui des traductions et des explications en français ou en anglais. L'arabe n'est donc pas ce qu'il y a de plus important, mais c'est extrêmement important. Il ajoute que les langues en général sont une richesse et ouvrent des portes. Il recommande l'arabe et l'anglais, et donne l'exemple de la frustration de ceux qui font la ʿumra ou le ḥajj sans parler arabe."
+    }
+   ]
+  },
+  {
+   "title": "La codification de la grammaire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les Arabes maîtrisaient la langue au point que, selon l'enseignant, c'est l'une des raisons pour lesquelles le Coran a été révélé en arabe. Ces experts de la langue et ces poètes ont reconnu qu'un tel texte ne pouvait pas venir d'un être humain. L'enseignant en déduit que l'arabe est, pour Allah, la meilleure des langues, puisqu'Il l'a choisie pour le dernier et le meilleur des livres."
+    },
+    {
+     "type": "p",
+     "text": "La langue se transmettait du père à l'enfant. Les Arabes étaient très stricts sur les fautes. Selon l'enseignant, ils éloignaient même leurs enfants de La Mecque lors des pèlerinages, déjà à l'époque préislamique, et les envoyaient dans les montagnes auprès de leur famille, pour qu'ils ne prennent pas les fautes de gens qui parlaient moins bien."
+    },
+    {
+     "type": "p",
+     "text": "Les générations suivantes ont compris qu'il fallait écrire des règles et inventer des termes pour les désigner, afin de préserver la langue. Il en a été de même pour le tajwîd, que les premiers pratiquaient sans règles écrites. Parmi les premiers à avoir fixé les règles de l'arabe, certains disent le premier, l'enseignant cite al-Khalîl ibn Aḥmad. Il a donné des noms aux règles, par exemple les prépositions (ḥurûf al-jarr), le complément du nom (al-muḍâf wa-l-muḍâf ilayh) et le complément d'objet direct (al-mafʿûl bih)."
+    },
+    {
+     "type": "p",
+     "text": "Parmi ses grands élèves, l'enseignant cite Sîbawayh et al-Kisâʾî. Sîbawayh est l'une des plus grandes références de la langue arabe, et il n'était pas arabe. Pour l'enseignant, cela montre qu'être arabe ne rend pas automatiquement meilleur, ni dans la langue ni dans la pratique religieuse. Les deux savants ont suivi des méthodes différentes, Sîbawayh celle des Basriens et al-Kisâʾî celle des Koufiens. L'enseignant y voit la preuve qu'il existe des divergences en grammaire aussi, et qu'une divergence fondée et argumentée par de grands savants n'est pas un mal."
+    }
+   ]
+  },
+  {
+   "title": "La méthode du cours",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant veut faciliter au maximum. Il demande de ne pas se précipiter et de ne pas se décourager devant le nombre de règles. Ce qui compte n'est pas de réciter les règles et leurs termes techniques, mais de les comprendre, par exemple savoir pourquoi on dit hâdhâ et non dhâlika."
+    },
+    {
+     "type": "p",
+     "text": "Le support est le tome 1 de la méthode de Médine, utilisée à l'origine à l'université de Médine. L'enseignant conseille d'acheter le livre (il utilise une édition qui donne aussi les explications en français). Il ajoutera des éléments absents du tome 1 qu'il juge utiles dès le début, comme certaines règles de conjugaison et les pronoms personnels, et peut-être des dialogues de la vie courante (au taxi, au restaurant)."
+    },
+    {
+     "type": "p",
+     "text": "Deux consignes sont impératives :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Apprendre les dialogues par cœur. Sans immersion dans un pays arabe, c'est le moyen de pouvoir parler. Il faut être capable de dire le dialogue en arabe et en français, par exemple répondre « هَذَا كِتَابٌ » quand on demande comment dire « ceci est un livre ». Le plus difficile n'est pas de traduire de l'arabe vers le français mais du français vers l'arabe.",
+      "Apprendre le vocabulaire par cœur. Celui qui connaît des centaines de mots comprend une langue même sans grammaire, comme ceux qui ont appris le français par immersion sans savoir ce qu'est un COD."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La grammaire et les terminaisons",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La grammaire (an-naḥw) reste indispensable. Elle permet de lire sans voyelles et de ne pas se tromper. Elle indique la terminaison des mots (a, i, u, an, in, un), et chaque terminaison porte un sens. L'arabe est une langue subtile : une shadda, une prolongation ou une voyelle changent le sens de la phrase."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant donne une règle générale, avec beaucoup d'exceptions :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Terminaison",
+      "Voyelle",
+      "Fonction"
+     ],
+     "rows": [
+      [
+       "u",
+       "ḍamma",
+       "sujet"
+      ],
+      [
+       "a",
+       "fatḥa",
+       "complément d'objet direct, celui qui subit l'action"
+      ],
+      [
+       "i",
+       "kasra",
+       "complément du nom"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Il l'illustre par le verset 124 de la sourate al-Baqara : « Et lorsque Ibrâhîm fut éprouvé par son Seigneur ». Dans « ibrâhîma rabbuhu », Ibrâhîm porte la fatḥa et rabbuhu la ḍamma. Le Seigneur est donc le sujet, et Ibrâhîm celui qui subit l'épreuve. Si quelqu'un lisait par erreur « ibrâhîmu rabbahu », Ibrâhîm deviendrait le sujet et la phrase dirait qu'Ibrâhîm éprouve Allah. Le sens deviendrait grave. D'où l'importance des terminaisons."
+    },
+    {
+     "type": "p",
+     "text": "Le cours suivant commence la première leçon du tome 1 de Médine."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ (Coran 2:124, début du verset)",
+   "tr": "wa-idhi btalâ ibrâhîma rabbuhu",
+   "fr": "Et lorsque Ibrâhîm fut éprouvé par son Seigneur"
+  },
+  {
+   "ar": "هَذَا كِتَابٌ",
+   "tr": "hâdhâ kitâbun",
+   "fr": "Ceci est un livre"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "naḥw",
+   "ar": "نَحْو",
+   "fr": "grammaire arabe"
+  },
+  {
+   "term": "tafsîr",
+   "ar": "تَفْسِير",
+   "fr": "exégèse du Coran"
+  },
+  {
+   "term": "ḥurûf al-jarr",
+   "ar": "حُرُوف الْجَرّ",
+   "fr": "prépositions"
+  },
+  {
+   "term": "al-muḍâf wa-l-muḍâf ilayh",
+   "ar": "الْمُضَاف وَالْمُضَاف إِلَيْه",
+   "fr": "complément du nom (annexant et annexé)"
+  },
+  {
+   "term": "al-mafʿûl bih",
+   "ar": "الْمَفْعُول بِه",
+   "fr": "complément d'objet direct"
+  },
+  {
+   "term": "ḍamma",
+   "ar": "ضَمَّة",
+   "fr": "voyelle u, marque du sujet"
+  },
+  {
+   "term": "fatḥa",
+   "ar": "فَتْحَة",
+   "fr": "voyelle a, marque du complément d'objet direct"
+  },
+  {
+   "term": "kasra",
+   "ar": "كَسْرَة",
+   "fr": "voyelle i, marque du complément du nom"
+  }
+ ],
+ "keyPoints": [
+  "La série demande de savoir déjà lire et écrire l'arabe avec les voyelles.",
+  "Les trois objectifs sont lire sans voyelles, comprendre, puis parler.",
+  "Apprendre l'arabe n'est pas obligatoire pour tous, mais c'est très important pour comprendre directement le Coran et les sermons.",
+  "Il faut apprendre par cœur les dialogues et le vocabulaire.",
+  "En règle générale, la ḍamma marque le sujet, la fatḥa le complément d'objet direct et la kasra le complément du nom.",
+  "Une erreur de terminaison peut renverser le sens d'une phrase, comme le montre le verset 2:124."
+ ],
+ "cards": [
+  {
+   "term": "naḥw",
+   "ar": "نَحْو",
+   "fr": "grammaire arabe"
+  },
+  {
+   "term": "ḥurûf al-jarr",
+   "ar": "حُرُوف الْجَرّ",
+   "fr": "prépositions"
+  },
+  {
+   "term": "kasra",
+   "ar": "كَسْرَة",
+   "fr": "voyelle i, marque du complément du nom"
+  },
+  {
+   "term": "al-muḍâf wa-l-muḍâf ilayh",
+   "ar": "الْمُضَاف وَالْمُضَاف إِلَيْه",
+   "fr": "complément du nom (annexant et annexé)"
+  },
+  {
+   "term": "hâdhâ kitâbun",
+   "ar": "هَذَا كِتَابٌ",
+   "fr": "Ceci est un livre"
+  },
+  {
+   "term": "ḍamma",
+   "ar": "ضَمَّة",
+   "fr": "voyelle u, marque du sujet"
+  },
+  {
+   "term": "fatḥa",
+   "ar": "فَتْحَة",
+   "fr": "voyelle a, marque du complément d'objet direct"
+  },
+  {
+   "term": "wa-idhi btalâ ibrâhîma rabbuhu",
+   "ar": "وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ (Coran 2:124, début du verset)",
+   "fr": "Et lorsque Ibrâhîm fut éprouvé par son Seigneur"
+  },
+  {
+   "term": "al-mafʿûl bih",
+   "ar": "الْمَفْعُول بِه",
+   "fr": "complément d'objet direct"
+  },
+  {
+   "term": "tafsîr",
+   "ar": "تَفْسِير",
+   "fr": "exégèse du Coran"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "كَسْرَة",
+   "choices": [
+    "voyelle i, marque du complément du nom",
+    "prépositions",
+    "grammaire arabe",
+    "exégèse du Coran"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْمُضَاف وَالْمُضَاف إِلَيْه",
+   "choices": [
+    "exégèse du Coran",
+    "prépositions",
+    "Ceci est un livre",
+    "complément du nom (annexant et annexé)"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "حُرُوف الْجَرّ",
+   "choices": [
+    "prépositions",
+    "grammaire arabe",
+    "Ceci est un livre",
+    "complément d'objet direct"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا كِتَابٌ",
+   "choices": [
+    "grammaire arabe",
+    "Ceci est un livre",
+    "prépositions",
+    "complément d'objet direct"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "ضَمَّة",
+   "choices": [
+    "prépositions",
+    "grammaire arabe",
+    "voyelle u, marque du sujet",
+    "exégèse du Coran"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "voyelle i, marque du complément du nom",
+   "choices": [
+    "حُرُوف الْجَرّ",
+    "كَسْرَة",
+    "تَفْسِير",
+    "نَحْو"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "complément du nom (annexant et annexé)",
+   "choices": [
+    "ضَمَّة",
+    "هَذَا كِتَابٌ",
+    "حُرُوف الْجَرّ",
+    "الْمُضَاف وَالْمُضَاف إِلَيْه"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "complément d'objet direct",
+   "choices": [
+    "تَفْسِير",
+    "الْمَفْعُول بِه",
+    "هَذَا كِتَابٌ",
+    "حُرُوف الْجَرّ"
+   ],
+   "answer": 1
+  }
+ ]
+}

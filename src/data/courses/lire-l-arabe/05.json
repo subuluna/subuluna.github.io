@@ -1,0 +1,757 @@
+{
+ "n": 5,
+ "slug": "lettres-hamza-waw-et-ya",
+ "title": "Lettres hamza, wâw et yâʾ",
+ "summary": "Ce cours présente la hamza, le petit signe qui marque un blocage net de la voix, avec ses différents supports et le cas de l'article al-, où elle se prononce sans s'écrire. Il présente ensuite les lettres wâw et yâʾ, déjà connues comme voyelles longues, et une règle de lecture sur la kasra placée sous la shadda. Chaque lettre est suivie de la lecture de mots et de petites phrases.",
+ "sections": [
+  {
+   "title": "Rappel du cours précédent",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le cours précédent portait sur les lettres mîm, ḥâʾ et khâʾ. Jîm, ḥâʾ et khâʾ s'écrivent de la même manière et se prononcent différemment. Seul le point les distingue : un point en dessous pour le jîm, aucun point pour le ḥâʾ, un point au-dessus pour le khâʾ."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant annonce trois ou quatre lettres pour ce cours."
+    }
+   ]
+  },
+  {
+   "title": "La hamza",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "Un blocage de la voix",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La hamza permet de bloquer le son, comme si l'on fermait un clapet au niveau de la gorge. Dans le manuel, c'est le petit signe écrit en rouge. Quand on le voit, on bloque, puis on lit la voyelle : a avec la fatḥa, i avec la kasra, u avec la ḍamma."
+    }
+   ]
+  },
+  {
+   "title": "Les supports de la hamza",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "En début de mot, la hamza a toujours pour support l'alif, le « bâton ». Posée au-dessus de l'alif, elle se lit a. Posée en dessous, elle indique le son i, comme la kasra qui se place sous la lettre, et la kasra le confirme."
+    },
+    {
+     "type": "p",
+     "text": "Au milieu ou à la fin d'un mot, la hamza peut avoir d'autres supports, selon sa place et selon le mot, ou se trouver seule. L'enseignant renvoie ces cas aux règles d'orthographe. Pour la lecture, il suffit de retenir ceci : dès qu'on voit la hamza, on bloque et on lit la voyelle qu'elle porte (a, u, i, ou an, in, un avec le tanwîn)."
+    },
+    {
+     "type": "p",
+     "text": "La ligne de lettres du manuel se lit : a, i, un, un, a, in, an. Le deuxième un et le a qui le suit montrent la hamza sur d'autres supports (un wâw pour le a). Le in montre la hamza seule, sans support. Le an final rappelle que le tanwîn de fatḥa a toujours l'alif pour support."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Forme",
+      "Lecture",
+      "Remarque"
+     ],
+     "rows": [
+      [
+       "أَ",
+       "a",
+       "hamza au-dessus de l'alif"
+      ],
+      [
+       "إِ",
+       "i",
+       "hamza sous l'alif"
+      ],
+      [
+       "أُ",
+       "u",
+       "hamza au-dessus de l'alif, avec ḍamma"
+      ],
+      [
+       "ءٍ",
+       "in",
+       "hamza seule, sans support"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La hamza avec les voyelles longues",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On trouve parfois, y compris dans le Coran, un alif surmonté d'une petite vague. Ce signe représente la hamza suivie de la voyelle longue â. Dès qu'on le voit, on prolonge le a de deux temps."
+    },
+    {
+     "type": "p",
+     "text": "La hamza se combine aussi avec le wâw pour donner ʾû, et avec le yâʾ pour donner ʾî."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Forme",
+      "Lecture",
+      "Remarque"
+     ],
+     "rows": [
+      [
+       "آ",
+       "ʾâ",
+       "alif avec la petite vague, on prolonge de deux temps"
+      ],
+      [
+       "أُو",
+       "ʾû",
+       "hamza et voyelle longue wâw"
+      ],
+      [
+       "إِي",
+       "ʾî",
+       "hamza et voyelle longue yâʾ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lire les mots avec la hamza",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans le premier mot, la hamza est sous l'alif et aucune voyelle n'est écrite. On regarde alors si une voyelle longue suit. C'est le cas (un yâʾ), on lit donc î. Le tâʾ est suivi d'un alif, puis vient le râʾ avec le tanwîn de fatḥa. Le mot se lit îtâran."
+    },
+    {
+     "type": "p",
+     "text": "Quand la hamza porte un sukûn, on bloque simplement et on passe à la lettre suivante. Dans raʾsun, on dit ra, on ferme le clapet, puis sun. Le blocage doit être sec. Sans hamza, on dirait rasun, ce qui est différent."
+    },
+    {
+     "type": "p",
+     "text": "Les mots suivants se lisent de la même façon : akala, asadun, laḥman (le ḥâʾ sans point porte un sukûn, l'alif final sert de support au tanwîn), ukrima (le kâf porte un sukûn, on dit uk et non ka ou ku)."
+    }
+   ]
+  },
+  {
+   "title": "L'article al- : une hamza qui se prononce sans s'écrire",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Quand un alif est suivi d'un lâm, on lit al-, qui veut dire en général « le » ou « la ». L'enseignant donne deux exemples : al-kitâbu, le livre, et al-baytu, la maison. Ici, l'alif est le support d'une hamza qu'on prononce mais qu'on n'écrit jamais. C'est une règle d'écriture, et la lecture doit devenir mécanique : alif et lâm, on dit al."
+    },
+    {
+     "type": "p",
+     "text": "Dans al-ḥajju, la shadda (le petit signe au-dessus de la lettre) indique qu'on appuie sur la lettre. On ne dit pas al-ḥaju mais al-ḥajju, en restant un peu sur le jîm."
+    },
+    {
+     "type": "p",
+     "text": "Dans al-biʾru, la hamza porte un sukûn. On bloque après al-bi, puis on lit ru. Celui qui lit al-biru a oublié une lettre."
+    },
+    {
+     "type": "p",
+     "text": "Dans mamlûʾatun, la hamza se trouve seule, avec une fatḥa."
+    },
+    {
+     "type": "p",
+     "text": "Dans bil-mâʾi, « avec de l'eau », bi veut dire « avec » et al-mâʾu « l'eau ». L'alif de l'article est collé au bi et ne se prononce pas : on fait la liaison et on passe directement au lâm. On dit bil-mâʾi. L'enseignant précise que ces règles d'écriture viendront avec l'usage."
+    },
+    {
+     "type": "p",
+     "text": "Les mots de la dernière ligne reprennent ces règles : labistu, al-jubbata (shadda sur le bâʾ, on ne lâche pas la lettre trop vite), masâʾan, âmâlu (alif avec la petite vague, on prolonge), kasarati, al-kuʾûsa. Dans ce dernier mot, la hamza est posée sur un wâw parce qu'on part sur le son u, et un second wâw marque la voyelle longue."
+    }
+   ]
+  },
+  {
+   "title": "Ce que résume le manuel",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "En début de mot, la hamza s'écrit toujours avec un alif comme support (a, i, u).",
+      "Au milieu ou à la fin d'un mot, le support change selon le cas (alif, forme du yâʾ sans points, wâw). La hamza peut aussi se trouver seule.",
+      "La hamza de l'article al- ne se prononce qu'en début de phrase et ne s'écrit pas. On l'appelle hamzat al-waṣl, la hamza de liaison."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La lettre wâw",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le wâw sert déjà de voyelle longue u. C'est aussi une lettre à part entière, qui se lit wa avec la fatḥa, wu avec la ḍamma, wi avec la kasra."
+    },
+    {
+     "type": "p",
+     "text": "Le mot sous la lettre est wardatun, une rose, une fleur. Le râʾ porte un sukûn (war), le dâl une fatḥa, et le mot se termine par la tâʾ marbûṭa, le tâʾ « fermé », reconnaissable à ses deux points au-dessus, avec le tanwîn de ḍamma."
+    }
+   ]
+  },
+  {
+   "title": "Le wâw avec les voyelles",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Forme",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "وِ",
+       "wi"
+      ],
+      [
+       "وُ",
+       "wu"
+      ],
+      [
+       "وَ",
+       "wa"
+      ],
+      [
+       "وٌ",
+       "wun"
+      ],
+      [
+       "وً",
+       "wan"
+      ],
+      [
+       "وٍ",
+       "win"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Avec les voyelles longues, le wâw suivi d'un alif donne wâ, et suivi d'un yâʾ donne wî."
+    }
+   ]
+  },
+  {
+   "title": "Lire les mots avec le wâw",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Dans lawḥatun, le wâw porte un sukûn, on dit law. La lettre suivante est le ḥâʾ, sans point.",
+      "Dans bawwâbun, le wâw porte une shadda et est suivi d'un alif. On appuie : bawwâ, et non bawâ.",
+      "La phrase suivante se lit waladati l-marʾatu mawlûdan jamîlan. Dans al-marʾatu, le râʾ porte un sukûn et la hamza, sur son support alif, porte une fatḥa. Dans jamîlan, le lâm et l'alif collés s'écrivent sous la forme du lâm-alif, l'une des façons d'écrire ce groupe.",
+      "Puis al-wâlidu wakîlun.",
+      "Dans wajadtu, le dâl porte un sukûn et s'entend à peine. La langue se met en position du dâl sans le sortir clairement : le bout de la langue se pose sur le palais, juste derrière les dents de devant, puis on passe au tâʾ.",
+      "Puis wisâdatan wâḥidatan (le ḥâʾ est sans point), dakhala (le khâʾ, un point au-dessus, se prononce un peu emphatique) et mawsimu l-ḥajji (shadda sur le jîm)."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour l'écriture, la boucle du wâw descend sous la ligne principale."
+    }
+   ]
+  },
+  {
+   "title": "La lettre yâʾ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le yâʾ est lui aussi déjà connu comme voyelle longue i. Comme lettre, il se lit ya, yu, yi. Isolé ou en fin de mot, il a sa forme propre. En début ou au milieu de mot, il a le même support simple que le bâʾ ou le tâʾ. On le reconnaît à ses points : deux points au-dessus, c'est le tâʾ, deux points en dessous, c'est le yâʾ."
+    },
+    {
+     "type": "p",
+     "text": "Le mot sous la lettre est yadun, une main."
+    }
+   ]
+  },
+  {
+   "title": "Le yâʾ avec les voyelles",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Forme",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "يَ",
+       "ya"
+      ],
+      [
+       "يِ",
+       "yi"
+      ],
+      [
+       "يُ",
+       "yu"
+      ],
+      [
+       "يً",
+       "yan"
+      ],
+      [
+       "يٍ",
+       "yin"
+      ],
+      [
+       "يٌ",
+       "yun"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Avec les voyelles longues : yâ (yâʾ et alif), yî (yâʾ et yâʾ), yû (yâʾ et wâw)."
+    }
+   ]
+  },
+  {
+   "title": "Lire les mots avec le yâʾ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Dans baytun, une maison, le yâʾ porte un sukûn. On dit bay, puis tun.",
+      "Dans khayyara, le yâʾ porte une shadda. L'enseignant l'oublie volontairement dans sa première lecture pour attirer l'attention : on ne dit pas khayara, on reste sur le yâʾ avant de passer à la fatḥa.",
+      "Dans waḥyun, le yâʾ en fin de mot porte le tanwîn de ḍamma. On ne lit donc pas waḥî.",
+      "Dans yawmun, le wâw porte un sukûn."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le sens de l'écriture",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant précise ce qu'il aurait dû dire dès le premier cours : l'arabe s'écrit et se lit de droite à gauche. Le premier mot d'une ligne est donc celui qui se trouve tout à droite."
+    },
+    {
+     "type": "p",
+     "text": "Les phrases suivantes se lisent talbasu l-ḥijâba (le lâm porte un sukûn dans talbasu, le ḥâʾ est sans point dans al-ḥijâba), puis yadrusu aḥmadu jayyidan wa-bi-jiddin. Aḥmadu se lit comme le prénom Ahmed."
+    }
+   ]
+  },
+  {
+   "title": "La kasra placée sous la shadda",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans jayyidan, « très bien », on voit sur le yâʾ un trait en haut, et on pourrait lire une fatḥa. Il faut regarder où est ce trait par rapport à la shadda. S'il est au-dessus de la shadda, c'est une fatḥa (a). S'il est en dessous de la shadda, c'est une kasra (i). Normalement la kasra se met sous la lettre, mais quand il y a une shadda, on la place parfois en haut, sous la shadda. On lit donc jayyidan."
+    },
+    {
+     "type": "p",
+     "text": "La même règle vaut pour le tanwîn. Dans wa-bi-jiddin, le dâl porte une shadda avec deux traits placés sous la shadda. Ce n'est pas an mais in. On lit wa-bi-jiddin en appuyant sur le dâl."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "رَأْسٌ",
+   "tr": "raʾsun",
+   "fr": ""
+  },
+  {
+   "ar": "أَكَلَ",
+   "tr": "akala",
+   "fr": ""
+  },
+  {
+   "ar": "أَسَدٌ",
+   "tr": "asadun",
+   "fr": ""
+  },
+  {
+   "ar": "لَحْمًا",
+   "tr": "laḥman",
+   "fr": ""
+  },
+  {
+   "ar": "أُكْرِمَ",
+   "tr": "ukrima",
+   "fr": ""
+  },
+  {
+   "ar": "الْكِتَابُ",
+   "tr": "al-kitâbu",
+   "fr": "Le livre"
+  },
+  {
+   "ar": "الْبَيْتُ",
+   "tr": "al-baytu",
+   "fr": "La maison"
+  },
+  {
+   "ar": "الْحَجُّ",
+   "tr": "al-ḥajju",
+   "fr": ""
+  },
+  {
+   "ar": "الْبِئْرُ",
+   "tr": "al-biʾru",
+   "fr": ""
+  },
+  {
+   "ar": "مَمْلُوءَةٌ",
+   "tr": "mamlûʾatun",
+   "fr": ""
+  },
+  {
+   "ar": "بِالْمَاءِ",
+   "tr": "bil-mâʾi",
+   "fr": "Avec de l'eau"
+  },
+  {
+   "ar": "لَبِسْتُ الْجُبَّةَ",
+   "tr": "labistu l-jubbata",
+   "fr": ""
+  },
+  {
+   "ar": "مَسَاءً",
+   "tr": "masâʾan",
+   "fr": ""
+  },
+  {
+   "ar": "آمَالُ كَسَرَتِ الْكُؤُوسَ",
+   "tr": "âmâlu kasarati l-kuʾûsa",
+   "fr": ""
+  },
+  {
+   "ar": "وَرْدَةٌ",
+   "tr": "wardatun",
+   "fr": "Une rose, une fleur"
+  },
+  {
+   "ar": "لَوْحَةٌ",
+   "tr": "lawḥatun",
+   "fr": ""
+  },
+  {
+   "ar": "وَلَدَتِ الْمَرْأَةُ مَوْلُودًا جَمِيلًا",
+   "tr": "waladati l-marʾatu mawlûdan jamîlan",
+   "fr": ""
+  },
+  {
+   "ar": "الْوَالِدُ وَكِيلٌ",
+   "tr": "al-wâlidu wakîlun",
+   "fr": ""
+  },
+  {
+   "ar": "وَجَدْتُ وِسَادَةً وَاحِدَةً",
+   "tr": "wajadtu wisâdatan wâḥidatan",
+   "fr": ""
+  },
+  {
+   "ar": "دَخَلَ مَوْسِمُ الْحَجِّ",
+   "tr": "dakhala mawsimu l-ḥajji",
+   "fr": ""
+  },
+  {
+   "ar": "يَدٌ",
+   "tr": "yadun",
+   "fr": "Une main"
+  },
+  {
+   "ar": "بَيْتٌ",
+   "tr": "baytun",
+   "fr": "Une maison"
+  },
+  {
+   "ar": "وَحْيٌ",
+   "tr": "waḥyun",
+   "fr": ""
+  },
+  {
+   "ar": "يَوْمٌ",
+   "tr": "yawmun",
+   "fr": ""
+  },
+  {
+   "ar": "تَلْبَسُ الْحِجَابَ",
+   "tr": "talbasu l-ḥijâba",
+   "fr": ""
+  },
+  {
+   "ar": "يَدْرُسُ أَحْمَدُ جَيِّدًا وَبِجِدٍّ",
+   "tr": "yadrusu aḥmadu jayyidan wa-bi-jiddin",
+   "fr": "Jayyidan : très bien. Aḥmadu : le prénom Ahmed"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "hamza",
+   "ar": "هَمْزَة",
+   "fr": "signe qui marque un blocage de la voix au niveau de la gorge"
+  },
+  {
+   "term": "hamzat al-waṣl",
+   "ar": "هَمْزَةُ الْوَصْل",
+   "fr": "hamza de liaison de l'article al-, prononcée en début de phrase, jamais écrite"
+  },
+  {
+   "term": "alif",
+   "ar": "أَلِف",
+   "fr": "lettre « bâton », support de la hamza en début de mot"
+  },
+  {
+   "term": "wâw",
+   "ar": "وَاو",
+   "fr": "lettre w, sert aussi de voyelle longue û"
+  },
+  {
+   "term": "yâʾ",
+   "ar": "يَاء",
+   "fr": "lettre y, sert aussi de voyelle longue î"
+  },
+  {
+   "term": "shadda",
+   "ar": "شَدَّة",
+   "fr": "signe qui indique qu'on appuie sur la lettre (on la double)"
+  },
+  {
+   "term": "sukûn",
+   "ar": "سُكُون",
+   "fr": "petit rond, la lettre reste sans voyelle"
+  },
+  {
+   "term": "tâʾ marbûṭa",
+   "ar": "تَاء مَرْبُوطَة",
+   "fr": "tâʾ « fermé » de fin de mot, avec deux points au-dessus"
+  },
+  {
+   "term": "tanwîn",
+   "ar": "تَنْوِين",
+   "fr": "voyelle doublée qui se lit an, in, un"
+  }
+ ],
+ "keyPoints": [
+  "Quand on voit la hamza, on bloque la voix puis on lit sa voyelle. Avec un sukûn, on bloque et on passe à la lettre suivante.",
+  "En début de mot, la hamza a toujours l'alif pour support. Au milieu ou en fin de mot, le support varie, ou elle est seule.",
+  "L'alif surmonté d'une petite vague se lit â, prolongé de deux temps.",
+  "Alif et lâm se lisent al. La hamza s'y prononce mais ne s'écrit pas, et disparaît dans la liaison (bil-mâʾi).",
+  "Wâw et yâʾ sont à la fois des lettres et des voyelles longues. Deux points en dessous, c'est le yâʾ.",
+  "L'arabe se lit de droite à gauche.",
+  "Un trait placé sous la shadda est une kasra (i, ou in pour le tanwîn), même s'il est écrit au-dessus de la lettre."
+ ],
+ "cards": [
+  {
+   "term": "shadda",
+   "ar": "شَدَّة",
+   "fr": "signe qui indique qu'on appuie sur la lettre (on la double)"
+  },
+  {
+   "term": "al-kitâbu",
+   "ar": "الْكِتَابُ",
+   "fr": "Le livre"
+  },
+  {
+   "term": "wardatun",
+   "ar": "وَرْدَةٌ",
+   "fr": "Une rose, une fleur"
+  },
+  {
+   "term": "hamza",
+   "ar": "هَمْزَة",
+   "fr": "signe qui marque un blocage de la voix au niveau de la gorge"
+  },
+  {
+   "term": "al-baytu",
+   "ar": "الْبَيْتُ",
+   "fr": "La maison"
+  },
+  {
+   "term": "wâw",
+   "ar": "وَاو",
+   "fr": "lettre w, sert aussi de voyelle longue û"
+  },
+  {
+   "term": "hamzat al-waṣl",
+   "ar": "هَمْزَةُ الْوَصْل",
+   "fr": "hamza de liaison de l'article al-, prononcée en début de phrase, jamais écrite"
+  },
+  {
+   "term": "tanwîn",
+   "ar": "تَنْوِين",
+   "fr": "voyelle doublée qui se lit an, in, un"
+  },
+  {
+   "term": "sukûn",
+   "ar": "سُكُون",
+   "fr": "petit rond, la lettre reste sans voyelle"
+  },
+  {
+   "term": "yadrusu aḥmadu jayyidan wa-bi-jiddin",
+   "ar": "يَدْرُسُ أَحْمَدُ جَيِّدًا وَبِجِدٍّ",
+   "fr": "Jayyidan : très bien. Aḥmadu : le prénom Ahmed"
+  },
+  {
+   "term": "tâʾ marbûṭa",
+   "ar": "تَاء مَرْبُوطَة",
+   "fr": "tâʾ « fermé » de fin de mot, avec deux points au-dessus"
+  },
+  {
+   "term": "yâʾ",
+   "ar": "يَاء",
+   "fr": "lettre y, sert aussi de voyelle longue î"
+  },
+  {
+   "term": "bil-mâʾi",
+   "ar": "بِالْمَاءِ",
+   "fr": "Avec de l'eau"
+  },
+  {
+   "term": "alif",
+   "ar": "أَلِف",
+   "fr": "lettre « bâton », support de la hamza en début de mot"
+  },
+  {
+   "term": "baytun",
+   "ar": "بَيْتٌ",
+   "fr": "Une maison"
+  },
+  {
+   "term": "yadun",
+   "ar": "يَدٌ",
+   "fr": "Une main"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "شَدَّة",
+   "choices": [
+    "Une maison",
+    "voyelle doublée qui se lit an, in, un",
+    "Avec de l'eau",
+    "signe qui indique qu'on appuie sur la lettre (on la double)"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "وَاو",
+   "choices": [
+    "Le livre",
+    "lettre w, sert aussi de voyelle longue û",
+    "Une maison",
+    "signe qui marque un blocage de la voix au niveau de la gorge"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "تَنْوِين",
+   "choices": [
+    "La maison",
+    "Une main",
+    "voyelle doublée qui se lit an, in, un",
+    "Une rose, une fleur"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "وَرْدَةٌ",
+   "choices": [
+    "Le livre",
+    "signe qui marque un blocage de la voix au niveau de la gorge",
+    "voyelle doublée qui se lit an, in, un",
+    "Une rose, une fleur"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "سُكُون",
+   "choices": [
+    "Avec de l'eau",
+    "La maison",
+    "Une main",
+    "petit rond, la lettre reste sans voyelle"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "signe qui indique qu'on appuie sur la lettre (on la double)",
+   "choices": [
+    "تَنْوِين",
+    "شَدَّة",
+    "وَرْدَةٌ",
+    "الْبَيْتُ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "hamza de liaison de l'article al-, prononcée en début de phrase, jamais écrite",
+   "choices": [
+    "هَمْزَة",
+    "وَرْدَةٌ",
+    "تَاء مَرْبُوطَة",
+    "هَمْزَةُ الْوَصْل"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "voyelle doublée qui se lit an, in, un",
+   "choices": [
+    "يَدٌ",
+    "وَرْدَةٌ",
+    "الْبَيْتُ",
+    "تَنْوِين"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "akala",
+   "choices": [
+    "أَسَدٌ",
+    "بِالْمَاءِ",
+    "يَدٌ",
+    "أَكَلَ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "talbasu l-ḥijâba",
+   "choices": [
+    "يَدٌ",
+    "لَبِسْتُ الْجُبَّةَ",
+    "الْوَالِدُ وَكِيلٌ",
+    "تَلْبَسُ الْحِجَابَ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "lawḥatun",
+   "choices": [
+    "الْحَجُّ",
+    "لَوْحَةٌ",
+    "بَيْتٌ",
+    "أُكْرِمَ"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,560 @@
+{
+ "n": 44,
+ "slug": "dialogue-9-nourriture-et-boisson-1-2",
+ "title": "Dialogue 9 (1/2) : nourriture et boisson",
+ "summary": "Après une formule d'accueil et une révision du dialogue 8, l'enseignant ouvre un nouveau thème : la nourriture et la boisson (aṭ-ṭaʿâm wa sh-sharâb). Qâsim et Sâlim parlent du restaurant, du nombre de repas par jour, de ce qu'ils mangent et de leur poids. Le cours se termine par le vocabulaire illustré des aliments et des boissons.",
+ "sections": [
+  {
+   "title": "Formule d'accueil",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant ouvre par أَهْلًا وَسَهْلًا وَمَرْحَبًا بِكُمْ، كَيْفَ حَالُكُمْ؟ لَعَلَّكُمْ بِخَيْرٍ. Laʿalla exprime l'espoir : laʿallakum bi-khayr signifie « j'espère que vous allez bien ». À une seule personne, on dit laʿallaka bi-khayr (j'espère que tu vas bien). À un groupe de femmes, laʿallakunna bi-khayr."
+    }
+   ]
+  },
+  {
+   "title": "Révision du dialogue 8",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Arabe",
+      "Remarque"
+     ],
+     "rows": [
+      [
+       "Je regarde la télévision",
+       "أُشَاهِدُ التِّلْفَازَ",
+       "Le verbe vient de la même racine que shahâda, le témoignage, car on regarde « en présence »"
+      ],
+      [
+       "Où pries-tu la prière du vendredi ?",
+       "أَيْنَ تُصَلِّي الْجُمُعَةَ؟",
+       "Tuṣallî commence par le tâʾ de « tu »"
+      ],
+      [
+       "Je prie le vendredi dans la grande mosquée",
+       "أُصَلِّي الْجُمُعَةَ فِي الْمَسْجِدِ الْكَبِيرِ",
+       ""
+      ],
+      [
+       "Je me réveille tôt",
+       "أَسْتَيْقِظُ بَاكِرًا",
+       "On peut dire bâkiran ou mubakkiran"
+      ],
+      [
+       "Je me réveille tard",
+       "أَسْتَيْقِظُ مُتَأَخِّرًا",
+       ""
+      ],
+      [
+       "Les vacances",
+       "الْعُطْلَةُ",
+       "Les vacances d'été : al-ʿuṭla aṣ-ṣayfiyya. Les saisons seront vues plus tard"
+      ],
+      [
+       "Un journal",
+       "صَحِيفَةٌ",
+       ""
+      ],
+      [
+       "Le matin",
+       "الصَّبَاحُ",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le dialogue",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le thème est aṭ-ṭaʿâm wa sh-sharâb. L'enseignant précise que aṭ-ṭaʿâm désigne la nourriture en général, et non le couscous comme dans certains parlers maghrébins."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Qâsim",
+       "أَيْنَ تَذْهَبُ يَا سَالِمُ؟",
+       "ayna tadhhabu yâ Sâlim ?",
+       "Où vas-tu, Sâlim ?"
+      ],
+      [
+       "Sâlim",
+       "إِلَى الْمَطْعَمِ.",
+       "ilâ l-maṭʿam.",
+       "Au restaurant."
+      ],
+      [
+       "Qâsim",
+       "كَمْ وَجْبَةً تَأْكُلُ فِي الْيَوْمِ؟",
+       "kam wajbatan taʾkulu fi l-yawm ?",
+       "Combien de repas manges-tu par jour ?"
+      ],
+      [
+       "Sâlim",
+       "(Je mange trois repas : le petit-déjeuner, le déjeuner et le dîner.)",
+       "… al-fuṭûr wa l-ghadâʾ wa l-ʿashâʾ",
+       "Je prends trois repas."
+      ],
+      [
+       "Qâsim",
+       "هَذَا كَثِيرٌ جِدًّا. أَنَا آكُلُ وَجْبَةً وَاحِدَةً.",
+       "hâdhâ kathîrun jiddan. anâ âkulu wajbatan wâḥida.",
+       "C'est beaucoup. Moi, je mange un seul repas."
+      ],
+      [
+       "Sâlim",
+       "هَذَا قَلِيلٌ جِدًّا.",
+       "hâdhâ qalîlun jiddan.",
+       "C'est très peu."
+      ],
+      [
+       "Qâsim",
+       "مَاذَا تَأْكُلُ فِي الْغَدَاءِ؟",
+       "mâdhâ taʾkulu fi l-ghadâʾ ?",
+       "Que manges-tu au déjeuner ?"
+      ],
+      [
+       "Sâlim",
+       "آكُلُ الْأَرُزَّ وَالْخُبْزَ. وَمَاذَا تَأْكُلُ أَنْتَ؟",
+       "âkulu l-aruzza wa l-khubz. wa mâdhâ taʾkulu anta ?",
+       "Je mange du riz et du pain. Et toi, que manges-tu ?"
+      ],
+      [
+       "Qâsim",
+       "آكُلُ السَّمَكَ وَالسَّلَطَةَ وَالْفَاكِهَةَ.",
+       "âkulu s-samaka wa s-salaṭata wa l-fâkiha.",
+       "Je mange du poisson, de la salade et des fruits."
+      ],
+      [
+       "Sâlim",
+       "مَا وَزْنُكَ؟",
+       "mâ waznuka ?",
+       "Quel est ton poids ?"
+      ],
+      [
+       "Qâsim",
+       "(60 kg)",
+       "",
+       "Soixante kilos."
+      ],
+      [
+       "Qâsim",
+       "(Et quel est ton poids à toi ?)",
+       "",
+       ""
+      ],
+      [
+       "Sâlim",
+       "(100 kg)",
+       "",
+       "Cent kilos."
+      ],
+      [
+       "Qâsim",
+       "أَنْتَ سَمِينٌ جِدًّا.",
+       "anta samînun jiddan.",
+       "Tu es très fort (pour ne pas dire gros)."
+      ],
+      [
+       "Sâlim",
+       "وَأَنْتَ نَحِيفٌ جِدًّا.",
+       "wa anta naḥîfun jiddan.",
+       "Et toi, tu es très maigre."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Les répliques entre parenthèses ne sont pas lisibles en arabe dans la transcription. Seul leur sens est donné."
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Ayna tadhhabu : dhahaba veut dire partir, aller. Tadhhabu, « tu vas ».",
+      "Al-maṭʿam, le restaurant, vient de la même racine que aṭ-ṭaʿâm, la nourriture. C'est le lieu où l'on se nourrit.",
+      "Kam signifie « combien ». Kam wajbatan : combien de repas. L'enseignant annonce que les nombres seront étudiés plus tard.",
+      "Les trois repas sont al-fuṭûr (le petit-déjeuner, « le f'tour » en dialecte maghrébin), al-ghadâʾ (le déjeuner, repas de midi) et al-ʿashâʾ (le dîner, repas du soir). Il ne faut pas confondre al-ʿashâʾ, le dîner, avec al-ʿishâʾ, la prière du soir (ṣalât al-ʿishâʾ).",
+      "Jiddan renforce : kathîrun jiddan, « vraiment beaucoup ». Wâḥida insiste : « un seul repas ».",
+      "Qalîl veut dire peu, kathîr beaucoup.",
+      "Mâ waznuka : quel est ton poids ? On adapte le pronom selon la personne à qui l'on parle (à une femme, mâ waznuki).",
+      "Samîn veut dire gros ou fort, naḥîf maigre. On peut dire anâ rajulun samîn ou anâ rajulun naḥîf."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire illustré",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant lit les mots affichés à l'écran."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "فَاكِهَةٌ",
+       "fâkiha",
+       "fruit"
+      ],
+      [
+       "أَرُزٌّ",
+       "aruzz",
+       "riz"
+      ],
+      [
+       "سَمَكٌ",
+       "samak",
+       "poisson"
+      ],
+      [
+       "خُبْزٌ",
+       "khubz",
+       "pain"
+      ],
+      [
+       "يَأْكُلُ / تَأْكُلُ / نَأْكُلُ",
+       "yaʾkulu / taʾkulu / naʾkulu",
+       "il mange / tu manges / nous mangeons"
+      ],
+      [
+       "مَطْعَمٌ",
+       "maṭʿam",
+       "restaurant"
+      ],
+      [
+       "الْفُطُورُ، الْغَدَاءُ، الْعَشَاءُ",
+       "al-fuṭûr, al-ghadâʾ, al-ʿashâʾ",
+       "petit-déjeuner, déjeuner, dîner"
+      ],
+      [
+       "وَجْبَةٌ",
+       "wajba",
+       "repas"
+      ],
+      [
+       "وَزْنٌ",
+       "wazn",
+       "poids"
+      ],
+      [
+       "قَلِيلٌ / كَثِيرٌ",
+       "qalîl / kathîr",
+       "peu / beaucoup"
+      ],
+      [
+       "سَمِينٌ / نَحِيفٌ",
+       "samîn / naḥîf",
+       "gros / maigre"
+      ],
+      [
+       "مَاءٌ",
+       "mâʾ",
+       "eau"
+      ],
+      [
+       "قَهْوَةٌ",
+       "qahwa",
+       "café"
+      ],
+      [
+       "شَايٌ",
+       "shây",
+       "thé"
+      ],
+      [
+       "حَلِيبٌ",
+       "ḥalîb",
+       "lait"
+      ],
+      [
+       "شَرَابٌ",
+       "sharâb",
+       "boisson"
+      ],
+      [
+       "تَمْرٌ",
+       "tamr",
+       "dattes"
+      ],
+      [
+       "عِنَبٌ",
+       "ʿinab",
+       "raisin"
+      ],
+      [
+       "طَعَامٌ",
+       "ṭaʿâm",
+       "nourriture"
+      ],
+      [
+       "يَطْلُبُ",
+       "yaṭlubu",
+       "il demande"
+      ],
+      [
+       "يَشْرَبُ",
+       "yashrabu",
+       "il boit"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant conseille d'apprendre le texte par cœur, de noter les phrases en français puis de les traduire, et de travailler en binôme si possible."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "لَعَلَّكُمْ بِخَيْرٍ",
+   "tr": "laʿallakum bi-khayr",
+   "fr": "J'espère que vous allez bien"
+  },
+  {
+   "ar": "لَعَلَّكَ بِخَيْرٍ",
+   "tr": "laʿallaka bi-khayr",
+   "fr": "J'espère que tu vas bien"
+  },
+  {
+   "ar": "لَعَلَّكُنَّ بِخَيْرٍ",
+   "tr": "laʿallakunna bi-khayr",
+   "fr": "J'espère que vous allez bien (à des femmes)"
+  },
+  {
+   "ar": "الْعُطْلَةُ الصَّيْفِيَّةُ",
+   "tr": "al-ʿuṭla aṣ-ṣayfiyya",
+   "fr": "Les vacances d'été"
+  },
+  {
+   "ar": "أَنَا رَجُلٌ نَحِيفٌ",
+   "tr": "anâ rajulun naḥîf",
+   "fr": "Je suis un homme maigre"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "laʿalla",
+   "ar": "لَعَلَّ",
+   "fr": "exprime l'espoir, « peut-être, j'espère que »"
+  },
+  {
+   "term": "aṭ-ṭaʿâm wa sh-sharâb",
+   "ar": "الطَّعَام وَالشَّرَاب",
+   "fr": "la nourriture et la boisson"
+  },
+  {
+   "term": "maṭʿam",
+   "ar": "مَطْعَم",
+   "fr": "restaurant"
+  },
+  {
+   "term": "wajba",
+   "ar": "وَجْبَة",
+   "fr": "repas"
+  },
+  {
+   "term": "al-ʿashâʾ / al-ʿishâʾ",
+   "ar": "الْعَشَاء / الْعِشَاء",
+   "fr": "le dîner / la prière du soir"
+  },
+  {
+   "term": "jiddan",
+   "ar": "جِدًّا",
+   "fr": "très, vraiment"
+  },
+  {
+   "term": "wazn",
+   "ar": "وَزْن",
+   "fr": "poids"
+  }
+ ],
+ "keyPoints": [
+  "Laʿalla sert à exprimer un souhait : laʿallakum bi-khayr.",
+  "Les trois repas sont al-fuṭûr, al-ghadâʾ et al-ʿashâʾ.",
+  "Al-ʿashâʾ (le dîner) ne se confond pas avec al-ʿishâʾ (la prière du soir).",
+  "Jiddan renforce un adjectif : qalîlun jiddan, kathîrun jiddan.",
+  "Le lieu se forme souvent à partir de la racine : maṭʿam (restaurant) vient de ṭaʿâm (nourriture)."
+ ],
+ "cards": [
+  {
+   "term": "laʿallakum bi-khayr",
+   "ar": "لَعَلَّكُمْ بِخَيْرٍ",
+   "fr": "J'espère que vous allez bien"
+  },
+  {
+   "term": "al-ʿuṭla aṣ-ṣayfiyya",
+   "ar": "الْعُطْلَةُ الصَّيْفِيَّةُ",
+   "fr": "Les vacances d'été"
+  },
+  {
+   "term": "anâ rajulun naḥîf",
+   "ar": "أَنَا رَجُلٌ نَحِيفٌ",
+   "fr": "Je suis un homme maigre"
+  },
+  {
+   "term": "al-ʿashâʾ",
+   "ar": "الْعَشَاء",
+   "fr": "le dîner"
+  },
+  {
+   "term": "jiddan",
+   "ar": "جِدًّا",
+   "fr": "très, vraiment"
+  },
+  {
+   "term": "laʿallakunna bi-khayr",
+   "ar": "لَعَلَّكُنَّ بِخَيْرٍ",
+   "fr": "J'espère que vous allez bien (à des femmes)"
+  },
+  {
+   "term": "laʿalla",
+   "ar": "لَعَلَّ",
+   "fr": "exprime l'espoir, « peut-être, j'espère que »"
+  },
+  {
+   "term": "wazn",
+   "ar": "وَزْن",
+   "fr": "poids"
+  },
+  {
+   "term": "aṭ-ṭaʿâm wa sh-sharâb",
+   "ar": "الطَّعَام وَالشَّرَاب",
+   "fr": "la nourriture et la boisson"
+  },
+  {
+   "term": "wajba",
+   "ar": "وَجْبَة",
+   "fr": "repas"
+  },
+  {
+   "term": "maṭʿam",
+   "ar": "مَطْعَم",
+   "fr": "restaurant"
+  },
+  {
+   "term": "laʿallaka bi-khayr",
+   "ar": "لَعَلَّكَ بِخَيْرٍ",
+   "fr": "J'espère que tu vas bien"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "لَعَلَّكُنَّ بِخَيْرٍ",
+   "choices": [
+    "la nourriture et la boisson",
+    "poids",
+    "J'espère que vous allez bien (à des femmes)",
+    "Les vacances d'été"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "وَجْبَة",
+   "choices": [
+    "repas",
+    "poids",
+    "très, vraiment",
+    "exprime l'espoir, « peut-être, j'espère que »"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "لَعَلَّكُمْ بِخَيْرٍ",
+   "choices": [
+    "la nourriture et la boisson",
+    "Les vacances d'été",
+    "poids",
+    "J'espère que vous allez bien"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "لَعَلَّ",
+   "choices": [
+    "exprime l'espoir, « peut-être, j'espère que »",
+    "restaurant",
+    "très, vraiment",
+    "repas"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "جِدًّا",
+   "choices": [
+    "le dîner",
+    "très, vraiment",
+    "restaurant",
+    "exprime l'espoir, « peut-être, j'espère que »"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Les vacances d'été",
+   "choices": [
+    "أَنَا رَجُلٌ نَحِيفٌ",
+    "لَعَلَّكَ بِخَيْرٍ",
+    "الطَّعَام وَالشَّرَاب",
+    "الْعُطْلَةُ الصَّيْفِيَّةُ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "restaurant",
+   "choices": [
+    "مَطْعَم",
+    "جِدًّا",
+    "وَجْبَة",
+    "لَعَلَّ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "exprime l'espoir, « peut-être, j'espère que »",
+   "choices": [
+    "الْعَشَاء",
+    "وَجْبَة",
+    "لَعَلَّ",
+    "مَطْعَم"
+   ],
+   "answer": 2
+  }
+ ]
+}

@@ -1,0 +1,662 @@
+{
+ "n": 7,
+ "slug": "lettres-shin-et-fa-lettres-solaires-et-lunaires",
+ "title": "Lettres shîn et fâʾ, lettres solaires et lunaires",
+ "summary": "Ce cours présente la lettre shîn, « sœur » du sîn, puis la règle de lecture de l'article al- devant les lettres solaires et lunaires, que l'enseignant simplifie par un repère : la shadda. Il présente enfin la lettre fâʾ, « sœur » du qâf, et une règle pour savoir si l'alif initial se lit a ou i. Les mots et les phrases lus révisent les lettres déjà vues.",
+ "sections": [
+  {
+   "title": "Introduction",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant constate qu'on lit déjà plus facilement les mots grâce aux lettres vues. La fin de l'alphabet est proche, mais toutes les lettres n'ont pas encore été vues."
+    }
+   ]
+  },
+  {
+   "title": "La lettre shîn",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Certaines lettres ont des « sœurs » qui leur ressemblent et ne se distinguent que par les points. Le shîn s'écrit comme le sîn, avec trois points au-dessus. Sîn sans point, shîn avec trois points. La lettre s'appelle shîn et se prononce ch."
+    },
+    {
+     "type": "p",
+     "text": "Le mot sous la lettre réunit les deux sœurs : shamsun, un soleil. Le mîm porte un sukûn (sham), puis vient le sîn avec le tanwîn de ḍamma."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Forme",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "شِ",
+       "shi"
+      ],
+      [
+       "شُ",
+       "shu"
+      ],
+      [
+       "شَ",
+       "sha"
+      ],
+      [
+       "شٍ",
+       "shin"
+      ],
+      [
+       "شٌ",
+       "shun"
+      ],
+      [
+       "شً",
+       "shan"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Avec les voyelles longues : shî (shîn et yâʾ), shû (shîn et wâw), shâ (shîn et alif)."
+    }
+   ]
+  },
+  {
+   "title": "Lire les mots avec le shîn",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Bushrâ : le shîn porte un sukûn (bush). Le râʾ n'a pas de voyelle, on regarde ce qui suit : c'est un alif maqṣûra, écrit comme un yâʾ sans points avec un petit alif dessus. On prolonge : bushrâ.",
+      "Ḥashsha : le shîn porte une shadda et une fatḥa. On double la lettre mais on ne prolonge pas.",
+      "Shawkun : le wâw porte un sukûn (shaw).",
+      "Shaykhun : deux points en bas, c'est le yâʾ, avec un sukûn. Le khâʾ s'écrit ici sous sa forme de fin de mot."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "La phrase suivante se lit ḥarâratu sh-shamsi shadîdatun. Normalement, alif et lâm se lisent al. Ici, le shîn qui suit porte une shadda. On écrit l'alif et le lâm mais on ne prononce pas le lâm : on dit ash-shamsi et non al-shamsi. L'enseignant ajoute que al-shamsi n'est pas beau à entendre. Ash-shams veut dire le soleil."
+    },
+    {
+     "type": "p",
+     "text": "Puis bashîrun yashwî l-laḥma. Dans bashîrun, le shîn est suivi de la voyelle longue î. Dans yashwî, le shîn porte un sukûn et le wâw est suivi d'un yâʾ. Dans al-laḥma, « la viande », la même règle s'applique : le second lâm porte une shadda, donc le premier ne se prononce pas. Comme ce sont deux lâm, la différence s'entend peu."
+    },
+    {
+     "type": "p",
+     "text": "Puis dahisha n-nâsu. Le hâʾ de dahisha est le hâʾ léger. Dans an-nâsu, « les gens », le nûn porte une shadda : on ne dit pas al-nâsu, on passe directement au nûn."
+    },
+    {
+     "type": "p",
+     "text": "Puis saʾajtahidu kathîran in shâʾa llâh. Dans saʾajtahidu, la hamza porte une fatḥa et le jîm un sukûn. Dans kathîran, le tanwîn de fatḥa a l'alif pour support."
+    }
+   ]
+  },
+  {
+   "title": "In shâʾa llâh",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "In shâʾa llâh veut dire « si Allah le veut ». Sur le premier alif du nom d'Allah, un signe indique la hamzat al-waṣl : on fait la liaison et on dit in shâʾa llâh, sans s'arrêter avant Allah."
+    },
+    {
+     "type": "p",
+     "text": "Beaucoup font une erreur en prononçant cette formule : ils mettent un ʿayn à la place de la hamza et disent in shâʿa llâh. Il faut dire in shâʾa llâh, avec la hamza. Apprendre à lire le mot aide à le prononcer correctement."
+    },
+    {
+     "type": "p",
+     "text": "La dernière ligne reprend shamsun, bushrâ et ḥashsha. Pour l'écriture, le shîn est posé sur la ligne principale et sa dernière boucle descend en dessous."
+    }
+   ]
+  },
+  {
+   "title": "Les lettres solaires et lunaires",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "La règle par la shadda",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Page 48, le manuel revient sur la règle de l'article al- avec les deux mots ash-shamsu wal-qamaru, le soleil et la lune."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Dans ash-shamsu, la lettre qui suit le lâm porte une shadda. On double cette lettre, on écrit le lâm mais on ne le prononce pas.",
+      "Dans al-qamaru, la lettre qui suit le lâm ne porte pas de shadda. On garde al et on lit normalement."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Les grammairiens ont classé les lettres en deux groupes. Les lettres solaires (al-ḥurûf ash-shamsiyya), nommées d'après ash-shams, le soleil, sont celles après lesquelles on ne prononce pas le lâm. Les lettres lunaires (al-ḥurûf al-qamariyya), nommées d'après al-qamar, la lune, sont celles après lesquelles on prononce le lâm. Le nom de chaque groupe rappelle ce qui se passe dans le mot qui sert d'exemple."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant ne donne pas la liste des deux groupes, tout en disant qu'il est bon de la connaître. Il résume la règle pour simplifier la lecture : si la lettre qui suit l'article porte une shadda, c'est une lettre solaire et on ne prononce pas le lâm. Si elle n'en porte pas, c'est une lettre lunaire et on prononce al."
+    }
+   ]
+  },
+  {
+   "title": "Application",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Mot",
+      "Lettre après le lâm",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "الْبَيْتُ",
+       "bâʾ sans shadda",
+       "al-baytu"
+      ],
+      [
+       "التِّينُ",
+       "tâʾ avec shadda",
+       "at-tînu"
+      ],
+      [
+       "الدَّارُ",
+       "dâl avec shadda",
+       "ad-dâru"
+      ],
+      [
+       "(mot non transcrit)",
+       "râʾ avec shadda",
+       "ar-r…"
+      ],
+      [
+       "الْكِتَابُ",
+       "kâf sans shadda",
+       "al-kitâbu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La lettre fâʾ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le fâʾ ressemble au qâf. Il est plus allongé, alors que le qâf a plutôt la forme d'une boucle. Le fâʾ a un point au-dessus, le qâf deux. Il se prononce comme le f français."
+    },
+    {
+     "type": "p",
+     "text": "Le mot sous la lettre est fawâkihu. Le wâw est suivi d'un alif (wâ), le kâf porte une kasra, et le mot se termine par le hâʾ, qui en fin de mot s'écrit comme la tâʾ marbûṭa sans les deux points. L'enseignant rappelle qu'en arabe, quand on s'arrête sur un mot, on ne prononce pas la dernière voyelle. On peut donc dire fawâkih à l'arrêt. Dire fawâkihu n'est pas une faute."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Forme",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "فِ",
+       "fi"
+      ],
+      [
+       "فُ",
+       "fu"
+      ],
+      [
+       "فَ",
+       "fa"
+      ],
+      [
+       "فٍ",
+       "fin"
+      ],
+      [
+       "فٌ",
+       "fun"
+      ],
+      [
+       "فً",
+       "fan"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Avec les voyelles longues : fî, fû, fâ (fâʾ avec yâʾ, wâw et alif)."
+    }
+   ]
+  },
+  {
+   "title": "Lire les mots avec le fâʾ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Ḥaflatun : au milieu du mot, le fâʾ s'écrit comme le qâf, une boucle, mais avec un seul point. Il porte un sukûn (ḥaf).",
+      "Duffun : en fin de mot, le fâʾ s'allonge davantage. Il porte une shadda, on appuie.",
+      "Fawran : le wâw porte un sukûn. Le tanwîn de fatḥa a l'alif pour support.",
+      "Fayʾun : le yâʾ n'est pas ici une voyelle longue, puisque le fâʾ porte déjà sa voyelle. Le yâʾ porte un sukûn (fay), puis vient la hamza avec le tanwîn de ḍamma."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L'alif initial : a ou i ?",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le mot suivant commence par un alif sans indication de voyelle, avec le petit signe de la hamzat al-waṣl. Souvent, le manuel indique s'il faut lire a, u ou i. Quand ce n'est pas indiqué, une règle permet de trouver la voyelle. Selon l'enseignant, quand la troisième lettre porte une fatḥa, l'alif se lit avec une kasra : « c'est l'opposé ». Dans ce mot, la deuxième lettre porte un sukûn et la troisième (tâʾ) une fatḥa. On lit donc iḥtafalat. L'enseignant ajoute que cela deviendra mécanique avec l'usage."
+    },
+    {
+     "type": "p",
+     "text": "La phrase se lit iḥtafalat firdawsu bi-najâḥihâ. Dans firdawsu, le râʾ et le wâw portent un sukûn. Dans bi-najâḥihâ, le nûn a un point au-dessus. L'enseignant rappelle les trois sœurs : jîm avec un point en bas, ḥâʾ sans point, khâʾ avec un point au-dessus."
+    },
+    {
+     "type": "p",
+     "text": "Puis sâfartu min faransâ, « j'ai voyagé de France » : Faransâ, la France. Dans sâfartu, le râʾ porte un sukûn. Dans min, le nûn porte un sukûn."
+    },
+    {
+     "type": "p",
+     "text": "Puis ilâ shamâli ifrîqiyâ. Dans ilâ, la hamza sous l'alif donne i, et le lâm se termine par un alif maqṣûra, qui marque la voyelle longue â. Dans ifrîqiyâ, le fâʾ porte un sukûn, le qâf a deux points au-dessus."
+    },
+    {
+     "type": "p",
+     "text": "Puis tajiffu th-thiyâbu fi sh-shamsi. Dans tajiffu, le fâʾ porte une shadda et une ḍamma. Dans ath-thiyâbu, le thâʾ porte une shadda : c'est une lettre solaire, on ne prononce pas le lâm. Le trait de la voyelle est au-dessus de la lettre mais sous la shadda, c'est donc une kasra. Dans ash-shamsi, la même règle s'applique."
+    },
+    {
+     "type": "p",
+     "text": "La dernière ligne se lit firdawsu, ḥaflatun et tajiffu. Le firdaws, précise l'enseignant, est le degré le plus haut du paradis."
+    }
+   ]
+  },
+  {
+   "title": "Conseils de fin de cours",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut réviser toutes les lettres et s'entraîner à les reconnaître rapidement. Plus on les reconnaît vite, plus la lecture devient fluide. Il est normal de lire de façon saccadée au début, cela s'améliore avec beaucoup de lecture. L'enseignant annonce encore deux cours pour terminer les lettres, puis un dernier cours d'environ 1 h 30 de lecture."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "شَمْسٌ",
+   "tr": "shamsun",
+   "fr": "Un soleil"
+  },
+  {
+   "ar": "بُشْرَى",
+   "tr": "bushrâ",
+   "fr": ""
+  },
+  {
+   "ar": "شَوْكٌ",
+   "tr": "shawkun",
+   "fr": ""
+  },
+  {
+   "ar": "شَيْخٌ",
+   "tr": "shaykhun",
+   "fr": ""
+  },
+  {
+   "ar": "حَرَارَةُ الشَّمْسِ شَدِيدَةٌ",
+   "tr": "ḥarâratu sh-shamsi shadîdatun",
+   "fr": "Ash-shams : le soleil"
+  },
+  {
+   "ar": "بَشِيرٌ يَشْوِي اللَّحْمَ",
+   "tr": "bashîrun yashwî l-laḥma",
+   "fr": "Al-laḥm : la viande"
+  },
+  {
+   "ar": "دَهِشَ النَّاسُ",
+   "tr": "dahisha n-nâsu",
+   "fr": "An-nâs : les gens"
+  },
+  {
+   "ar": "سَأَجْتَهِدُ كَثِيرًا إِنْ شَاءَ اللَّهُ",
+   "tr": "saʾajtahidu kathîran in shâʾa llâh",
+   "fr": "In shâʾa llâh : si Allah le veut"
+  },
+  {
+   "ar": "الشَّمْسُ وَالْقَمَرُ",
+   "tr": "ash-shamsu wal-qamaru",
+   "fr": "Le soleil et la lune"
+  },
+  {
+   "ar": "الْبَيْتُ",
+   "tr": "al-baytu",
+   "fr": ""
+  },
+  {
+   "ar": "التِّينُ",
+   "tr": "at-tînu",
+   "fr": ""
+  },
+  {
+   "ar": "الدَّارُ",
+   "tr": "ad-dâru",
+   "fr": ""
+  },
+  {
+   "ar": "الْكِتَابُ",
+   "tr": "al-kitâbu",
+   "fr": ""
+  },
+  {
+   "ar": "فَوَاكِهُ",
+   "tr": "fawâkihu",
+   "fr": ""
+  },
+  {
+   "ar": "حَفْلَةٌ",
+   "tr": "ḥaflatun",
+   "fr": ""
+  },
+  {
+   "ar": "دُفٌّ",
+   "tr": "duffun",
+   "fr": ""
+  },
+  {
+   "ar": "فَوْرًا",
+   "tr": "fawran",
+   "fr": ""
+  },
+  {
+   "ar": "فَيْءٌ",
+   "tr": "fayʾun",
+   "fr": ""
+  },
+  {
+   "ar": "احْتَفَلَتْ فِرْدَوْسُ بِنَجَاحِهَا",
+   "tr": "iḥtafalat firdawsu bi-najâḥihâ",
+   "fr": ""
+  },
+  {
+   "ar": "سَافَرْتُ مِنْ فَرَنْسَا إِلَى شَمَالِ إِفْرِيقِيَا",
+   "tr": "sâfartu min faransâ ilâ shamâli ifrîqiyâ",
+   "fr": "Faransâ : la France"
+  },
+  {
+   "ar": "تَجِفُّ الثِّيَابُ فِي الشَّمْسِ",
+   "tr": "tajiffu th-thiyâbu fi sh-shamsi",
+   "fr": ""
+  },
+  {
+   "ar": "فِرْدَوْسُ",
+   "tr": "firdawsu",
+   "fr": "Le firdaws, le degré le plus haut du paradis"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "shîn",
+   "ar": "شِين",
+   "fr": "lettre ch, trois points au-dessus, « sœur » du sîn"
+  },
+  {
+   "term": "fâʾ",
+   "ar": "فَاء",
+   "fr": "lettre f, un point au-dessus, « sœur » du qâf"
+  },
+  {
+   "term": "al-ḥurûf ash-shamsiyya",
+   "ar": "الْحُرُوفُ الشَّمْسِيَّة",
+   "fr": "lettres solaires, après lesquelles le lâm de l'article ne se prononce pas"
+  },
+  {
+   "term": "al-ḥurûf al-qamariyya",
+   "ar": "الْحُرُوفُ الْقَمَرِيَّة",
+   "fr": "lettres lunaires, après lesquelles le lâm de l'article se prononce"
+  },
+  {
+   "term": "ash-shams",
+   "ar": "الشَّمْس",
+   "fr": "le soleil"
+  },
+  {
+   "term": "al-qamar",
+   "ar": "الْقَمَر",
+   "fr": "la lune"
+  },
+  {
+   "term": "hamzat al-waṣl",
+   "ar": "هَمْزَةُ الْوَصْل",
+   "fr": "hamza de liaison, qui disparaît quand on enchaîne"
+  },
+  {
+   "term": "alif maqṣûra",
+   "ar": "أَلِف مَقْصُورَة",
+   "fr": "alif de fin de mot écrit comme un yâʾ sans points"
+  }
+ ],
+ "keyPoints": [
+  "Shîn et sîn ont la même forme. Le shîn a trois points au-dessus.",
+  "Fâʾ et qâf se ressemblent. Le fâʾ a un point, le qâf deux.",
+  "Après l'article al-, si la lettre suivante porte une shadda, c'est une lettre solaire et on ne prononce pas le lâm (ash-shamsu). Sinon, c'est une lettre lunaire et on dit al (al-qamaru).",
+  "On dit in shâʾa llâh avec une hamza, pas avec un ʿayn.",
+  "À l'arrêt, on ne prononce pas la dernière voyelle du mot.",
+  "Reconnaître vite les lettres rend la lecture fluide."
+ ],
+ "cards": [
+  {
+   "term": "shamsun",
+   "ar": "شَمْسٌ",
+   "fr": "Un soleil"
+  },
+  {
+   "term": "alif maqṣûra",
+   "ar": "أَلِف مَقْصُورَة",
+   "fr": "alif de fin de mot écrit comme un yâʾ sans points"
+  },
+  {
+   "term": "ḥarâratu sh-shamsi shadîdatun",
+   "ar": "حَرَارَةُ الشَّمْسِ شَدِيدَةٌ",
+   "fr": "Ash-shams : le soleil"
+  },
+  {
+   "term": "firdawsu",
+   "ar": "فِرْدَوْسُ",
+   "fr": "Le firdaws, le degré le plus haut du paradis"
+  },
+  {
+   "term": "hamzat al-waṣl",
+   "ar": "هَمْزَةُ الْوَصْل",
+   "fr": "hamza de liaison, qui disparaît quand on enchaîne"
+  },
+  {
+   "term": "al-qamar",
+   "ar": "الْقَمَر",
+   "fr": "la lune"
+  },
+  {
+   "term": "ash-shamsu wal-qamaru",
+   "ar": "الشَّمْسُ وَالْقَمَرُ",
+   "fr": "Le soleil et la lune"
+  },
+  {
+   "term": "ash-shams",
+   "ar": "الشَّمْس",
+   "fr": "le soleil"
+  },
+  {
+   "term": "fâʾ",
+   "ar": "فَاء",
+   "fr": "lettre f, un point au-dessus, « sœur » du qâf"
+  },
+  {
+   "term": "al-ḥurûf al-qamariyya",
+   "ar": "الْحُرُوفُ الْقَمَرِيَّة",
+   "fr": "lettres lunaires, après lesquelles le lâm de l'article se prononce"
+  },
+  {
+   "term": "shîn",
+   "ar": "شِين",
+   "fr": "lettre ch, trois points au-dessus, « sœur » du sîn"
+  },
+  {
+   "term": "dahisha n-nâsu",
+   "ar": "دَهِشَ النَّاسُ",
+   "fr": "An-nâs : les gens"
+  },
+  {
+   "term": "saʾajtahidu kathîran in shâʾa llâh",
+   "ar": "سَأَجْتَهِدُ كَثِيرًا إِنْ شَاءَ اللَّهُ",
+   "fr": "In shâʾa llâh : si Allah le veut"
+  },
+  {
+   "term": "sâfartu min faransâ ilâ shamâli ifrîqiyâ",
+   "ar": "سَافَرْتُ مِنْ فَرَنْسَا إِلَى شَمَالِ إِفْرِيقِيَا",
+   "fr": "Faransâ : la France"
+  },
+  {
+   "term": "al-ḥurûf ash-shamsiyya",
+   "ar": "الْحُرُوفُ الشَّمْسِيَّة",
+   "fr": "lettres solaires, après lesquelles le lâm de l'article ne se prononce pas"
+  },
+  {
+   "term": "bashîrun yashwî l-laḥma",
+   "ar": "بَشِيرٌ يَشْوِي اللَّحْمَ",
+   "fr": "Al-laḥm : la viande"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "هَمْزَةُ الْوَصْل",
+   "choices": [
+    "hamza de liaison, qui disparaît quand on enchaîne",
+    "alif de fin de mot écrit comme un yâʾ sans points",
+    "Le soleil et la lune",
+    "lettres solaires, après lesquelles le lâm de l'article ne se prononce pas"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "فِرْدَوْسُ",
+   "choices": [
+    "lettre f, un point au-dessus, « sœur » du qâf",
+    "Le firdaws, le degré le plus haut du paradis",
+    "Un soleil",
+    "la lune"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْحُرُوفُ الشَّمْسِيَّة",
+   "choices": [
+    "alif de fin de mot écrit comme un yâʾ sans points",
+    "An-nâs : les gens",
+    "lettres solaires, après lesquelles le lâm de l'article ne se prononce pas",
+    "hamza de liaison, qui disparaît quand on enchaîne"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "سَأَجْتَهِدُ كَثِيرًا إِنْ شَاءَ اللَّهُ",
+   "choices": [
+    "Al-laḥm : la viande",
+    "Ash-shams : le soleil",
+    "In shâʾa llâh : si Allah le veut",
+    "Faransâ : la France"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "شِين",
+   "choices": [
+    "Un soleil",
+    "la lune",
+    "Le firdaws, le degré le plus haut du paradis",
+    "lettre ch, trois points au-dessus, « sœur » du sîn"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Un soleil",
+   "choices": [
+    "شَمْسٌ",
+    "فِرْدَوْسُ",
+    "الْقَمَر",
+    "شِين"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Le soleil et la lune",
+   "choices": [
+    "هَمْزَةُ الْوَصْل",
+    "أَلِف مَقْصُورَة",
+    "الشَّمْسُ وَالْقَمَرُ",
+    "الْحُرُوفُ الشَّمْسِيَّة"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Le firdaws, le degré le plus haut du paradis",
+   "choices": [
+    "فِرْدَوْسُ",
+    "شَمْسٌ",
+    "الْقَمَر",
+    "شِين"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ash-shamsu wal-qamaru",
+   "choices": [
+    "بُشْرَى",
+    "حَفْلَةٌ",
+    "الشَّمْسُ وَالْقَمَرُ",
+    "دَهِشَ النَّاسُ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "bashîrun yashwî l-laḥma",
+   "choices": [
+    "بَشِيرٌ يَشْوِي اللَّحْمَ",
+    "دَهِشَ النَّاسُ",
+    "حَرَارَةُ الشَّمْسِ شَدِيدَةٌ",
+    "الشَّمْسُ وَالْقَمَرُ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "shaykhun",
+   "choices": [
+    "شَيْخٌ",
+    "فَوَاكِهُ",
+    "شَمْسٌ",
+    "شَوْكٌ"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,534 @@
+{
+ "n": 15,
+ "slug": "cours-8-1-2-le-substitutif",
+ "title": "Cours 8 (1/2) : le substitutif",
+ "summary": "Après une révision des démonstratifs, l'enseignant présente la leçon 8 des tomes de Médine. Elle oppose hâdhâ rajulun (c'est un homme), phrase complète, à hâdhâ r-rajulu (cet homme), qui attend une information. Le nom défini placé après le démonstratif s'appelle al-badal. Il introduit aussi amâma (devant) et khalfa (derrière), lit le texte de la leçon et corrige deux exercices.",
+ "sections": [
+  {
+   "title": "Révision des démonstratifs",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le cours précédent portait sur les démonstratifs (asmâʾ al-ishâra) : hâdhâ et dhâlika au masculin, hâdhihi et tilka au féminin, pour le proche et l'éloigné. On dit هَذَا مُحَمَّدٌ وَذَلِكَ حَامِدٌ, et هَذِهِ آمِنَةُ وَتِلْكَ زَيْنَبُ."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question en français",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "Celle-ci est une femme médecin et celle-là une infirmière",
+       "هَذِهِ طَبِيبَةٌ وَتِلْكَ مُمَرِّضَةٌ (hâdhihi ṭabîbatun wa tilka mumarriḍatun)"
+      ],
+      [
+       "Est-ce la montre de ʿAbbâs, celle-ci ?",
+       "أَسَاعَةُ عَبَّاسٍ هَذِهِ ؟ (a-sâʿatu ʿAbbâsin hâdhihi)"
+      ],
+      [
+       "Qu'est-ce que c'est, là-bas ? (masculin)",
+       "مَا ذَلِكَ ؟ (mâ dhâlika), au féminin مَا تِلْكَ ؟ (mâ tilka)"
+      ],
+      [
+       "Une chamelle",
+       "نَاقَةٌ (nâqatun)"
+      ],
+      [
+       "Le muezzin",
+       "مُؤَذِّنٌ (muʾadhdhinun), al-muʾadhdhin"
+      ],
+      [
+       "Un œuf",
+       "بَيْضَةٌ (bayḍatun)"
+      ],
+      [
+       "Une infirmière",
+       "مُمَرِّضَةٌ (mumarriḍatun)"
+      ],
+      [
+       "Un jardin",
+       "حَدِيقَةٌ (ḥadîqatun)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'interrogation se forme avec a- ou hal, et l'ordre des mots n'est pas celui du français : on désigne directement ce dont on parle. Mâ s'emploie pour les choses, man pour les êtres."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle que ces choix deviendront mécaniques avec la pratique. Pour exceller dans une langue, rien ne vaut de beaucoup lire, écouter et parler. Il insiste sur le vocabulaire, qu'il faut « manger ». L'élève sérieux pourra vite comprendre des textes, des dialogues et des sermons du vendredi, et commencer à parler."
+    }
+   ]
+  },
+  {
+   "title": "Le badal : hâdhâ rajulun et hâdhâ r-rajulu",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La leçon 8 (ad-darsu th-thâmin) est la huitième leçon du livre de Médine. Elle repose sur une règle appelée al-badal (le substitutif)."
+    },
+    {
+     "type": "p",
+     "text": "Un nom indéfini se termine par le tanwîn et n'a pas l'article : baytun (une maison), kursiyyun (une chaise), hâtifun (un téléphone), qamîṣun (une chemise), maktabun (un bureau). L'article al- rend le nom défini et fait disparaître le tanwîn : kitâbun devient al-kitâbu, kursiyyun devient al-kursiyyu. C'est comme le « le » ou « la » du français."
+    },
+    {
+     "type": "p",
+     "text": "Devant une lettre solaire, qui porte une chadda, l'article s'écrit mais ne se prononce pas : on dit ar-rajulu et non al-rajulu. Prononcé ou non, l'article écrit rend le nom défini."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Construction",
+      "Analyse",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "هَذَا رَجُلٌ (hâdhâ rajulun)",
+       "mubtadaʾ + khabar indéfini, phrase complète (jumla mufîda)",
+       "Celui-ci est un homme"
+      ],
+      [
+       "هَذَا الرَّجُلُ (hâdhâ r-rajulu)",
+       "démonstratif + nom défini (badal), phrase incomplète",
+       "Cet homme…"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Avec hâdhâ r-rajulu, on attend la suite : cet homme est grand, cet homme m'a dit cela. Il en va de même pour هَذَا وَلَدٌ (c'est un enfant) et هَذَا الْوَلَدُ (cet enfant). Le nom défini après le démonstratif n'est plus l'information, c'est un badal. L'information vient ensuite, sans article et avec le tanwîn : هَذَا الرَّجُلُ تَاجِرٌ, cet homme est commerçant."
+    }
+   ]
+  },
+  {
+   "title": "Amâma et khalfa",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Amâma veut dire devant et khalfa derrière. Ce sont des compléments de lieu (ẓarf makân). On dit مُحَمَّدٌ أَمَامَ الْمَسْجِدِ (Muḥammad est devant la mosquée) et مُحَمَّدٌ خَلْفَ الْمَسْجِدِ (Muḥammad est derrière la mosquée)."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant précise deux points. Amâma et khalfa s'écrivent toujours avec une fatha, on ne dit pas amâmu ou amâmi. Le nom qui les suit prend toujours la kasra, comme après les prépositions fî ou ʿalâ."
+    }
+   ]
+  },
+  {
+   "title": "Lire sans voyelles",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avec les règles déjà vues, l'élève peut commencer à lire sans voyelles. Le khabar porte en général le tanwîn, le mubtadaʾ la ḍamma. Le nom qui suit un ḥarf jarr (fî, ʿalâ), amâma ou khalfa prend la kasra. Le muḍâf ilayh prend aussi la kasra : baytu Muḥammadin. Un nom qui se termine à la base par -un devient -in, un nom qui se termine par -u devient -i. Il faudra ensuite du vocabulaire et la compréhension du sens, qui viendront petit à petit."
+    },
+    {
+     "type": "p",
+     "text": "Dans le mot liman (à qui), le mîm peut s'écrire collé au lâm avec un petit décroché. C'est une façon d'écrire."
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant conseille de lire seul puis de se corriger avec lui."
+    },
+    {
+     "type": "ol",
+     "items": [
+      "هَذَا الرَّجُلُ تَاجِرٌ وَذَلِكَ الرَّجُلُ طَبِيبٌ : cet homme est commerçant et cet homme-là est médecin.",
+      "اِسْمُ التَّاجِرِ مَحْمُودٌ وَاسْمُ الطَّبِيبِ سَعِيدٌ : le nom du commerçant est Maḥmûd et le nom du médecin est Saʿîd. Ismu, sans article ni tanwîn, annonce un complément du nom.",
+      "هَذَا الْبَيْتُ لِلتَّاجِرِ وَذَلِكَ الْبَيْتُ لِلطَّبِيبِ : cette maison appartient au commerçant et cette maison-là au médecin. Bayt est masculin en arabe. Li marque l'appartenance et le nom qui suit prend la kasra.",
+      "بَيْتُ التَّاجِرِ أَمَامَ الْمَسْجِدِ وَبَيْتُ الطَّبِيبِ خَلْفَ الْمَدْرَسَةِ : la maison du commerçant est devant la mosquée et la maison du médecin derrière l'école.",
+      "لِمَنْ هَذِهِ السَّيَّارَةُ ؟ وَلِمَنْ تِلْكَ ؟ : à qui est cette voiture, et à qui est celle-là ? On aurait pu dire tilka s-sayyâratu, mais on évite la répétition.",
+      "هَذِهِ السَّيَّارَةُ لِلطَّبِيبِ وَتِلْكَ لِلتَّاجِرِ : cette voiture appartient au médecin et celle-là au commerçant.",
+      "هَذِهِ السَّيَّارَةُ مِنَ الْيَابَانِ وَتِلْكَ مِنْ أَمْرِيكَا : cette voiture vient du Japon et celle-là d'Amérique."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : réponds aux questions",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'élève répond d'après le texte. L'enseignant accepte d'autres noms ou métiers, le but étant de former des phrases complètes."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse proposée"
+     ],
+     "rows": [
+      [
+       "مَنْ هَذَا الرَّجُلُ وَمَنْ ذَلِكَ الرَّجُلُ ؟ (qui est cet homme et qui est celui-là ?)",
+       "هَذَا الرَّجُلُ تَاجِرٌ وَذَلِكَ طَبِيبٌ"
+      ],
+      [
+       "مَا اسْمُ التَّاجِرِ ؟ (quel est le nom du commerçant ?)",
+       "اِسْمُ التَّاجِرِ مَحْمُودٌ"
+      ],
+      [
+       "مَا اسْمُ الطَّبِيبِ ؟ (quel est le nom du médecin ?)",
+       "اِسْمُ الطَّبِيبِ سَعِيدٌ"
+      ],
+      [
+       "مِنْ أَيْنَ سَيَّارَةُ الطَّبِيبِ ؟ (d'où vient la voiture du médecin ?)",
+       "سَيَّارَةُ الطَّبِيبِ مِنَ الْيَابَانِ"
+      ],
+      [
+       "مِنْ أَيْنَ سَيَّارَةُ التَّاجِرِ ؟ (d'où vient la voiture du commerçant ?)",
+       "سَيَّارَةُ التَّاجِرِ مِنْ أَمْرِيكَا"
+      ],
+      [
+       "أَيْنَ بَيْتُ التَّاجِرِ ؟ (où est la maison du commerçant ?)",
+       "بَيْتُ التَّاجِرِ أَمَامَ الْمَسْجِدِ"
+      ],
+      [
+       "أَيْنَ بَيْتُ الطَّبِيبِ ؟ (où est la maison du médecin ?)",
+       "بَيْتُ الطَّبِيبِ خَلْفَ الْمَدْرَسَةِ"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant recommande d'écrire chaque phrase pour se familiariser avec la lecture."
+    },
+    {
+     "type": "ol",
+     "items": [
+      "هَذَا الْوَلَدُ خَالِدٌ وَذَلِكَ الْوَلَدُ مُحَمَّدٌ : cet enfant est Khâlid et cet enfant-là est Muḥammad.",
+      "هَذَا الرَّجُلُ مُدَرِّسٌ وَذَلِكَ الرَّجُلُ مُهَنْدِسٌ : cet homme est enseignant et cet homme-là est ingénieur. On ne dit pas hâdhâ rajulun, sinon ce serait mubtadaʾ et khabar.",
+      "هَذَا الْكِتَابُ جَدِيدٌ وَذَلِكَ الْكِتَابُ قَدِيمٌ : ce livre est neuf et ce livre-là est ancien.",
+      "هَذِهِ السَّيَّارَةُ لِعَلِيٍّ وَتِلْكَ لِخَالِدٍ : cette voiture est à ʿAlî et celle-là à Khâlid.",
+      "هَذَا الْبَابُ مَفْتُوحٌ وَذَلِكَ الْبَابُ مُغْلَقٌ : cette porte est ouverte et cette porte-là est fermée. Bâb est masculin en arabe, d'où maftûḥun et mughlaqun sans tâʾ.",
+      "À qui est cette montre ? Elle est à ʿAbbâs (avec li).",
+      "أَهَذَا الْبَيْتُ لِلطَّبِيبِ ؟ لَا، هُوَ لِلْمُدَرِّسِ : est-ce que cette maison appartient au médecin ? Non, elle appartient à l'enseignant.",
+      "أَهَذِهِ الدَّرَّاجَةُ لِابْنِ الْمُؤَذِّنِ ؟ نَعَمْ : est-ce que ce vélo appartient au fils du muezzin ? Oui.",
+      "مَنْ هَذَا الْوَلَدُ ؟ هُوَ طَالِبٌ مِنَ الصِّينِ : qui est cet enfant ? C'est un étudiant de Chine. Ṭâlibun est indéfini, on ne dit pas « cet étudiant ».",
+      "أَذَلِكَ الْبَيْتُ جَدِيدٌ ؟ لَا، هُوَ قَدِيمٌ جِدًّا : cette maison-là est-elle neuve ? Non, elle est très ancienne. Huwa, parce que bayt est masculin.",
+      "هَذِهِ السَّيَّارَةُ مِنَ الْيَابَانِ وَتِلْكَ مِنْ أَمْرِيكَا : cette voiture vient du Japon et celle-là d'Amérique.",
+      "هَذَا السِّكِّينُ مِنْ أَلْمَانِيَا وَتِلْكَ الْمِلْعَقَةُ مِنْ إِنْكِلْتِرَا : ce couteau vient d'Allemagne et cette cuillère-là vient d'Angleterre."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant distingue jiddan (très) de jayyid (bien). Il terminera la leçon 8 dans le cours suivant et n'interroge qu'une fois une leçon entièrement terminée."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَذَا رَجُلٌ",
+   "tr": "hâdhâ rajulun",
+   "fr": "Celui-ci est un homme"
+  },
+  {
+   "ar": "هَذَا الرَّجُلُ تَاجِرٌ",
+   "tr": "hâdhâ r-rajulu tâjirun",
+   "fr": "Cet homme est commerçant"
+  },
+  {
+   "ar": "اِسْمُ الطَّبِيبِ سَعِيدٌ",
+   "tr": "ismu ṭ-ṭabîbi Saʿîdun",
+   "fr": "Le nom du médecin est Saʿîd"
+  },
+  {
+   "ar": "بَيْتُ التَّاجِرِ أَمَامَ الْمَسْجِدِ",
+   "tr": "baytu t-tâjiri amâma l-masjidi",
+   "fr": "La maison du commerçant est devant la mosquée"
+  },
+  {
+   "ar": "بَيْتُ الطَّبِيبِ خَلْفَ الْمَدْرَسَةِ",
+   "tr": "baytu ṭ-ṭabîbi khalfa l-madrasati",
+   "fr": "La maison du médecin est derrière l'école"
+  },
+  {
+   "ar": "لِمَنْ هَذِهِ السَّيَّارَةُ ؟",
+   "tr": "liman hâdhihi s-sayyâratu ?",
+   "fr": "À qui est cette voiture ?"
+  },
+  {
+   "ar": "هَذَا الْبَابُ مَفْتُوحٌ",
+   "tr": "hâdhâ l-bâbu maftûḥun",
+   "fr": "Cette porte est ouverte"
+  },
+  {
+   "ar": "أَذَلِكَ الْبَيْتُ جَدِيدٌ ؟ لَا، هُوَ قَدِيمٌ جِدًّا",
+   "tr": "a-dhâlika l-baytu jadîdun ? lâ, huwa qadîmun jiddan",
+   "fr": "Cette maison-là est-elle neuve ? Non, elle est très ancienne"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-badal",
+   "ar": "الْبَدَلُ",
+   "fr": "substitutif, nom défini qui suit le démonstratif"
+  },
+  {
+   "term": "jumla mufîda",
+   "ar": "جُمْلَةٌ مُفِيدَةٌ",
+   "fr": "phrase complète, qui a un sens"
+  },
+  {
+   "term": "ẓarf makân",
+   "ar": "ظَرْفُ مَكَانٍ",
+   "fr": "complément de lieu"
+  },
+  {
+   "term": "khalfa",
+   "ar": "خَلْفَ",
+   "fr": "derrière"
+  },
+  {
+   "term": "tâjir",
+   "ar": "تَاجِرٌ",
+   "fr": "commerçant"
+  },
+  {
+   "term": "ism",
+   "ar": "اِسْمٌ",
+   "fr": "nom"
+  },
+  {
+   "term": "maftûḥ",
+   "ar": "مَفْتُوحٌ",
+   "fr": "ouvert"
+  },
+  {
+   "term": "mughlaq",
+   "ar": "مُغْلَقٌ",
+   "fr": "fermé"
+  },
+  {
+   "term": "jadîd, qadîm",
+   "ar": "جَدِيدٌ، قَدِيمٌ",
+   "fr": "neuf, ancien"
+  },
+  {
+   "term": "jiddan",
+   "ar": "جِدًّا",
+   "fr": "très"
+  },
+  {
+   "term": "jayyid",
+   "ar": "جَيِّدٌ",
+   "fr": "bien, bon"
+  }
+ ],
+ "keyPoints": [
+  "Hâdhâ rajulun (c'est un homme) est une phrase complète. Hâdhâ r-rajulu (cet homme) attend une information.",
+  "Le nom défini après un démonstratif est un badal. L'information qui suit est indéfinie et prend le tanwîn.",
+  "Amâma (devant) et khalfa (derrière) gardent la fatha, et le nom qui les suit prend la kasra.",
+  "Li marque l'appartenance : هَذَا الْبَيْتُ لِلتَّاجِرِ."
+ ],
+ "cards": [
+  {
+   "term": "mughlaq",
+   "ar": "مُغْلَقٌ",
+   "fr": "fermé"
+  },
+  {
+   "term": "hâdhâ r-rajulu tâjirun",
+   "ar": "هَذَا الرَّجُلُ تَاجِرٌ",
+   "fr": "Cet homme est commerçant"
+  },
+  {
+   "term": "baytu t-tâjiri amâma l-masjidi",
+   "ar": "بَيْتُ التَّاجِرِ أَمَامَ الْمَسْجِدِ",
+   "fr": "La maison du commerçant est devant la mosquée"
+  },
+  {
+   "term": "baytu ṭ-ṭabîbi khalfa l-madrasati",
+   "ar": "بَيْتُ الطَّبِيبِ خَلْفَ الْمَدْرَسَةِ",
+   "fr": "La maison du médecin est derrière l'école"
+  },
+  {
+   "term": "ẓarf makân",
+   "ar": "ظَرْفُ مَكَانٍ",
+   "fr": "complément de lieu"
+  },
+  {
+   "term": "jadîd",
+   "ar": "جَدِيدٌ",
+   "fr": "neuf"
+  },
+  {
+   "term": "jiddan",
+   "ar": "جِدًّا",
+   "fr": "très"
+  },
+  {
+   "term": "ismu ṭ-ṭabîbi Saʿîdun",
+   "ar": "اِسْمُ الطَّبِيبِ سَعِيدٌ",
+   "fr": "Le nom du médecin est Saʿîd"
+  },
+  {
+   "term": "tâjir",
+   "ar": "تَاجِرٌ",
+   "fr": "commerçant"
+  },
+  {
+   "term": "jumla mufîda",
+   "ar": "جُمْلَةٌ مُفِيدَةٌ",
+   "fr": "phrase complète, qui a un sens"
+  },
+  {
+   "term": "liman hâdhihi s-sayyâratu ?",
+   "ar": "لِمَنْ هَذِهِ السَّيَّارَةُ ؟",
+   "fr": "À qui est cette voiture ?"
+  },
+  {
+   "term": "maftûḥ",
+   "ar": "مَفْتُوحٌ",
+   "fr": "ouvert"
+  },
+  {
+   "term": "a-dhâlika l-baytu jadîdun ? lâ, huwa qadîmun jiddan",
+   "ar": "أَذَلِكَ الْبَيْتُ جَدِيدٌ ؟ لَا، هُوَ قَدِيمٌ جِدًّا",
+   "fr": "Cette maison-là est-elle neuve ? Non, elle est très ancienne"
+  },
+  {
+   "term": "qadîm",
+   "ar": "قَدِيمٌ",
+   "fr": "ancien"
+  },
+  {
+   "term": "ism",
+   "ar": "اِسْمٌ",
+   "fr": "nom"
+  },
+  {
+   "term": "jayyid",
+   "ar": "جَيِّدٌ",
+   "fr": "bien, bon"
+  },
+  {
+   "term": "hâdhâ l-bâbu maftûḥun",
+   "ar": "هَذَا الْبَابُ مَفْتُوحٌ",
+   "fr": "Cette porte est ouverte"
+  },
+  {
+   "term": "khalfa",
+   "ar": "خَلْفَ",
+   "fr": "derrière"
+  },
+  {
+   "term": "al-badal",
+   "ar": "الْبَدَلُ",
+   "fr": "substitutif, nom défini qui suit le démonstratif"
+  },
+  {
+   "term": "hâdhâ rajulun",
+   "ar": "هَذَا رَجُلٌ",
+   "fr": "Celui-ci est un homme"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "هَذَا الْبَابُ مَفْتُوحٌ",
+   "choices": [
+    "phrase complète, qui a un sens",
+    "Cet homme est commerçant",
+    "Cette porte est ouverte",
+    "Le nom du médecin est Saʿîd"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "جِدًّا",
+   "choices": [
+    "très",
+    "nom",
+    "fermé",
+    "derrière"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "بَيْتُ التَّاجِرِ أَمَامَ الْمَسْجِدِ",
+   "choices": [
+    "Celui-ci est un homme",
+    "La maison du commerçant est devant la mosquée",
+    "Cette porte est ouverte",
+    "Le nom du médecin est Saʿîd"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "تَاجِرٌ",
+   "choices": [
+    "commerçant",
+    "substitutif, nom défini qui suit le démonstratif",
+    "fermé",
+    "ancien"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا الرَّجُلُ تَاجِرٌ",
+   "choices": [
+    "Le nom du médecin est Saʿîd",
+    "complément de lieu",
+    "Cet homme est commerçant",
+    "Cette porte est ouverte"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "nom",
+   "choices": [
+    "اِسْمٌ",
+    "جِدًّا",
+    "الْبَدَلُ",
+    "جَيِّدٌ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "neuf",
+   "choices": [
+    "جِدًّا",
+    "تَاجِرٌ",
+    "خَلْفَ",
+    "جَدِيدٌ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "ouvert",
+   "choices": [
+    "مَفْتُوحٌ",
+    "قَدِيمٌ",
+    "مُغْلَقٌ",
+    "جِدًّا"
+   ],
+   "answer": 0
+  }
+ ]
+}

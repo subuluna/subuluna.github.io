@@ -1,0 +1,687 @@
+{
+ "n": 1,
+ "slug": "introduction-voyelles-courtes-et-longues-lettre-ba",
+ "title": "Introduction, voyelles courtes et longues, lettre bâʾ",
+ "summary": "Ce premier cours présente la série, passe en revue les lettres de l'alphabet arabe, puis pose les trois règles qui serviront pour toutes les lettres : les voyelles courtes, les voyelles longues et le tanwîn. L'enseignant les applique à la lettre bâʾ et fait lire les premiers mots, dont bâbun (une porte). Il termine sur les formes de la lettre selon sa place dans le mot.",
+ "sections": [
+  {
+   "title": "Présentation de la série",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La série compte au plus une dizaine de cours. Elle s'adresse aux débutants de tout âge et vise un seul objectif : savoir lire l'arabe. Une autre série suivra pour passer du niveau débutant au niveau intermédiaire puis avancé. Elle permettra de comprendre l'arabe littéraire (cours, sermons du vendredi, Coran) et de le parler."
+    },
+    {
+     "type": "p",
+     "text": "Le support affiché à l'écran est un manuel connu, utilisé dans la madrasa de cheikh Ayyoub. On le trouve dans les librairies islamiques en ligne pour trois ou quatre euros environ, mais les pages affichées suffisent. L'enseignant demande de la concentration, de la révision et des notes prises au fur et à mesure."
+    },
+    {
+     "type": "p",
+     "text": "Les lettres ne sont pas étudiées dans l'ordre de l'alphabet. C'est une méthode parmi d'autres, qui habitue l'élève à toutes les lettres quel que soit leur ordre. Le premier cours commence donc par la lettre bâʾ."
+    }
+   ]
+  },
+  {
+   "title": "Les lettres de l'alphabet",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant lit d'abord la liste des lettres dans l'ordre, pour donner une vue d'ensemble."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Lettre",
+      "Nom",
+      "Remarque de l'enseignant"
+     ],
+     "rows": [
+      [
+       "ا",
+       "alif",
+       "Le nom de la lettre n'est pas forcément son son, on le verra."
+      ],
+      [
+       "ب",
+       "bâʾ",
+       "Prononcée de façon aiguë, plutôt « bè » que « ba »."
+      ],
+      [
+       "ت",
+       "tâʾ",
+       ""
+      ],
+      [
+       "ث",
+       "thâʾ",
+       "On sort la langue."
+      ],
+      [
+       "ج",
+       "jîm",
+       "Le point est à l'intérieur."
+      ],
+      [
+       "ح",
+       "ḥâʾ",
+       "Pas de point. Le son sort de la gorge."
+      ],
+      [
+       "خ",
+       "khâʾ",
+       "Le point est au-dessus, comme dans Khâlid."
+      ],
+      [
+       "د",
+       "dâl",
+       "On ne dit pas « da » mais « dé »."
+      ],
+      [
+       "ذ",
+       "dhâl",
+       "On sort la langue sans trop appuyer, sinon on passe au thâʾ."
+      ],
+      [
+       "ر",
+       "râʾ",
+       "Lettre emphatique : on remplit la bouche."
+      ],
+      [
+       "ز",
+       "zây",
+       "La langue reste derrière les dents, la mâchoire fermée."
+      ],
+      [
+       "س",
+       "sîn",
+       "Comme le S français, la langue reste à l'intérieur."
+      ],
+      [
+       "ش",
+       "shîn",
+       ""
+      ],
+      [
+       "ص",
+       "ṣâd",
+       "Lettre emphatique, à distinguer du sîn."
+      ],
+      [
+       "ض",
+       "ḍâd",
+       "Lettre emphatique, à distinguer du dâl."
+      ],
+      [
+       "ط",
+       "ṭâʾ",
+       "Lettre emphatique, à distinguer du tâʾ."
+      ],
+      [
+       "ظ",
+       "ẓâʾ",
+       ""
+      ],
+      [
+       "ع",
+       "ʿayn",
+       "Difficile pour beaucoup de convertis."
+      ],
+      [
+       "غ",
+       "ghayn",
+       "Plus léger que le khâʾ."
+      ],
+      [
+       "ف",
+       "fâʾ",
+       "Comme le F français."
+      ],
+      [
+       "ق",
+       "qâf",
+       "On appuie fort, comme dans qahwa et non « kahwa »."
+      ],
+      [
+       "ك",
+       "kâf",
+       "Sans difficulté."
+      ],
+      [
+       "ل",
+       "lâm",
+       "Comme le L."
+      ],
+      [
+       "م",
+       "mîm",
+       "Sans difficulté."
+      ],
+      [
+       "ن",
+       "nûn",
+       "Comme le N."
+      ],
+      [
+       "ه",
+       "hâʾ",
+       "On laisse simplement sortir l'air."
+      ],
+      [
+       "و",
+       "wâw",
+       ""
+      ],
+      [
+       "ي",
+       "yâʾ",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Certaines lettres ne posent pas de difficulté parce que leur son existe en français. D'autres, comme le ḥâʾ ou le ʿayn, sont plus difficiles pour qui ne les a jamais pratiquées, mais cela se travaille."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant explique que les Arabes prononçaient les lettres de manière aiguë, sauf une catégorie de lettres, les lettres emphatiques (râʾ, ṣâd, ḍâd, ṭâʾ…), pour lesquelles on remplit la bouche. C'est une notion qui relève du tajwîd, la science de la récitation du Coran."
+    }
+   ]
+  },
+  {
+   "title": "Le nom de la lettre et son son",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La lettre s'appelle bâʾ, mais seule, sans voyelle, elle ne donne que le son « b ». Il en va de même pour toutes les lettres : le tâʾ donne « t », le khâʾ « kh », le jîm « dj », le lâm « l ». Il faut lui ajouter une voyelle pour la faire parler, selon l'image de l'enseignant. Selon ce qu'on ajoute, voyelle courte, voyelle longue ou tanwîn, la lettre donne ba, bi, bu, bâ, bî, bû, ban, bin ou bun."
+    }
+   ]
+  },
+  {
+   "title": "Première règle, les voyelles courtes",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il y a trois voyelles courtes, qui se placent sur ou sous la lettre."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Signe",
+      "Son",
+      "Avec le bâʾ"
+     ],
+     "rows": [
+      [
+       "fatḥa",
+       "trait au-dessus",
+       "a",
+       "بَ ba"
+      ],
+      [
+       "kasra",
+       "trait en dessous",
+       "i",
+       "بِ bi"
+      ],
+      [
+       "ḍamma",
+       "petite boucle au-dessus",
+       "u (ou)",
+       "بُ bu"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Il suffit de reconnaître la lettre et la voyelle, puis de les additionner : b + a donne ba, b + i donne bi, b + u donne bu. C'est la même chose pour toutes les lettres : ta, tu, ti, kha, khu, khi, la, lu, li."
+    }
+   ]
+  },
+  {
+   "title": "Deuxième règle, les voyelles longues",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pour prolonger le son, on ajoute après la lettre une des trois lettres de prolongation."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Prolongation",
+      "Lettre ajoutée",
+      "Exemple"
+     ],
+     "rows": [
+      [
+       "â",
+       "alif (ا)",
+       "بَا bâ"
+      ],
+      [
+       "î",
+       "yâʾ (ي)",
+       "بِي bî"
+      ],
+      [
+       "û",
+       "wâw (و)",
+       "بُو bû"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Au tableau, l'enseignant écrit le bâʾ sous sa forme de début de mot : la boucle reste ouverte pour se lier à la lettre suivante et le point se place au début de la lettre, en dessous. Chaque lettre a en effet une forme au début, au milieu et à la fin du mot, et une forme isolée."
+    },
+    {
+     "type": "p",
+     "text": "Il ajoute que, pour une belle prononciation, il vaut mieux prolonger le son « bâ » que dire un « ba » sec."
+    }
+   ]
+  },
+  {
+   "title": "Troisième règle, le tanwîn",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le dernier son fréquent est le « n » final. On l'obtient en doublant la voyelle, c'est le tanwîn."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Tanwîn",
+      "Signe",
+      "Son",
+      "Avec le bâʾ"
+     ],
+     "rows": [
+      [
+       "fatḥatân",
+       "deux traits au-dessus",
+       "an",
+       "بً ban"
+      ],
+      [
+       "kasratân",
+       "deux traits en dessous",
+       "in",
+       "بٍ bin"
+      ],
+      [
+       "ḍammatân",
+       "deux boucles au-dessus",
+       "un",
+       "بٌ bun"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans le Coran, le tanwîn en « un » est souvent écrit comme une boucle surmontée d'une sorte de virgule. Les supports diffèrent, mais dès qu'on voit plus d'une boucle, on sait que c'est « un ». En retirant un trait, on revient à la voyelle courte : ban devient ba, bin devient bi, bun devient bu."
+    },
+    {
+     "type": "p",
+     "text": "Avec ces trois règles, l'élève a tout ce qu'il faut pour lire. Elles seront répétées à chaque lettre jusqu'à devenir naturelles."
+    }
+   ]
+  },
+  {
+   "title": "La leçon du bâʾ dans le manuel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La page porte en haut la lettre bâʾ en rouge et le titre ad-darsu l-awwal (la première leçon), avec un rappel des voyelles courtes et longues."
+    },
+    {
+     "type": "p",
+     "text": "Le premier mot est bâbun. On lit le bâʾ avec la prolongation alif, « bâ », puis le second bâʾ avec le tanwîn en « un », « bun ». On ne dit pas « babun », car l'alif prolonge le son. Bâbun signifie « une porte »."
+    },
+    {
+     "type": "p",
+     "text": "Le manuel reprend ensuite le bâʾ avec chaque voyelle courte et le tanwîn (ba, bi, bu, bun), puis avec chaque voyelle longue (bâ, bî, bû)."
+    }
+   ]
+  },
+  {
+   "title": "Lecture des premiers mots",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans le deuxième mot, le premier bâʾ ne porte aucune voyelle. Un arabophone devinerait la voyelle grâce au sens du mot, mais cette capacité viendra plus tard. Pour l'instant, on regarde la lettre suivante : c'est un yâʾ, reconnaissable à ses deux points en dessous. Il donne la prolongation « î ». On lit donc « bî », puis le dernier bâʾ avec le tanwîn : bîbun."
+    },
+    {
+     "type": "p",
+     "text": "Le même raisonnement vaut pour les mots suivants. Un bâʾ suivi d'un wâw donne « bû ». Deux bâʾ suivis chacun d'un alif se lisent « bâbâ » et non « bébé », car les deux voyelles sont longues. L'enseignant précise que certains mots du manuel ne veulent rien dire en arabe. Ils servent seulement à s'exercer à reconnaître les voyelles et à bien prononcer."
+    }
+   ]
+  },
+  {
+   "title": "Les formes du bâʾ et du yâʾ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Sous un trait rouge, le manuel donne des règles d'écriture. Il faut remarquer les formes du bâʾ et du yâʾ selon leur place dans le mot."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le bâʾ isolé est celui de l'alphabet. Au début du mot, la boucle ne se ferme pas et le point se place au début de la lettre. Au milieu, la lettre se lie à celle d'avant et à celle d'après, avec le point en dessous. À la fin, elle se referme. L'exemple du manuel est un mot de trois bâʾ, lu « bababun ».",
+      "Le yâʾ a lui aussi une forme de début, de milieu, de fin et une forme isolée. Au début et au milieu, il ressemble au bâʾ, ce sont les points qui font la différence. Dès qu'on voit deux points en dessous, c'est le yâʾ.",
+      "Les lettres alif et wâw ne s'attachent jamais à la lettre qui les suit."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour la lecture, ces formes se reconnaissent facilement, surtout grâce aux points. Pour l'écriture, elles sont importantes."
+    }
+   ]
+  },
+  {
+   "title": "Exercices et méthode de travail",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le manuel propose des exercices d'écriture : la lettre isolée, au début et au milieu, puis quelques mots, entre des lignes et interlignes. Il faut respecter la taille de la lettre, ne pas trop dépasser ni la grossir. À défaut du manuel, n'importe quel support trouvé sur internet convient. L'enseignant conseille de s'entraîner après chaque cours à écrire la lettre dans toutes ses positions."
+    },
+    {
+     "type": "p",
+     "text": "Il ne faut pas passer au cours suivant tant que le premier n'est pas assimilé. Ce premier cours est le plus difficile. Les suivants traiteront trois ou quatre lettres chacun et reviendront sur les mêmes règles. La série se terminera par un cours d'environ une heure et demie consacré à la lecture de textes. La fluidité viendra avec le temps et la pratique."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "بَ بِ بُ بٌ",
+   "tr": "ba, bi, bu, bun",
+   "fr": "voyelles courtes et tanwîn"
+  },
+  {
+   "ar": "بَا بِي بُو",
+   "tr": "bâ, bî, bû",
+   "fr": "voyelles longues"
+  },
+  {
+   "ar": "بَابٌ",
+   "tr": "bâbun",
+   "fr": "une porte"
+  },
+  {
+   "ar": "بِيبٌ",
+   "tr": "bîbun",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بُوبٌ",
+   "tr": "bûbun",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بَابَا",
+   "tr": "bâbâ",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بَابِي",
+   "tr": "bâbî",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بُوبِي",
+   "tr": "bûbî",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بُوبَا",
+   "tr": "bûbâ",
+   "fr": "exercice de lecture"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ḥaraka",
+   "ar": "حَرَكَة",
+   "fr": "voyelle courte placée sur ou sous la lettre"
+  },
+  {
+   "term": "fatḥa",
+   "ar": "فَتْحَة",
+   "fr": "trait au-dessus de la lettre, son « a »"
+  },
+  {
+   "term": "kasra",
+   "ar": "كَسْرَة",
+   "fr": "trait sous la lettre, son « i »"
+  },
+  {
+   "term": "ḍamma",
+   "ar": "ضَمَّة",
+   "fr": "petite boucle au-dessus de la lettre, son « u »"
+  },
+  {
+   "term": "tanwîn",
+   "ar": "تَنْوِين",
+   "fr": "voyelle doublée qui ajoute un « n » final (an, in, un)"
+  },
+  {
+   "term": "madd",
+   "ar": "مَدّ",
+   "fr": "prolongation de la voyelle par alif, wâw ou yâʾ"
+  },
+  {
+   "term": "ad-darsu l-awwal",
+   "ar": "الدَّرْسُ الْأَوَّلُ",
+   "fr": "la première leçon"
+  },
+  {
+   "term": "bâb",
+   "ar": "بَاب",
+   "fr": "porte"
+  },
+  {
+   "term": "tajwîd",
+   "ar": "تَجْوِيد",
+   "fr": "science de la récitation et de l'embellissement du Coran"
+  }
+ ],
+ "keyPoints": [
+  "Une lettre porte un nom, mais seule elle ne donne qu'un son de consonne. Il faut une voyelle pour la faire parler.",
+  "Les trois voyelles courtes sont la fatḥa (a), la kasra (i) et la ḍamma (u).",
+  "Les voyelles longues s'obtiennent en ajoutant alif (â), yâʾ (î) ou wâw (û).",
+  "Le tanwîn double la voyelle et ajoute un « n » : an, in, un.",
+  "Chaque lettre a une forme isolée, de début, de milieu et de fin. Alif et wâw ne s'attachent jamais à la lettre suivante.",
+  "Bâbun signifie « une porte »."
+ ],
+ "cards": [
+  {
+   "term": "ḍamma",
+   "ar": "ضَمَّة",
+   "fr": "petite boucle au-dessus de la lettre, son « u »"
+  },
+  {
+   "term": "ḥaraka",
+   "ar": "حَرَكَة",
+   "fr": "voyelle courte placée sur ou sous la lettre"
+  },
+  {
+   "term": "bâb",
+   "ar": "بَاب",
+   "fr": "porte"
+  },
+  {
+   "term": "ad-darsu l-awwal",
+   "ar": "الدَّرْسُ الْأَوَّلُ",
+   "fr": "la première leçon"
+  },
+  {
+   "term": "tanwîn",
+   "ar": "تَنْوِين",
+   "fr": "voyelle doublée qui ajoute un « n » final (an, in, un)"
+  },
+  {
+   "term": "tajwîd",
+   "ar": "تَجْوِيد",
+   "fr": "science de la récitation et de l'embellissement du Coran"
+  },
+  {
+   "term": "madd",
+   "ar": "مَدّ",
+   "fr": "prolongation de la voyelle par alif, wâw ou yâʾ"
+  },
+  {
+   "term": "kasra",
+   "ar": "كَسْرَة",
+   "fr": "trait sous la lettre, son « i »"
+  },
+  {
+   "term": "fatḥa",
+   "ar": "فَتْحَة",
+   "fr": "trait au-dessus de la lettre, son « a »"
+  },
+  {
+   "term": "bâ, bî, bû",
+   "ar": "بَا بِي بُو",
+   "fr": "voyelles longues"
+  },
+  {
+   "term": "ba, bi, bu, bun",
+   "ar": "بَ بِ بُ بٌ",
+   "fr": "voyelles courtes et tanwîn"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "بَاب",
+   "choices": [
+    "petite boucle au-dessus de la lettre, son « u »",
+    "porte",
+    "science de la récitation et de l'embellissement du Coran",
+    "prolongation de la voyelle par alif, wâw ou yâʾ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "الدَّرْسُ الْأَوَّلُ",
+   "choices": [
+    "la première leçon",
+    "science de la récitation et de l'embellissement du Coran",
+    "voyelle doublée qui ajoute un « n » final (an, in, un)",
+    "trait au-dessus de la lettre, son « a »"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَدّ",
+   "choices": [
+    "porte",
+    "prolongation de la voyelle par alif, wâw ou yâʾ",
+    "trait au-dessus de la lettre, son « a »",
+    "science de la récitation et de l'embellissement du Coran"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "فَتْحَة",
+   "choices": [
+    "voyelle doublée qui ajoute un « n » final (an, in, un)",
+    "trait au-dessus de la lettre, son « a »",
+    "science de la récitation et de l'embellissement du Coran",
+    "porte"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "حَرَكَة",
+   "choices": [
+    "voyelle courte placée sur ou sous la lettre",
+    "la première leçon",
+    "porte",
+    "science de la récitation et de l'embellissement du Coran"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "petite boucle au-dessus de la lettre, son « u »",
+   "choices": [
+    "تَجْوِيد",
+    "بَاب",
+    "مَدّ",
+    "ضَمَّة"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "voyelle courte placée sur ou sous la lettre",
+   "choices": [
+    "تَجْوِيد",
+    "الدَّرْسُ الْأَوَّلُ",
+    "حَرَكَة",
+    "بَاب"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "science de la récitation et de l'embellissement du Coran",
+   "choices": [
+    "حَرَكَة",
+    "الدَّرْسُ الْأَوَّلُ",
+    "بَاب",
+    "تَجْوِيد"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "bîbun",
+   "choices": [
+    "بَابِي",
+    "بُوبَا",
+    "بَابَا",
+    "بِيبٌ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "bâbî",
+   "choices": [
+    "بُوبٌ",
+    "بَابٌ",
+    "بَابِي",
+    "بِيبٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "bâbâ",
+   "choices": [
+    "بَابٌ",
+    "بُوبَا",
+    "بَابَا",
+    "بُوبٌ"
+   ],
+   "answer": 2
+  }
+ ]
+}

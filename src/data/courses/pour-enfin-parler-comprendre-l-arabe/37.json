@@ -1,0 +1,547 @@
+{
+ "n": 37,
+ "slug": "cours-14-texte-et-pronoms-kum-et-na-1-2",
+ "title": "Cours 14 (1/2) : le texte de la leçon et les pronoms -kum et -nâ",
+ "summary": "L'enseignant révise la leçon 13 sur les pluriels, puis lit le texte de la leçon 14 du tome 1 de Médine. Des jeunes gens rendent visite à un ami de leur père. Le texte fait employer les pronoms suffixes de la deuxième personne du pluriel (-kum, votre) et de la première personne du pluriel (-nâ, notre), ainsi que quelques formules de politesse et d'invocation.",
+ "sections": [
+  {
+   "title": "Révision de la leçon 13",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Français",
+      "Arabe",
+      "Translittération"
+     ],
+     "rows": [
+      [
+       "Ceux-là sont-ils tes amis ?",
+       "أَهُمْ زُمَلَاؤُكَ؟",
+       "a-hum zumalâʾuka"
+      ],
+      [
+       "Quels sont leurs noms ?",
+       "مَا أَسْمَاؤُهُمْ؟",
+       "mâ asmâʾuhum"
+      ],
+      [
+       "Ils sont partis.",
+       "ذَهَبُوا",
+       "dhahabû"
+      ],
+      [
+       "Ce sont des étudiants.",
+       "هَؤُلَاءِ طُلَّابٌ",
+       "hâʾulâʾi ṭullâbun"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pluriels révisés : ism, asmâʾ (nom), ṭâlib, ṭullâb (étudiant), tâjir, tujjâr (commerçant), ḥâjj, ḥujjâj (pèlerin), rajul, rijâl (homme), ghaniyy, aghniyâʾ (riche). D'autres mots sont demandés sans que la réponse soit audible : enfant, invité, médecin, restaurant, terrain de jeu, sœur et sœurs."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle que les pluriels de schème afʿilâʾu et fuʿalâʾu (aghniyâʾu, zumalâʾu, fuqarâʾu) sont mamnûʿ min aṣ-ṣarf et ne prennent jamais de tanwin. L'habitude d'entendre aghniyâʾu et non aghniyâʾun installera la règle, mais retenir les schèmes est encore mieux."
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon 14",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Les jeunes",
+       "السَّلَامُ عَلَيْكُمْ",
+       "Que la paix soit sur vous."
+      ],
+      [
+       "L'oncle",
+       "وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ",
+       "Et que la paix soit sur vous, ainsi que la miséricorde d'Allah et Sa bénédiction."
+      ],
+      [
+       "L'un des jeunes",
+       "كَيْفَ حَالُكَ يَا عَمِّي؟",
+       "Comment vas-tu, ô mon oncle ?"
+      ],
+      [
+       "L'oncle",
+       "أَنَا بِخَيْرٍ وَالْحَمْدُ لِلَّهِ. كَيْفَ حَالُكُمْ؟ مَنْ أَنْتُمْ؟",
+       "Je vais bien, louange à Allah. Comment allez-vous ? Qui êtes-vous ?"
+      ],
+      [
+       "Les jeunes",
+       "نَحْنُ أَبْنَاءُ الدُّكْتُورِ مُوسَى",
+       "Nous sommes les enfants du docteur Moussa."
+      ],
+      [
+       "L'oncle",
+       "أَهْلًا وَسَهْلًا وَمَرْحَبًا. أَبُوكُمْ صَدِيقِي. أَيْنَ عَمُّكُمُ الشَّيْخُ عِيسَى؟",
+       "Bienvenue. Votre père est mon ami. Où est votre oncle, le cheikh Issa ?"
+      ],
+      [
+       "Les jeunes",
+       "هُوَ مَرِيضٌ، هُوَ الْآنَ فِي الْمُسْتَشْفَى",
+       "Il est malade. Il est actuellement à l'hôpital."
+      ],
+      [
+       "L'oncle",
+       "شَفَاهُ اللهُ. مَنْ هَذِهِ الطِّفْلَةُ الَّتِي مَعَكُمْ؟",
+       "Qu'Allah le guérisse. Qui est cette petite fille qui est avec vous ?"
+      ],
+      [
+       "L'oncle",
+       "مَا اسْمُهَا؟",
+       "Quel est son nom ?"
+      ],
+      [
+       "Les jeunes",
+       "اسْمُهَا لَيْلَى",
+       "Son nom est Leïla."
+      ],
+      [
+       "L'oncle",
+       "أَيْنَ بَيْتُكُمُ الْجَدِيدُ؟",
+       "Où est votre nouvelle maison ?"
+      ],
+      [
+       "Les jeunes",
+       "بَيْتُنَا الْجَدِيدُ قَرِيبٌ مِنَ الْمَطَارِ",
+       "Notre nouvelle maison est proche de l'aéroport."
+      ],
+      [
+       "L'oncle",
+       "أَأَنْتُمْ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ؟",
+       "Êtes-vous au lycée ?"
+      ],
+      [
+       "Les jeunes",
+       "لَا، نَحْنُ بِالْجَامِعَةِ. أَنَا فِي كُلِّيَّةِ الْهَنْدَسَةِ، وَمَحْمُودٌ فِي كُلِّيَّةِ الطِّبِّ، وَإِبْرَاهِيمُ فِي كُلِّيَّةِ الشَّرِيعَةِ، وَيُوسُفُ فِي كُلِّيَّةِ التِّجَارَةِ",
+       "Non, nous sommes à l'université. Je suis à la faculté d'ingénierie, Mahmoud à la faculté de médecine, Ibrahim à la faculté de charia et Youssef à la faculté de commerce."
+      ],
+      [
+       "L'oncle",
+       "مَنْ ذَلِكَ الْفَتَى الَّذِي فِي سَيَّارَتِكُمْ؟",
+       "Qui est ce jeune homme qui est dans votre voiture ?"
+      ],
+      [
+       "Les jeunes",
+       "هُوَ زَمِيلِي",
+       "C'est mon ami."
+      ],
+      [
+       "L'oncle",
+       "مِنْ أَيْنَ هُوَ؟",
+       "D'où est-il ?"
+      ],
+      [
+       "Les jeunes",
+       "هُوَ مِنْ إِنْجِلْتِرَا",
+       "Il est d'Angleterre."
+      ],
+      [
+       "L'oncle",
+       "مَا اسْمُهُ؟",
+       "Quel est son nom ?"
+      ],
+      [
+       "Les jeunes",
+       "اسْمُهُ وِلْيَمُ",
+       "Son nom est William."
+      ],
+      [
+       "L'oncle",
+       "أَمُسْلِمٌ هُوَ؟",
+       "Est-il musulman ?"
+      ],
+      [
+       "Les jeunes",
+       "لَا، هُوَ نَصْرَانِيٌّ. أَبُوهُ أُسْتَاذِي، اسْمُهُ الدُّكْتُورُ إِدْوَارْدُ",
+       "Non, il est chrétien. Son père est mon professeur, il s'appelle le docteur Eduardo."
+      ],
+      [
+       "Les jeunes",
+       "نَعَمْ، ذَهَبْنَا",
+       "Oui, nous y sommes allés."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "La salutation selon l'interlocuteur",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On dit as-salâmu ʿalayka à un homme, as-salâmu ʿalayki à une femme et as-salâmu ʿalaykum à un groupe."
+    }
+   ]
+  },
+  {
+   "title": "Les suffixes -kum et -nâ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Abûkum veut dire « votre père » : ab (père) + -kum (votre).",
+      "Ḥâlukum : votre état. Kayfa ḥâlukum ? Comment allez-vous ?",
+      "Sayyâratun (une voiture) devient sayyâratikum (votre voiture). La kasra vient de la préposition fî, et -kum indique « votre ».",
+      "Baytunâ : notre maison. Le mot bayt est masculin, donc on dit baytunâ l-jadîd et non al-jadîda. L'enseignant se reprend sur ce point.",
+      "Ismuhâ : son nom à elle. Ismuhu : son nom à lui. Le -hu renvoie à huwa."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Annexion et prépositions",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans abnâʾu d-duktûri, le second mot est complément du nom (muḍâf ilayh) et prend une kasra. Après min, le nom prend aussi une kasra : mina l-maṭâri. La préposition bi peut vouloir dire « à » : naḥnu bil-jâmiʿa (nous sommes à l'université), anâ askunu bi-Bârîs (j'habite à Paris)."
+    }
+   ]
+  },
+  {
+   "title": "Faculté et université",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Kulliyya veut dire faculté. Il ne faut pas la confondre avec al-jâmiʿa, l'université. Kulliyyat al-handasa est la faculté d'ingénierie (muhandis, ingénieur), kulliyyat aṭ-ṭibb la faculté de médecine, kulliyyat ash-sharîʿa la faculté de charia, kulliyyat at-tijâra la faculté de commerce."
+    }
+   ]
+  },
+  {
+   "title": "Formules de bienvenue et d'invocation",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Ahlan wa sahlan wa marḥaban est la formule de bienvenue vue dans les premiers cours.",
+      "Shafâhu Llâh veut dire « qu'Allah le guérisse ». Le pronom change selon la personne : shafâhâ Llâh (elle), shafâka Llâh (toi, homme), shafâki Llâh (toi, femme), shafâkumu Llâh (vous).",
+      "Pour la guidance, on dit à une personne yahdîka Llâh, à un groupe yahdîkumu Llâh, et pour un groupe dont on parle yahdîhimu Llâh. Le texte emploie huma, le pronom du duel (eux deux), parce qu'il parle de deux personnes. Le duel sera repris en conjugaison."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Autres points",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "A-muslimun huwa ? met « musulman » en tête pour insister. On aurait pu dire a-huwa muslimun ?",
+      "Naṣrânî veut dire chrétien.",
+      "Al-latî veut dire « qui » (au féminin), al-ladhî « qui » (au masculin)."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant s'arrête après le texte. Les exercices et les règles de grammaire viennent dans la seconde partie."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "السَّلَامُ عَلَيْكَ / عَلَيْكِ / عَلَيْكُمْ",
+   "tr": "as-salâmu ʿalayka / ʿalayki / ʿalaykum",
+   "fr": "Que la paix soit sur toi (homme, femme) / sur vous"
+  },
+  {
+   "ar": "شَفَاكَ اللهُ / شَفَاكِ اللهُ / شَفَاكُمُ اللهُ",
+   "tr": "shafâka Llâh / shafâki Llâh / shafâkumu Llâh",
+   "fr": "Qu'Allah te guérisse (homme, femme) / vous guérisse"
+  },
+  {
+   "ar": "يَهْدِيكَ اللهُ / يَهْدِيكُمُ اللهُ",
+   "tr": "yahdîka Llâh / yahdîkumu Llâh",
+   "fr": "Qu'Allah te guide / vous guide"
+  },
+  {
+   "ar": "أَسْكُنُ بِبَارِيسَ",
+   "tr": "askunu bi-Bârîs",
+   "fr": "J'habite à Paris."
+  },
+  {
+   "ar": "بَيْتُنَا الْجَدِيدُ قَرِيبٌ مِنَ الْمَطَارِ",
+   "tr": "baytunâ l-jadîdu qarîbun mina l-maṭâri",
+   "fr": "Notre nouvelle maison est proche de l'aéroport."
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "-kum",
+   "ar": "ـكُمْ",
+   "fr": "votre, vos (pluriel)"
+  },
+  {
+   "term": "-nâ",
+   "ar": "ـنَا",
+   "fr": "notre, nos"
+  },
+  {
+   "term": "naḥnu",
+   "ar": "نَحْنُ",
+   "fr": "nous"
+  },
+  {
+   "term": "antum",
+   "ar": "أَنْتُمْ",
+   "fr": "vous (pluriel)"
+  },
+  {
+   "term": "marîḍ",
+   "ar": "مَرِيض",
+   "fr": "malade"
+  },
+  {
+   "term": "mustashfâ",
+   "ar": "مُسْتَشْفًى",
+   "fr": "hôpital"
+  },
+  {
+   "term": "maṭâr",
+   "ar": "مَطَار",
+   "fr": "aéroport"
+  },
+  {
+   "term": "jâmiʿa",
+   "ar": "جَامِعَة",
+   "fr": "université"
+  },
+  {
+   "term": "kulliyya",
+   "ar": "كُلِّيَّة",
+   "fr": "faculté"
+  },
+  {
+   "term": "handasa",
+   "ar": "هَنْدَسَة",
+   "fr": "ingénierie"
+  },
+  {
+   "term": "naṣrânî",
+   "ar": "نَصْرَانِيّ",
+   "fr": "chrétien"
+  },
+  {
+   "term": "ṭifla",
+   "ar": "طِفْلَة",
+   "fr": "petite fille"
+  },
+  {
+   "term": "shafâhu Llâh",
+   "ar": "شَفَاهُ الله",
+   "fr": "qu'Allah le guérisse"
+  }
+ ],
+ "keyPoints": [
+  "-kum veut dire « votre » et -nâ « notre » : baytukum, baytunâ.",
+  "Les formules (salutation, guérison, guidance) changent de pronom selon la personne.",
+  "Kulliyya (faculté) est une partie de la jâmiʿa (université)."
+ ],
+ "cards": [
+  {
+   "term": "shafâhu Llâh",
+   "ar": "شَفَاهُ الله",
+   "fr": "qu'Allah le guérisse"
+  },
+  {
+   "term": "ṭifla",
+   "ar": "طِفْلَة",
+   "fr": "petite fille"
+  },
+  {
+   "term": "naṣrânî",
+   "ar": "نَصْرَانِيّ",
+   "fr": "chrétien"
+  },
+  {
+   "term": "askunu bi-Bârîs",
+   "ar": "أَسْكُنُ بِبَارِيسَ",
+   "fr": "J'habite à Paris."
+  },
+  {
+   "term": "handasa",
+   "ar": "هَنْدَسَة",
+   "fr": "ingénierie"
+  },
+  {
+   "term": "kulliyya",
+   "ar": "كُلِّيَّة",
+   "fr": "faculté"
+  },
+  {
+   "term": "shafâka Llâh / shafâki Llâh / shafâkumu Llâh",
+   "ar": "شَفَاكَ اللهُ / شَفَاكِ اللهُ / شَفَاكُمُ اللهُ",
+   "fr": "Qu'Allah te guérisse (homme, femme) / vous guérisse"
+  },
+  {
+   "term": "antum",
+   "ar": "أَنْتُمْ",
+   "fr": "vous (pluriel)"
+  },
+  {
+   "term": "-kum",
+   "ar": "ـكُمْ",
+   "fr": "votre, vos (pluriel)"
+  },
+  {
+   "term": "mustashfâ",
+   "ar": "مُسْتَشْفًى",
+   "fr": "hôpital"
+  },
+  {
+   "term": "as-salâmu ʿalayka / ʿalayki / ʿalaykum",
+   "ar": "السَّلَامُ عَلَيْكَ / عَلَيْكِ / عَلَيْكُمْ",
+   "fr": "Que la paix soit sur toi (homme, femme) / sur vous"
+  },
+  {
+   "term": "baytunâ l-jadîdu qarîbun mina l-maṭâri",
+   "ar": "بَيْتُنَا الْجَدِيدُ قَرِيبٌ مِنَ الْمَطَارِ",
+   "fr": "Notre nouvelle maison est proche de l'aéroport."
+  },
+  {
+   "term": "jâmiʿa",
+   "ar": "جَامِعَة",
+   "fr": "université"
+  },
+  {
+   "term": "-nâ",
+   "ar": "ـنَا",
+   "fr": "notre, nos"
+  },
+  {
+   "term": "marîḍ",
+   "ar": "مَرِيض",
+   "fr": "malade"
+  },
+  {
+   "term": "yahdîka Llâh / yahdîkumu Llâh",
+   "ar": "يَهْدِيكَ اللهُ / يَهْدِيكُمُ اللهُ",
+   "fr": "Qu'Allah te guide / vous guide"
+  },
+  {
+   "term": "maṭâr",
+   "ar": "مَطَار",
+   "fr": "aéroport"
+  },
+  {
+   "term": "naḥnu",
+   "ar": "نَحْنُ",
+   "fr": "nous"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "ـنَا",
+   "choices": [
+    "notre, nos",
+    "faculté",
+    "votre, vos (pluriel)",
+    "hôpital"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُسْتَشْفًى",
+   "choices": [
+    "hôpital",
+    "vous (pluriel)",
+    "faculté",
+    "chrétien"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "جَامِعَة",
+   "choices": [
+    "chrétien",
+    "hôpital",
+    "aéroport",
+    "université"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "طِفْلَة",
+   "choices": [
+    "notre, nos",
+    "votre, vos (pluriel)",
+    "nous",
+    "petite fille"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "شَفَاهُ الله",
+   "choices": [
+    "qu'Allah le guérisse",
+    "chrétien",
+    "notre, nos",
+    "J'habite à Paris."
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "malade",
+   "choices": [
+    "طِفْلَة",
+    "هَنْدَسَة",
+    "كُلِّيَّة",
+    "مَرِيض"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "notre, nos",
+   "choices": [
+    "ـنَا",
+    "نَحْنُ",
+    "جَامِعَة",
+    "أَنْتُمْ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "aéroport",
+   "choices": [
+    "جَامِعَة",
+    "مَرِيض",
+    "نَصْرَانِيّ",
+    "مَطَار"
+   ],
+   "answer": 3
+  }
+ ]
+}

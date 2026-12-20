@@ -1,0 +1,67 @@
+{
+ "slug": "lire-l-arabe",
+ "bookId": "05-langue-arabe/lire-l-arabe",
+ "validatedOn": "2026-12-19",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction, voyelles courtes et longues, lettre bâʾ",
+   "cards": 11,
+   "quiz": 11
+  },
+  {
+   "n": 2,
+   "title": "Lettres tâʾ, dâl et râʾ",
+   "cards": 9,
+   "quiz": 11
+  },
+  {
+   "n": 3,
+   "title": "Lettres kâf, sîn, lâm et jîm",
+   "cards": 12,
+   "quiz": 11
+  },
+  {
+   "n": 4,
+   "title": "Lettres mîm, ḥâʾ et khâʾ",
+   "cards": 17,
+   "quiz": 11
+  },
+  {
+   "n": 5,
+   "title": "Lettres hamza, wâw et yâʾ",
+   "cards": 16,
+   "quiz": 11
+  },
+  {
+   "n": 6,
+   "title": "Lettres nûn, thâʾ, qâf et hâʾ",
+   "cards": 24,
+   "quiz": 11
+  },
+  {
+   "n": 7,
+   "title": "Lettres shîn et fâʾ, lettres solaires et lunaires",
+   "cards": 16,
+   "quiz": 11
+  },
+  {
+   "n": 8,
+   "title": "Lettres zây, ṭâʾ, ʿayn et ghayn",
+   "cards": 19,
+   "quiz": 11
+  },
+  {
+   "n": 9,
+   "title": "Lettres dhâl, ṣâd, ḍâd et ẓâʾ",
+   "cards": 17,
+   "quiz": 11
+  },
+  {
+   "n": 10,
+   "title": "Lecture",
+   "cards": 18,
+   "quiz": 11
+  }
+ ]
+}

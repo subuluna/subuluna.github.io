@@ -1,0 +1,602 @@
+{
+ "n": 13,
+ "slug": "cours-7-les-demonstratifs",
+ "title": "Cours 7 : les démonstratifs",
+ "summary": "Après une révision de la leçon 6 et de son vocabulaire, l'enseignant présente les démonstratifs de l'éloigné, dhâlika pour le masculin et tilka pour le féminin, en face de hâdhâ et hâdhihi pour le proche. Il lit le texte de la leçon 7, puis corrige deux exercices où l'élève choisit le bon démonstratif selon le genre du nom.",
+ "sections": [
+  {
+   "title": "Révision de la leçon 6",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant fait traduire des phrases de la leçon précédente. Il rappelle à chaque fois pourquoi on emploie hâdhâ ou hâdhihi, et pourquoi le complément du nom (muḍâf ilayh) prend la kasra."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question en français",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "Celui-là est un médecin",
+       "هَذَا طَبِيبٌ (hâdhâ ṭabîbun)"
+      ],
+      [
+       "Celle-là est une femme médecin",
+       "هَذِهِ طَبِيبَةٌ (hâdhihi ṭabîbatun)"
+      ],
+      [
+       "Cela est une cuillère",
+       "هَذِهِ مِلْعَقَةٌ (hâdhihi milʿaqatun), féminin en arabe"
+      ],
+      [
+       "Cela est la voiture du directeur",
+       "هَذِهِ سَيَّارَةُ الْمُدِيرِ (hâdhihi sayyâratu l-mudîri)"
+      ],
+      [
+       "À qui appartient cela ?",
+       "لِمَنْ هَذَا ؟ (liman hâdhâ), au féminin لِمَنْ هَذِهِ ؟ (liman hâdhihi)"
+      ],
+      [
+       "Est-ce le vélo d'Anas, celui-là ?",
+       "أَدَرَّاجَةُ أَنَسٍ هَذِهِ ؟ (a-darrâjatu Anasin hâdhihi)"
+      ],
+      [
+       "Non, c'est le vélo de ʿAmmâr",
+       "لَا، هَذِهِ دَرَّاجَةُ عَمَّارٍ (lâ, hâdhihi darrâjatu ʿAmmârin)"
+      ],
+      [
+       "Cela est la montre de ʿAlî",
+       "هَذِهِ سَاعَةُ عَلِيٍّ (hâdhihi sâʿatu ʿAliyyin)"
+      ],
+      [
+       "Elle est très belle",
+       "هِيَ جَمِيلَةٌ جِدًّا (hiya jamîlatun jiddan)"
+      ],
+      [
+       "Muḥammad est un étudiant",
+       "مُحَمَّدٌ طَالِبٌ (Muḥammadun ṭâlibun)"
+      ],
+      [
+       "Maryam est une étudiante",
+       "مَرْيَمُ طَالِبَةٌ (Maryamu ṭâlibatun)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Il interroge aussi les parties du corps (anfun, famun, udhunun, ʿaynun, yadun, rijlun) et les nouveaux mots de la leçon 6 : mikwâtun (fer à repasser), udhunun (oreille), ukhtun (sœur), thallâjatun (réfrigérateur), baqaratun (vache), sarîʿun (rapide), nâfidhatun (fenêtre), milʿaqatun (cuillère), al-mashriqu (l'est), ummun (mère), qahwatun (café), shâyun (thé), muslimun (musulman). Celui qui les connaît par cœur peut passer à la suite."
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon 7",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant propose de lire d'abord seul, puis de reprendre avec lui. Le texte introduit tilka, qui désigne au féminin une personne ou une chose éloignée. Les démonstratifs font partie des asmâʾ al-ishâra, et tilka appartient aux démonstratifs de l'éloigné (asmâʾ al-ishâra li-l-baʿîd)."
+    },
+    {
+     "type": "p",
+     "text": "Le texte oppose à chaque fois ce qui est proche (hâdhâ, hâdhihi) et ce qui est loin (dhâlika, tilka). Il présente deux femmes, l'une médecin et l'autre infirmière (mumarriḍa), l'une venue d'Inde et l'autre du Japon, l'une grande et l'autre petite. Il oppose ensuite Ḥâmid, proche, et ʿAlî, éloigné, puis une poule et une cane, un œuf, deux voitures, deux montres, un coq et une poule."
+    }
+   ]
+  },
+  {
+   "title": "Le proche et l'éloigné",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant résume ce que le texte apprend :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "",
+      "Proche",
+      "Éloigné"
+     ],
+     "rows": [
+      [
+       "Masculin",
+       "هَذَا (hâdhâ)",
+       "ذَلِكَ (dhâlika)"
+      ],
+      [
+       "Féminin",
+       "هَذِهِ (hâdhihi)",
+       "تِلْكَ (tilka)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On dit هَذَا مُحَمَّدٌ et ذَلِكَ حَامِدٌ pour un homme éloigné. On dit هَذِهِ آمِنَةُ pour une femme à côté de soi et تِلْكَ زَيْنَبُ pour une femme éloignée. De même, on dit habituellement mâ hâdhâ (qu'est-ce que c'est ?) pour ce qui est proche, et mâ tilka pour une chose féminine éloignée."
+    },
+    {
+     "type": "p",
+     "text": "Comme hâdhâ, le mot dhâlika s'écrit sans signe de prolongation, mais il se prononce avec une voyelle longue : dhâlika."
+    }
+   ]
+  },
+  {
+   "title": "Exercice : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ol",
+     "items": [
+      "هَذِهِ مَدْرَسَةٌ وَتِلْكَ جَامِعَةٌ : celle-ci est une école et celle-là est une université. On dit tilka parce que l'université est loin.",
+      "ذَلِكَ حِمَارٌ وَتِلْكَ بَقَرَةٌ : cela est un âne et celle-là est une vache. Dhâlika désigne un masculin éloigné, tilka un féminin éloigné.",
+      "أَذَلِكَ مَسْجِدٌ ؟ لَا، تِلْكَ مَدْرَسَةٌ : est-ce une mosquée là-bas ? Non, c'est une école. Avec a-hâdhâ, la mosquée serait proche. Masjid est masculin en arabe.",
+      "هَذَا جَمَلٌ وَتِلْكَ نَاقَةٌ : ceci est un chameau et celle-là est une chamelle.",
+      "هَذِهِ مُدَرِّسَةٌ وَتِلْكَ طَالِبَةٌ : celle-ci est une enseignante et celle-là, plus loin, est une étudiante.",
+      "هَذَا كَلْبٌ وَذَلِكَ قِطٌّ : ceci est un chien et cela est un chat, masculin en arabe.",
+      "هَذَا بَيْتُ الْمُؤَذِّنِ وَتِلْكَ حَدِيقَةُ التَّاجِرِ : ceci est la maison du muezzin et celle-là est le jardin du commerçant. Le muʾadhdhin est celui qui fait l'appel à la prière (adhân). Ḥadîqa (jardin) est féminin."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice : désigne avec dhâlika ou tilka",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est ashir ilâ l-kalimât al-âtiya bi-ismi ishâra li-l-baʿîd (dhâlika, tilka) : montre les mots suivants avec un démonstratif de l'éloigné. Le genre du nom décide du démonstratif."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Démonstratif",
+      "Remarque de l'enseignant"
+     ],
+     "rows": [
+      [
+       "أُمٌّ (mère)",
+       "تِلْكَ",
+       "féminin"
+      ],
+      [
+       "أَبٌ (père)",
+       "ذَلِكَ",
+       "masculin"
+      ],
+      [
+       "قَلَمٌ (crayon)",
+       "ذَلِكَ",
+       "masculin"
+      ],
+      [
+       "مِلْعَقَةٌ (cuillère)",
+       "تِلْكَ",
+       "marque du féminin"
+      ],
+      [
+       "عَيْنٌ (œil)",
+       "تِلْكَ",
+       "masculin en français, féminin en arabe"
+      ],
+      [
+       "حَجَرٌ (pierre)",
+       "ذَلِكَ",
+       "pas de marque du féminin"
+      ],
+      [
+       "قَمِيصٌ (chemise, qamîṣ)",
+       "ذَلِكَ",
+       "masculin"
+      ],
+      [
+       "قِدْرٌ (marmite)",
+       "تِلْكَ",
+       "féminin"
+      ],
+      [
+       "نَافِذَةٌ (fenêtre)",
+       "تِلْكَ",
+       "féminin"
+      ],
+      [
+       "بَقَرَةٌ (vache)",
+       "تِلْكَ",
+       "féminin"
+      ],
+      [
+       "مَكْتَبٌ (bureau)",
+       "ذَلِكَ",
+       "masculin"
+      ],
+      [
+       "نَاقَةٌ (chamelle)",
+       "تِلْكَ",
+       "féminin"
+      ],
+      [
+       "مُهَنْدِسٌ (ingénieur)",
+       "ذَلِكَ",
+       "masculin"
+      ],
+      [
+       "مُؤَذِّنٌ (muezzin)",
+       "ذَلِكَ",
+       "masculin"
+      ],
+      [
+       "مُمَرِّضَةٌ (infirmière)",
+       "تِلْكَ",
+       "tâʾ marbûṭa"
+      ],
+      [
+       "سَرِيرٌ (lit)",
+       "ذَلِكَ",
+       "masculin"
+      ],
+      [
+       "حَدِيقَةٌ (jardin)",
+       "تِلْكَ",
+       "marque du féminin"
+      ],
+      [
+       "طَالِبَةٌ (étudiante)",
+       "تِلْكَ",
+       "féminin"
+      ],
+      [
+       "جَمَلٌ (chameau)",
+       "ذَلِكَ",
+       "masculin"
+      ],
+      [
+       "بَطَّةٌ (cane)",
+       "تِلْكَ",
+       "tâʾ marbûṭa"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "وَمَنْ تِلْكَ ؟ تِلْكَ فَاطِمَةُ",
+   "tr": "wa man tilka ? tilka Fâṭimatu",
+   "fr": "Et qui est celle-là ? C'est Fâṭima"
+  },
+  {
+   "ar": "هَذِهِ طَبِيبَةٌ وَتِلْكَ مُمَرِّضَةٌ",
+   "tr": "hâdhihi ṭabîbatun wa tilka mumarriḍatun",
+   "fr": "Celle-ci est médecin et celle-là est infirmière"
+  },
+  {
+   "ar": "هَذِهِ مِنَ الْهِنْدِ وَتِلْكَ مِنَ الْيَابَانِ",
+   "tr": "hâdhihi mina l-hindi wa tilka mina l-yâbâni",
+   "fr": "Celle-ci est d'Inde et celle-là du Japon"
+  },
+  {
+   "ar": "هَذِهِ طَوِيلَةٌ وَتِلْكَ قَصِيرَةٌ",
+   "tr": "hâdhihi ṭawîlatun wa tilka qaṣîratun",
+   "fr": "Celle-ci est grande et celle-là est petite"
+  },
+  {
+   "ar": "مَنْ هَذَا ؟ هَذَا حَامِدٌ. وَمَنْ ذَلِكَ ؟ ذَلِكَ عَلِيٌّ",
+   "tr": "man hâdhâ ? hâdhâ Ḥâmidun. wa man dhâlika ? dhâlika ʿAliyyun",
+   "fr": "Qui est celui-ci ? C'est Ḥâmid. Et qui est celui-là ? C'est ʿAlî"
+  },
+  {
+   "ar": "أَتِلْكَ دَجَاجَةٌ ؟ لَا، تِلْكَ بَطَّةٌ",
+   "tr": "a-tilka dajâjatun ? lâ, tilka baṭṭatun",
+   "fr": "Est-ce une poule là-bas ? Non, c'est une cane"
+  },
+  {
+   "ar": "مَا تِلْكَ ؟ تِلْكَ بَيْضَةٌ",
+   "tr": "mâ tilka ? tilka bayḍatun",
+   "fr": "Qu'est-ce que c'est, là-bas ? C'est un œuf"
+  },
+  {
+   "ar": "هَذِهِ سَيَّارَةُ الْمُدَرِّسِ وَتِلْكَ سَيَّارَةُ الْمُدِيرِ",
+   "tr": "hâdhihi sayyâratu l-mudarrisi wa tilka sayyâratu l-mudîri",
+   "fr": "Celle-ci est la voiture de l'enseignant et celle-là la voiture du directeur"
+  },
+  {
+   "ar": "أَسَاعَةُ عَبَّاسٍ هَذِهِ ؟ لَا، هَذِهِ سَاعَةُ حَامِدٍ، تِلْكَ سَاعَةُ عَبَّاسٍ",
+   "tr": "a-sâʿatu ʿAbbâsin hâdhihi ? lâ, hâdhihi sâʿatu Ḥâmidin, tilka sâʿatu ʿAbbâsin",
+   "fr": "Est-ce la montre de ʿAbbâs ? Non, celle-ci est la montre de Ḥâmid, celle-là est la montre de ʿAbbâs"
+  },
+  {
+   "ar": "ذَلِكَ دِيكٌ وَتِلْكَ دَجَاجَةٌ",
+   "tr": "dhâlika dîkun wa tilka dajâjatun",
+   "fr": "Cela est un coq et celle-là est une poule"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "asmâʾ al-ishâra",
+   "ar": "أَسْمَاءُ الْإِشَارَةِ",
+   "fr": "démonstratifs"
+  },
+  {
+   "term": "li-l-qarîb, li-l-baʿîd",
+   "ar": "لِلْقَرِيبِ، لِلْبَعِيدِ",
+   "fr": "pour le proche, pour l'éloigné"
+  },
+  {
+   "term": "dhâlika",
+   "ar": "ذَلِكَ",
+   "fr": "celui-là, cela (masculin éloigné)"
+  },
+  {
+   "term": "tilka",
+   "ar": "تِلْكَ",
+   "fr": "celle-là, cela (féminin éloigné)"
+  },
+  {
+   "term": "mumarriḍa",
+   "ar": "مُمَرِّضَةٌ",
+   "fr": "infirmière"
+  },
+  {
+   "term": "jâmiʿa",
+   "ar": "جَامِعَةٌ",
+   "fr": "université"
+  },
+  {
+   "term": "ḥadîqa",
+   "ar": "حَدِيقَةٌ",
+   "fr": "jardin"
+  },
+  {
+   "term": "nâqa",
+   "ar": "نَاقَةٌ",
+   "fr": "chamelle"
+  },
+  {
+   "term": "jamal",
+   "ar": "جَمَلٌ",
+   "fr": "chameau"
+  },
+  {
+   "term": "bayḍa",
+   "ar": "بَيْضَةٌ",
+   "fr": "œuf"
+  },
+  {
+   "term": "muʾadhdhin",
+   "ar": "مُؤَذِّنٌ",
+   "fr": "muezzin, celui qui fait l'appel à la prière"
+  },
+  {
+   "term": "tâjir",
+   "ar": "تَاجِرٌ",
+   "fr": "commerçant"
+  },
+  {
+   "term": "sarîr",
+   "ar": "سَرِيرٌ",
+   "fr": "lit"
+  }
+ ],
+ "keyPoints": [
+  "Hâdhâ et hâdhihi montrent ce qui est proche, dhâlika et tilka ce qui est éloigné.",
+  "Le masculin prend hâdhâ ou dhâlika, le féminin hâdhihi ou tilka.",
+  "Le démonstratif suit le genre arabe du nom, qui peut différer du français (ʿayn, masjid, qidr).",
+  "Dhâlika s'écrit sans alif de prolongation mais se prononce avec une voyelle longue."
+ ],
+ "cards": [
+  {
+   "term": "dhâlika",
+   "ar": "ذَلِكَ",
+   "fr": "celui-là, cela (masculin éloigné)"
+  },
+  {
+   "term": "hâdhihi ṭawîlatun wa tilka qaṣîratun",
+   "ar": "هَذِهِ طَوِيلَةٌ وَتِلْكَ قَصِيرَةٌ",
+   "fr": "Celle-ci est grande et celle-là est petite"
+  },
+  {
+   "term": "jâmiʿa",
+   "ar": "جَامِعَةٌ",
+   "fr": "université"
+  },
+  {
+   "term": "jamal",
+   "ar": "جَمَلٌ",
+   "fr": "chameau"
+  },
+  {
+   "term": "mumarriḍa",
+   "ar": "مُمَرِّضَةٌ",
+   "fr": "infirmière"
+  },
+  {
+   "term": "man hâdhâ ? hâdhâ Ḥâmidun. wa man dhâlika ? dhâlika ʿAliyyun",
+   "ar": "مَنْ هَذَا ؟ هَذَا حَامِدٌ. وَمَنْ ذَلِكَ ؟ ذَلِكَ عَلِيٌّ",
+   "fr": "Qui est celui-ci ? C'est Ḥâmid. Et qui est celui-là ? C'est ʿAlî"
+  },
+  {
+   "term": "mâ tilka ? tilka bayḍatun",
+   "ar": "مَا تِلْكَ ؟ تِلْكَ بَيْضَةٌ",
+   "fr": "Qu'est-ce que c'est, là-bas ? C'est un œuf"
+  },
+  {
+   "term": "muʾadhdhin",
+   "ar": "مُؤَذِّنٌ",
+   "fr": "muezzin, celui qui fait l'appel à la prière"
+  },
+  {
+   "term": "hâdhihi ṭabîbatun wa tilka mumarriḍatun",
+   "ar": "هَذِهِ طَبِيبَةٌ وَتِلْكَ مُمَرِّضَةٌ",
+   "fr": "Celle-ci est médecin et celle-là est infirmière"
+  },
+  {
+   "term": "li-l-baʿîd",
+   "ar": "لِلْبَعِيدِ",
+   "fr": "pour l'éloigné"
+  },
+  {
+   "term": "wa man tilka ? tilka Fâṭimatu",
+   "ar": "وَمَنْ تِلْكَ ؟ تِلْكَ فَاطِمَةُ",
+   "fr": "Et qui est celle-là ? C'est Fâṭima"
+  },
+  {
+   "term": "tilka",
+   "ar": "تِلْكَ",
+   "fr": "celle-là, cela (féminin éloigné)"
+  },
+  {
+   "term": "bayḍa",
+   "ar": "بَيْضَةٌ",
+   "fr": "œuf"
+  },
+  {
+   "term": "dhâlika dîkun wa tilka dajâjatun",
+   "ar": "ذَلِكَ دِيكٌ وَتِلْكَ دَجَاجَةٌ",
+   "fr": "Cela est un coq et celle-là est une poule"
+  },
+  {
+   "term": "asmâʾ al-ishâra",
+   "ar": "أَسْمَاءُ الْإِشَارَةِ",
+   "fr": "démonstratifs"
+  },
+  {
+   "term": "hâdhihi sayyâratu l-mudarrisi wa tilka sayyâratu l-mudîri",
+   "ar": "هَذِهِ سَيَّارَةُ الْمُدَرِّسِ وَتِلْكَ سَيَّارَةُ الْمُدِيرِ",
+   "fr": "Celle-ci est la voiture de l'enseignant et celle-là la voiture du directeur"
+  },
+  {
+   "term": "a-sâʿatu ʿAbbâsin hâdhihi ? lâ, hâdhihi sâʿatu Ḥâmidin, tilka sâʿatu ʿAbbâsin",
+   "ar": "أَسَاعَةُ عَبَّاسٍ هَذِهِ ؟ لَا، هَذِهِ سَاعَةُ حَامِدٍ، تِلْكَ سَاعَةُ عَبَّاسٍ",
+   "fr": "Est-ce la montre de ʿAbbâs ? Non, celle-ci est la montre de Ḥâmid, celle-là est la montre de ʿAbbâs"
+  },
+  {
+   "term": "nâqa",
+   "ar": "نَاقَةٌ",
+   "fr": "chamelle"
+  },
+  {
+   "term": "hâdhihi mina l-hindi wa tilka mina l-yâbâni",
+   "ar": "هَذِهِ مِنَ الْهِنْدِ وَتِلْكَ مِنَ الْيَابَانِ",
+   "fr": "Celle-ci est d'Inde et celle-là du Japon"
+  },
+  {
+   "term": "tâjir",
+   "ar": "تَاجِرٌ",
+   "fr": "commerçant"
+  },
+  {
+   "term": "li-l-qarîb",
+   "ar": "لِلْقَرِيبِ",
+   "fr": "pour le proche"
+  },
+  {
+   "term": "sarîr",
+   "ar": "سَرِيرٌ",
+   "fr": "lit"
+  },
+  {
+   "term": "ḥadîqa",
+   "ar": "حَدِيقَةٌ",
+   "fr": "jardin"
+  },
+  {
+   "term": "a-tilka dajâjatun ? lâ, tilka baṭṭatun",
+   "ar": "أَتِلْكَ دَجَاجَةٌ ؟ لَا، تِلْكَ بَطَّةٌ",
+   "fr": "Est-ce une poule là-bas ? Non, c'est une cane"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "تِلْكَ",
+   "choices": [
+    "jardin",
+    "université",
+    "celle-là, cela (féminin éloigné)",
+    "muezzin, celui qui fait l'appel à la prière"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "حَدِيقَةٌ",
+   "choices": [
+    "pour l'éloigné",
+    "muezzin, celui qui fait l'appel à la prière",
+    "jardin",
+    "chameau"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "ذَلِكَ دِيكٌ وَتِلْكَ دَجَاجَةٌ",
+   "choices": [
+    "Qu'est-ce que c'est, là-bas ? C'est un œuf",
+    "Cela est un coq et celle-là est une poule",
+    "jardin",
+    "démonstratifs"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُؤَذِّنٌ",
+   "choices": [
+    "pour l'éloigné",
+    "commerçant",
+    "œuf",
+    "muezzin, celui qui fait l'appel à la prière"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَنْ هَذَا ؟ هَذَا حَامِدٌ. وَمَنْ ذَلِكَ ؟ ذَلِكَ عَلِيٌّ",
+   "choices": [
+    "Celle-ci est d'Inde et celle-là du Japon",
+    "Est-ce une poule là-bas ? Non, c'est une cane",
+    "Qu'est-ce que c'est, là-bas ? C'est un œuf",
+    "Qui est celui-ci ? C'est Ḥâmid. Et qui est celui-là ? C'est ʿAlî"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "œuf",
+   "choices": [
+    "بَيْضَةٌ",
+    "تَاجِرٌ",
+    "سَرِيرٌ",
+    "ذَلِكَ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "jardin",
+   "choices": [
+    "مُمَرِّضَةٌ",
+    "حَدِيقَةٌ",
+    "بَيْضَةٌ",
+    "جَمَلٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "chameau",
+   "choices": [
+    "سَرِيرٌ",
+    "جَمَلٌ",
+    "مُمَرِّضَةٌ",
+    "تِلْكَ"
+   ],
+   "answer": 1
+  }
+ ]
+}

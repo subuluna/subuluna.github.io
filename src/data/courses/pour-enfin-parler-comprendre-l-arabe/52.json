@@ -1,0 +1,431 @@
+{
+ "n": 52,
+ "slug": "cours-21-2-2-exercices-et-noms-des-pays",
+ "title": "Cours 21 (2/2) : exercices sur le texte et noms des pays",
+ "summary": "L'enseignant corrige un exercice vrai ou faux sur le texte « Madrasatî », puis un exercice de classement des pays du texte par continent. Il lit le nouveau vocabulaire et situe la suite du parcours : deux leçons encore sur le tome 1 de Médine, des dialogues, puis le niveau 3.",
+ "sections": [
+  {
+   "title": "Exercice 2 : vrai ou faux",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut cocher les phrases justes et barrer les phrases fausses, toujours d'après le texte. L'enseignant y voit un exercice de lecture et de compréhension."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Réponse et remarque de l'enseignant"
+     ],
+     "rows": [
+      [
+       "1. madrasatî qarîbatun mina l-maṭâri (mon école est proche de l'aéroport)",
+       "Faux, elle est proche de la mosquée. On dit qarîba au féminin parce que madrasa est féminin. Après min, le nom prend une kasra."
+      ],
+      [
+       "2. lahâ ṯalâṯatu abwâbin (elle a trois portes)",
+       "Vrai."
+      ],
+      [
+       "3. abwâbuhâ muġlaqatun al-âna (ses portes sont fermées maintenant)",
+       "Faux, elles sont ouvertes. Le suffixe -hâ renvoie à l'école."
+      ],
+      [
+       "4. makâtibu ṭ-ṭullâbi kabîratun (les bureaux des étudiants sont grands)",
+       "Faux. makâtibu ne prend pas de tanwîn car un complément du nom suit."
+      ],
+      [
+       "5. maktabu l-mudarrisi kabîrun (le bureau de l'enseignant est grand)",
+       "Vrai."
+      ],
+      [
+       "6. fî faṣlinâ ʿašaratu ṭullâbin (dans notre classe il y a dix étudiants)",
+       "Vrai. ʿašara est au féminin parce que ṭullâb est masculin."
+      ],
+      [
+       "7. ʿAmmârun mina l-Yûnâni (ʿAmmâr est de Grèce)",
+       "Faux."
+      ],
+      [
+       "Phrase suivante. Bayramu min Turkiyâ (Bayram est de Turquie)",
+       "Vrai."
+      ],
+      [
+       "Phrase suivante. Yûsufu min Mâlîziyâ (Yûsuf est de Malaisie)",
+       "Faux. On dit min et non mina, car Mâlîziyâ ne commence pas par alif-lâm."
+      ],
+      [
+       "10. mudarrisunâ mina l-Madînati (notre enseignant est de Médine)",
+       "Vrai. Attention à lire mudarrisunâ (notre enseignant) et non madrasatunâ."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : les pays du texte par continent",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne demande de citer les pays d'Asie, d'Afrique et d'Europe nommés dans le texte. Le livre propose trois colonnes :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "al-bilâdu llatî fî Âsiyâ, les pays qui sont en Asie.",
+      "al-bilâdu llatî fî Ifrîqiyâ, les pays qui sont en Afrique.",
+      "al-bilâdu llatî fî Ûrubbâ, les pays qui sont en Europe."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On dit allatî et non allaḏî, qui serait masculin. Pour un pluriel de choses non douées de raison, on emploie le féminin."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Asie",
+      "Afrique",
+      "Europe"
+     ],
+     "rows": [
+      [
+       "al-Yâbân (Japon), aṣ-Ṣîn (Chine), al-Hind (Inde), Mâlîziyâ (Malaisie), Turkiyâ (Turquie)",
+       "Ġânâ (Ghana), Nîjîriyâ (Nigeria)",
+       "Inkiltirâ (Angleterre), al-Yûnân (Grèce)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nouveau vocabulaire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant lit la rubrique al-kalimât al-jadîda du livre. Les mots sont dans le tableau de vocabulaire ci-dessous. Pour ḏâka et ḏâlika, il signale une petite nuance qui sera vue plus tard."
+    }
+   ]
+  },
+  {
+   "title": "La suite du parcours",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il reste deux leçons sur le tome 1 de Médine, puis quelques dialogues du livre al-ʿArabiyya bayna yadayk. Le niveau 1 était l'apprentissage de la lecture et de l'écriture en dix cours. Le niveau 2, en cours, s'appuie sur le tome 1 de Médine, des dialogues et des ajouts de l'enseignant. Le niveau 3 s'appuiera surtout sur le tome 2 de Médine."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "مَدْرَسَتِي قَرِيبَةٌ مِنَ الْمَطَارِ",
+   "tr": "madrasatî qarîbatun mina l-maṭâri",
+   "fr": "mon école est proche de l'aéroport (faux)"
+  },
+  {
+   "ar": "أَبْوَابُهَا مُغْلَقَةٌ الْآنَ",
+   "tr": "abwâbuhâ muġlaqatun al-âna",
+   "fr": "ses portes sont fermées maintenant (faux)"
+  },
+  {
+   "ar": "مَكَاتِبُ الطُّلَّابِ كَبِيرَةٌ",
+   "tr": "makâtibu ṭ-ṭullâbi kabîratun",
+   "fr": "les bureaux des étudiants sont grands (faux)"
+  },
+  {
+   "ar": "مَكْتَبُ الْمُدَرِّسِ كَبِيرٌ",
+   "tr": "maktabu l-mudarrisi kabîrun",
+   "fr": "le bureau de l'enseignant est grand"
+  },
+  {
+   "ar": "يُوسُفُ مِنْ مَالِيزِيَا",
+   "tr": "Yûsufu min Mâlîziyâ",
+   "fr": "Yûsuf est de Malaisie (faux)"
+  },
+  {
+   "ar": "مُدَرِّسُنَا مِنَ الْمَدِينَةِ",
+   "tr": "mudarrisunâ mina l-Madînati",
+   "fr": "notre enseignant est de Médine"
+  },
+  {
+   "ar": "الْبِلَادُ الَّتِي فِي آسِيَا",
+   "tr": "al-bilâdu llatî fî Âsiyâ",
+   "fr": "les pays qui sont en Asie"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "lawn, alwân",
+   "ar": "لَوْن، أَلْوَان",
+   "fr": "couleur, couleurs"
+  },
+  {
+   "term": "faṣl, fuṣûl",
+   "ar": "فَصْل، فُصُول",
+   "fr": "classe, classes"
+  },
+  {
+   "term": "ṣâliḥ",
+   "ar": "صَالِح",
+   "fr": "pieux, vertueux"
+  },
+  {
+   "term": "Ifrîqiyâ",
+   "ar": "إِفْرِيقِيَا",
+   "fr": "Afrique"
+  },
+  {
+   "term": "Âsiyâ",
+   "ar": "آسِيَا",
+   "fr": "Asie"
+  },
+  {
+   "term": "Ûrubbâ",
+   "ar": "أُورُبَّا",
+   "fr": "Europe"
+  },
+  {
+   "term": "ḏâka, ḏâlika",
+   "ar": "ذَاكَ، ذَلِكَ",
+   "fr": "celui-là (éloignement)"
+  },
+  {
+   "term": "lâkin",
+   "ar": "لَكِنْ",
+   "fr": "mais"
+  },
+  {
+   "term": "kaṯîran",
+   "ar": "كَثِيرًا",
+   "fr": "beaucoup"
+  },
+  {
+   "term": "maṭâr",
+   "ar": "مَطَار",
+   "fr": "aéroport"
+  },
+  {
+   "term": "muġlaq, maftûḥ",
+   "ar": "مُغْلَق، مَفْتُوح",
+   "fr": "fermé, ouvert"
+  },
+  {
+   "term": "allatî",
+   "ar": "الَّتِي",
+   "fr": "qui (relatif féminin)"
+  }
+ ],
+ "keyPoints": [
+  "Les réponses d'un exercice de compréhension se vérifient toujours dans le texte.",
+  "min devient mina seulement devant un nom à alif-lâm : min Mâlîziyâ, mais mina l-Madînati.",
+  "Un pluriel de choses non douées de raison s'accorde au féminin : al-bilâdu llatî.",
+  "Ifrîqiyâ, Âsiyâ, Ûrubbâ : Afrique, Asie, Europe."
+ ],
+ "cards": [
+  {
+   "term": "Yûsufu min Mâlîziyâ",
+   "ar": "يُوسُفُ مِنْ مَالِيزِيَا",
+   "fr": "Yûsuf est de Malaisie (faux)"
+  },
+  {
+   "term": "maṭâr",
+   "ar": "مَطَار",
+   "fr": "aéroport"
+  },
+  {
+   "term": "Ifrîqiyâ",
+   "ar": "إِفْرِيقِيَا",
+   "fr": "Afrique"
+  },
+  {
+   "term": "lâkin",
+   "ar": "لَكِنْ",
+   "fr": "mais"
+  },
+  {
+   "term": "faṣl",
+   "ar": "فَصْل",
+   "fr": "classe"
+  },
+  {
+   "term": "allatî",
+   "ar": "الَّتِي",
+   "fr": "qui (relatif féminin)"
+  },
+  {
+   "term": "muġlaq",
+   "ar": "مُغْلَق",
+   "fr": "fermé"
+  },
+  {
+   "term": "abwâbuhâ muġlaqatun al-âna",
+   "ar": "أَبْوَابُهَا مُغْلَقَةٌ الْآنَ",
+   "fr": "ses portes sont fermées maintenant (faux)"
+  },
+  {
+   "term": "makâtibu ṭ-ṭullâbi kabîratun",
+   "ar": "مَكَاتِبُ الطُّلَّابِ كَبِيرَةٌ",
+   "fr": "les bureaux des étudiants sont grands (faux)"
+  },
+  {
+   "term": "Âsiyâ",
+   "ar": "آسِيَا",
+   "fr": "Asie"
+  },
+  {
+   "term": "lawn",
+   "ar": "لَوْن",
+   "fr": "couleur"
+  },
+  {
+   "term": "ḏâka, ḏâlika",
+   "ar": "ذَاكَ، ذَلِكَ",
+   "fr": "celui-là (éloignement)"
+  },
+  {
+   "term": "ṣâliḥ",
+   "ar": "صَالِح",
+   "fr": "pieux, vertueux"
+  },
+  {
+   "term": "alwân",
+   "ar": "أَلْوَان",
+   "fr": "couleurs"
+  },
+  {
+   "term": "mudarrisunâ mina l-Madînati",
+   "ar": "مُدَرِّسُنَا مِنَ الْمَدِينَةِ",
+   "fr": "notre enseignant est de Médine"
+  },
+  {
+   "term": "fuṣûl",
+   "ar": "فُصُول",
+   "fr": "classes"
+  },
+  {
+   "term": "al-bilâdu llatî fî Âsiyâ",
+   "ar": "الْبِلَادُ الَّتِي فِي آسِيَا",
+   "fr": "les pays qui sont en Asie"
+  },
+  {
+   "term": "madrasatî qarîbatun mina l-maṭâri",
+   "ar": "مَدْرَسَتِي قَرِيبَةٌ مِنَ الْمَطَارِ",
+   "fr": "mon école est proche de l'aéroport (faux)"
+  },
+  {
+   "term": "maftûḥ",
+   "ar": "مَفْتُوح",
+   "fr": "ouvert"
+  },
+  {
+   "term": "maktabu l-mudarrisi kabîrun",
+   "ar": "مَكْتَبُ الْمُدَرِّسِ كَبِيرٌ",
+   "fr": "le bureau de l'enseignant est grand"
+  },
+  {
+   "term": "kaṯîran",
+   "ar": "كَثِيرًا",
+   "fr": "beaucoup"
+  },
+  {
+   "term": "Ûrubbâ",
+   "ar": "أُورُبَّا",
+   "fr": "Europe"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "مَكْتَبُ الْمُدَرِّسِ كَبِيرٌ",
+   "choices": [
+    "celui-là (éloignement)",
+    "le bureau de l'enseignant est grand",
+    "les pays qui sont en Asie",
+    "Yûsuf est de Malaisie (faux)"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُدَرِّسُنَا مِنَ الْمَدِينَةِ",
+   "choices": [
+    "Afrique",
+    "celui-là (éloignement)",
+    "notre enseignant est de Médine",
+    "les bureaux des étudiants sont grands (faux)"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "فَصْل",
+   "choices": [
+    "ouvert",
+    "classe",
+    "Asie",
+    "classes"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَدْرَسَتِي قَرِيبَةٌ مِنَ الْمَطَارِ",
+   "choices": [
+    "les pays qui sont en Asie",
+    "celui-là (éloignement)",
+    "mon école est proche de l'aéroport (faux)",
+    "le bureau de l'enseignant est grand"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "آسِيَا",
+   "choices": [
+    "Afrique",
+    "Asie",
+    "ouvert",
+    "couleurs"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Asie",
+   "choices": [
+    "آسِيَا",
+    "مُغْلَق",
+    "لَوْن",
+    "مَفْتُوح"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "classes",
+   "choices": [
+    "لَوْن",
+    "فَصْل",
+    "الَّتِي",
+    "فُصُول"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Yûsuf est de Malaisie (faux)",
+   "choices": [
+    "ذَاكَ، ذَلِكَ",
+    "مَكْتَبُ الْمُدَرِّسِ كَبِيرٌ",
+    "الْبِلَادُ الَّتِي فِي آسِيَا",
+    "يُوسُفُ مِنْ مَالِيزِيَا"
+   ],
+   "answer": 3
+  }
+ ]
+}

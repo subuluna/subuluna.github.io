@@ -1,0 +1,594 @@
+{
+ "n": 29,
+ "slug": "cours-12-la-phrase-verbale-2-2",
+ "title": "Cours 12 (2/2) : la phrase verbale",
+ "summary": "Cette seconde partie de la leçon 12 définit la phrase verbale (al-jumla al-fiʿliyya) : elle commence par le verbe (al-fiʿl), suivi du sujet (al-fâʿil). Au féminin, le verbe au passé prend un tâʾ (ḫarajat Âminatu), qui reçoit une kasra devant un mot à article (jalasati ṭ-ṭâlibatu). Les exercices portent sur ce tâʾ et sur le choix entre allaḏî et allatî. L'enseignant termine par le vocabulaire de la famille (ʿamm, ḫâl, ʿamma, ḫâla).",
+ "sections": [
+  {
+   "title": "La phrase verbale",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre résume ce qu'est la phrase verbale. En arabe, toute phrase qui commence par un verbe est une phrase verbale. Elle a deux éléments fondamentaux :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "al-fiʿl, le verbe, qui exprime une action ou un état à un temps donné.",
+      "al-fâʿil, le sujet, nom au cas sujet (rafʿ) qui désigne l'être ou la chose dont on exprime l'action ou l'état. Il se place obligatoirement après le verbe."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Il ne faut pas confondre al-fiʿl (le verbe) et al-fâʿil (le sujet)."
+    },
+    {
+     "type": "p",
+     "text": "En français, on dit « Muḥammad est sorti de la classe », en commençant par le sujet. En arabe, on commence par le verbe : ḫaraja Muḥammadun mina l-faṣli. Quand on demande « qui ? » après le verbe, le mot qui répond est le sujet."
+    },
+    {
+     "type": "p",
+     "text": "Au féminin, le verbe prend la marque du féminin, le tâʾ : ḫarajat Âminatu, « Âmina est sortie ». On commence toujours par le verbe."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : mettre le sujet au féminin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Exemple du livre : ḫaraja Muḥammadun mina l-bayti devient ḫarajat Âminatu mina l-bayti."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Masculin",
+      "Féminin"
+     ],
+     "rows": [
+      [
+       "ḏahaba l-mudarrisu ilâ l-faṣli, l'enseignant est allé en classe",
+       "ḏahabati l-mudarrisatu ilâ l-faṣli"
+      ],
+      [
+       "ḏahaba abî ilâ l-mustašfâ, mon père est allé à l'hôpital",
+       "ḏahabat ummî ilâ l-mustašfâ"
+      ],
+      [
+       "jalasa ṭ-ṭâlibu fî l-faṣli, l'étudiant s'est assis dans la classe",
+       "jalasati ṭ-ṭâlibatu fî l-faṣli"
+      ],
+      [
+       "ḫaraja aḫî mina l-bayti, mon frère est sorti de la maison",
+       "ḫarajat uḫtî mina l-bayti"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On ne dit pas abî ḏahaba : c'est une phrase verbale, on commence par le verbe."
+    }
+   ]
+  },
+  {
+   "title": "Le tâʾ du féminin devant l'article",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le tâʾ qui marque le féminin (tâʾ at-taʾnîṯ) porte à la base un sukûn : jalasat. Quand le mot suivant commence par une lettre qui porte aussi un sukûn, on ne peut pas enchaîner. En arabe, quand deux sukûn se suivent, on donne une voyelle à la première lettre pour faire la liaison, en général une kasra. On dit donc jalasati ṭ-ṭâlibatu et non « jalasat aṭ-ṭâlibatu »."
+    },
+    {
+     "type": "p",
+     "text": "Le livre le montre dans une remarque : جَلَسَتْ + الطَّالِبَةُ donne جَلَسَتِ الطَّالِبَةُ."
+    },
+    {
+     "type": "p",
+     "text": "Avec ḫarajat uḫtî, il n'y a pas de liaison à faire : la hamza de uḫtî porte une ḍamma. On dit ḫarajat uḫtî."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : lire et analyser",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction et remarque"
+     ],
+     "rows": [
+      [
+       "man al-fatâ llaḏî ḫaraja min baytika l-âna ? huwa bnu ʿammî",
+       "Qui est le jeune homme qui est sorti de ta maison à l'instant ? C'est le fils de mon oncle. Après min, baytika prend la kasra. -ka signifie « ta »."
+      ],
+      [
+       "man al-fatâtu llatî ḫarajat min baytika l-âna yâ Muḥammadu ? hiya bintu ḫâlatî",
+       "Qui est la jeune fille qui est sortie de ta maison à l'instant, ô Muḥammad ? C'est la fille de ma tante. Pour une fille, on dit allatî et ḫarajat. On parle à Muḥammad, donc baytika."
+      ],
+      [
+       "li-man al-miftâḥu llaḏî ʿalâ l-maktabi ? huwa li-l-mudarrisi",
+       "À qui est la clé qui est sur le bureau ? Elle est à l'enseignant. miftâḥ (clé) est féminin en français mais masculin en arabe."
+      ],
+      [
+       "li-man as-sâʿatu llatî ʿalâ s-sarîri ? hiya li-zawji uḫtî",
+       "À qui est la montre qui est sur le lit ? Elle est au mari de ma sœur. Après li, zawj prend la kasra."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 6 : allaḏî ou allatî",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On complète chaque phrase par le relatif qui convient. On regarde de quoi on parle : allaḏî pour un masculin, allatî pour un féminin."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "al-kitâbu llaḏî ʿalâ l-maktabi li-l-mudarrisi",
+       "Le livre qui est sur le bureau est à l'enseignant"
+      ],
+      [
+       "al-qalamu llaḏî fî ḥaqîbatî maksûrun",
+       "Le stylo qui est dans mon cartable est cassé"
+      ],
+      [
+       "as-sayyâratu llatî ḫarajat mina l-mustašfâ l-âna li-ṭ-ṭabîbi l-jadîdi",
+       "La voiture qui vient de sortir de l'hôpital est au nouveau médecin"
+      ],
+      [
+       "al-kalbu llaḏî fî l-ḥadîqati marîḍun",
+       "Le chien qui est dans le jardin est malade"
+      ],
+      [
+       "al-fatâ llaḏî ḫaraja mina l-masjidi l-âna bnu l-muʾaḏḏini",
+       "Le jeune homme qui vient de sortir de la mosquée est le fils du muezzin"
+      ],
+      [
+       "tilka l-baṭṭatu llatî taḥta š-šajarati li-binti l-fallâḥi",
+       "Ce canard qui est sous l'arbre est à la fille du paysan"
+      ],
+      [
+       "al-baytu l-jadîdu llaḏî fî ḏâlika š-šâriʿi li-l-wazîri",
+       "La nouvelle maison qui est dans cette rue est au ministre"
+      ],
+      [
+       "ad-darsu llaḏî baʿda hâḏâ d-darsi sahlun jiddan",
+       "La leçon qui vient après celle-ci est très facile"
+      ],
+      [
+       "man al-fatâtu llatî jalasat amâma l-mudarrisati ? hiya ṭâlibatun min Mâlîziyâ",
+       "Qui est la jeune fille qui s'est assise devant l'enseignante ? C'est une étudiante de Malaisie"
+      ],
+      [
+       "a-tilka l-ḥaqîbatu llatî taḥta l-maktabi laka yâ Ḫâlidu ? lâ, hiya li-ṣadîqî Muḥammadin",
+       "Ce sac qui est sous le bureau est-il à toi, ô Ḫâlid ? Non, il est à mon ami Muḥammad"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "sayyâra porte le tâʾ, elle est féminine : allatî ḫarajat. mustašfâ garde toujours la même terminaison.",
+      "ibnu l-muʾaḏḏini, « le fils du muezzin », celui qui fait l'appel à la prière, est une annexion : le complément du nom prend la kasra. De même li-binti l-fallâḥi, « à la fille du paysan ».",
+      "šâriʿ (rue) est masculin en arabe.",
+      "baʿda signifie « après ». Après baʿda, comme après amâma, ḫalfa, taḥta, le mot prend la kasra. L'enseignant les appelle des compléments circonstanciels de temps ou de lieu."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Remarque sur le livre",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Des étudiants ont demandé quelle édition acheter. Il en existe deux : une à couverture plutôt rouge, celle qu'utilise l'enseignant et qu'il recommande, et une à couverture verte, plus chère parce qu'elle est vendue avec un CD. La première suffit amplement."
+    }
+   ]
+  },
+  {
+   "title": "Nouveau vocabulaire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "الْعَمُّ",
+       "al-ʿamm",
+       "l'oncle paternel, frère du père (aḫu l-ab)"
+      ],
+      [
+       "الْخَالُ",
+       "al-ḫâl",
+       "l'oncle maternel, frère de la mère (aḫu l-umm)"
+      ],
+      [
+       "الْعَمَّةُ",
+       "al-ʿamma",
+       "la tante paternelle, sœur du père (uḫtu l-ab)"
+      ],
+      [
+       "الْخَالَةُ",
+       "al-ḫâla",
+       "la tante maternelle, sœur de la mère (uḫtu l-umm)"
+      ],
+      [
+       "الْفَلَّاحُ",
+       "al-fallâḥ",
+       "le paysan"
+      ],
+      [
+       "مُسْتَشْفَى الْوِلَادَةِ",
+       "mustašfâ l-wilâda",
+       "la maternité"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Au Maghreb, on appelle souvent « ʿammî » des personnes âgées qui ne sont pas de la famille, par politesse. L'enseignant ne sait pas si l'usage existe aussi au Sénégal ou ailleurs en Afrique."
+    },
+    {
+     "type": "p",
+     "text": "Mots supplémentaires du livre : salâm (paix), raḥma (miséricorde), barakât (bénédictions, pluriel de baraka), muwajjih (conseiller), šajara (arbre), Mâlîziyâ (la Malaisie), kayfa (comment), ḥâl (état, employé au masculin et au féminin, ḥâl ou ḥâla), ḫayr (bien), fatâ (jeune fille), al-mutawassiṭa (le collège), baʿda (après)."
+    }
+   ]
+  },
+  {
+   "title": "Suite du cours",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant interrogera d'abord sur le dernier dialogue. La leçon 13 des tomes de Médine viendra ensuite."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "خَرَجَ مُحَمَّدٌ مِنَ الْفَصْلِ",
+   "tr": "ḫaraja Muḥammadun mina l-faṣli",
+   "fr": "Muḥammad est sorti de la classe"
+  },
+  {
+   "ar": "خَرَجَتْ آمِنَةُ مِنَ الْبَيْتِ",
+   "tr": "ḫarajat Âminatu mina l-bayti",
+   "fr": "Âmina est sortie de la maison"
+  },
+  {
+   "ar": "ذَهَبَتِ الْمُدَرِّسَةُ إِلَى الْفَصْلِ",
+   "tr": "ḏahabati l-mudarrisatu ilâ l-faṣli",
+   "fr": "L'enseignante est allée en classe"
+  },
+  {
+   "ar": "ذَهَبَتْ أُمِّي إِلَى الْمُسْتَشْفَى",
+   "tr": "ḏahabat ummî ilâ l-mustašfâ",
+   "fr": "Ma mère est allée à l'hôpital"
+  },
+  {
+   "ar": "جَلَسَتِ الطَّالِبَةُ فِي الْفَصْلِ",
+   "tr": "jalasati ṭ-ṭâlibatu fî l-faṣli",
+   "fr": "L'étudiante s'est assise dans la classe"
+  },
+  {
+   "ar": "خَرَجَتْ أُخْتِي مِنَ الْبَيْتِ",
+   "tr": "ḫarajat uḫtî mina l-bayti",
+   "fr": "Ma sœur est sortie de la maison"
+  },
+  {
+   "ar": "السَّيَّارَةُ الَّتِي خَرَجَتْ مِنَ الْمُسْتَشْفَى الْآنَ لِلطَّبِيبِ الْجَدِيدِ",
+   "tr": "as-sayyâratu llatî ḫarajat mina l-mustašfâ l-âna li-ṭ-ṭabîbi l-jadîdi",
+   "fr": "La voiture qui vient de sortir de l'hôpital est au nouveau médecin"
+  },
+  {
+   "ar": "الْفَتَى الَّذِي خَرَجَ مِنَ الْمَسْجِدِ الْآنَ ابْنُ الْمُؤَذِّنِ",
+   "tr": "al-fatâ llaḏî ḫaraja mina l-masjidi l-âna bnu l-muʾaḏḏini",
+   "fr": "Le jeune homme qui vient de sortir de la mosquée est le fils du muezzin"
+  },
+  {
+   "ar": "مَنِ الْفَتَاةُ الَّتِي جَلَسَتْ أَمَامَ الْمُدَرِّسَةِ؟",
+   "tr": "mani l-fatâtu llatî jalasat amâma l-mudarrisati ?",
+   "fr": "Qui est la jeune fille qui s'est assise devant l'enseignante ?"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-jumla al-fiʿliyya",
+   "ar": "الْجُمْلَةُ الْفِعْلِيَّة",
+   "fr": "la phrase verbale"
+  },
+  {
+   "term": "al-fiʿl",
+   "ar": "الْفِعْل",
+   "fr": "le verbe"
+  },
+  {
+   "term": "al-fâʿil",
+   "ar": "الْفَاعِل",
+   "fr": "le sujet"
+  },
+  {
+   "term": "tâʾ at-taʾnîṯ",
+   "ar": "تَاءُ التَّأْنِيث",
+   "fr": "le tâʾ du féminin"
+  },
+  {
+   "term": "sukûn",
+   "ar": "سُكُون",
+   "fr": "absence de voyelle"
+  },
+  {
+   "term": "ʿamm, ʿamma",
+   "ar": "عَمّ، عَمَّة",
+   "fr": "oncle et tante paternels"
+  },
+  {
+   "term": "ḫâl, ḫâla",
+   "ar": "خَال، خَالَة",
+   "fr": "oncle et tante maternels"
+  },
+  {
+   "term": "fallâḥ",
+   "ar": "فَلَّاح",
+   "fr": "paysan"
+  },
+  {
+   "term": "muʾaḏḏin",
+   "ar": "مُؤَذِّن",
+   "fr": "muezzin"
+  },
+  {
+   "term": "šajara",
+   "ar": "شَجَرَة",
+   "fr": "arbre"
+  },
+  {
+   "term": "šâriʿ",
+   "ar": "شَارِع",
+   "fr": "rue"
+  },
+  {
+   "term": "baʿda",
+   "ar": "بَعْدَ",
+   "fr": "après"
+  },
+  {
+   "term": "ṣadîq",
+   "ar": "صَدِيق",
+   "fr": "ami"
+  }
+ ],
+ "keyPoints": [
+  "La phrase verbale commence par le verbe (fiʿl), suivi du sujet (fâʿil).",
+  "Avec un sujet féminin, le verbe au passé prend un tâʾ : ḫarajat, ḏahabat, jalasat.",
+  "Devant un mot à article, ce tâʾ prend une kasra pour éviter deux sukûn de suite : jalasati ṭ-ṭâlibatu.",
+  "allaḏî s'emploie pour un antécédent masculin, allatî pour un féminin.",
+  "ʿamm et ʿamma sont du côté du père, ḫâl et ḫâla du côté de la mère."
+ ],
+ "cards": [
+  {
+   "term": "ṣadîq",
+   "ar": "صَدِيق",
+   "fr": "ami"
+  },
+  {
+   "term": "al-jumla al-fiʿliyya",
+   "ar": "الْجُمْلَةُ الْفِعْلِيَّة",
+   "fr": "la phrase verbale"
+  },
+  {
+   "term": "al-fatâ llaḏî ḫaraja mina l-masjidi l-âna bnu l-muʾaḏḏini",
+   "ar": "الْفَتَى الَّذِي خَرَجَ مِنَ الْمَسْجِدِ الْآنَ ابْنُ الْمُؤَذِّنِ",
+   "fr": "Le jeune homme qui vient de sortir de la mosquée est le fils du muezzin"
+  },
+  {
+   "term": "sukûn",
+   "ar": "سُكُون",
+   "fr": "absence de voyelle"
+  },
+  {
+   "term": "šâriʿ",
+   "ar": "شَارِع",
+   "fr": "rue"
+  },
+  {
+   "term": "muʾaḏḏin",
+   "ar": "مُؤَذِّن",
+   "fr": "muezzin"
+  },
+  {
+   "term": "jalasati ṭ-ṭâlibatu fî l-faṣli",
+   "ar": "جَلَسَتِ الطَّالِبَةُ فِي الْفَصْلِ",
+   "fr": "L'étudiante s'est assise dans la classe"
+  },
+  {
+   "term": "šajara",
+   "ar": "شَجَرَة",
+   "fr": "arbre"
+  },
+  {
+   "term": "ḏahabati l-mudarrisatu ilâ l-faṣli",
+   "ar": "ذَهَبَتِ الْمُدَرِّسَةُ إِلَى الْفَصْلِ",
+   "fr": "L'enseignante est allée en classe"
+  },
+  {
+   "term": "ḏahabat ummî ilâ l-mustašfâ",
+   "ar": "ذَهَبَتْ أُمِّي إِلَى الْمُسْتَشْفَى",
+   "fr": "Ma mère est allée à l'hôpital"
+  },
+  {
+   "term": "ḫarajat uḫtî mina l-bayti",
+   "ar": "خَرَجَتْ أُخْتِي مِنَ الْبَيْتِ",
+   "fr": "Ma sœur est sortie de la maison"
+  },
+  {
+   "term": "baʿda",
+   "ar": "بَعْدَ",
+   "fr": "après"
+  },
+  {
+   "term": "fallâḥ",
+   "ar": "فَلَّاح",
+   "fr": "paysan"
+  },
+  {
+   "term": "mani l-fatâtu llatî jalasat amâma l-mudarrisati ?",
+   "ar": "مَنِ الْفَتَاةُ الَّتِي جَلَسَتْ أَمَامَ الْمُدَرِّسَةِ؟",
+   "fr": "Qui est la jeune fille qui s'est assise devant l'enseignante ?"
+  },
+  {
+   "term": "ḫaraja Muḥammadun mina l-faṣli",
+   "ar": "خَرَجَ مُحَمَّدٌ مِنَ الْفَصْلِ",
+   "fr": "Muḥammad est sorti de la classe"
+  },
+  {
+   "term": "ʿamm, ʿamma",
+   "ar": "عَمّ، عَمَّة",
+   "fr": "oncle et tante paternels"
+  },
+  {
+   "term": "as-sayyâratu llatî ḫarajat mina l-mustašfâ l-âna li-ṭ-ṭabîbi l-jadîdi",
+   "ar": "السَّيَّارَةُ الَّتِي خَرَجَتْ مِنَ الْمُسْتَشْفَى الْآنَ لِلطَّبِيبِ الْجَدِيدِ",
+   "fr": "La voiture qui vient de sortir de l'hôpital est au nouveau médecin"
+  },
+  {
+   "term": "ḫâl, ḫâla",
+   "ar": "خَال، خَالَة",
+   "fr": "oncle et tante maternels"
+  },
+  {
+   "term": "tâʾ at-taʾnîṯ",
+   "ar": "تَاءُ التَّأْنِيث",
+   "fr": "le tâʾ du féminin"
+  },
+  {
+   "term": "al-fiʿl",
+   "ar": "الْفِعْل",
+   "fr": "le verbe"
+  },
+  {
+   "term": "al-fâʿil",
+   "ar": "الْفَاعِل",
+   "fr": "le sujet"
+  },
+  {
+   "term": "ḫarajat Âminatu mina l-bayti",
+   "ar": "خَرَجَتْ آمِنَةُ مِنَ الْبَيْتِ",
+   "fr": "Âmina est sortie de la maison"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "شَجَرَة",
+   "choices": [
+    "rue",
+    "arbre",
+    "le verbe",
+    "absence de voyelle"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "ذَهَبَتِ الْمُدَرِّسَةُ إِلَى الْفَصْلِ",
+   "choices": [
+    "L'enseignante est allée en classe",
+    "Ma sœur est sortie de la maison",
+    "oncle et tante maternels",
+    "la phrase verbale"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "ذَهَبَتْ أُمِّي إِلَى الْمُسْتَشْفَى",
+   "choices": [
+    "la phrase verbale",
+    "Ma mère est allée à l'hôpital",
+    "Ma sœur est sortie de la maison",
+    "Muḥammad est sorti de la classe"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "فَلَّاح",
+   "choices": [
+    "absence de voyelle",
+    "le verbe",
+    "après",
+    "paysan"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "خَرَجَتْ أُخْتِي مِنَ الْبَيْتِ",
+   "choices": [
+    "Ma mère est allée à l'hôpital",
+    "Muḥammad est sorti de la classe",
+    "le tâʾ du féminin",
+    "Ma sœur est sortie de la maison"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Qui est la jeune fille qui s'est assise devant l'enseignante ?",
+   "choices": [
+    "ذَهَبَتْ أُمِّي إِلَى الْمُسْتَشْفَى",
+    "مَنِ الْفَتَاةُ الَّتِي جَلَسَتْ أَمَامَ الْمُدَرِّسَةِ؟",
+    "خَرَجَتْ أُخْتِي مِنَ الْبَيْتِ",
+    "خَرَجَ مُحَمَّدٌ مِنَ الْفَصْلِ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "absence de voyelle",
+   "choices": [
+    "شَجَرَة",
+    "صَدِيق",
+    "سُكُون",
+    "الْفَاعِل"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "la phrase verbale",
+   "choices": [
+    "الْفَاعِل",
+    "تَاءُ التَّأْنِيث",
+    "عَمّ، عَمَّة",
+    "الْجُمْلَةُ الْفِعْلِيَّة"
+   ],
+   "answer": 3
+  }
+ ]
+}

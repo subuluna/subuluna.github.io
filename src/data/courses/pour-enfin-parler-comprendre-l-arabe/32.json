@@ -1,0 +1,575 @@
+{
+ "n": 32,
+ "slug": "cours-13-le-pluriel-2-5",
+ "title": "Cours 13 (2/5) : le pluriel",
+ "summary": "Deuxième partie de la leçon 13 du tome 1 de Médine. L'enseignant corrige deux exercices de mise au pluriel et montre à quoi sert le schème : les pluriels de schème fuʿalâʾu et afʿilâʾu ne prennent jamais de tanwin. Il présente aussi le pluriel masculin régulier en -ûna et quelques règles d'écriture de la hamza.",
+ "sections": [
+  {
+   "title": "Exercice 1 : mettre le mubtadaʾ au pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est de mettre au pluriel le nom qui commence la phrase. Hâdhâ devient hâʾulâʾi, qui sert pour le masculin comme pour le féminin. Le livre donne le pluriel entre parenthèses pour habituer l'élève."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "هَذَا طَالِبٌ",
+       "هَؤُلَاءِ طُلَّابٌ",
+       "Ceux-là sont des étudiants."
+      ],
+      [
+       "هَذَا تَاجِرٌ",
+       "هَؤُلَاءِ تُجَّارٌ",
+       "Ce sont des commerçants."
+      ],
+      [
+       "هَذَا حَاجٌّ",
+       "هَؤُلَاءِ حُجَّاجٌ",
+       "Ce sont des pèlerins."
+      ],
+      [
+       "هَذَا رَجُلٌ",
+       "هَؤُلَاءِ رِجَالٌ",
+       "Ce sont des hommes."
+      ],
+      [
+       "هَذَا كَبِيرٌ",
+       "هَؤُلَاءِ كِبَارٌ",
+       "Ceux-là sont grands."
+      ],
+      [
+       "هَذَا صَغِيرٌ",
+       "هَؤُلَاءِ صِغَارٌ",
+       "Ceux-là sont petits."
+      ],
+      [
+       "هَذَا قَصِيرٌ",
+       "هَؤُلَاءِ قِصَارٌ",
+       "Ceux-là sont petits de taille."
+      ],
+      [
+       "هَذَا طَوِيلٌ",
+       "هَؤُلَاءِ طِوَالٌ",
+       "Ceux-là sont grands de taille."
+      ],
+      [
+       "هَذَا وَلَدٌ",
+       "هَؤُلَاءِ أَوْلَادٌ",
+       "Ce sont des enfants."
+      ],
+      [
+       "هَذَا شَيْخٌ",
+       "هَؤُلَاءِ شُيُوخٌ",
+       "Ce sont des cheikhs."
+      ],
+      [
+       "هَذَا زَمِيلٌ",
+       "هَؤُلَاءِ زُمَلَاءُ",
+       "Ce sont des amis."
+      ],
+      [
+       "هَذَا غَنِيٌّ",
+       "هَؤُلَاءِ أَغْنِيَاءُ",
+       "Ceux-là sont riches."
+      ],
+      [
+       "هَذَا صَدِيقٌ",
+       "هَؤُلَاءِ أَصْدِقَاءُ",
+       "Ce sont des camarades."
+      ],
+      [
+       "هَذِهِ فَتَاةٌ",
+       "هَؤُلَاءِ فَتَيَاتٌ",
+       "Ce sont des jeunes filles."
+      ],
+      [
+       "هَذَا أَخٌ",
+       "هَؤُلَاءِ إِخْوَةٌ",
+       "Ce sont des frères."
+      ],
+      [
+       "هَذَا جَدِيدٌ",
+       "هَؤُلَاءِ جُدُدٌ",
+       "Ceux-là sont nouveaux."
+      ],
+      [
+       "هَذَا مُدَرِّسٌ",
+       "هَؤُلَاءِ مُدَرِّسُونَ",
+       "Ce sont des enseignants."
+      ],
+      [
+       "هَذَا مُجْتَهِدٌ",
+       "هَؤُلَاءِ مُجْتَهِدُونَ",
+       "Ceux-là font des efforts."
+      ],
+      [
+       "هَذَا مُسْلِمٌ",
+       "هَؤُلَاءِ مُسْلِمُونَ",
+       "Ce sont des musulmans."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant au fil de l'exercice :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Il faut bien distinguer le sîn et le ṣâd dans ṣighâr.",
+      "Shaykh désigne une personne âgée. On l'emploie aussi par respect pour une personne de science ou d'une certaine honorabilité.",
+      "On dit hâʾulâʾi muslimûna, avec la voyelle longue, et non muslimun."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ce que montre le schème : les pluriels sans tanwin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On ne dit pas zumalâʾun mais zumalâʾu, parce que ce mot est mamnûʿ min aṣ-ṣarf, interdit de tanwin. On a déjà vu que certains mots ne finissent jamais par -un."
+    },
+    {
+     "type": "p",
+     "text": "Le schème permet de le savoir sans retenir chaque mot. Si l'on remplace les lettres de zumalâʾ (zây, mîm, lâm) par fâʾ, ʿayn, lâm, on obtient fuʿalâʾu. Tout mot de ce schème ne prend pas de tanwin, sauf exceptions. De même fuqarâʾu a le schème fuʿalâʾu, et aṣdiqâʾu ou aghniyâʾu ont le schème afʿilâʾu."
+    },
+    {
+     "type": "p",
+     "text": "Le livre ajoute deux remarques :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Des noms peuvent avoir le même schème au pluriel sans avoir le même schème au singulier. Kabîrun et rajulun ont tous deux un pluriel de schème fiʿâlun (kibâr, rijâl), alors que leurs singuliers diffèrent.",
+      "Les schèmes fuʿalâʾu et afʿilâʾu sont mamnûʿ min aṣ-ṣarf."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'usage finira par rendre ces formes mécaniques, à force de les entendre et de les lire. Mais connaître la règle du schème est meilleur et plus facile que de retenir chaque mot."
+    }
+   ]
+  },
+  {
+   "title": "Le pluriel masculin régulier",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Contrairement au pluriel irrégulier, le pluriel masculin régulier ne modifie pas la structure interne du nom. On ajoute simplement wâw et nûn au singulier : mudarris, mudarrisûna, muslim, muslimûna, mujtahid, mujtahidûna. L'enseignant souligne que la différence entre muslimun et muslimûna est subtile mais importante."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : mettre la question et la réponse au pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Toute la phrase passe au pluriel. Huwa devient hum."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "مَنْ هَذَا الرَّجُلُ؟ هُوَ حَاجٌّ",
+       "مَنْ هَؤُلَاءِ الرِّجَالُ؟ هُمْ حُجَّاجٌ"
+      ],
+      [
+       "مِنْ أَيْنَ هَذَا الطَّالِبُ؟ هُوَ مِنَ الْهِنْدِ",
+       "مِنْ أَيْنَ هَؤُلَاءِ الطُّلَّابُ؟ هُمْ مِنَ الْهِنْدِ"
+      ],
+      [
+       "أَيْنَ التَّاجِرُ الْكَبِيرُ؟ هُوَ فِي السُّوقِ",
+       "أَيْنَ التُّجَّارُ الْكِبَارُ؟ هُمْ فِي السُّوقِ"
+      ],
+      [
+       "أَيْنَ الْمُدَرِّسُ الْجَدِيدُ؟ هُوَ عِنْدَ الْمُدِيرِ",
+       "أَيْنَ الْمُدَرِّسُونَ الْجُدُدُ؟ هُمْ عِنْدَ الْمُدِيرِ"
+      ],
+      [
+       "أَيْنَ الطَّالِبُ الْجَدِيدُ؟ أَهُوَ فِي الْفَصْلِ؟",
+       "أَيْنَ الطُّلَّابُ الْجُدُدُ؟ أَهُمْ فِي الْفَصْلِ؟"
+      ],
+      [
+       "أَهَذَا طَالِبٌ غَنِيٌّ؟ لَا، هُوَ فَقِيرٌ",
+       "أَهَؤُلَاءِ الطُّلَّابُ أَغْنِيَاءُ؟ لَا، هُمْ فُقَرَاءُ"
+      ],
+      [
+       "مَنْ هَذَا الرَّجُلُ؟ هُوَ ضَيْفٌ",
+       "مَنْ هَؤُلَاءِ الرِّجَالُ؟ هُمْ ضُيُوفٌ"
+      ],
+      [
+       "لِي أَخٌ كَبِيرٌ، هُوَ طَالِبٌ بِالْجَامِعَةِ",
+       "لِي إِخْوَةٌ كِبَارٌ، هُمْ طُلَّابٌ بِالْجَامِعَةِ"
+      ],
+      [
+       "أَيْنَ صَدِيقُكَ؟ ذَهَبَ إِلَى الْمَكْتَبَةِ",
+       "أَيْنَ أَصْدِقَاؤُكَ؟ ذَهَبُوا إِلَى الْمَكْتَبَةِ"
+      ],
+      [
+       "مُحَمَّدٌ لَهُ ابْنٌ صَغِيرٌ، هُوَ طَالِبٌ فِي الْمَدْرَسَةِ",
+       "مُحَمَّدٌ لَهُ أَبْنَاءٌ صِغَارٌ، هُمْ طُلَّابٌ فِي الْمَدْرَسَةِ"
+      ],
+      [
+       "أَزَمِيلُكَ مُجْتَهِدٌ؟ نَعَمْ، هُوَ مُجْتَهِدٌ",
+       "أَزُمَلَاؤُكَ مُجْتَهِدُونَ؟ نَعَمْ، هُمْ مُجْتَهِدُونَ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données en cours de correction :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Aṭ-ṭullâbu finit par -u parce que le mot est défini par l'article.",
+      "Aghniyâʾu et fuqarâʾu ne prennent pas de tanwin (schèmes afʿilâʾu et fuʿalâʾu).",
+      "Pour « j'ai un frère », on dit lî et non ʿindî. Selon l'enseignant, ʿindî s'emploie pour les objets et lî pour les êtres doués de raison. De même Muḥammadun lahu ibnun.",
+      "La préposition bi peut vouloir dire « à » ou « dans » : bil-jâmiʿa, à l'université, askunu bi-madînati Bârîs, j'habite dans la ville de Paris.",
+      "La hamza interrogative a- correspond à « est-ce que » : a-zamîluka mujtahidun ?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La hamza et son support",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre donne une explication sur la hamza avant l'exercice 3."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "La hamza est une consonne à part entière, mais elle ne figure pas comme lettre dans l'ordre du dictionnaire. On la cherche à la place de l'alif.",
+      "Il ne faut pas confondre la hamza et l'alif. La hamza accepte les voyelles a, u, i et a le plus souvent besoin d'un support à l'écrit (alif, wâw ou yâʾ). L'alif n'accepte aucune voyelle et il est toujours précédé d'une fatha.",
+      "En début de mot, le support de la hamza est toujours un alif.",
+      "En milieu ou en fin de mot, le support suit des règles plus complexes, vues plus tard.",
+      "À retenir pour l'instant : quand un nom au cas sujet (marfûʿ) terminé par une hamza reçoit un pronom suffixe, la hamza s'écrit sur un wâw. Zumalâʾu + anta donne زُمَلَاؤُكَ (zumalâʾuka)."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant envisage un cours à part sur les règles d'orthographe. Il rappelle que la leçon 13 est la plus longue du tome 1 de Médine et la poursuit dans l'épisode suivant."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَؤُلَاءِ زُمَلَاءُ",
+   "tr": "hâʾulâʾi zumalâʾu",
+   "fr": "Ce sont des amis."
+  },
+  {
+   "ar": "هَؤُلَاءِ أَغْنِيَاءُ",
+   "tr": "hâʾulâʾi aghniyâʾu",
+   "fr": "Ceux-là sont riches."
+  },
+  {
+   "ar": "هَؤُلَاءِ مُسْلِمُونَ",
+   "tr": "hâʾulâʾi muslimûna",
+   "fr": "Ce sont des musulmans."
+  },
+  {
+   "ar": "لِي إِخْوَةٌ كِبَارٌ",
+   "tr": "lî ikhwatun kibârun",
+   "fr": "J'ai de grands frères."
+  },
+  {
+   "ar": "أَسْكُنُ بِمَدِينَةِ بَارِيسَ",
+   "tr": "askunu bi-madînati Bârîs",
+   "fr": "J'habite dans la ville de Paris."
+  },
+  {
+   "ar": "أَيْنَ أَصْدِقَاؤُكَ؟ ذَهَبُوا إِلَى الْمَكْتَبَةِ",
+   "tr": "ayna aṣdiqâʾuka ? dhahabû ilâ l-maktabati",
+   "fr": "Où sont tes camarades ? Ils sont partis à la bibliothèque."
+  },
+  {
+   "ar": "زُمَلَاؤُكَ",
+   "tr": "zumalâʾuka",
+   "fr": "tes amis (hamza sur wâw)"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوع مِنَ الصَّرْف",
+   "fr": "interdit de tanwin"
+  },
+  {
+   "term": "fuʿalâʾu",
+   "ar": "فُعَلَاءُ",
+   "fr": "schème de pluriel sans tanwin (zumalâʾ, fuqarâʾ)"
+  },
+  {
+   "term": "afʿilâʾu",
+   "ar": "أَفْعِلَاءُ",
+   "fr": "schème de pluriel sans tanwin (aṣdiqâʾ, aghniyâʾ, aṭibbâʾ)"
+  },
+  {
+   "term": "shaykh, pl. shuyûkh",
+   "ar": "شَيْخ، شُيُوخ",
+   "fr": "personne âgée, titre de respect"
+  },
+  {
+   "term": "ḍayf, pl. ḍuyûf",
+   "ar": "ضَيْف، ضُيُوف",
+   "fr": "invité"
+  },
+  {
+   "term": "fallâḥ, pl. fallâḥûn",
+   "ar": "فَلَّاح، فَلَّاحُونَ",
+   "fr": "paysan"
+  },
+  {
+   "term": "muhandis, pl. muhandisûn",
+   "ar": "مُهَنْدِس، مُهَنْدِسُونَ",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "hamza",
+   "ar": "هَمْزَة",
+   "fr": "consonne glottale, écrite sur un support"
+  },
+  {
+   "term": "maktaba",
+   "ar": "مَكْتَبَة",
+   "fr": "bibliothèque"
+  }
+ ],
+ "keyPoints": [
+  "Au pluriel, hâdhâ et hâdhihi deviennent hâʾulâʾi, et huwa devient hum.",
+  "Les pluriels de schème fuʿalâʾu et afʿilâʾu ne prennent jamais de tanwin : zumalâʾu, aṣdiqâʾu.",
+  "Le pluriel masculin régulier ajoute -ûna au singulier sans le modifier.",
+  "En début de mot, la hamza s'écrit toujours sur un alif. Un nom au cas sujet terminé par une hamza l'écrit sur un wâw devant un pronom suffixe."
+ ],
+ "cards": [
+  {
+   "term": "hâʾulâʾi aghniyâʾu",
+   "ar": "هَؤُلَاءِ أَغْنِيَاءُ",
+   "fr": "Ceux-là sont riches."
+  },
+  {
+   "term": "pl. shuyûkh",
+   "ar": "شُيُوخ",
+   "fr": "titre de respect"
+  },
+  {
+   "term": "lî ikhwatun kibârun",
+   "ar": "لِي إِخْوَةٌ كِبَارٌ",
+   "fr": "J'ai de grands frères."
+  },
+  {
+   "term": "ayna aṣdiqâʾuka ? dhahabû ilâ l-maktabati",
+   "ar": "أَيْنَ أَصْدِقَاؤُكَ؟ ذَهَبُوا إِلَى الْمَكْتَبَةِ",
+   "fr": "Où sont tes camarades ? Ils sont partis à la bibliothèque."
+  },
+  {
+   "term": "muhandis, pl. muhandisûn",
+   "ar": "مُهَنْدِس، مُهَنْدِسُونَ",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "hâʾulâʾi muslimûna",
+   "ar": "هَؤُلَاءِ مُسْلِمُونَ",
+   "fr": "Ce sont des musulmans."
+  },
+  {
+   "term": "fallâḥ, pl. fallâḥûn",
+   "ar": "فَلَّاح، فَلَّاحُونَ",
+   "fr": "paysan"
+  },
+  {
+   "term": "afʿilâʾu",
+   "ar": "أَفْعِلَاءُ",
+   "fr": "schème de pluriel sans tanwin (aṣdiqâʾ, aghniyâʾ, aṭibbâʾ)"
+  },
+  {
+   "term": "fuʿalâʾu",
+   "ar": "فُعَلَاءُ",
+   "fr": "schème de pluriel sans tanwin (zumalâʾ, fuqarâʾ)"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوع مِنَ الصَّرْف",
+   "fr": "interdit de tanwin"
+  },
+  {
+   "term": "ḍayf, pl. ḍuyûf",
+   "ar": "ضَيْف، ضُيُوف",
+   "fr": "invité"
+  },
+  {
+   "term": "askunu bi-madînati Bârîs",
+   "ar": "أَسْكُنُ بِمَدِينَةِ بَارِيسَ",
+   "fr": "J'habite dans la ville de Paris."
+  },
+  {
+   "term": "shaykh",
+   "ar": "شَيْخ",
+   "fr": "personne âgée"
+  },
+  {
+   "term": "hâʾulâʾi zumalâʾu",
+   "ar": "هَؤُلَاءِ زُمَلَاءُ",
+   "fr": "Ce sont des amis."
+  },
+  {
+   "term": "hamza",
+   "ar": "هَمْزَة",
+   "fr": "consonne glottale, écrite sur un support"
+  },
+  {
+   "term": "zumalâʾuka",
+   "ar": "زُمَلَاؤُكَ",
+   "fr": "tes amis (hamza sur wâw)"
+  },
+  {
+   "term": "maktaba",
+   "ar": "مَكْتَبَة",
+   "fr": "bibliothèque"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "فَلَّاح، فَلَّاحُونَ",
+   "choices": [
+    "ingénieur",
+    "invité",
+    "Ceux-là sont riches.",
+    "paysan"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَيْنَ أَصْدِقَاؤُكَ؟ ذَهَبُوا إِلَى الْمَكْتَبَةِ",
+   "choices": [
+    "J'ai de grands frères.",
+    "J'habite dans la ville de Paris.",
+    "interdit de tanwin",
+    "Où sont tes camarades ? Ils sont partis à la bibliothèque."
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَؤُلَاءِ مُسْلِمُونَ",
+   "choices": [
+    "invité",
+    "paysan",
+    "Ce sont des musulmans.",
+    "ingénieur"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَفْعِلَاءُ",
+   "choices": [
+    "personne âgée",
+    "consonne glottale, écrite sur un support",
+    "schème de pluriel sans tanwin (aṣdiqâʾ, aghniyâʾ, aṭibbâʾ)",
+    "titre de respect"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "شَيْخ",
+   "choices": [
+    "titre de respect",
+    "tes amis (hamza sur wâw)",
+    "personne âgée",
+    "schème de pluriel sans tanwin (zumalâʾ, fuqarâʾ)"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "interdit de tanwin",
+   "choices": [
+    "مَمْنُوع مِنَ الصَّرْف",
+    "أَسْكُنُ بِمَدِينَةِ بَارِيسَ",
+    "لِي إِخْوَةٌ كِبَارٌ",
+    "هَؤُلَاءِ مُسْلِمُونَ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "invité",
+   "choices": [
+    "مُهَنْدِس، مُهَنْدِسُونَ",
+    "هَؤُلَاءِ زُمَلَاءُ",
+    "ضَيْف، ضُيُوف",
+    "فَلَّاح، فَلَّاحُونَ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "ingénieur",
+   "choices": [
+    "هَؤُلَاءِ مُسْلِمُونَ",
+    "مُهَنْدِس، مُهَنْدِسُونَ",
+    "ضَيْف، ضُيُوف",
+    "فَلَّاح، فَلَّاحُونَ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "hâʾulâʾi muslimûna",
+   "choices": [
+    "زُمَلَاؤُكَ",
+    "هَؤُلَاءِ مُسْلِمُونَ",
+    "أَسْكُنُ بِمَدِينَةِ بَارِيسَ",
+    "لِي إِخْوَةٌ كِبَارٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "askunu bi-madînati Bârîs",
+   "choices": [
+    "أَسْكُنُ بِمَدِينَةِ بَارِيسَ",
+    "لِي إِخْوَةٌ كِبَارٌ",
+    "زُمَلَاؤُكَ",
+    "هَؤُلَاءِ زُمَلَاءُ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "hâʾulâʾi aghniyâʾu",
+   "choices": [
+    "لِي إِخْوَةٌ كِبَارٌ",
+    "أَسْكُنُ بِمَدِينَةِ بَارِيسَ",
+    "زُمَلَاؤُكَ",
+    "هَؤُلَاءِ أَغْنِيَاءُ"
+   ],
+   "answer": 3
+  }
+ ]
+}

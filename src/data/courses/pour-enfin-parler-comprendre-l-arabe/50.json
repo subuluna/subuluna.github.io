@@ -1,0 +1,723 @@
+{
+ "n": 50,
+ "slug": "cours-20-les-nombres-de-3-a-10-avec-un-nom-feminin",
+ "title": "Cours 20 : les nombres de 3 à 10 avec un nom féminin",
+ "summary": "La leçon 20 du tome 1 de Médine complète la leçon 19. Les nombres de 3 à 10 s'opposent en genre au nom compté : quand celui-ci est féminin, le nombre prend la forme masculine, sans tâʾ (thalâthu ṭâlibâtin). Le texte oppose frères et sœurs, et cinq exercices font passer d'une forme à l'autre. Un passage clé de l'explication contient une erreur sur les formes masculines, signalée dans les notes.",
+ "sections": [
+  {
+   "title": "Rappel de la leçon 19",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Lors du cours précédent, un récapitulatif de conjugaison a donné une vue d'ensemble des pronoms (anâ, naḥnu, anta, anti, antum…). Dans les tomes de Médine, la leçon 19 a présenté les nombres :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "1 et 2 (wâḥid, ithnân) s'accordent en genre avec le nom.",
+      "De 3 à 10, le nombre et le nom compté s'opposent en genre.",
+      "Le nombre et le nom compté forment une iḍâfa. Le nom compté, muḍâf ilayhi, prend une ou deux kasras."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "La leçon 19 a vu les nombres au féminin, qui s'emploient avec un nom masculin : thalâthatun, arbaʿatun, khamsatun, sittatun, sabʿatun, thamâniyatun, tisʿatun, ʿasharatun. On les prononce avec -tun quand ils sont indéfinis, et -tu quand ils sont suivis du nom compté : ثَلَاثَةُ طُلَّابٍ."
+    }
+   ]
+  },
+  {
+   "title": "La règle de la leçon 20",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'explication du livre est la même qu'à la leçon 19, mais dans l'autre sens. Quand le nom compté est féminin, le nombre est au masculin."
+    },
+    {
+     "type": "p",
+     "text": "Il ajoute que ثَمَانٍ a une déclinaison particulière, vue plus tard."
+    },
+    {
+     "type": "p",
+     "text": "Dans les exemples et les exercices, il emploie les formes suivantes :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nombre",
+      "Avec un nom masculin",
+      "Avec un nom féminin"
+     ],
+     "rows": [
+      [
+       "3",
+       "ثَلَاثَةُ طُلَّابٍ",
+       "ثَلَاثُ طَالِبَاتٍ"
+      ],
+      [
+       "4",
+       "أَرْبَعَةُ طُلَّابٍ",
+       "أَرْبَعُ طَالِبَاتٍ"
+      ],
+      [
+       "5",
+       "خَمْسَةُ طُلَّابٍ",
+       "خَمْسُ طَالِبَاتٍ"
+      ],
+      [
+       "6",
+       "سِتَّةُ طُلَّابٍ",
+       "سِتُّ طَالِبَاتٍ"
+      ],
+      [
+       "7",
+       "سَبْعَةُ طُلَّابٍ",
+       "سَبْعُ طَالِبَاتٍ"
+      ],
+      [
+       "8",
+       "ثَمَانِيَةُ طُلَّابٍ",
+       "ثَمَانِي طَالِبَاتٍ"
+      ],
+      [
+       "9",
+       "تِسْعَةُ طُلَّابٍ",
+       "تِسْعُ طَالِبَاتٍ"
+      ],
+      [
+       "10",
+       "عَشَرَةُ طُلَّابٍ",
+       "عَشْرُ طَالِبَاتٍ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ṭâlibât est le pluriel de ṭâliba, féminin. Le nombre est donc au masculin : on dit thalâthu et non thalâthatu. Le principe de l'iḍâfa reste le même. L'enseignant rappelle que la règle « masculin, féminin, féminin, masculin » devient mécanique avec l'habitude."
+    }
+   ]
+  },
+  {
+   "title": "Le texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Laylâ",
+       "(question sur les étudiantes de Chine et du Japon)",
+       "Y a-t-il dans ta classe des étudiantes de Chine ou du Japon ?"
+      ],
+      [
+       "Salmâ",
+       "نَعَمْ، فِي فَصْلِنَا خَمْسُ طَالِبَاتٍ مِنَ الصِّينِ، وَأَرْبَعُ طَالِبَاتٍ مِنَ الْيَابَانِ، وَثَمَانِي طَالِبَاتٍ مِنْ إِنْدُونِيسِيَا.",
+       "Oui, dans notre classe, il y a cinq étudiantes de Chine, quatre du Japon et huit d'Indonésie."
+      ],
+      [
+       "Laylâ",
+       "وَفِي فَصْلِنَا ثَلَاثُ طَالِبَاتٍ مِنَ الْهِنْدِ، وَسِتُّ طَالِبَاتٍ مِنَ الْفِلِبِّينِ، وَسَبْعُ طَالِبَاتٍ مِنْ تُرْكِيَا.",
+       "Et dans notre classe, il y a trois étudiantes d'Inde, six des Philippines et sept de Turquie."
+      ],
+      [
+       "Salmâ",
+       "كَمْ أُخْتًا لَكِ يَا لَيْلَى؟",
+       "Combien de sœurs as-tu, Laylâ ?"
+      ],
+      [
+       "Laylâ",
+       "لِي ثَلَاثُ أَخَوَاتٍ.",
+       "J'ai trois sœurs."
+      ],
+      [
+       "Salmâ",
+       "وَكَمْ أَخًا لَكِ؟",
+       "Et combien de frères as-tu ?"
+      ],
+      [
+       "Laylâ",
+       "لِي خَمْسَةُ إِخْوَةٍ.",
+       "J'ai cinq frères."
+      ],
+      [
+       "Laylâ",
+       "(et toi, combien de frères et de sœurs as-tu ?)",
+       "Et combien de frères et de sœurs as-tu, Salmâ ?"
+      ],
+      [
+       "Salmâ",
+       "لِي أَرْبَعَةُ إِخْوَةٍ وَأَرْبَعُ أَخَوَاتٍ.",
+       "J'ai quatre frères et quatre sœurs."
+      ],
+      [
+       "Laylâ",
+       "لِي صَدِيقَةٌ اسْمُهَا خَدِيجَةُ، لَهَا ثَمَانِيَةُ إِخْوَةٍ وَثَمَانِي أَخَوَاتٍ.",
+       "J'ai une amie qui s'appelle Khadîja. Elle a huit frères et huit sœurs."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données au fil du texte :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Khamsu et non khamsatu, parce que ṭâlibât est un pluriel féminin. De même thamânî et non thamâniya.",
+      "Après kam, le nom prend une fatha : kam ukhtan.",
+      "Akhawât est un pluriel féminin, d'où thalâthu akhawâtin. Ikhwa (frères) est masculin, d'où khamsatu ikhwatin, avec le tâʾ du féminin.",
+      "On dit lî et non ʿindî parce qu'il s'agit de personnes, pas de choses."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : lire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "C'est un exercice d'analyse : quand on lit thalâthu, au masculin, on sait que le nom qui suit est féminin."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : lire et écrire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "فِي بَيْتِنَا ثَلَاثُ غُرَفٍ.",
+       "Dans notre maison, il y a trois chambres."
+      ],
+      [
+       "فِي الْجَامِعَةِ عَشْرُ حَافِلَاتٍ.",
+       "À l'université, il y a dix bus."
+      ],
+      [
+       "فِي هَذِهِ الْمَدْرَسَةِ ثَمَانِي مُدَرِّسَاتٍ.",
+       "Dans cette école, il y a huit enseignantes."
+      ],
+      [
+       "عَبَّاسٌ لَهُ سَبْعُ بَنَاتٍ.",
+       "ʿAbbâs a sept filles."
+      ],
+      [
+       "فِي بَيْتِنَا تِسْعُ دَجَاجَاتٍ.",
+       "Dans notre maison, il y a neuf poules."
+      ],
+      [
+       "فِي الْجَامِعَةِ خَمْسُ كُلِّيَّاتٍ.",
+       "À l'université, il y a cinq facultés."
+      ],
+      [
+       "فِي الْمُسْتَشْفَى عَشْرُ طَبِيبَاتٍ وَأَرْبَعُ مُمَرِّضَاتٍ.",
+       "À l'hôpital, il y a dix femmes médecins et quatre infirmières."
+      ],
+      [
+       "خَالِدٌ لَهُ ثَلَاثَةُ أَبْنَاءٍ وَأَرْبَعُ بَنَاتٍ.",
+       "Khâlid a trois fils et quatre filles."
+      ],
+      [
+       "لِي خَمْسَةُ إِخْوَةٍ وَسِتُّ أَخَوَاتٍ.",
+       "J'ai cinq frères et six sœurs."
+      ],
+      [
+       "فِي هَذَا الْكِتَابِ عَشَرَةُ دُرُوسٍ.",
+       "Dans ce livre, il y a dix leçons."
+      ],
+      [
+       "لَنَا أَرْبَعَةُ أَعْمَامٍ وَخَمْسُ عَمَّاتٍ.",
+       "Nous avons quatre oncles et cinq tantes."
+      ],
+      [
+       "فِي بَلَدِي خَمْسُ جَامِعَاتٍ.",
+       "Dans mon pays, il y a cinq universités."
+      ],
+      [
+       "عِنْدِي ثَلَاثُ مَجَلَّاتٍ.",
+       "J'ai trois revues."
+      ],
+      [
+       "فِي ذَلِكَ الدَّرْسِ ثَمَانِي كَلِمَاتٍ جَدِيدَةٍ.",
+       "Dans cette leçon, il y a huit mots nouveaux."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant : fî entraîne la kasra (fî baytinâ). Ghurfa (chambre), ḥâfila (bus), dajâja (poule), kulliyya (faculté), jâmiʿa (université), majalla (revue) et kalima (mot) sont féminins, d'où le nombre au masculin. Dars est masculin, d'où ʿasharatu durûsin. Dans thamânî kalimâtin jadîdatin, l'adjectif jadîda est un naʿt et prend la même terminaison que le nom qualifié."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : répondre avec le nombre indiqué",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Nombre",
+      "Réponse"
+     ],
+     "rows": [
+      [
+       "كَمْ أَخًا لَكَ؟",
+       "6",
+       "لِي سِتَّةُ إِخْوَةٍ."
+      ],
+      [
+       "كَمْ أُخْتًا لَكَ؟",
+       "5",
+       "لِي خَمْسُ أَخَوَاتٍ."
+      ],
+      [
+       "كَمْ بَقَرَةً فِي الْحَقْلِ؟",
+       "10",
+       "فِيهِ عَشْرُ بَقَرَاتٍ."
+      ],
+      [
+       "كَمْ طَالِبَةً جَدِيدَةً فِي الْفَصْلِ؟",
+       "9",
+       "فِيهِ تِسْعُ طَالِبَاتٍ جُدُدٍ."
+      ],
+      [
+       "كَمْ طَبِيبَةً فِي مُسْتَشْفَى الْوِلَادَةِ؟",
+       "8",
+       "فِيهِ ثَمَانِي طَبِيبَاتٍ."
+      ],
+      [
+       "كَمْ حَافِلَةً فِي الْجَامِعَةِ؟",
+       "6",
+       "فِيهَا سِتُّ حَافِلَاتٍ."
+      ],
+      [
+       "كَمِ ابْنًا لَكَ؟",
+       "4",
+       "لِي أَرْبَعَةُ أَبْنَاءٍ."
+      ],
+      [
+       "كَمْ بِنْتًا لَكَ؟",
+       "7",
+       "لِي سَبْعُ بَنَاتٍ."
+      ],
+      [
+       "(combien d'universités dans ton pays ?)",
+       "3",
+       "ثَلَاثُ جَامِعَاتٍ."
+      ],
+      [
+       "كَمْ كِتَابًا عِنْدَكَ؟",
+       "8",
+       "عِنْدِي ثَمَانِيَةُ كُتُبٍ."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Mustashfâ l-wilâda est la maternité. Dans kami bnan, kam prend une kasra pour la liaison, car deux sukûns se suivent."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : écrire les nombres en lettres",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "لِي أَرْبَعَةُ إِخْوَةٍ وَثَلَاثُ أَخَوَاتٍ.",
+       "J'ai quatre frères et trois sœurs."
+      ],
+      [
+       "مُحَمَّدٌ لَهُ خَمْسَةُ أَبْنَاءٍ وَثَمَانِي بَنَاتٍ.",
+       "Muḥammad a cinq fils et huit filles."
+      ],
+      [
+       "عِنْدِي عَشَرَةُ كُتُبٍ وَسَبْعُ مَجَلَّاتٍ.",
+       "J'ai dix livres et sept revues."
+      ],
+      [
+       "فِي الْمُسْتَشْفَى تِسْعُ طَبِيبَاتٍ وَسِتُّ مُمَرِّضَاتٍ.",
+       "À l'hôpital, il y a neuf femmes médecins et six infirmières."
+      ],
+      [
+       "عِنْدِي أَرْبَعَةُ قُمْصَانٍ.",
+       "J'ai quatre chemises."
+      ],
+      [
+       "لِهَذِهِ السَّيَّارَةِ أَرْبَعَةُ أَبْوَابٍ.",
+       "Cette voiture a quatre portes."
+      ],
+      [
+       "فِي هَذِهِ الْكَلِمَةِ خَمْسَةُ حُرُوفٍ.",
+       "Dans ce mot, il y a cinq lettres."
+      ],
+      [
+       "فِي مَدْرَسَتِنَا ثَمَانِي مُدَرِّسَاتٍ.",
+       "Dans notre école, il y a huit enseignantes."
+      ],
+      [
+       "ذَهَبَ أَبِي إِلَى الرِّيَاضِ قَبْلَ ثَلَاثَةِ أَيَّامٍ.",
+       "Mon père est parti à Riyad il y a trois jours."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Bâb est masculin (hâdhâ l-bâb), d'où arbaʿatu abwâbin. Ḥarf (lettre) est masculin aussi, d'où khamsatu ḥurûfin.",
+      "Qabla signifie « avant », et s'emploie aussi pour dire « il y a ». Comme qabla, baʿda et fî, il entraîne la kasra sur le mot qui suit : qabla thalâthati ayyâmin. De même, « dans trois jours » se dit fî thalâthati ayyâmin. Le nombre garde sa terminaison -u tant qu'aucun élément ne la change."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : compter de 3 à 10 avec des noms féminins",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les mots à compter sont sayyâra, ukht, ṭâliba, majalla, bint et sâʿa. Tous sont féminins, donc le nombre est au masculin."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel",
+      "Selon la règle du cours"
+     ],
+     "rows": [
+      [
+       "سَيَّارَةٌ",
+       "سَيَّارَاتٌ",
+       "ثَلَاثُ سَيَّارَاتٍ، أَرْبَعُ سَيَّارَاتٍ …"
+      ],
+      [
+       "أُخْتٌ",
+       "أَخَوَاتٌ",
+       "ثَلَاثُ أَخَوَاتٍ، أَرْبَعُ أَخَوَاتٍ، خَمْسُ أَخَوَاتٍ، سِتُّ أَخَوَاتٍ، سَبْعُ أَخَوَاتٍ، ثَمَانِي أَخَوَاتٍ، تِسْعُ أَخَوَاتٍ، عَشْرُ أَخَوَاتٍ"
+      ],
+      [
+       "طَالِبَةٌ",
+       "طَالِبَاتٌ",
+       "ثَلَاثُ طَالِبَاتٍ، أَرْبَعُ طَالِبَاتٍ …"
+      ],
+      [
+       "مَجَلَّةٌ",
+       "مَجَلَّاتٌ",
+       "ثَلَاثُ مَجَلَّاتٍ، أَرْبَعُ مَجَلَّاتٍ …"
+      ],
+      [
+       "بِنْتٌ",
+       "بَنَاتٌ",
+       "ثَلَاثُ بَنَاتٍ، أَرْبَعُ بَنَاتٍ …"
+      ],
+      [
+       "سَاعَةٌ",
+       "سَاعَاتٌ",
+       "ثَلَاثُ سَاعَاتٍ، أَرْبَعُ سَاعَاتٍ … عَشْرُ سَاعَاتٍ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Les mots nouveaux de la leçon sont kalima (mot), pluriel kalimât, et majalla (revue), pluriel majallât. L'enseignant annonce que les nombres au-delà de 10 obéissent à une autre règle."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "ثَلَاثُ طَالِبَاتٍ",
+   "tr": "thalâthu ṭâlibâtin",
+   "fr": "trois étudiantes"
+  },
+  {
+   "ar": "لِي ثَلَاثُ أَخَوَاتٍ",
+   "tr": "lî thalâthu akhawâtin",
+   "fr": "J'ai trois sœurs"
+  },
+  {
+   "ar": "لِي خَمْسَةُ إِخْوَةٍ",
+   "tr": "lî khamsatu ikhwatin",
+   "fr": "J'ai cinq frères"
+  },
+  {
+   "ar": "ثَمَانِي طَبِيبَاتٍ",
+   "tr": "thamânî ṭabîbâtin",
+   "fr": "huit femmes médecins"
+  },
+  {
+   "ar": "قَبْلَ ثَلَاثَةِ أَيَّامٍ",
+   "tr": "qabla thalâthati ayyâmin",
+   "fr": "il y a trois jours"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "kalima / kalimât",
+   "ar": "كَلِمَة / كَلِمَات",
+   "fr": "mot / mots"
+  },
+  {
+   "term": "majalla / majallât",
+   "ar": "مَجَلَّة / مَجَلَّات",
+   "fr": "revue / revues"
+  },
+  {
+   "term": "kulliyya",
+   "ar": "كُلِّيَّة",
+   "fr": "faculté"
+  },
+  {
+   "term": "mumarriḍa",
+   "ar": "مُمَرِّضَة",
+   "fr": "infirmière"
+  },
+  {
+   "term": "mustashfâ l-wilâda",
+   "ar": "مُسْتَشْفَى الْوِلَادَة",
+   "fr": "maternité"
+  },
+  {
+   "term": "ʿamma / ʿammât",
+   "ar": "عَمَّة / عَمَّات",
+   "fr": "tante paternelle / tantes"
+  },
+  {
+   "term": "qabla",
+   "ar": "قَبْلَ",
+   "fr": "avant, il y a"
+  }
+ ],
+ "keyPoints": [
+  "De 3 à 10, avec un nom compté féminin, le nombre est au masculin, sans tâʾ : thalâthu ṭâlibâtin.",
+  "Avec un nom compté masculin, le nombre porte le tâʾ : khamsatu ikhwatin.",
+  "Huit fait thamânî devant un nom féminin et thamâniyatu devant un nom masculin.",
+  "Le genre se juge sur le singulier : bâb et ḥarf sont masculins, ghurfa et kalima féminins.",
+  "Une préposition comme qabla ou fî met le nombre lui-même à la kasra : qabla thalâthati ayyâmin."
+ ],
+ "cards": [
+  {
+   "term": "lî khamsatu ikhwatin",
+   "ar": "لِي خَمْسَةُ إِخْوَةٍ",
+   "fr": "J'ai cinq frères"
+  },
+  {
+   "term": "thalâthu ṭâlibâtin",
+   "ar": "ثَلَاثُ طَالِبَاتٍ",
+   "fr": "trois étudiantes"
+  },
+  {
+   "term": "kalimât",
+   "ar": "كَلِمَات",
+   "fr": "mots"
+  },
+  {
+   "term": "kulliyya",
+   "ar": "كُلِّيَّة",
+   "fr": "faculté"
+  },
+  {
+   "term": "majallât",
+   "ar": "مَجَلَّات",
+   "fr": "revues"
+  },
+  {
+   "term": "thamânî ṭabîbâtin",
+   "ar": "ثَمَانِي طَبِيبَاتٍ",
+   "fr": "huit femmes médecins"
+  },
+  {
+   "term": "lî thalâthu akhawâtin",
+   "ar": "لِي ثَلَاثُ أَخَوَاتٍ",
+   "fr": "J'ai trois sœurs"
+  },
+  {
+   "term": "ʿammât",
+   "ar": "عَمَّات",
+   "fr": "tantes"
+  },
+  {
+   "term": "qabla thalâthati ayyâmin",
+   "ar": "قَبْلَ ثَلَاثَةِ أَيَّامٍ",
+   "fr": "il y a trois jours"
+  },
+  {
+   "term": "qabla",
+   "ar": "قَبْلَ",
+   "fr": "avant, il y a"
+  },
+  {
+   "term": "ʿamma",
+   "ar": "عَمَّة",
+   "fr": "tante paternelle"
+  },
+  {
+   "term": "majalla",
+   "ar": "مَجَلَّة",
+   "fr": "revue"
+  },
+  {
+   "term": "mustashfâ l-wilâda",
+   "ar": "مُسْتَشْفَى الْوِلَادَة",
+   "fr": "maternité"
+  },
+  {
+   "term": "kalima",
+   "ar": "كَلِمَة",
+   "fr": "mot"
+  },
+  {
+   "term": "mumarriḍa",
+   "ar": "مُمَرِّضَة",
+   "fr": "infirmière"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "كُلِّيَّة",
+   "choices": [
+    "faculté",
+    "avant, il y a",
+    "tantes",
+    "infirmière"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "كَلِمَة",
+   "choices": [
+    "mot",
+    "revues",
+    "revue",
+    "faculté"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "لِي خَمْسَةُ إِخْوَةٍ",
+   "choices": [
+    "J'ai cinq frères",
+    "maternité",
+    "huit femmes médecins",
+    "J'ai trois sœurs"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "ثَمَانِي طَبِيبَاتٍ",
+   "choices": [
+    "huit femmes médecins",
+    "revue",
+    "trois étudiantes",
+    "maternité"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُمَرِّضَة",
+   "choices": [
+    "tantes",
+    "revues",
+    "revue",
+    "infirmière"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "il y a trois jours",
+   "choices": [
+    "لِي خَمْسَةُ إِخْوَةٍ",
+    "ثَمَانِي طَبِيبَاتٍ",
+    "مُسْتَشْفَى الْوِلَادَة",
+    "قَبْلَ ثَلَاثَةِ أَيَّامٍ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "tante paternelle",
+   "choices": [
+    "كَلِمَة",
+    "مُمَرِّضَة",
+    "مَجَلَّات",
+    "عَمَّة"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "trois étudiantes",
+   "choices": [
+    "ثَلَاثُ طَالِبَاتٍ",
+    "مُمَرِّضَة",
+    "مُسْتَشْفَى الْوِلَادَة",
+    "ثَمَانِي طَبِيبَاتٍ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "thamânî ṭabîbâtin",
+   "choices": [
+    "ثَلَاثُ طَالِبَاتٍ",
+    "قَبْلَ ثَلَاثَةِ أَيَّامٍ",
+    "لِي خَمْسَةُ إِخْوَةٍ",
+    "ثَمَانِي طَبِيبَاتٍ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "thalâthu ṭâlibâtin",
+   "choices": [
+    "لِي خَمْسَةُ إِخْوَةٍ",
+    "قَبْلَ ثَلَاثَةِ أَيَّامٍ",
+    "ثَمَانِي طَبِيبَاتٍ",
+    "ثَلَاثُ طَالِبَاتٍ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "qabla thalâthati ayyâmin",
+   "choices": [
+    "لِي خَمْسَةُ إِخْوَةٍ",
+    "ثَمَانِي طَبِيبَاتٍ",
+    "قَبْلَ ثَلَاثَةِ أَيَّامٍ",
+    "لِي ثَلَاثُ أَخَوَاتٍ"
+   ],
+   "answer": 2
+  }
+ ]
+}

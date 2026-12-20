@@ -1,0 +1,566 @@
+{
+ "n": 8,
+ "slug": "cours-5-1-2-l-annexion",
+ "title": "Cours 5 (1/2) : l'annexion (al-iḍâfa)",
+ "summary": "Ce cours présente l'annexion, qui relie deux noms pour exprimer « le … de … ». Le premier nom (muḍâf) perd l'article et le tanwîn, le second (muḍâf ilayh) prend la kasra. Un dialogue entre Saʿîd et Yâsir l'illustre, avec l'appel yâ, les adverbes hunâ et hunâka et taḥta, « sous ».",
+ "sections": [
+  {
+   "title": "Révision du cours 4",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle qu'il n'y a pas d'infinitif en arabe comme en français. Pour désigner un verbe, on emploie la troisième personne du passé : ذَهَبَ (dhahaba), « il est parti », pour le verbe « partir », خَرَجَ (kharaja) pour « sortir »."
+    },
+    {
+     "type": "p",
+     "text": "Il fait traduire : l'école, une école, dans l'école, « il est parti à la mosquée » (ذَهَبَ إِلَى الْمَسْجِدِ), « il est sorti de la maison » (خَرَجَ مِنَ الْبَيْتِ, avec mina à cause des deux sukûn), « Âmina est dans la chambre », « Yâsir est-il dans la cuisine ? » (أَيَاسِرٌ فِي الْمَطْبَخِ ؟), « Qu'est-ce qu'il y a sur le bureau ? » (مَاذَا عَلَى الْمَكْتَبِ ؟), « Où est le commerçant ? Il est dans le magasin », « Où est-il parti ? » (أَيْنَ ذَهَبَ ؟), « Il est parti aux toilettes ». Il ajoute la formule « akramakumu llâh » en mentionnant les toilettes."
+    },
+    {
+     "type": "p",
+     "text": "Une phrase plus longue : « L'étudiant est sorti de l'école et il est parti au marché ». Comme il est préférable, selon l'enseignant, de commencer par le verbe, on dit خَرَجَ الطَّالِبُ مِنَ الْمَدْرَسَةِ وَذَهَبَ إِلَى السُّوقِ. Puis du vocabulaire : université, chambre, marché, classe, il est sorti, il est parti, montre, cuisine."
+    }
+   ]
+  },
+  {
+   "title": "La règle de l'annexion",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'annexion (al-iḍâfa) juxtapose deux noms, l'un après l'autre, sans qu'aucun autre mot ne s'intercale. Elle exprime en général la possession, rendue en français par « de ». On peut la rapprocher du complément du nom : le second nom complète le premier."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le premier nom est l'annexant, al-muḍâf. Il ne prend jamais l'article al- ni le tanwîn.",
+      "Le second nom est l'annexé, al-muḍâf ilayh. Il est toujours majrûr : il prend la kasra (sauf exceptions, vues plus tard). S'il avait le tanwîn -un, il prend -in."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant le présente ainsi :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Forme",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "كِتَابٌ (kitâbun)",
+       "un livre"
+      ],
+      [
+       "الْكِتَابُ (al-kitâbu)",
+       "le livre"
+      ],
+      [
+       "كِتَابُ (kitâbu)",
+       "le livre de…"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Quand on voit un nom sans al- et sans tanwîn, on sait qu'un autre nom va suivre pour le compléter. De même : سَيَّارَةٌ (une voiture), السَّيَّارَةُ (la voiture), سَيَّارَةُ (la voiture de…). Ainsi كِتَابُ مُحَمَّدٍ (kitâbu muḥammadin), « le livre de Muhammad »."
+    },
+    {
+     "type": "p",
+     "text": "Le muḍâf ne finit pas toujours par -u. Dans عَلَى مَكْتَبِ الْمُدَرِّسِ, « sur le bureau de l'enseignant », maktabi a la kasra à cause de ʿalâ, et il reste muḍâf. Deux règles s'appliquent en même temps : il est majrûr à cause de la préposition, et il est muḍâf parce qu'il a besoin d'un autre nom."
+    }
+   ]
+  },
+  {
+   "title": "Le dialogue entre Saʿîd et Yâsir",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe vocalisé",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Saʿîd",
+       "أَكِتَابُ مُحَمَّدٍ هَذَا يَا يَاسِرُ ؟",
+       "a-kitâbu muḥammadin hâdhâ yâ yâsiru ?",
+       "Est-ce le livre de Muhammad, celui-là, ô Yâsir ?"
+      ],
+      [
+       "Yâsir",
+       "لَا، هَذَا كِتَابُ حَامِدٍ",
+       "lâ, hâdhâ kitâbu ḥâmidin",
+       "Non, celui-là est le livre de Ḥâmid"
+      ],
+      [
+       "Saʿîd",
+       "أَيْنَ كِتَابُ مُحَمَّدٍ ؟",
+       "ayna kitâbu muḥammadin ?",
+       "Où est le livre de Muhammad ?"
+      ],
+      [
+       "Yâsir",
+       "هُوَ عَلَى الْمَكْتَبِ هُنَاكَ",
+       "huwa ʿala l-maktabi hunâka",
+       "Il est sur le bureau là-bas"
+      ],
+      [
+       "Saʿîd",
+       "أَيْنَ دَفْتَرُ عَمَّارٍ ؟",
+       "ayna daftaru ʿammârin ?",
+       "Où est le cahier de ʿAmmâr ?"
+      ],
+      [
+       "Yâsir",
+       "هُوَ عَلَى مَكْتَبِ الْمُدَرِّسِ",
+       "huwa ʿalâ maktabi l-mudarrisi",
+       "Il est sur le bureau de l'enseignant"
+      ],
+      [
+       "Saʿîd",
+       "قَلَمُ مَنْ هَذَا يَا عَلِيُّ ؟",
+       "qalamu man hâdhâ yâ ʿaliyyu ?",
+       "C'est le crayon de qui, celui-là, ô ʿAlî ?"
+      ],
+      [
+       "ʿAlî",
+       "هَذَا قَلَمُ الْمُدَرِّسِ",
+       "hâdhâ qalamu l-mudarrisi",
+       "C'est le crayon de l'enseignant"
+      ],
+      [
+       "Saʿîd",
+       "أَيْنَ حَقِيبَةُ الْمُدَرِّسِ ؟",
+       "ayna ḥaqîbatu l-mudarrisi ?",
+       "Où est le cartable de l'enseignant ?"
+      ],
+      [
+       "ʿAlî",
+       "هِيَ تَحْتَ الْمَكْتَبِ",
+       "hiya taḥta l-maktabi",
+       "Il est sous le bureau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications du dialogue",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "يَا (yâ) sert à interpeller, comme « ô » en français : yâ Yâsiru, « ô Yâsir ». On le trouve dans le Coran, par exemple « yâ ayyuhâ lladhîna âmanû », « ô vous qui avez cru ».",
+      "Dans a-kitâbu muḥammadin, le a- initial marque la question, kitâbu sans al- ni tanwîn signifie « le livre de », et muḥammadin prend deux kasra parce que le nom de base est muḥammadun.",
+      "هُنَا (hunâ) signifie « ici », هُنَاكَ (hunâka) « là-bas ».",
+      "مَنْ reste invariable : qalamu man, « le crayon de qui ». On ne le change pas en « min ».",
+      "تَحْتَ (taḥta), « sous », est un adverbe de lieu (ẓarf makân). Il est toujours employé comme muḍâf, donc le nom qui le suit prend la kasra : taḥta l-maktabi."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le nom d'Allah après une kasra",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans فِي كِتَابِ اللَّهِ, « dans le livre d'Allah », kitâbi prend la kasra à cause de fî, et Allâh prend la kasra comme muḍâf ilayh. L'enseignant rappelle une règle vue dans sa série sur la lecture : après une kasra, le lâm du nom d'Allah se prononce de façon légère (bismi llâhi, fî kitâbi llâhi). Après une ḍamma ou une fatḥa, il se prononce de façon emphatique."
+    }
+   ]
+  },
+  {
+   "title": "Exercices",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Exercice 1, réponds aux questions : أَيْنَ كِتَابُ مُحَمَّدٍ ؟ هُوَ عَلَى الْمَكْتَبِ هُنَاكَ. أَيْنَ كِتَابُ عَمَّارٍ ؟ هُوَ عَلَى مَكْتَبِ الْمُدَرِّسِ. أَيْنَ حَقِيبَةُ الْمُدَرِّسِ ؟ هِيَ تَحْتَ الْمَكْتَبِ. L'enseignant explique : si l'on disait « ʿala l-maktabi », la phrase serait complète (« sur le bureau »). Pour dire « sur le bureau de… », on retire al- et on ajoute le muḍâf ilayh.",
+      "Exercice 2, « أَضِفِ الْكَلِمَةَ الْأُولَى إِلَى الثَّانِيَةِ » (annexe le premier mot au second). Les paires se lisent de droite à gauche. Résultats : كِتَابُ مُحَمَّدٍ, مَكْتَبُ الْمُدَرِّسِ, قَلَمُ حَامِدٍ, مِفْتَاحُ الْبَيْتِ, بَيْتُ عَبَّاسٍ, دُكَّانُ التَّاجِرِ, غُرْفَةُ عَلِيٍّ, بَيْتُ الْمُهَنْدِسِ (la maison de l'ingénieur), دَفْتَرُ سَعِيدٍ, اسْمُ الْوَلَدِ (le nom de l'enfant), مِنْدِيلُ يَاسِرٍ, كِتَابُ اللَّهِ (le livre d'Allah, le Coran), قَمِيصُ عَمَّارٍ, بِنْتُ الطَّبِيبِ (la fille du médecin), سَرِيرُ خَالِدٍ, مِفْتَاحُ السَّيَّارَةِ.",
+      "Exercice 3, lis en précisant la fin des mots : بَابُ…, حِمَارُ الرَّجُلِ, بَيْتُ حَامِدٍ, سَيَّارَةُ الْمُدِيرِ, مِنْدِيلُ عَمَّارٍ, اسْمُ الطَّالِبِ, بَيْتُ اللَّهِ (« les mosquées sont les maisons d'Allah », dit l'enseignant), فِي كِتَابِ اللَّهِ, مِنْ بَيْتِ الْمُدَرِّسِ, عَلَى مَكْتَبِ الْمُدِيرِ."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L'annexion comme mubtadaʾ ou khabar",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre précise qu'un groupe annexé peut tenir le rôle de mubtadaʾ ou de khabar :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Dans قَلَمُ الْمُدَرِّسِ مَكْسُورٌ, « le crayon du professeur est cassé », l'ensemble qalamu l-mudarrisi est le mubtadaʾ et maksûrun le khabar.",
+      "Dans الْقُرْآنُ كِتَابُ اللَّهِ, « le Coran est le livre d'Allah », al-qurʾânu est le mubtadaʾ et kitâbu llâhi le khabar."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le cours 5 se terminera dans la séance suivante. Le vocabulaire complet sera donné à la fin."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "كِتَابُ مُحَمَّدٍ",
+   "tr": "kitâbu muḥammadin",
+   "fr": "Le livre de Muhammad"
+  },
+  {
+   "ar": "خَرَجَ الطَّالِبُ مِنَ الْمَدْرَسَةِ وَذَهَبَ إِلَى السُّوقِ",
+   "tr": "kharaja ṭ-ṭâlibu mina l-madrasati wa-dhahaba ila s-sûqi",
+   "fr": "L'étudiant est sorti de l'école et il est parti au marché"
+  },
+  {
+   "ar": "مِفْتَاحُ السَّيَّارَةِ",
+   "tr": "miftâḥu s-sayyârati",
+   "fr": "La clé de la voiture"
+  },
+  {
+   "ar": "بِنْتُ الطَّبِيبِ",
+   "tr": "bintu ṭ-ṭabîbi",
+   "fr": "La fille du médecin"
+  },
+  {
+   "ar": "بَيْتُ اللَّهِ",
+   "tr": "baytu llâhi",
+   "fr": "La maison d'Allah"
+  },
+  {
+   "ar": "فِي كِتَابِ اللَّهِ",
+   "tr": "fî kitâbi llâhi",
+   "fr": "Dans le livre d'Allah"
+  },
+  {
+   "ar": "عَلَى مَكْتَبِ الْمُدِيرِ",
+   "tr": "ʿalâ maktabi l-mudîri",
+   "fr": "Sur le bureau du directeur"
+  },
+  {
+   "ar": "قَلَمُ الْمُدَرِّسِ مَكْسُورٌ",
+   "tr": "qalamu l-mudarrisi maksûrun",
+   "fr": "Le crayon du professeur est cassé"
+  },
+  {
+   "ar": "الْقُرْآنُ كِتَابُ اللَّهِ",
+   "tr": "al-qurʾânu kitâbu llâhi",
+   "fr": "Le Coran est le livre d'Allah"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-iḍâfa",
+   "ar": "الْإِضَافَة",
+   "fr": "l'annexion"
+  },
+  {
+   "term": "al-muḍâf",
+   "ar": "الْمُضَاف",
+   "fr": "l'annexant, premier nom"
+  },
+  {
+   "term": "al-muḍâf ilayh",
+   "ar": "الْمُضَاف إِلَيْه",
+   "fr": "l'annexé, second nom, à la kasra"
+  },
+  {
+   "term": "yâ",
+   "ar": "يَا",
+   "fr": "ô (particule d'appel)"
+  },
+  {
+   "term": "hunâ / hunâka",
+   "ar": "هُنَا / هُنَاكَ",
+   "fr": "ici / là-bas"
+  },
+  {
+   "term": "taḥta",
+   "ar": "تَحْتَ",
+   "fr": "sous"
+  },
+  {
+   "term": "ẓarf makân",
+   "ar": "ظَرْف مَكَان",
+   "fr": "adverbe de lieu"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَة",
+   "fr": "cartable, sac"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِس",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "ism",
+   "ar": "اسْم",
+   "fr": "nom"
+  },
+  {
+   "term": "bint",
+   "ar": "بِنْت",
+   "fr": "fille"
+  },
+  {
+   "term": "sayyâra",
+   "ar": "سَيَّارَة",
+   "fr": "voiture"
+  }
+ ],
+ "keyPoints": [
+  "L'annexion relie deux noms pour dire « le … de … ».",
+  "Le muḍâf n'a ni al- ni tanwîn : kitâbu, « le livre de ».",
+  "Le muḍâf ilayh prend la kasra : muḥammadin, al-mudarrisi.",
+  "Une préposition peut donner la kasra au muḍâf lui-même : ʿalâ maktabi l-mudarrisi.",
+  "Après taḥta, le nom prend la kasra, car taḥta est toujours muḍâf.",
+  "Un groupe annexé peut être mubtadaʾ ou khabar."
+ ],
+ "cards": [
+  {
+   "term": "bint",
+   "ar": "بِنْت",
+   "fr": "fille"
+  },
+  {
+   "term": "yâ",
+   "ar": "يَا",
+   "fr": "ô (particule d'appel)"
+  },
+  {
+   "term": "al-iḍâfa",
+   "ar": "الْإِضَافَة",
+   "fr": "l'annexion"
+  },
+  {
+   "term": "ẓarf makân",
+   "ar": "ظَرْف مَكَان",
+   "fr": "adverbe de lieu"
+  },
+  {
+   "term": "miftâḥu s-sayyârati",
+   "ar": "مِفْتَاحُ السَّيَّارَةِ",
+   "fr": "La clé de la voiture"
+  },
+  {
+   "term": "kharaja ṭ-ṭâlibu mina l-madrasati wa-dhahaba ila s-sûqi",
+   "ar": "خَرَجَ الطَّالِبُ مِنَ الْمَدْرَسَةِ وَذَهَبَ إِلَى السُّوقِ",
+   "fr": "L'étudiant est sorti de l'école et il est parti au marché"
+  },
+  {
+   "term": "hunâ",
+   "ar": "هُنَا",
+   "fr": "ici"
+  },
+  {
+   "term": "kitâbu muḥammadin",
+   "ar": "كِتَابُ مُحَمَّدٍ",
+   "fr": "Le livre de Muhammad"
+  },
+  {
+   "term": "al-qurʾânu kitâbu llâhi",
+   "ar": "الْقُرْآنُ كِتَابُ اللَّهِ",
+   "fr": "Le Coran est le livre d'Allah"
+  },
+  {
+   "term": "taḥta",
+   "ar": "تَحْتَ",
+   "fr": "sous"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِس",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "hunâka",
+   "ar": "هُنَاكَ",
+   "fr": "là-bas"
+  },
+  {
+   "term": "baytu llâhi",
+   "ar": "بَيْتُ اللَّهِ",
+   "fr": "La maison d'Allah"
+  },
+  {
+   "term": "ism",
+   "ar": "اسْم",
+   "fr": "nom"
+  },
+  {
+   "term": "fî kitâbi llâhi",
+   "ar": "فِي كِتَابِ اللَّهِ",
+   "fr": "Dans le livre d'Allah"
+  },
+  {
+   "term": "bintu ṭ-ṭabîbi",
+   "ar": "بِنْتُ الطَّبِيبِ",
+   "fr": "La fille du médecin"
+  },
+  {
+   "term": "sayyâra",
+   "ar": "سَيَّارَة",
+   "fr": "voiture"
+  },
+  {
+   "term": "qalamu l-mudarrisi maksûrun",
+   "ar": "قَلَمُ الْمُدَرِّسِ مَكْسُورٌ",
+   "fr": "Le crayon du professeur est cassé"
+  },
+  {
+   "term": "al-muḍâf ilayh",
+   "ar": "الْمُضَاف إِلَيْه",
+   "fr": "l'annexé, second nom, à la kasra"
+  },
+  {
+   "term": "al-muḍâf",
+   "ar": "الْمُضَاف",
+   "fr": "l'annexant, premier nom"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَة",
+   "fr": "cartable, sac"
+  },
+  {
+   "term": "ʿalâ maktabi l-mudîri",
+   "ar": "عَلَى مَكْتَبِ الْمُدِيرِ",
+   "fr": "Sur le bureau du directeur"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "هُنَا",
+   "choices": [
+    "ô (particule d'appel)",
+    "fille",
+    "cartable, sac",
+    "ici"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "بَيْتُ اللَّهِ",
+   "choices": [
+    "Le livre de Muhammad",
+    "La fille du médecin",
+    "La maison d'Allah",
+    "adverbe de lieu"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "كِتَابُ مُحَمَّدٍ",
+   "choices": [
+    "La clé de la voiture",
+    "La maison d'Allah",
+    "l'annexé, second nom, à la kasra",
+    "Le livre de Muhammad"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "اسْم",
+   "choices": [
+    "ingénieur",
+    "l'annexion",
+    "nom",
+    "ô (particule d'appel)"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "ظَرْف مَكَان",
+   "choices": [
+    "La clé de la voiture",
+    "adverbe de lieu",
+    "La maison d'Allah",
+    "La fille du médecin"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "fille",
+   "choices": [
+    "الْإِضَافَة",
+    "هُنَا",
+    "بِنْت",
+    "مُهَنْدِس"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "sous",
+   "choices": [
+    "مُهَنْدِس",
+    "سَيَّارَة",
+    "تَحْتَ",
+    "حَقِيبَة"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Sur le bureau du directeur",
+   "choices": [
+    "فِي كِتَابِ اللَّهِ",
+    "قَلَمُ الْمُدَرِّسِ مَكْسُورٌ",
+    "عَلَى مَكْتَبِ الْمُدِيرِ",
+    "الْمُضَاف إِلَيْه"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ʿalâ maktabi l-mudîri",
+   "choices": [
+    "عَلَى مَكْتَبِ الْمُدِيرِ",
+    "مِفْتَاحُ السَّيَّارَةِ",
+    "قَلَمُ الْمُدَرِّسِ مَكْسُورٌ",
+    "فِي كِتَابِ اللَّهِ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "kitâbu muḥammadin",
+   "choices": [
+    "بَيْتُ اللَّهِ",
+    "مِفْتَاحُ السَّيَّارَةِ",
+    "كِتَابُ مُحَمَّدٍ",
+    "بِنْتُ الطَّبِيبِ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "baytu llâhi",
+   "choices": [
+    "بِنْتُ الطَّبِيبِ",
+    "مِفْتَاحُ السَّيَّارَةِ",
+    "بَيْتُ اللَّهِ",
+    "كِتَابُ مُحَمَّدٍ"
+   ],
+   "answer": 2
+  }
+ ]
+}

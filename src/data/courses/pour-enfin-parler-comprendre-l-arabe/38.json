@@ -1,0 +1,666 @@
+{
+ "n": 38,
+ "slug": "cours-14-l-interrogatif-ayyu-et-les-noms-sans-tanwin-2-2",
+ "title": "Cours 14 (2/2) : l'interrogatif ayyu et les noms propres sans tanwin",
+ "summary": "Seconde partie de la leçon 14 du tome 1 de Médine. L'enseignant corrige les exercices sur les pronoms suffixes -kum et -nâ, présente l'interrogatif ayyu (quel), qui se décline et se construit avec un complément au génitif, puis explique que les noms propres non arabes et les noms de lieux sans article ne prennent pas de tanwin. Il termine par le passé à la deuxième personne du pluriel et le vocabulaire de la leçon.",
+ "sections": [
+  {
+   "title": "Exercice 1 : réponds aux questions",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ajib ʿani l-asʾilati l-âtiya : réponds aux questions suivantes. As-suʾâl veut dire la question, al-asʾila les questions."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "مَنْ أَنْتُمْ؟",
+       "نَحْنُ أَبْنَاءُ الْمُدَرِّسِ",
+       "Qui êtes-vous ? Nous sommes les enfants de l'enseignant."
+      ],
+      [
+       "أَيْنَ بَيْتُكُمْ؟",
+       "بَيْتُنَا أَمَامَ الْمَسْجِدِ",
+       "Où est votre maison ? Notre maison est devant la mosquée."
+      ],
+      [
+       "مَنْ رَبُّكُمْ؟",
+       "رَبُّنَا اللهُ",
+       "Qui est votre Seigneur ? Notre Seigneur est Allah."
+      ],
+      [
+       "مَا لُغَتُكُمْ؟",
+       "لُغَتُنَا الْعَرَبِيَّةُ",
+       "Quelle est votre langue ? Notre langue est l'arabe."
+      ],
+      [
+       "أَيْنَ مَدْرَسَتُكُمْ؟",
+       "هِيَ خَلْفَ الْمَسْجِدِ",
+       "Où est votre école ? Elle est derrière la mosquée."
+      ],
+      [
+       "أَأَنْتُمْ مُسْلِمُونَ؟",
+       "نَعَمْ، نَحْنُ مُسْلِمُونَ",
+       "Êtes-vous musulmans ? Oui, nous sommes musulmans."
+      ],
+      [
+       "أَفِي بَيْتِكُمْ حَدِيقَةٌ؟",
+       "لَا، مَا فِيهِ حَدِيقَةٌ",
+       "Y a-t-il un jardin dans votre maison ? Non, il n'y a pas de jardin."
+      ],
+      [
+       "أَعِنْدَكُمْ سَيَّارَةٌ؟",
+       "نَعَمْ، عِنْدَنَا سَيَّارَةٌ",
+       "Avez-vous une voiture ? Oui, nous avons une voiture."
+      ],
+      [
+       "أَيْنَ مُدَرِّسُكُمْ؟",
+       "هُوَ فِي الْفَصْلِ",
+       "Où est votre enseignant ? Il est dans la classe."
+      ],
+      [
+       "أَأَنْتُمْ مُدَرِّسُونَ؟",
+       "لَا، نَحْنُ طُلَّابٌ",
+       "Êtes-vous des enseignants ? Non, nous sommes des étudiants."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données pendant la correction :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le pronom change selon la personne : rabbuka (à un homme), rabbuki (à une femme), rabbukum (à un groupe), rabbunâ (notre Seigneur).",
+      "Après les mots de lieu amâma (devant), khalfa (derrière), fawqa (au-dessus) et taḥta (en dessous), le nom prend une kasra.",
+      "Bayt devient baytikum après fî, mais reste baytukum sans préposition.",
+      "Dans mâ fîhi ḥadîqatun, mâ est la négation et le -hi de fîhi renvoie à la maison, masculine en arabe. On évite ainsi de répéter le mot.",
+      "ʿIndî s'emploie pour les choses, lî pour les êtres doués de raison, selon l'enseignant. ʿIndanâ veut dire « nous avons »."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "نَحْنُ مُسْلِمُونَ، اللهُ رَبُّنَا، وَالْإِسْلَامُ دِينُنَا، وَالنَّبِيُّ مُحَمَّدٌ ﷺ رَسُولُنَا، وَالْقُرْآنُ الْكَرِيمُ كِتَابُنَا، وَالْكَعْبَةُ قِبْلَتُنَا، وَالْعَرَبِيَّةُ لُغَتُنَا",
+       "Nous sommes musulmans. Allah est notre Seigneur, l'islam notre religion, le Prophète Mohamed ﷺ notre envoyé, le noble Coran notre livre, la Kaʿba notre qibla et l'arabe notre langue."
+      ],
+      [
+       "أَيْنَ مُدَرِّسُكُمْ يَا إِخْوَانُ؟ خَرَجَ الْآنَ مِنَ الْفَصْلِ وَذَهَبَ إِلَى الْمُدِيرِ",
+       "Où est votre enseignant, ô frères ? Il vient de sortir de la classe et il est allé chez le directeur."
+      ],
+      [
+       "فِي أَيِّ شَارِعٍ بَيْتُكُمْ؟ بَيْتُنَا فِي الشَّارِعِ الَّذِي أَمَامَ الْمَحْكَمَةِ",
+       "Dans quelle rue est votre maison ? Notre maison est dans la rue qui est devant le tribunal."
+      ],
+      [
+       "أَبُونَا صَدِيقُ عَمِّكُمْ",
+       "Notre père est l'ami de votre oncle."
+      ],
+      [
+       "أَأَنْتُمْ مُدَرِّسُونَ؟ لَا، نَحْنُ أَطِبَّاءُ",
+       "Êtes-vous des enseignants ? Non, nous sommes des médecins."
+      ],
+      [
+       "أَأَنْتُمْ أَبْنَاءُ الْمُدِيرِ؟ لَا، نَحْنُ حَفَدَتُهُ",
+       "Êtes-vous les enfants du directeur ? Non, nous sommes ses petits-enfants."
+      ],
+      [
+       "مَدْرَسَتُنَا كَبِيرَةٌ وَمَدْرَسَتُكُمْ صَغِيرَةٌ",
+       "Notre école est grande et votre école est petite."
+      ],
+      [
+       "لَنَا حَدِيقَةٌ جَمِيلَةٌ فِي تِلْكَ الْقَرْيَةِ",
+       "Nous avons un beau jardin dans ce village."
+      ],
+      [
+       "أَخُونَا طَالِبٌ فِي كُلِّيَّةِ الطِّبِّ",
+       "Notre frère est étudiant à la faculté de médecine."
+      ],
+      [
+       "أَأَنْتُمْ أَطِبَّاءُ؟ بَعْضُنَا أَطِبَّاءُ وَبَعْضُنَا مُهَنْدِسُونَ",
+       "Êtes-vous médecins ? Certains d'entre nous sont médecins et d'autres ingénieurs."
+      ],
+      [
+       "اللهُ رَبُّنَا وَرَبُّكُمْ",
+       "Allah est notre Seigneur et votre Seigneur."
+      ],
+      [
+       "أَيْنَ ذَهَبْتُمْ يَا إِخْوَانُ؟ ذَهَبْنَا إِلَى السُّوقِ",
+       "Où êtes-vous allés, ô frères ? Nous sommes allés au marché."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques : dîn veut dire la religion, dînunâ notre religion, dînî ma religion. Rasûl veut dire envoyé, rasûlunâ notre envoyé. Ash-shâriʿ est la rue, al-maḥkama le tribunal. Al-ladhî (qui) sert à faire la liaison. Lî veut dire « j'ai » et lanâ « nous avons ». Baʿḍunâ (certains d'entre nous) s'écrit avec un ḍâd. Il ne faut pas le confondre avec baʿda (après). Dhahabtu veut dire « je suis parti », dhahabtum « vous êtes partis », dhahabnâ « nous sommes partis »."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : annexer les noms aux pronoms -kum et -nâ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On retire le tanwin, on garde la voyelle -u, puis on ajoute le pronom."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Votre",
+      "Notre"
+     ],
+     "rows": [
+      [
+       "بَيْتٌ (maison)",
+       "بَيْتُكُمْ",
+       "بَيْتُنَا"
+      ],
+      [
+       "عَمٌّ (oncle)",
+       "عَمُّكُمْ",
+       "عَمُّنَا"
+      ],
+      [
+       "مَدْرَسَةٌ (école)",
+       "مَدْرَسَتُكُمْ",
+       "مَدْرَسَتُنَا"
+      ],
+      [
+       "لُغَةٌ (langue)",
+       "لُغَتُكُمْ",
+       "لُغَتُنَا"
+      ],
+      [
+       "أَبٌ (père)",
+       "أَبُوكُمْ",
+       "أَبُونَا"
+      ],
+      [
+       "صَدِيقٌ (camarade)",
+       "صَدِيقُكُمْ",
+       "صَدِيقُنَا"
+      ],
+      [
+       "أُخْتٌ (sœur)",
+       "أُخْتُكُمْ",
+       "أُخْتُنَا"
+      ],
+      [
+       "دِينٌ (religion)",
+       "دِينُكُمْ",
+       "دِينُنَا"
+      ],
+      [
+       "أَخٌ (frère)",
+       "أَخُوكُمْ",
+       "أَخُونَا"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L'interrogatif ayyu (quel)",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les leçons précédentes ont présenté plusieurs interrogatifs :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Interrogatif",
+      "Arabe",
+      "Usage"
+     ],
+     "rows": [
+      [
+       "mâ",
+       "مَا",
+       "pour les objets et les êtres non doués de raison. On ne dit pas mâ hâdhâ pour une personne."
+      ],
+      [
+       "man",
+       "مَنْ",
+       "pour les êtres doués de raison"
+      ],
+      [
+       "ayna",
+       "أَيْنَ",
+       "pour un lieu : ayna l-masjid ?"
+      ],
+      [
+       "kayfa",
+       "كَيْفَ",
+       "pour un état : kayfa ḥâluka ?"
+      ],
+      [
+       "ayyu",
+       "أَيُّ",
+       "quel. Son emploi n'est pas limité : objet, personne, lieu ou autre."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Deux choses à savoir sur ayyu :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Il est muḍâf. Le nom qui le suit est muḍâf ilayh et prend une kasra.",
+      "Il est variable. Il peut se dire ayyu, ayya ou ayyi selon sa place dans la phrase. Après fî ou min, par exemple, on dit ayyi. D'autres mots sont invariables, comme amâma, qui ne change jamais."
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "أَيُّ يَوْمٍ هَذَا؟",
+       "هَذَا يَوْمُ السَّبْتِ",
+       "Quel jour est-ce ? C'est samedi."
+      ],
+      [
+       "أَيُّ شَهْرٍ هَذَا؟",
+       "هَذَا شَهْرُ رَجَب",
+       "Quel mois est-ce ? C'est le mois de Rajab."
+      ],
+      [
+       "أَيُّ كُلِّيَّةٍ هَذِهِ؟",
+       "هَذِهِ كُلِّيَّةُ التِّجَارَةِ",
+       "Quelle est cette faculté ? C'est la faculté de commerce."
+      ],
+      [
+       "فِي أَيِّ مَدْرَسَةٍ أَنْتَ؟",
+       "أَنَا فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ",
+       "Dans quelle école es-tu ? Je suis au collège."
+      ],
+      [
+       "مِنْ أَيِّ بَلَدٍ أَنْتِ يَا أُخْتُ؟",
+       "أَنَا مِنَ الْيُونَانِ",
+       "De quel pays es-tu, ô sœur ? Je suis de Grèce."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ayyu porte une chadda sur le yâʾ."
+    }
+   ]
+  },
+  {
+   "title": "Les noms sans tanwin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre revient sur les mots mamnûʿ min aṣ-ṣarf, qui ne finissent jamais par -un. Après les schèmes de pluriel vus à la leçon 13, deux cas sont faciles à retenir :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le nom propre non arabe (ʿalam aʿjamî) ne prend pas de tanwin.",
+      "En principe, les noms de lieux, de villes et de pays sans article ne prennent pas de tanwin."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Exercice 5, à lire : Wilyam, Idwârdu, Landan (Londres), Bârîs (Paris), Bâkistân, Istanbûl, Ibrâhîm, Ismâʿîl, Isḥâq, Yaʿqûb, Ayyûb, Sulaymân, Dâwûd, Yûnus, Idrîs, Jibrîl, Mîkâʾîl, Firʿawn. Ibrâhîm et Ismâʿîl, par exemple, ne sont pas à l'origine des noms arabes, d'où l'absence de tanwin."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 6 : passer à la deuxième personne du pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "أَنْتَ ذَهَبْتَ إِلَى الْمَدْرَسَةِ",
+       "أَنْتُمْ ذَهَبْتُمْ إِلَى الْمَدْرَسَةِ"
+      ],
+      [
+       "أَنْتَ خَرَجْتَ مِنَ الْفَصْلِ",
+       "أَنْتُمْ خَرَجْتُمْ مِنَ الْفَصْلِ"
+      ],
+      [
+       "أَنْتَ جَلَسْتَ فِي الْفَصْلِ",
+       "أَنْتُمْ جَلَسْتُمْ فِي الْفَصْلِ"
+      ],
+      [
+       "أَيْنَ ذَهَبْتَ يَا أَخِي؟",
+       "أَيْنَ ذَهَبْتُمْ يَا إِخْوَانِي؟"
+      ],
+      [
+       "لِمَاذَا خَرَجْتَ مِنَ الْفَصْلِ يَا وَلَدُ؟",
+       "لِمَاذَا خَرَجْتُمْ مِنَ الْفَصْلِ يَا أَوْلَادُ؟"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mots nouveaux",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ḥafîd, pl. ḥafada (petit-fils). Balad, pl. bilâd (pays). Yawm as-sabt (samedi). Tijâra (commerce). Handasa (ingénierie). Ahlan wa sahlan wa marḥaban (bienvenue). Naṣrânî, pl. naṣârâ (chrétien). Qibla (direction de la prière). Kulliyya (faculté). Al-islâm (l'islam). Rabb (Seigneur). Karîm (noble). Istanbûl. Akh, pl. ikhwân ou ikhwa (frère). Dîn, pl. adyân (religion). Shahr Rajab (le mois de Rajab). Ash-sharîʿa (le droit islamique). Maḥkama (tribunal, palais de justice). Al-Yûnân (la Grèce). Shahr (mois). Maṭâr (aéroport). Ṭibb (médecine). Aḥad (quelqu'un, un). Ziyâra (visite). Landan (Londres). Bârîs (Paris)."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant annonce qu'il interrogera sur ces mots et sur des phrases du texte au prochain cours."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "رَبُّنَا اللهُ",
+   "tr": "rabbunâ Llâh",
+   "fr": "Notre Seigneur est Allah."
+  },
+  {
+   "ar": "لَا، مَا فِيهِ حَدِيقَةٌ",
+   "tr": "lâ, mâ fîhi ḥadîqatun",
+   "fr": "Non, il n'y a pas de jardin."
+  },
+  {
+   "ar": "بَعْضُنَا أَطِبَّاءُ وَبَعْضُنَا مُهَنْدِسُونَ",
+   "tr": "baʿḍunâ aṭibbâʾu wa baʿḍunâ muhandisûna",
+   "fr": "Certains d'entre nous sont médecins et d'autres ingénieurs."
+  },
+  {
+   "ar": "فِي أَيِّ مَدْرَسَةٍ أَنْتَ؟",
+   "tr": "fî ayyi madrasatin anta",
+   "fr": "Dans quelle école es-tu ?"
+  },
+  {
+   "ar": "أَيْنَ ذَهَبْتُمْ؟ ذَهَبْنَا إِلَى السُّوقِ",
+   "tr": "ayna dhahabtum ? dhahabnâ ilâ s-sûqi",
+   "fr": "Où êtes-vous allés ? Nous sommes allés au marché."
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ayyu",
+   "ar": "أَيُّ",
+   "fr": "quel, lequel"
+  },
+  {
+   "term": "suʾâl, pl. asʾila",
+   "ar": "سُؤَال، أَسْئِلَة",
+   "fr": "question"
+  },
+  {
+   "term": "amâma / khalfa",
+   "ar": "أَمَامَ / خَلْفَ",
+   "fr": "devant / derrière"
+  },
+  {
+   "term": "ḥadîqa",
+   "ar": "حَدِيقَة",
+   "fr": "jardin"
+  },
+  {
+   "term": "shâriʿ",
+   "ar": "شَارِع",
+   "fr": "rue"
+  },
+  {
+   "term": "maḥkama",
+   "ar": "مَحْكَمَة",
+   "fr": "tribunal"
+  },
+  {
+   "term": "ḥafîd, pl. ḥafada",
+   "ar": "حَفِيد، حَفَدَة",
+   "fr": "petit-fils"
+  },
+  {
+   "term": "balad, pl. bilâd",
+   "ar": "بَلَد، بِلَاد",
+   "fr": "pays"
+  },
+  {
+   "term": "dîn, pl. adyân",
+   "ar": "دِين، أَدْيَان",
+   "fr": "religion"
+  },
+  {
+   "term": "qibla",
+   "ar": "قِبْلَة",
+   "fr": "direction de la prière"
+  },
+  {
+   "term": "ʿalam aʿjamî",
+   "ar": "عَلَم أَعْجَمِيّ",
+   "fr": "nom propre non arabe"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوع مِنَ الصَّرْف",
+   "fr": "interdit de tanwin"
+  }
+ ],
+ "keyPoints": [
+  "Pour un groupe, « votre » se dit -kum et « notre » -nâ : rabbukum, rabbunâ.",
+  "Ayyu (quel) est suivi d'un nom au génitif et sa voyelle finale change selon la phrase : fî ayyi madrasatin.",
+  "Les noms propres non arabes et les noms de lieux sans article ne prennent pas de tanwin : Ibrâhîmu, Bârîsu.",
+  "Au passé, « vous êtes partis » se dit dhahabtum et « nous sommes partis » dhahabnâ."
+ ],
+ "cards": [
+  {
+   "term": "fî ayyi madrasatin anta",
+   "ar": "فِي أَيِّ مَدْرَسَةٍ أَنْتَ؟",
+   "fr": "Dans quelle école es-tu ?"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوع مِنَ الصَّرْف",
+   "fr": "interdit de tanwin"
+  },
+  {
+   "term": "balad, pl. bilâd",
+   "ar": "بَلَد، بِلَاد",
+   "fr": "pays"
+  },
+  {
+   "term": "dîn, pl. adyân",
+   "ar": "دِين، أَدْيَان",
+   "fr": "religion"
+  },
+  {
+   "term": "suʾâl, pl. asʾila",
+   "ar": "سُؤَال، أَسْئِلَة",
+   "fr": "question"
+  },
+  {
+   "term": "ayyu",
+   "ar": "أَيُّ",
+   "fr": "quel, lequel"
+  },
+  {
+   "term": "ʿalam aʿjamî",
+   "ar": "عَلَم أَعْجَمِيّ",
+   "fr": "nom propre non arabe"
+  },
+  {
+   "term": "baʿḍunâ aṭibbâʾu wa baʿḍunâ muhandisûna",
+   "ar": "بَعْضُنَا أَطِبَّاءُ وَبَعْضُنَا مُهَنْدِسُونَ",
+   "fr": "Certains d'entre nous sont médecins et d'autres ingénieurs."
+  },
+  {
+   "term": "maḥkama",
+   "ar": "مَحْكَمَة",
+   "fr": "tribunal"
+  },
+  {
+   "term": "amâma",
+   "ar": "أَمَامَ",
+   "fr": "devant"
+  },
+  {
+   "term": "qibla",
+   "ar": "قِبْلَة",
+   "fr": "direction de la prière"
+  },
+  {
+   "term": "rabbunâ Llâh",
+   "ar": "رَبُّنَا اللهُ",
+   "fr": "Notre Seigneur est Allah."
+  },
+  {
+   "term": "lâ, mâ fîhi ḥadîqatun",
+   "ar": "لَا، مَا فِيهِ حَدِيقَةٌ",
+   "fr": "Non, il n'y a pas de jardin."
+  },
+  {
+   "term": "ḥafîd, pl. ḥafada",
+   "ar": "حَفِيد، حَفَدَة",
+   "fr": "petit-fils"
+  },
+  {
+   "term": "shâriʿ",
+   "ar": "شَارِع",
+   "fr": "rue"
+  },
+  {
+   "term": "ḥadîqa",
+   "ar": "حَدِيقَة",
+   "fr": "jardin"
+  },
+  {
+   "term": "ayna dhahabtum ? dhahabnâ ilâ s-sûqi",
+   "ar": "أَيْنَ ذَهَبْتُمْ؟ ذَهَبْنَا إِلَى السُّوقِ",
+   "fr": "Où êtes-vous allés ? Nous sommes allés au marché."
+  },
+  {
+   "term": "khalfa",
+   "ar": "خَلْفَ",
+   "fr": "derrière"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "فِي أَيِّ مَدْرَسَةٍ أَنْتَ؟",
+   "choices": [
+    "Non, il n'y a pas de jardin.",
+    "Certains d'entre nous sont médecins et d'autres ingénieurs.",
+    "interdit de tanwin",
+    "Dans quelle école es-tu ?"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَمَامَ",
+   "choices": [
+    "jardin",
+    "quel, lequel",
+    "devant",
+    "direction de la prière"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "حَدِيقَة",
+   "choices": [
+    "devant",
+    "jardin",
+    "quel, lequel",
+    "derrière"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "حَفِيد، حَفَدَة",
+   "choices": [
+    "religion",
+    "question",
+    "nom propre non arabe",
+    "petit-fils"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "لَا، مَا فِيهِ حَدِيقَةٌ",
+   "choices": [
+    "Certains d'entre nous sont médecins et d'autres ingénieurs.",
+    "Non, il n'y a pas de jardin.",
+    "interdit de tanwin",
+    "Dans quelle école es-tu ?"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "devant",
+   "choices": [
+    "مَحْكَمَة",
+    "أَمَامَ",
+    "حَدِيقَة",
+    "خَلْفَ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "tribunal",
+   "choices": [
+    "خَلْفَ",
+    "مَحْكَمَة",
+    "أَمَامَ",
+    "شَارِع"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Notre Seigneur est Allah.",
+   "choices": [
+    "بَلَد، بِلَاد",
+    "عَلَم أَعْجَمِيّ",
+    "رَبُّنَا اللهُ",
+    "سُؤَال، أَسْئِلَة"
+   ],
+   "answer": 2
+  }
+ ]
+}

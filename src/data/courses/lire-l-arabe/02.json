@@ -1,0 +1,592 @@
+{
+ "n": 2,
+ "slug": "lettres-ta-dal-ra",
+ "title": "Lettres tâʾ, dâl et râʾ",
+ "summary": "Le deuxième cours ajoute trois lettres au bâʾ : le tâʾ, le dâl et le râʾ. Pour chacune, l'enseignant reprend les voyelles courtes, le tanwîn et les voyelles longues, puis fait lire des mots de plus en plus longs. Il insiste sur la juste longueur des voyelles et sur les lettres qui ne s'attachent jamais à la lettre suivante.",
+ "sections": [
+  {
+   "title": "Rappel et méthode",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le premier cours a posé les voyelles courtes, les voyelles longues et la lettre bâʾ. Il faut réviser chaque cours, le réécouter si besoin, et s'entraîner à lire les mots arabes qu'on croise. Ce cours traite trois lettres. Les suivants en traiteront quatre, pour finir toutes les lettres et faire un cours réservé à la lecture en huit ou neuf cours plutôt que dix. Le cours suit la page 12 du manuel."
+    }
+   ]
+  },
+  {
+   "title": "La lettre tâʾ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On dit tâʾ, de façon aiguë, pour ne pas la confondre avec une autre lettre (le ṭâʾ emphatique) qu'on verra plus tard. Le tâʾ porte deux points au-dessus. L'enseignant rappelle comment distinguer les lettres déjà vues par leurs points."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Lettre",
+      "Points"
+     ],
+     "rows": [
+      [
+       "ب bâʾ",
+       "un point en dessous"
+      ],
+      [
+       "ت tâʾ",
+       "deux points au-dessus"
+      ],
+      [
+       "ي yâʾ",
+       "deux points en dessous"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le mot de la leçon et la longueur des voyelles",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le mot sous la lettre se lit tûtun : le tâʾ suivi d'un wâw donne la voyelle longue « tû », puis le tâʾ isolé avec le tanwîn donne « tun ». Dès qu'une lettre est suivie du wâw, on sait que c'est le son « û » prolongé."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant met en garde contre l'erreur la plus fréquente chez ceux qui passent à la lecture du Coran ou de textes : se tromper sur les prolongations (al-mudûd). On prolonge quand il ne faut pas ou on ne prolonge pas quand il faut. Lire « tutun » ou « tûtûn » serait une erreur, car la voyelle longue est au début et la fin porte un tanwîn court."
+    }
+   ]
+  },
+  {
+   "title": "Voyelles et mots",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le rappel du manuel reprend les signes : trait au-dessus (fatḥa, a), trait en dessous (kasra, i), boucle (ḍamma, u), deux boucles (un). Le tâʾ se lit ensuite ta, tun, ti, tu, puis avec les voyelles longues tû, tî, tâ."
+    },
+    {
+     "type": "p",
+     "text": "Pour lire un mot, la démarche est toujours la même. Si la lettre ne porte pas de voyelle, on regarde si elle est suivie d'une lettre de prolongation (alif, wâw ou yâʾ). C'est elle qui indique s'il faut dire « tâ », « tû » ou « tî ». Le yâʾ s'écrit d'une façon en fin de mot et d'une autre au milieu, mais ses deux points en dessous suffisent à le reconnaître."
+    },
+    {
+     "type": "p",
+     "text": "Les mots lus sont tûtun, bâta, tâba, bâbâ, tûbun, bâta, bûbî et tîbun. L'enseignant met en garde contre « bêta » : on lit bâta."
+    }
+   ]
+  },
+  {
+   "title": "Les formes du tâʾ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le manuel montre le tâʾ au début, au milieu, à la fin et isolé avec le mot titatun (tâʾ avec kasra, tâʾ avec fatḥa, tâʾ avec tanwîn). Le support de la lettre change selon sa place, mais les deux points restent au-dessus. Il ne faut pas les confondre avec les deux points en dessous du yâʾ."
+    },
+    {
+     "type": "p",
+     "text": "La page de gauche sert à l'écriture : la lettre isolée, au début, au milieu et à la fin, puis des mots à recopier en respectant les interlignes."
+    }
+   ]
+  },
+  {
+   "title": "La lettre dâl",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le dâl ressemble à un petit crochet, sans point. On le fait parler avec les voyelles : da, du, di."
+    }
+   ]
+  },
+  {
+   "title": "Une lettre qui ne s'attache pas",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le mot de la leçon est dûdun. Le wâw qui suit le dâl n'y est pas attaché, car le dâl ne s'attache jamais à la lettre qui le suit. C'est une règle d'écriture. Le wâw reste pourtant la voyelle longue du dâl : on lit « dû », puis le dâl avec le tanwîn, « dun »."
+    }
+   ]
+  },
+  {
+   "title": "Voyelles et tanwîn",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le rappel du manuel ajoute ici les deux traits en dessous, le tanwîn « in ». Le schéma est simple : un trait au-dessus donne a et deux traits an, un trait en dessous donne i et deux traits in, une boucle donne u et deux boucles un."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Voyelle",
+      "Lecture"
+     ],
+     "rows": [
+      [
+       "fatḥa",
+       "da"
+      ],
+      [
+       "ḍamma",
+       "du"
+      ],
+      [
+       "tanwîn en u",
+       "dun"
+      ],
+      [
+       "kasra",
+       "di"
+      ],
+      [
+       "tanwîn en i",
+       "din"
+      ],
+      [
+       "alif",
+       "dâ"
+      ],
+      [
+       "wâw",
+       "dû"
+      ],
+      [
+       "yâʾ",
+       "dî"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mots",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les mots lus sont dûdun, bitâbûtin, dâdâ, dâdî, dîda, bibâbin et bidûdin. L'enseignant les décompose lettre par lettre. Par exemple, bitâbûtin se lit bâʾ avec kasra (bi), tâʾ avec alif (tâ), bâʾ avec wâw (bû), tâʾ avec deux kasra (tin)."
+    }
+   ]
+  },
+  {
+   "title": "Les formes du dâl",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le dâl garde toujours sa forme de crochet, au début, au milieu ou à la fin. Il ne s'attache jamais à la lettre suivante et ne descend pas sous la ligne d'écriture. S'il descendait, on le confondrait avec le râʾ."
+    }
+   ]
+  },
+  {
+   "title": "La lettre râʾ",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "Prononciation",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le râʾ se prononce en roulant un tout petit peu le bout de la langue, sans exagérer. Une mauvaise prononciation ne change pas le sens du mot, mais elle n'est pas juste. C'est une lettre emphatique : on remplit la bouche, contrairement au bâʾ ou au tâʾ qu'on dit de façon aiguë. Elle se prononce comme dans Rachid."
+    },
+    {
+     "type": "p",
+     "text": "À l'écrit, le râʾ descend sous la ligne principale, alors que le dâl reste au-dessus."
+    }
+   ]
+  },
+  {
+   "title": "Le mot de la leçon, dârun",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le dâl ne porte rien, mais il est suivi d'un alif. On lit donc « dâ ». La prolongation est légère, d'environ deux temps. L'enseignant rapporte que, dans le tajwîd, certains savants mesurent ce temps à celui d'ouvrir les doigts. Vient ensuite le râʾ avec le tanwîn « un » : dârun."
+    },
+    {
+     "type": "p",
+     "text": "Une voyelle ou une prolongation peut changer tout le sens d'un mot, et dans le Coran le sens voulu par Allah. Il faut donc prolonger quand il le faut et pas autrement."
+    },
+    {
+     "type": "p",
+     "text": "Dârun signifie « la maison ». L'arabe a plusieurs mots pour la maison : dârun, baytun, manzilun. Pour l'enseignant, c'est le signe d'une langue très riche, qui peut avoir vingt ou soixante-dix façons de dire un même mot, comme le chien ou le lion. En darija, le dialecte marocain, on dit aussi dâr."
+    }
+   ]
+  },
+  {
+   "title": "Voyelles et mots",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le râʾ se lit ra, ri, rin, ru, run, puis avec les voyelles longues râ, rî, rû. L'enseignant demande de bien repérer où sont placés les traits et les points, pour savoir les placer à l'écrit."
+    },
+    {
+     "type": "p",
+     "text": "Comme le dâl, le râʾ ne s'attache jamais à la lettre qui suit. Les lettres vues jusqu'ici qui ne s'attachent pas à la suivante sont donc l'alif, le wâw, le dâl et le râʾ."
+    },
+    {
+     "type": "p",
+     "text": "Les mots lus sont rataba, barada, badara, dârî, tûrun, bidârin, rutûbun et râtibun. Pour badara, il ne faut pas prolonger : toutes les voyelles sont courtes."
+    },
+    {
+     "type": "p",
+     "text": "Pour barada, l'enseignant rappelle que le râʾ se prononce emphatique, la bouche pleine. Dans la conversation ou la lecture courante on ne marque pas autant, mais pour le Coran les règles du tajwîd s'appliquent."
+    }
+   ]
+  },
+  {
+   "title": "Reconnaître les lettres",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut apprendre les lettres par cœur et les voir souvent. L'enseignant propose un exercice : cacher les lettres d'un tableau, en désigner une, la nommer, puis vérifier."
+    }
+   ]
+  },
+  {
+   "title": "Les formes du râʾ",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le manuel montre le râʾ au milieu et à la fin avec le mot barada. Le râʾ peut s'attacher à la lettre qui le précède mais pas à celle qui le suit. Isolé, il garde la même forme. Pour l'écrire, on part du haut, un peu au-dessus de la ligne principale, et on descend, comme l'indiquent les flèches du manuel."
+    }
+   ]
+  },
+  {
+   "title": "Conseils de fin de cours",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut réviser le bâʾ, le tâʾ, le dâl, le râʾ, l'alif et les voyelles jusqu'à les reconnaître immédiatement, même mélangés. Une fois les lettres bien gravées, on peut passer au cours suivant. La règle des voyelles est la même pour toutes les lettres, il ne reste qu'à distinguer les lettres entre elles. On lira d'abord lentement. L'enseignant annonce un programme de lecture quotidienne, ne serait-ce que dix minutes par jour, dont l'effet se voit au bout d'un ou deux mois."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "تُوتٌ",
+   "tr": "tûtun",
+   "fr": "mot de la leçon du tâʾ"
+  },
+  {
+   "ar": "بَابَا",
+   "tr": "bâbâ",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "تُوبٌ",
+   "tr": "tûbun",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بُوبِي",
+   "tr": "bûbî",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "تِيبٌ",
+   "tr": "tîbun",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "دُودٌ",
+   "tr": "dûdun",
+   "fr": "mot de la leçon du dâl"
+  },
+  {
+   "ar": "دَادَا",
+   "tr": "dâdâ",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "دَادِي",
+   "tr": "dâdî",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بِبَابٍ",
+   "tr": "bibâbin",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بِدُودٍ",
+   "tr": "bidûdin",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "دَارٌ",
+   "tr": "dârun",
+   "fr": "la maison"
+  },
+  {
+   "ar": "رَتَبَ",
+   "tr": "rataba",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بَرَدَ",
+   "tr": "barada",
+   "fr": "exercice de lecture, et formes du râʾ"
+  },
+  {
+   "ar": "بَدَرَ",
+   "tr": "badara",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "دَارِي",
+   "tr": "dârî",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "تُورٌ",
+   "tr": "tûrun",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "بِدَارٍ",
+   "tr": "bidârin",
+   "fr": "exercice de lecture"
+  },
+  {
+   "ar": "رَاتِبٌ",
+   "tr": "râtibun",
+   "fr": "exercice de lecture"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "mudûd",
+   "ar": "مُدُود",
+   "fr": "prolongations, allongements des voyelles"
+  },
+  {
+   "term": "fatḥa",
+   "ar": "فَتْحَة",
+   "fr": "trait au-dessus, son « a »"
+  },
+  {
+   "term": "kasra",
+   "ar": "كَسْرَة",
+   "fr": "trait en dessous, son « i »"
+  },
+  {
+   "term": "ḍamma",
+   "ar": "ضَمَّة",
+   "fr": "petite boucle, son « u »"
+  },
+  {
+   "term": "ḍammatân",
+   "ar": "ضَمَّتَانِ",
+   "fr": "deux ḍamma, tanwîn « un »"
+  },
+  {
+   "term": "dâr",
+   "ar": "دَار",
+   "fr": "maison"
+  },
+  {
+   "term": "bayt",
+   "ar": "بَيْت",
+   "fr": "maison"
+  },
+  {
+   "term": "manzil",
+   "ar": "مَنْزِل",
+   "fr": "maison, demeure"
+  },
+  {
+   "term": "tajwîd",
+   "ar": "تَجْوِيد",
+   "fr": "science de la récitation du Coran"
+  }
+ ],
+ "keyPoints": [
+  "Le bâʾ a un point en dessous, le tâʾ deux points au-dessus, le yâʾ deux points en dessous.",
+  "Quand une lettre ne porte pas de voyelle, on regarde si elle est suivie d'un alif, d'un wâw ou d'un yâʾ pour savoir comment la lire.",
+  "Prolonger quand il le faut et pas autrement : une prolongation peut changer le sens du mot.",
+  "L'alif, le wâw, le dâl et le râʾ ne s'attachent jamais à la lettre suivante.",
+  "Le dâl reste sur la ligne, le râʾ descend dessous.",
+  "Dârun signifie « la maison »."
+ ],
+ "cards": [
+  {
+   "term": "tajwîd",
+   "ar": "تَجْوِيد",
+   "fr": "science de la récitation du Coran"
+  },
+  {
+   "term": "ḍamma",
+   "ar": "ضَمَّة",
+   "fr": "petite boucle, son « u »"
+  },
+  {
+   "term": "fatḥa",
+   "ar": "فَتْحَة",
+   "fr": "trait au-dessus, son « a »"
+  },
+  {
+   "term": "manzil",
+   "ar": "مَنْزِل",
+   "fr": "maison, demeure"
+  },
+  {
+   "term": "mudûd",
+   "ar": "مُدُود",
+   "fr": "prolongations, allongements des voyelles"
+  },
+  {
+   "term": "dâr",
+   "ar": "دَار",
+   "fr": "maison"
+  },
+  {
+   "term": "ḍammatân",
+   "ar": "ضَمَّتَانِ",
+   "fr": "deux ḍamma, tanwîn « un »"
+  },
+  {
+   "term": "kasra",
+   "ar": "كَسْرَة",
+   "fr": "trait en dessous, son « i »"
+  },
+  {
+   "term": "bayt",
+   "ar": "بَيْت",
+   "fr": "maison"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "ضَمَّة",
+   "choices": [
+    "deux ḍamma, tanwîn « un »",
+    "petite boucle, son « u »",
+    "maison",
+    "science de la récitation du Coran"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "ضَمَّتَانِ",
+   "choices": [
+    "deux ḍamma, tanwîn « un »",
+    "trait en dessous, son « i »",
+    "maison",
+    "science de la récitation du Coran"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "دَار",
+   "choices": [
+    "petite boucle, son « u »",
+    "maison",
+    "deux ḍamma, tanwîn « un »",
+    "trait en dessous, son « i »"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "كَسْرَة",
+   "choices": [
+    "trait en dessous, son « i »",
+    "science de la récitation du Coran",
+    "petite boucle, son « u »",
+    "maison"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَنْزِل",
+   "choices": [
+    "deux ḍamma, tanwîn « un »",
+    "trait au-dessus, son « a »",
+    "science de la récitation du Coran",
+    "maison, demeure"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "prolongations, allongements des voyelles",
+   "choices": [
+    "مُدُود",
+    "تَجْوِيد",
+    "ضَمَّتَانِ",
+    "مَنْزِل"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "maison",
+   "choices": [
+    "ضَمَّة",
+    "بَيْت",
+    "كَسْرَة",
+    "ضَمَّتَانِ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "trait en dessous, son « i »",
+   "choices": [
+    "كَسْرَة",
+    "بَيْت",
+    "ضَمَّة",
+    "ضَمَّتَانِ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "tûrun",
+   "choices": [
+    "بِدُودٍ",
+    "رَاتِبٌ",
+    "تِيبٌ",
+    "تُورٌ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "tûtun",
+   "choices": [
+    "تُوتٌ",
+    "بِبَابٍ",
+    "رَتَبَ",
+    "تُورٌ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "rataba",
+   "choices": [
+    "رَتَبَ",
+    "بَدَرَ",
+    "بَرَدَ",
+    "بُوبِي"
+   ],
+   "answer": 0
+  }
+ ]
+}

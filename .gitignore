@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+._*
+*.log
+.env
+.env.*
+.vscode/
+.idea/
+.claude/
+
+# Jamais de données de travail du dépôt Subuluna ici
+transcriptions/
+logs/
+session/
+inventaire.json
+progress.json
+
+# Aucun PDF n'est publié : le site n'expose que les cours interactifs
+*.pdf

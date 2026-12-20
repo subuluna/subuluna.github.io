@@ -1,0 +1,586 @@
+{
+ "n": 14,
+ "slug": "dialogue-2-la-famille",
+ "title": "Dialogue 2 : la famille",
+ "summary": "Ce deuxième dialogue, tiré du manuel al-ʿArabiyya bayna yadayk, porte sur la famille (al-usra). Il en tire le vocabulaire de la parenté et le pronom suffixe -hu (son, sa).",
+ "sections": [
+  {
+   "title": "Les deux manuels du cours",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle qu'il combine deux méthodes. Les tomes de Médine servent aux cours de grammaire. Le manuel al-ʿArabiyya bayna yadayk, l'une des méthodes les plus répandues pour apprendre l'arabe, sert seulement pour ses dialogues, pas pour ses exercices ni ses cours. Ceux qui le veulent peuvent se procurer le tome 1. Le rythme prévu est en général de deux cours de grammaire puis un dialogue."
+    }
+   ]
+  },
+  {
+   "title": "Révision du dialogue 1",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avant chaque nouveau dialogue, l'enseignant interroge sur le précédent. Il insiste : traduire du français vers l'arabe est beaucoup plus difficile que l'inverse, et celui qui y arrive fera l'inverse sans peine."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question en français",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "Que la paix soit sur vous",
+       "السَّلَامُ عَلَيْكُمْ (as-salâmu ʿalaykum)"
+      ],
+      [
+       "Réponse",
+       "وَعَلَيْكُمُ السَّلَامُ (wa ʿalaykumu s-salâm)"
+      ],
+      [
+       "Celui-là est mon frère, il est enseignant",
+       "هَذَا أَخِي، هُوَ مُدَرِّسٌ (hâdhâ akhî, huwa mudarrisun)"
+      ],
+      [
+       "Bienvenue",
+       "أَهْلًا وَسَهْلًا (ahlan wa sahlan)"
+      ],
+      [
+       "Au revoir",
+       "مَعَ السَّلَامَةِ (maʿa s-salâma)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le yâʾ long en fin de mot marque la possession (mon, ma) : baytun (une maison) devient baytî (ma maison), akhun (un frère) akhî, abun (un père) abî, et ukht (sœur) ukhtî."
+    },
+    {
+     "type": "p",
+     "text": "L'expression ahlan wa sahlan renvoie à deux mots. Ahl désigne la famille, sahl ce qui est facile (as-suhûla). C'est comme si l'on disait à celui qu'on accueille : tu es ici comme dans ta famille, et ce qui te paraît difficile te sera facilité. Maʿa s-salâma veut dire « va en paix », on souhaite à l'autre la paix et la préservation."
+    }
+   ]
+  },
+  {
+   "title": "Premier échange : la photo de famille",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant conseille de lire et traduire seul tout le texte avant de se corriger avec lui."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Réplique",
+      "Translittération",
+      "Traduction donnée"
+     ],
+     "rows": [
+      [
+       "ʿAlî",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "ʿAmmâr",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "ʿAlî",
+       "هَذِهِ صُورَةُ أُسْرَتِي",
+       "hâdhihi ṣûratu usratî",
+       "Voici la photo de ma famille"
+      ],
+      [
+       "ʿAmmâr",
+       "مَا شَاءَ اللَّهُ، مَنْ هَذَا ؟",
+       "mâ shâʾa Llâh, man hâdhâ ?",
+       "Mâ shâʾa Llâh, qui est celui-là ?"
+      ],
+      [
+       "ʿAlî",
+       "هَذَا وَالِدِي عَدْنَانُ، وَهُوَ مُهَنْدِسٌ",
+       "hâdhâ wâlidî ʿAdnân, wa huwa muhandisun",
+       "C'est mon père ʿAdnân, il est ingénieur"
+      ],
+      [
+       "ʿAlî",
+       "هَذِهِ وَالِدَتِي سَعِيدَةُ، وَهِيَ طَبِيبَةٌ",
+       "hâdhihi wâlidatî Saʿîda, wa hiya ṭabîbatun",
+       "C'est ma mère Saʿîda, elle est médecin"
+      ],
+      [
+       "ʿAmmâr",
+       "وَمَنْ هَذَا ؟",
+       "wa man hâdhâ ?",
+       "Et qui est celui-là ?"
+      ],
+      [
+       "ʿAlî",
+       "هَذَا أَخِي عِيسَى، وَهُوَ طَالِبٌ",
+       "hâdhâ akhî ʿÎsâ, wa huwa ṭâlibun",
+       "C'est mon frère ʿÎsâ, il est étudiant"
+      ],
+      [
+       "ʿAmmâr",
+       "وَمَنْ هَذِهِ ؟",
+       "wa man hâdhihi ?",
+       "Et qui est celle-là ?"
+      ],
+      [
+       "ʿAlî",
+       "هَذِهِ أُخْتِي عَبْلَةُ، وَهِيَ مُعَلِّمَةٌ",
+       "hâdhihi ukhtî ʿAbla, wa hiya muʿallimatun",
+       "C'est ma sœur ʿAbla, elle est enseignante"
+      ],
+      [
+       "ʿAlî",
+       "وَهَذَا جَدِّي، وَهَذِهِ جَدَّتِي",
+       "wa hâdhâ jaddî, wa hâdhihi jaddatî",
+       "Et voici mon grand-père, et voici ma grand-mère"
+      ],
+      [
+       "ʿAmmâr",
+       "مَا شَاءَ اللَّهُ",
+       "mâ shâʾa Llâh",
+       "Mâ shâʾa Llâh"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ṣûra s'écrit avec un ṣâd et désigne une photo, une image. Avec un sîn, sûra désigne une sourate du Coran, comme sûrat al-Fâtiḥa. Une lettre, une chadda ou une voyelle peut changer tout le sens, et c'est plus grave encore dans la lecture du Coran."
+    },
+    {
+     "type": "p",
+     "text": "Mâ shâʾa Llâh veut dire « ce qu'Allah a voulu ». L'enseignant met en garde contre une prononciation ou une écriture qui donne mashâ (il a marché), et contre la prononciation avec un ʿayn : le mot se prononce avec une hamza. De même, in shâʾa Llâh (si Allah le veut) se dit avec une hamza et non un ʿayn. Il précise qu'il ne s'agit pas d'exagérer dans la conversation rapide, mais de savoir comment le mot s'écrit. Voir le mot écrit aide à bien le prononcer, d'où l'importance de lire en général, pour l'éveil, la concentration et la culture."
+    },
+    {
+     "type": "p",
+     "text": "Wâlid (père) a un alif long, à ne pas confondre avec walad (enfant). Dans le dialecte, on dit aussi al-wâlid et al-wâlida pour le père et la mère. On peut dire al-ab ou al-wâlid pour le père. Pour le féminin on ajoute le tâʾ : wâlidî (mon père), wâlidatî (ma mère), comme muslimun et muslimatun, muʾminun et muʾminatun. De même jaddun (un grand-père) et jaddatun (une grand-mère) donnent jaddî et jaddatî."
+    }
+   ]
+  },
+  {
+   "title": "Second échange : la famille du Prophète ﷺ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les deux interlocuteurs, ʿUmar et ʿUthmân, le commentent."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Réplique",
+      "Translittération",
+      "Traduction donnée"
+     ],
+     "rows": [
+      [
+       "ʿUmar",
+       "هَلْ هَذِهِ شَجَرَةٌ ؟",
+       "hal hâdhihi shajaratun ?",
+       "Est-ce un arbre ?"
+      ],
+      [
+       "ʿUthmân",
+       "نَعَمْ، هَذِهِ أُسْرَةُ الرَّسُولِ ﷺ",
+       "naʿam, hâdhihi usratu r-rasûli ṣallâ Llâhu ʿalayhi wa sallam",
+       "Oui, c'est la famille du Messager ﷺ"
+      ],
+      [
+       "ʿUmar",
+       "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+       "ṣallâ Llâhu ʿalayhi wa sallam",
+       "(il répète la prière sur le Prophète)"
+      ],
+      [
+       "ʿUthmân",
+       "هَذَا وَالِدُهُ عَبْدُ اللَّهِ",
+       "hâdhâ wâliduhu ʿAbdu Llâh",
+       "Voici son père, ʿAbd Allâh"
+      ],
+      [
+       "ʿUmar",
+       "وَهَذِهِ وَالِدَتُهُ آمِنَةُ",
+       "wa hâdhihi wâlidatuhu Âmina",
+       "Et voici sa mère, Âmina"
+      ],
+      [
+       "ʿUthmân",
+       "وَهَذَا جَدُّهُ عَبْدُ الْمُطَّلِبِ",
+       "wa hâdhâ jadduhu ʿAbd al-Muṭṭalib",
+       "Et voici son grand-père, ʿAbd al-Muṭṭalib"
+      ],
+      [
+       "ʿUmar",
+       "وَهَذَا عَمُّهُ الْعَبَّاسُ",
+       "wa hâdhâ ʿammuhu l-ʿAbbâs",
+       "Et voici son oncle al-ʿAbbâs"
+      ],
+      [
+       "ʿUthmân",
+       "وَهَذَا عَمُّهُ حَمْزَةُ",
+       "wa hâdhâ ʿammuhu Ḥamza",
+       "Et voici son oncle Ḥamza"
+      ],
+      [
+       "ʿUmar",
+       "وَهَذَا عَمُّهُ أَبُو طَالِبٍ",
+       "wa hâdhâ ʿammuhu Abû Ṭâlib",
+       "Et voici son oncle Abû Ṭâlib"
+      ],
+      [
+       "ʿUthmân",
+       "وَهَذِهِ عَمَّتُهُ صَفِيَّةُ",
+       "wa hâdhihi ʿammatuhu Ṣafiyya",
+       "Et voici sa tante Ṣafiyya"
+      ],
+      [
+       "ʿUmar",
+       "وَهَذَا ابْنُهُ الْقَاسِمُ",
+       "wa hâdhâ bnuhu l-Qâsim",
+       "Et voici son fils al-Qâsim"
+      ],
+      [
+       "ʿUthmân",
+       "وَهَذَا ابْنُهُ عَبْدُ اللَّهِ",
+       "wa hâdhâ bnuhu ʿAbdu Llâh",
+       "Et voici son fils ʿAbd Allâh"
+      ],
+      [
+       "ʿUmar",
+       "وَهَذَا ابْنُهُ إِبْرَاهِيمُ",
+       "wa hâdhâ bnuhu Ibrâhîm",
+       "Et voici son fils Ibrâhîm"
+      ],
+      [
+       "ʿUthmân",
+       "وَهَذِهِ ابْنَتُهُ فَاطِمَةُ",
+       "wa hâdhihi bnatuhu Fâṭima",
+       "Et voici sa fille Fâṭima"
+      ],
+      [
+       "ʿUmar",
+       "وَهَذِهِ ابْنَتُهُ رُقَيَّةُ",
+       "wa hâdhihi bnatuhu Ruqayya",
+       "Et voici sa fille Ruqayya"
+      ],
+      [
+       "ʿUthmân",
+       "وَهَذِهِ ابْنَتُهُ زَيْنَبُ",
+       "wa hâdhihi bnatuhu Zaynab",
+       "Et voici sa fille Zaynab"
+      ],
+      [
+       "ʿUmar",
+       "وَهَذِهِ ابْنَتُهُ أُمُّ كُلْثُومٍ",
+       "wa hâdhihi bnatuhu Umm Kulthûm",
+       "Et voici sa fille Umm Kulthûm"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Naʿam veut dire oui. Usratu r-rasûl est une annexion : la famille de qui ? du Messager. Ar-rasûl (le messager, l'envoyé) vient de ar-risâla, le message. Dans ṣallâ Llâhu ʿalayhi wa sallam, ṣallâ s'écrit avec un ṣâd et non un sîn, ce qu'il faut savoir pour l'écrire correctement."
+    },
+    {
+     "type": "p",
+     "text": "ʿAbd Allâh se compose de ʿabd (esclave, serviteur) et d'Allâh : serviteur d'Allah."
+    },
+    {
+     "type": "p",
+     "text": "Le suffixe -î signifie « mon », le suffixe -hu signifie « son, sa » (de lui) et renvoie à huwa. Kitâbun (un livre) donne kitâbî (mon livre) et kitâbuhu (son livre). De même baytuhu (sa maison), wâliduhu (son père), maktabuhu (son bureau), kursiyyuhu (sa chaise). Au féminin, le tâʾ s'ajoute avant le suffixe : wâlidatuhu (sa mère), ʿammatuhu (sa tante), ibnatuhu (sa fille). Jadduhu veut dire son grand-père. La forme pour « sa grand-mère » sera vue plus tard."
+    },
+    {
+     "type": "p",
+     "text": "ʿAmm désigne l'oncle paternel et ʿamma la tante paternelle. Khâl désigne l'oncle maternel. L'enseignant note qu'au Maghreb on dit souvent ʿammî ou khâlî, par respect, à des hommes qui ne sont pas vraiment des oncles, et se demande si cette habitude reste chez les jeunes."
+    },
+    {
+     "type": "p",
+     "text": "Avec ibn, la hamza est une hamzat waṣl : on lie et l'on dit wa hâdhâ bnuhu."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant demande de savoir traduire ce texte dans les deux sens. Par exemple, « c'est sa fille, elle s'appelle Umm Kulthûm » se dit هَذِهِ ابْنَتُهُ أُمُّ كُلْثُومٍ, et « c'est son fils Ibrâhîm » se dit هَذَا ابْنُهُ إِبْرَاهِيمُ. Le prochain dialogue sera le troisième du manuel (al-ḥiwâr ath-thâlith)."
+    }
+   ]
+  }
+ ],
+ "examples": [],
+ "vocabulary": [
+  {
+   "term": "usra",
+   "ar": "أُسْرَةٌ",
+   "fr": "famille"
+  },
+  {
+   "term": "ṣûra",
+   "ar": "صُورَةٌ",
+   "fr": "photo, image"
+  },
+  {
+   "term": "wâlid",
+   "ar": "وَالِدٌ",
+   "fr": "père"
+  },
+  {
+   "term": "wâlida",
+   "ar": "وَالِدَةٌ",
+   "fr": "mère"
+  },
+  {
+   "term": "akh, ukht",
+   "ar": "أَخٌ، أُخْتٌ",
+   "fr": "frère, sœur"
+  },
+  {
+   "term": "jadd, jadda",
+   "ar": "جَدٌّ، جَدَّةٌ",
+   "fr": "grand-père, grand-mère"
+  },
+  {
+   "term": "ʿamm, ʿamma",
+   "ar": "عَمٌّ، عَمَّةٌ",
+   "fr": "oncle et tante paternels"
+  },
+  {
+   "term": "khâl",
+   "ar": "خَالٌ",
+   "fr": "oncle maternel"
+  },
+  {
+   "term": "ibn, ibna",
+   "ar": "اِبْنٌ، اِبْنَةٌ",
+   "fr": "fils, fille"
+  },
+  {
+   "term": "muʿallima",
+   "ar": "مُعَلِّمَةٌ",
+   "fr": "enseignante"
+  },
+  {
+   "term": "shajara",
+   "ar": "شَجَرَةٌ",
+   "fr": "arbre"
+  },
+  {
+   "term": "rasûl",
+   "ar": "رَسُولٌ",
+   "fr": "messager, envoyé"
+  },
+  {
+   "term": "naʿam",
+   "ar": "نَعَمْ",
+   "fr": "oui"
+  },
+  {
+   "term": "ʿabd",
+   "ar": "عَبْدٌ",
+   "fr": "serviteur, esclave"
+  }
+ ],
+ "keyPoints": [
+  "Le suffixe -î veut dire « mon, ma » et le suffixe -hu « son, sa » : wâlidî, wâliduhu.",
+  "Pour le féminin, on ajoute le tâʾ avant le suffixe : wâlidatî, wâlidatuhu, ʿammatuhu.",
+  "Ṣûra (photo, avec ṣâd) n'est pas sûra (sourate, avec sîn).",
+  "Mâ shâʾa Llâh et in shâʾa Llâh se prononcent avec une hamza.",
+  "Wâlid (père, voyelle longue) se distingue de walad (enfant)."
+ ],
+ "cards": [
+  {
+   "term": "ʿabd",
+   "ar": "عَبْدٌ",
+   "fr": "serviteur, esclave"
+  },
+  {
+   "term": "shajara",
+   "ar": "شَجَرَةٌ",
+   "fr": "arbre"
+  },
+  {
+   "term": "naʿam",
+   "ar": "نَعَمْ",
+   "fr": "oui"
+  },
+  {
+   "term": "ʿamm, ʿamma",
+   "ar": "عَمٌّ، عَمَّةٌ",
+   "fr": "oncle et tante paternels"
+  },
+  {
+   "term": "rasûl",
+   "ar": "رَسُولٌ",
+   "fr": "messager, envoyé"
+  },
+  {
+   "term": "muʿallima",
+   "ar": "مُعَلِّمَةٌ",
+   "fr": "enseignante"
+  },
+  {
+   "term": "usra",
+   "ar": "أُسْرَةٌ",
+   "fr": "famille"
+  },
+  {
+   "term": "akh",
+   "ar": "أَخٌ",
+   "fr": "frère"
+  },
+  {
+   "term": "khâl",
+   "ar": "خَالٌ",
+   "fr": "oncle maternel"
+  },
+  {
+   "term": "jadd",
+   "ar": "جَدٌّ",
+   "fr": "grand-père"
+  },
+  {
+   "term": "ibn",
+   "ar": "اِبْنٌ",
+   "fr": "fils"
+  },
+  {
+   "term": "ṣûra",
+   "ar": "صُورَةٌ",
+   "fr": "photo, image"
+  },
+  {
+   "term": "ukht",
+   "ar": "أُخْتٌ",
+   "fr": "sœur"
+  },
+  {
+   "term": "wâlid",
+   "ar": "وَالِدٌ",
+   "fr": "père"
+  },
+  {
+   "term": "ibna",
+   "ar": "اِبْنَةٌ",
+   "fr": "fille"
+  },
+  {
+   "term": "wâlida",
+   "ar": "وَالِدَةٌ",
+   "fr": "mère"
+  },
+  {
+   "term": "jadda",
+   "ar": "جَدَّةٌ",
+   "fr": "grand-mère"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "خَالٌ",
+   "choices": [
+    "oncle maternel",
+    "enseignante",
+    "grand-père",
+    "fille"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "أُخْتٌ",
+   "choices": [
+    "enseignante",
+    "sœur",
+    "frère",
+    "oncle maternel"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "عَمٌّ، عَمَّةٌ",
+   "choices": [
+    "oncle et tante paternels",
+    "fille",
+    "oui",
+    "frère"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "جَدَّةٌ",
+   "choices": [
+    "oncle maternel",
+    "sœur",
+    "grand-mère",
+    "fille"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "عَبْدٌ",
+   "choices": [
+    "sœur",
+    "mère",
+    "oncle maternel",
+    "serviteur, esclave"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "oui",
+   "choices": [
+    "جَدَّةٌ",
+    "رَسُولٌ",
+    "اِبْنٌ",
+    "نَعَمْ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "fille",
+   "choices": [
+    "اِبْنَةٌ",
+    "شَجَرَةٌ",
+    "اِبْنٌ",
+    "عَبْدٌ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "photo, image",
+   "choices": [
+    "عَبْدٌ",
+    "نَعَمْ",
+    "جَدَّةٌ",
+    "صُورَةٌ"
+   ],
+   "answer": 3
+  }
+ ]
+}

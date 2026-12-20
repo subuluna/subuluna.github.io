@@ -1,0 +1,834 @@
+{
+ "n": 42,
+ "slug": "cours-16-le-pluriel-des-non-doues-de-raison",
+ "title": "Cours 16 : le pluriel des non doués de raison",
+ "summary": "Cette leçon 16 du tome 1 de Médine pose une règle propre à l'arabe : le pluriel des êtres non doués de raison (objets, animaux) est traité comme un féminin singulier. On le désigne donc par hâdhihi ou tilka, et on le reprend par hiya. L'enseignant applique la règle dans le texte et quatre exercices, puis récapitule tous les démonstratifs.",
+ "sections": [
+  {
+   "title": "Révision : le pluriel masculin et féminin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant fait traduire quelques phrases pour revoir la différence entre le masculin et le féminin, au singulier et au pluriel."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "« Nous sommes les filles du cheikh ʿAbbâs » : نَحْنُ بَنَاتُ الشَّيْخِ عَبَّاسٍ. Naḥnu sert pour les hommes comme pour les femmes.",
+      "« Quand est-elle partie ? » : مَتَى ذَهَبَتْ؟ Le tâʾ final marque le féminin. Pour un homme : مَتَى ذَهَبَ؟",
+      "« Comment allez-vous ? » à un groupe d'hommes : كَيْفَ حَالُكُمْ؟ Le pronom attaché kum renvoie à antum. À un groupe de femmes : كَيْفَ حَالُكُنَّ؟ avec un nûn portant chadda et fatha.",
+      "« Êtes-vous partis à l'école ? » : أَذَهَبْتُمْ إِلَى الْمَدْرَسَةِ؟ La phrase commence par a, la particule d'interrogation (istifhâm). À un groupe de femmes : أَذَهَبْتُنَّ إِلَى الْمَدْرَسَةِ؟",
+      "« Où est votre maison, ô frères ? » : أَيْنَ بَيْتُكُمْ يَا إِخْوَانُ؟ Au féminin : أَيْنَ بَيْتُكُنَّ يَا أَخَوَاتُ؟"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle au passage le verbe dhahaba (il est parti), adhhabu (je pars), tadhhabu (tu pars)."
+    }
+   ]
+  },
+  {
+   "title": "La règle : le pluriel des non doués de raison",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le pluriel des êtres non doués de raison est considéré en arabe comme un féminin singulier. Tous les accords se font donc au féminin singulier. Cela concerne les objets (livres, maisons, voitures) et aussi les animaux."
+    },
+    {
+     "type": "p",
+     "text": "Pour un seul objet, on suit le genre du mot : هَذَا كِتَابٌ (kitâb est masculin), هَذِهِ سَيَّارَةٌ (sayyâra est féminin). Mais au pluriel, quel que soit le genre du singulier, on utilise le démonstratif du féminin singulier :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "هَذِهِ كُتُبٌ, ce sont des livres.",
+      "هَذِهِ سَيَّارَاتٌ, ce sont des voitures.",
+      "هَذِهِ بُيُوتٌ, ce sont des maisons, alors que bayt est masculin."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Proximité et éloignement",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Démonstratif",
+      "Emploi"
+     ],
+     "rows": [
+      [
+       "هَذَا hâdhâ",
+       "proche, masculin singulier"
+      ],
+      [
+       "ذَلِكَ dhâlika",
+       "éloigné, masculin singulier"
+      ],
+      [
+       "هَذِهِ hâdhihi",
+       "proche, féminin singulier, et pluriel proche des non doués de raison"
+      ],
+      [
+       "تِلْكَ tilka",
+       "éloigné, féminin singulier, et pluriel éloigné des non doués de raison"
+      ],
+      [
+       "هَؤُلَاءِ hâʾulâʾi",
+       "proche, pluriel des doués de raison, masculin et féminin"
+      ],
+      [
+       "أُولَئِكَ ulâʾika",
+       "éloigné, pluriel des doués de raison, masculin et féminin"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ainsi, des livres proches se désignent par هَذِهِ كُتُبٌ, et des livres éloignés par تِلْكَ الْكُتُبُ. Le pronom personnel suit la même règle : pour reprendre un pluriel d'objets, on dit hiya (elle) et non hum."
+    }
+   ]
+  },
+  {
+   "title": "Le texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Le professeur",
+       "لِمَنْ هَذِهِ الْأَقْلَامُ يَا مُحَمَّدُ؟",
+       "liman hâdhihi l-aqlâmu yâ Muḥammad ?",
+       "À qui sont ces stylos, ô Muḥammad ?"
+      ],
+      [
+       "Muḥammad",
+       "هِيَ لِي يَا أُسْتَاذُ.",
+       "hiya lî yâ ustâdh.",
+       "Ils sont à moi, professeur."
+      ],
+      [
+       "Le professeur",
+       "هِيَ جَمِيلَةٌ جِدًّا.",
+       "hiya jamîlatun jiddan.",
+       "Ils sont très beaux."
+      ],
+      [
+       "Le professeur",
+       "وَهَذِهِ الْكُتُبُ الْجَدِيدَةُ، أَهِيَ لَكَ؟",
+       "wa hâdhihi l-kutubu l-jadîda, a-hiya laka ?",
+       "Et ces nouveaux livres, sont-ils à toi ?"
+      ],
+      [
+       "Muḥammad",
+       "لَا، هِيَ لِحَامِدٍ.",
+       "lâ, hiya li-Ḥâmidin.",
+       "Non, ils sont à Ḥâmid."
+      ],
+      [
+       "Le professeur",
+       "أَيْنَ دَفَاتِرُكُمْ يَا إِخْوَانُ؟",
+       "ayna dafâtirukum yâ ikhwân ?",
+       "Où sont vos cahiers, ô frères ?"
+      ],
+      [
+       "ʿAlî",
+       "هِيَ هُنَا عَلَى هَذَا الْمَكْتَبِ.",
+       "hiya hunâ ʿalâ hâdhâ l-maktab.",
+       "Ils sont ici, sur ce bureau."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données dans le cours :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Liman signifie « à qui ». La particule li marque l'appartenance.",
+      "Aqlâm est le pluriel de qalam (crayon ou stylo). C'est un pluriel de non doués de raison, d'où hâdhihi et hiya. S'ils étaient loin, on dirait tilka.",
+      "Dans a-hiya laka, l'interrogation est portée par le a initial.",
+      "Li est un ḥarf jarr. Il fait passer la terminaison de un à in : Ḥâmidun devient li-Ḥâmidin.",
+      "Dafâtir est le pluriel de daftar (cahier). Kutub est le pluriel de kitâb (livre). Pour un groupe de femmes, on dirait ayna dafâtirukunna ?",
+      "Hunâ signifie « ici ». ʿAlâ (sur) est un ḥarf jarr, d'où al-maktabi."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercices",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "Exercice 1 : observer le passage au pluriel",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "هَذَا طَالِبٌ جَدِيدٌ، هُوَ مِنْ بَلْجِيكَا",
+       "هَؤُلَاءِ طُلَّابٌ جُدُدٌ، هُمْ مِنْ بَلْجِيكَا"
+      ],
+      [
+       "هَذَا كِتَابٌ جَدِيدٌ، هُوَ مِنْ بَلْجِيكَا",
+       "هَذِهِ كُتُبٌ جَدِيدَةٌ، هِيَ مِنْ بَلْجِيكَا"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour des étudiants, doués de raison, on passe à hâʾulâʾi et hum. Pour des livres, on passe à hâdhihi, jadîda et hiya, comme pour un féminin singulier."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : mettre le mubtadaʾ au pluriel",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exemple est هَذَا بَيْتٌ → هَذِهِ بُيُوتٌ. Réponses données dans le cours :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "هَذَا نَجْمٌ",
+       "هَذِهِ نُجُومٌ",
+       "étoile"
+      ],
+      [
+       "هَذَا دَرْسٌ",
+       "هَذِهِ دُرُوسٌ",
+       "cours, leçon"
+      ],
+      [
+       "هَذَا قَلَمٌ",
+       "هَذِهِ أَقْلَامٌ",
+       "stylo"
+      ],
+      [
+       "هَذَا بَابٌ",
+       "هَذِهِ أَبْوَابٌ",
+       "porte"
+      ],
+      [
+       "هَذَا نَهْرٌ",
+       "هَذِهِ أَنْهَارٌ",
+       "fleuve, rivière"
+      ],
+      [
+       "هَذَا جَبَلٌ",
+       "هَذِهِ جِبَالٌ",
+       "montagne"
+      ],
+      [
+       "هَذَا كَلْبٌ",
+       "هَذِهِ كِلَابٌ",
+       "chien"
+      ],
+      [
+       "هَذَا بَحْرٌ",
+       "هَذِهِ بِحَارٌ",
+       "mer"
+      ],
+      [
+       "هَذَا كِتَابٌ",
+       "هَذِهِ كُتُبٌ",
+       "livre"
+      ],
+      [
+       "هَذَا حِمَارٌ",
+       "هَذِهِ حَمِيرٌ",
+       "âne"
+      ],
+      [
+       "هَذَا سَرِيرٌ",
+       "هَذِهِ سُرُرٌ",
+       "lit"
+      ],
+      [
+       "هَذَا دَفْتَرٌ",
+       "هَذِهِ دَفَاتِرُ",
+       "cahier"
+      ],
+      [
+       "هَذَا فُنْدُقٌ",
+       "هَذِهِ فَنَادِقُ",
+       "hôtel"
+      ],
+      [
+       "هَذَا مَكْتَبٌ",
+       "هَذِهِ مَكَاتِبُ",
+       "bureau"
+      ],
+      [
+       "هَذِهِ سَاعَةٌ",
+       "هَذِهِ سَاعَاتٌ",
+       "montre"
+      ],
+      [
+       "هَذِهِ سَيَّارَةٌ",
+       "هَذِهِ سَيَّارَاتٌ",
+       "voiture"
+      ],
+      [
+       "هَذِهِ طَائِرَةٌ",
+       "هَذِهِ طَائِرَاتٌ",
+       "avion"
+      ],
+      [
+       "ذَلِكَ نَجْمٌ",
+       "تِلْكَ نُجُومٌ",
+       "étoile (éloignée)"
+      ],
+      [
+       "تِلْكَ سَيَّارَةٌ",
+       "تِلْكَ سَيَّارَاتٌ",
+       "voiture (éloignée)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dafâtiru, fanâdiqu et makâtibu ne prennent pas de tanwîn. Ils sont mamnûʿ min aṣ-ṣarf (diptotes) parce qu'ils suivent le schème fa'âʿilu. L'enseignant y reviendra."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : le démonstratif de proximité",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Réponse"
+     ],
+     "rows": [
+      [
+       "رَجُلٌ",
+       "هَذَا رَجُلٌ"
+      ],
+      [
+       "رِجَالٌ",
+       "هَؤُلَاءِ رِجَالٌ"
+      ],
+      [
+       "كَلْبٌ",
+       "هَذَا كَلْبٌ"
+      ],
+      [
+       "كِلَابٌ",
+       "هَذِهِ كِلَابٌ"
+      ],
+      [
+       "دُرُوسٌ",
+       "هَذِهِ دُرُوسٌ"
+      ],
+      [
+       "مُدَرِّسُونَ",
+       "هَؤُلَاءِ مُدَرِّسُونَ"
+      ],
+      [
+       "أَخَوَاتٌ",
+       "هَؤُلَاءِ أَخَوَاتِي (ce sont mes sœurs)"
+      ],
+      [
+       "أَقْلَامٌ",
+       "هَذِهِ أَقْلَامٌ"
+      ],
+      [
+       "كِتَابٌ",
+       "هَذَا كِتَابٌ"
+      ],
+      [
+       "سَيَّارَاتٌ",
+       "هَذِهِ سَيَّارَاتٌ"
+      ],
+      [
+       "سَيَّارَةٌ",
+       "هَذِهِ سَيَّارَةٌ"
+      ],
+      [
+       "كُتُبٌ",
+       "هَذِهِ كُتُبٌ"
+      ],
+      [
+       "حَمِيرٌ",
+       "هَذِهِ حَمِيرٌ"
+      ],
+      [
+       "عَيْنٌ",
+       "هَذِهِ عَيْنٌ (l'œil est féminin en arabe)"
+      ],
+      [
+       "طَبِيبَةٌ",
+       "هَذِهِ طَبِيبَةٌ (une femme médecin)"
+      ],
+      [
+       "طَبِيبَاتٌ",
+       "هَؤُلَاءِ طَبِيبَاتٌ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Un groupe de femmes, doué de raison, se désigne comme un groupe d'hommes, par hâʾulâʾi."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : le démonstratif d'éloignement",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Réponse"
+     ],
+     "rows": [
+      [
+       "طَالِبٌ",
+       "ذَلِكَ طَالِبٌ"
+      ],
+      [
+       "طُلَّابٌ",
+       "أُولَئِكَ طُلَّابٌ"
+      ],
+      [
+       "نَجْمٌ",
+       "ذَلِكَ نَجْمٌ"
+      ],
+      [
+       "نُجُومٌ",
+       "تِلْكَ نُجُومٌ"
+      ],
+      [
+       "بِنْتٌ",
+       "تِلْكَ بِنْتٌ (pour un garçon : ذَلِكَ)"
+      ],
+      [
+       "بَنَاتٌ",
+       "أُولَئِكَ بَنَاتٌ"
+      ],
+      [
+       "دَرَّاجَاتٌ",
+       "تِلْكَ دَرَّاجَاتٌ"
+      ],
+      [
+       "سَرِيرٌ",
+       "ذَلِكَ سَرِيرٌ"
+      ],
+      [
+       "سُرُرٌ",
+       "تِلْكَ سُرُرٌ"
+      ],
+      [
+       "دَجَاجَاتٌ",
+       "تِلْكَ دَجَاجَاتٌ"
+      ],
+      [
+       "مُدَرِّسَةٌ",
+       "تِلْكَ مُدَرِّسَةٌ"
+      ],
+      [
+       "مُدَرِّسَاتٌ",
+       "أُولَئِكَ مُدَرِّسَاتٌ"
+      ],
+      [
+       "حَاجٌّ",
+       "ذَلِكَ حَاجٌّ"
+      ],
+      [
+       "حُجَّاجٌ",
+       "أُولَئِكَ حُجَّاجٌ (proches : هَؤُلَاءِ حُجَّاجٌ)"
+      ],
+      [
+       "مَسْجِدٌ",
+       "ذَلِكَ مَسْجِدٌ (masjid est masculin)"
+      ],
+      [
+       "سَيَّارَاتٌ",
+       "تِلْكَ سَيَّارَاتٌ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Hâʾulâʾi et ulâʾika ne s'emploient que pour les doués de raison. Pour un pluriel de non doués de raison, on emploie hâdhihi s'il est proche et tilka s'il est loin."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant conseille de garder près de soi le tableau récapitulatif des démonstratifs du livre et de le réviser souvent."
+    }
+   ]
+  },
+  {
+   "title": "Versets et paroles cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Source",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ",
+       "Expression coranique récurrente, citée sans référence (par exemple Coran 2:25)",
+       "Sous lesquels coulent des rivières, évoqué pour illustrer le mot anhâr"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "هَذِهِ كُتُبٌ",
+   "tr": "hâdhihi kutubun",
+   "fr": "Ce sont des livres"
+  },
+  {
+   "ar": "تِلْكَ الْكُتُبُ",
+   "tr": "tilka l-kutubu",
+   "fr": "Ces livres-là (éloignés)"
+  },
+  {
+   "ar": "هِيَ لِي",
+   "tr": "hiya lî",
+   "fr": "Ils sont à moi"
+  },
+  {
+   "ar": "بِلْجِيكَا",
+   "tr": "Biljîkâ",
+   "fr": "Belgique"
+  },
+  {
+   "ar": "طَائِرَةٌ / طَائِرَاتٌ",
+   "tr": "ṭâʾiratun / ṭâʾirâtun",
+   "fr": "avion / avions"
+  },
+  {
+   "ar": "جَبَلٌ / جِبَالٌ",
+   "tr": "jabalun / jibâlun",
+   "fr": "montagne / montagnes"
+  },
+  {
+   "ar": "فُنْدُقٌ / فَنَادِقُ",
+   "tr": "funduqun / fanâdiqu",
+   "fr": "hôtel / hôtels"
+  },
+  {
+   "ar": "بَحْرٌ / بِحَارٌ",
+   "tr": "baḥrun / biḥârun",
+   "fr": "mer / mers"
+  },
+  {
+   "ar": "نَهْرٌ / أَنْهَارٌ",
+   "tr": "nahrun / anhârun",
+   "fr": "fleuve ou rivière / fleuves ou rivières"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ghayr al-ʿâqil",
+   "ar": "غَيْر الْعَاقِل",
+   "fr": "non doué de raison (objets, animaux)"
+  },
+  {
+   "term": "ism al-ishâra",
+   "ar": "اِسْم الْإِشَارَة",
+   "fr": "démonstratif"
+  },
+  {
+   "term": "hâdhihi / tilka",
+   "ar": "هَذِهِ / تِلْكَ",
+   "fr": "celle-ci / celle-là, et pluriel des non doués de raison"
+  },
+  {
+   "term": "hâʾulâʾi / ulâʾika",
+   "ar": "هَؤُلَاءِ / أُولَئِكَ",
+   "fr": "ceux-ci / ceux-là (doués de raison)"
+  },
+  {
+   "term": "mubtadaʾ",
+   "ar": "مُبْتَدَأ",
+   "fr": "nom qui commence la phrase nominale"
+  },
+  {
+   "term": "ḥarf jarr",
+   "ar": "حَرْف جَرّ",
+   "fr": "préposition qui entraîne la kasra"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوع مِنَ الصَّرْف",
+   "fr": "nom qui ne prend pas de tanwîn (diptote)"
+  },
+  {
+   "term": "daftar / dafâtir",
+   "ar": "دَفْتَر / دَفَاتِر",
+   "fr": "cahier / cahiers"
+  }
+ ],
+ "keyPoints": [
+  "Le pluriel des non doués de raison se traite comme un féminin singulier.",
+  "Des objets proches se désignent par hâdhihi, des objets éloignés par tilka, et on les reprend par hiya.",
+  "Hâʾulâʾi et ulâʾika servent seulement pour les doués de raison, au masculin comme au féminin.",
+  "Les adjectifs qui qualifient un pluriel de non doués de raison prennent le féminin singulier : kutubun jadîdatun.",
+  "Les pluriels sur le schème de dafâtiru et fanâdiqu ne prennent pas de tanwîn."
+ ],
+ "cards": [
+  {
+   "term": "funduqun / fanâdiqu",
+   "ar": "فُنْدُقٌ / فَنَادِقُ",
+   "fr": "hôtel / hôtels"
+  },
+  {
+   "term": "mubtadaʾ",
+   "ar": "مُبْتَدَأ",
+   "fr": "nom qui commence la phrase nominale"
+  },
+  {
+   "term": "hâdhihi kutubun",
+   "ar": "هَذِهِ كُتُبٌ",
+   "fr": "Ce sont des livres"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوع مِنَ الصَّرْف",
+   "fr": "nom qui ne prend pas de tanwîn (diptote)"
+  },
+  {
+   "term": "hâʾulâʾi",
+   "ar": "هَؤُلَاءِ",
+   "fr": "ceux-ci"
+  },
+  {
+   "term": "ghayr al-ʿâqil",
+   "ar": "غَيْر الْعَاقِل",
+   "fr": "non doué de raison (objets, animaux)"
+  },
+  {
+   "term": "tilka l-kutubu",
+   "ar": "تِلْكَ الْكُتُبُ",
+   "fr": "Ces livres-là (éloignés)"
+  },
+  {
+   "term": "daftar",
+   "ar": "دَفْتَر",
+   "fr": "cahier"
+  },
+  {
+   "term": "dafâtir",
+   "ar": "دَفَاتِر",
+   "fr": "cahiers"
+  },
+  {
+   "term": "ism al-ishâra",
+   "ar": "اِسْم الْإِشَارَة",
+   "fr": "démonstratif"
+  },
+  {
+   "term": "hâdhihi",
+   "ar": "هَذِهِ",
+   "fr": "celle-ci"
+  },
+  {
+   "term": "jabalun / jibâlun",
+   "ar": "جَبَلٌ / جِبَالٌ",
+   "fr": "montagne / montagnes"
+  },
+  {
+   "term": "ṭâʾiratun / ṭâʾirâtun",
+   "ar": "طَائِرَةٌ / طَائِرَاتٌ",
+   "fr": "avion / avions"
+  },
+  {
+   "term": "tilka",
+   "ar": "تِلْكَ",
+   "fr": "celle-là, et pluriel des non doués de raison"
+  },
+  {
+   "term": "ḥarf jarr",
+   "ar": "حَرْف جَرّ",
+   "fr": "préposition qui entraîne la kasra"
+  },
+  {
+   "term": "nahrun / anhârun",
+   "ar": "نَهْرٌ / أَنْهَارٌ",
+   "fr": "fleuve ou rivière / fleuves ou rivières"
+  },
+  {
+   "term": "ulâʾika",
+   "ar": "أُولَئِكَ",
+   "fr": "ceux-là (doués de raison)"
+  },
+  {
+   "term": "baḥrun / biḥârun",
+   "ar": "بَحْرٌ / بِحَارٌ",
+   "fr": "mer / mers"
+  },
+  {
+   "term": "hiya lî",
+   "ar": "هِيَ لِي",
+   "fr": "Ils sont à moi"
+  },
+  {
+   "term": "Biljîkâ",
+   "ar": "بِلْجِيكَا",
+   "fr": "Belgique"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "فُنْدُقٌ / فَنَادِقُ",
+   "choices": [
+    "hôtel / hôtels",
+    "mer / mers",
+    "démonstratif",
+    "fleuve ou rivière / fleuves ou rivières"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُبْتَدَأ",
+   "choices": [
+    "celle-là, et pluriel des non doués de raison",
+    "nom qui commence la phrase nominale",
+    "cahiers",
+    "cahier"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "أُولَئِكَ",
+   "choices": [
+    "cahiers",
+    "ceux-là (doués de raison)",
+    "nom qui commence la phrase nominale",
+    "Belgique"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "بِلْجِيكَا",
+   "choices": [
+    "celle-ci",
+    "ceux-là (doués de raison)",
+    "cahier",
+    "Belgique"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "تِلْكَ الْكُتُبُ",
+   "choices": [
+    "Ces livres-là (éloignés)",
+    "avion / avions",
+    "montagne / montagnes",
+    "fleuve ou rivière / fleuves ou rivières"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "hôtel / hôtels",
+   "choices": [
+    "نَهْرٌ / أَنْهَارٌ",
+    "فُنْدُقٌ / فَنَادِقُ",
+    "اِسْم الْإِشَارَة",
+    "تِلْكَ الْكُتُبُ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "ceux-là (doués de raison)",
+   "choices": [
+    "دَفْتَر",
+    "هَذِهِ",
+    "أُولَئِكَ",
+    "دَفَاتِر"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "nom qui ne prend pas de tanwîn (diptote)",
+   "choices": [
+    "حَرْف جَرّ",
+    "بَحْرٌ / بِحَارٌ",
+    "مَمْنُوع مِنَ الصَّرْف",
+    "هِيَ لِي"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "baḥrun / biḥârun",
+   "choices": [
+    "هِيَ لِي",
+    "جَبَلٌ / جِبَالٌ",
+    "بَحْرٌ / بِحَارٌ",
+    "نَهْرٌ / أَنْهَارٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "tilka l-kutubu",
+   "choices": [
+    "هَذِهِ كُتُبٌ",
+    "تِلْكَ الْكُتُبُ",
+    "بَحْرٌ / بِحَارٌ",
+    "فُنْدُقٌ / فَنَادِقُ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "funduqun / fanâdiqu",
+   "choices": [
+    "طَائِرَةٌ / طَائِرَاتٌ",
+    "فُنْدُقٌ / فَنَادِقُ",
+    "هِيَ لِي",
+    "بَحْرٌ / بِحَارٌ"
+   ],
+   "answer": 1
+  }
+ ]
+}

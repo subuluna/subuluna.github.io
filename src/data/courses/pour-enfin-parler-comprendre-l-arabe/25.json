@@ -1,0 +1,597 @@
+{
+ "n": 25,
+ "slug": "cours-10-3-3-les-pronoms-personnels",
+ "title": "Cours 10 (3/3) : les pronoms personnels",
+ "summary": "Cette dernière partie de la leçon 10 étudie maʿa (avec) et les pronoms qu'on y attache, puis deux des « six noms » (al-asmâʾ as-sitta), abun et aḫun, qui prennent un wâw quand ils sont annexés : abûka, aḫûhu. Elle rappelle ensuite les mots interdits de tanwîn et ajoute une nouvelle catégorie, les prénoms masculins qui finissent par une tâʾ marbûṭa, comme Ḥamza ou Usâma.",
+ "sections": [
+  {
+   "title": "Exercice 7 : maʿa, avec",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exercice est surtout de lecture et d'analyse. Les phrases commencent par le verbe. Le mot qui suit maʿa prend la kasra, ou le tanwîn « in » si le mot est indéfini."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction et remarque"
+     ],
+     "rows": [
+      [
+       "ḫaraja Ḥâmidun maʿa Ḫâlidin",
+       "Ḥâmid est sorti avec Ḫâlid"
+      ],
+      [
+       "ḏahaba ṭ-ṭabîbu maʿa l-muhandisi",
+       "Le médecin est parti avec l'ingénieur. aṭ-ṭabîb est le sujet, il prend une ḍamma normale."
+      ],
+      [
+       "jalasa l-mudarrisu maʿa l-mudîri",
+       "L'enseignant s'est assis avec le directeur"
+      ],
+      [
+       "man maʿaka yâ ʿAliyy ? maʿî zamîlî",
+       "Qui est avec toi, ô ʿAlî ? Mon camarade est avec moi. maʿa + -ka, « avec toi », maʿa + -î, « avec moi »."
+      ],
+      [
+       "Âminatu maʿahâ zawjuhâ",
+       "Âmina, son époux est avec elle"
+      ],
+      [
+       "ḫaraja abî mina l-bayti. man ḫaraja maʿahu ? ḫaraja maʿahu ʿammî",
+       "Mon père est sorti de la maison. Qui est sorti avec lui ? Mon oncle est sorti avec lui."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant regroupe les mots après lesquels le nom prend la kasra : les prépositions (ḥurûf al-jarr) ilâ, fî, ʿalâ, min, mais aussi taḥta (sous), ḫalfa (derrière), amâma (devant) et maʿa (avec)."
+    }
+   ]
+  },
+  {
+   "title": "Les six noms : abun et aḫun",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre parle d'un groupe de noms appelés al-asmâʾ as-sitta, « les six noms ». Cette leçon n'en voit que deux, abun (père) et aḫun (frère). Les autres viendront dans le tome 3. L'enseignant estime qu'il n'est pas nécessaire d'entrer dans les détails : la règle viendra naturellement avec la pratique."
+    },
+    {
+     "type": "p",
+     "text": "La règle du livre : quand ces noms sont annexés, un wâw apparaît à leur fin, sauf avec le pronom -î, où le wâw disparaît. Les Arabes prononçaient ainsi."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Ton",
+      "Son (à lui)",
+      "Son (à elle)",
+      "Mon"
+     ],
+     "rows": [
+      [
+       "baytun, maison",
+       "baytuka",
+       "baytuhu",
+       "baytuhâ",
+       "baytî"
+      ],
+      [
+       "abun, père",
+       "abûka",
+       "abûhu",
+       "abûhâ",
+       "abî"
+      ],
+      [
+       "aḫun, frère",
+       "aḫûka",
+       "aḫûhu",
+       "aḫûhâ",
+       "aḫî"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "À force de le dire, cela deviendra mécanique."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 8 : lire et analyser",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Traduction et remarque"
+     ],
+     "rows": [
+      [
+       "abî wa-ummî fî l-bayti",
+       "Mon père et ma mère sont à la maison. Le -î de abî et de ummî signifie « mon, ma ». Dans fî l-bayti, il n'y a pas de yâʾ, seulement une kasra due à fî. À l'arrêt, on peut dire « fî l-bayt »."
+      ],
+      [
+       "ayna abûka yâ Ḥâmidu ? ḏahaba ilâ s-sûqi",
+       "Où est ton père, ô Ḥâmid ? Il est parti au marché."
+      ],
+      [
+       "a-aḫûka ṭabîbun ? lâ, huwa mudarrisun",
+       "Ton frère est-il médecin ? Non, il est enseignant."
+      ],
+      [
+       "Zaynabu fî r-Riyâḍi, wa-aḫûhâ fî ṭ-Ṭâʾifi, wa-abûhâ fî l-madînati l-munawwarati",
+       "Zaynab est à Riyad, son frère à Taïf et son père à Médine."
+      ],
+      [
+       "hâḏâ ṭ-ṭâlibu abûhu wazîrun wa-aḫûhu tâjirun kabîrun",
+       "Le père de cet étudiant est ministre et son frère est un grand commerçant. kabîr suit tâjir en genre et en terminaison."
+      ],
+      [
+       "ḏahaba aḫî ilâ l-madrasati wa-ḏahaba abî ilâ l-jâmiʿati",
+       "Mon frère est allé à l'école et mon père est allé à l'université."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "En analysant ainsi, on apprend à lire sans voyelles."
+    }
+   ]
+  },
+  {
+   "title": "Les mots interdits de tanwîn",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Certains mots ne prennent pas le tanwîn : ils finissent par « u » au lieu de « un »."
+    },
+    {
+     "type": "p",
+     "text": "La première catégorie vue est celle des adjectifs qui finissent par alif et nûn : ġaḍbânu (en colère), ʿaṭšânu (assoiffé), jawʿânu (affamé), kaslânu (paresseux)."
+    },
+    {
+     "type": "p",
+     "text": "La nouvelle catégorie, importante, est celle du nom propre (ʿalam) masculin (muḏakkar) qui finit par une tâʾ marbûṭa. La tâʾ marbûṭa est la marque du féminin, mais pas toujours : beaucoup de prénoms masculins finissent par elle, comme Ḥamza ou Ṭalḥa. Le nom reste masculin, mais il est interdit de tanwîn. On dit Ḥamzatu et non Ḥamzatun."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 9 : comparer les prénoms",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Prénoms avec tanwîn",
+      "Prénoms masculins en tâʾ marbûṭa, sans tanwîn"
+     ],
+     "rows": [
+      [
+       "Muḥammadun, Ḫâlidun, Ḥâmidun, ʿAbbâsun, Maḥmûdun",
+       "Ḥamzatu, Ṭalḥatu, Usâmatu, Muʿâwiyatu, ʿIkrimatu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 10 : lire les noms et préciser leur terminaison",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est iqraʾ al-asmâʾa l-âtiyata wa-ḍbiṭ awâḫirahâ, « lis les noms suivants et précise leur terminaison ». Les noms sont Ḫâlid, Ḥamza, ʿAmmâr, Anas, Muʿâwiya, Ḥâmid, Usâma, ʿIkrima, ʿAbbâs, Muḥammad et Ṭalḥa. On dit Ḫâlidun et Muḥammadun, mais Ḥamzatu, Usâmatu ou Ṭalḥatu."
+    },
+    {
+     "type": "p",
+     "text": "Quand on s'arrête sur un mot qui finit par une tâʾ marbûṭa, on ne prononce pas la voyelle et la tâʾ se prononce « h ». Ḥamzatu devient « Ḥamzah » à l'arrêt, ṣalâtun devient « ṣalâh ». C'est pour cela qu'on dit à l'appel à la prière « ḥayya ʿalâ ṣ-ṣalâh » et non « ṣ-ṣalât »."
+    }
+   ]
+  },
+  {
+   "title": "Nouveau vocabulaire de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "zamîl, camarade.",
+      "zawj, époux. Selon l'enseignant, le mot désigne l'époux et l'épouse, comme dans le Coran quand Allah s'adresse à Adam.",
+      "wâḥid, un, l'unique.",
+      "fatâ, jeune garçon, adolescent. Il s'emploie aussi pour un serviteur.",
+      "maʿa, avec.",
+      "ṭifl, petit enfant. Il désigne surtout un bébé ou un nourrisson, mais s'emploie pour l'enfant tant qu'il n'a pas atteint la puberté. Ensuite on passe à fatâ.",
+      "al-Kuwayt, le Koweït. luġa, langue. aṭ-Ṭâʾif, la ville de Taïf. ar-Riyâḍ, Riyad. al-yâbâniyya, le japonais."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Les termes de grammaire de la leçon sont aḍ-ḍamâʾir al-munfaṣila (anâ, huwa…), aḍ-ḍamâʾir al-muttaṣila (-hu, -hâ, -ka, -ki, -î), al-asmâʾ as-sitta et ḥarf an-nafy (particule de négation)."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "خَرَجَ حَامِدٌ مَعَ خَالِدٍ",
+   "tr": "ḫaraja Ḥâmidun maʿa Ḫâlidin",
+   "fr": "Ḥâmid est sorti avec Ḫâlid"
+  },
+  {
+   "ar": "ذَهَبَ الطَّبِيبُ مَعَ الْمُهَنْدِسِ",
+   "tr": "ḏahaba ṭ-ṭabîbu maʿa l-muhandisi",
+   "fr": "Le médecin est parti avec l'ingénieur"
+  },
+  {
+   "ar": "جَلَسَ الْمُدَرِّسُ مَعَ الْمُدِيرِ",
+   "tr": "jalasa l-mudarrisu maʿa l-mudîri",
+   "fr": "L'enseignant s'est assis avec le directeur"
+  },
+  {
+   "ar": "مَنْ مَعَكَ يَا عَلِيُّ؟ مَعِي زَمِيلِي",
+   "tr": "man maʿaka yâ ʿAliyyu ? maʿî zamîlî",
+   "fr": "Qui est avec toi, ô ʿAlî ? Mon camarade est avec moi"
+  },
+  {
+   "ar": "آمِنَةُ مَعَهَا زَوْجُهَا",
+   "tr": "Âminatu maʿahâ zawjuhâ",
+   "fr": "Âmina, son époux est avec elle"
+  },
+  {
+   "ar": "خَرَجَ أَبِي مِنَ الْبَيْتِ. مَنْ خَرَجَ مَعَهُ؟ خَرَجَ مَعَهُ عَمِّي",
+   "tr": "ḫaraja abî mina l-bayti. man ḫaraja maʿahu ? ḫaraja maʿahu ʿammî",
+   "fr": "Mon père est sorti de la maison. Qui est sorti avec lui ? Mon oncle"
+  },
+  {
+   "ar": "أَبِي وَأُمِّي فِي الْبَيْتِ",
+   "tr": "abî wa-ummî fî l-bayti",
+   "fr": "Mon père et ma mère sont à la maison"
+  },
+  {
+   "ar": "أَيْنَ أَبُوكَ يَا حَامِدُ؟ ذَهَبَ إِلَى السُّوقِ",
+   "tr": "ayna abûka yâ Ḥâmidu ? ḏahaba ilâ s-sûqi",
+   "fr": "Où est ton père, ô Ḥâmid ? Il est parti au marché"
+  },
+  {
+   "ar": "زَيْنَبُ فِي الرِّيَاضِ، وَأَخُوهَا فِي الطَّائِفِ، وَأَبُوهَا فِي الْمَدِينَةِ الْمُنَوَّرَةِ",
+   "tr": "Zaynabu fî r-Riyâḍi, wa-aḫûhâ fî ṭ-Ṭâʾifi, wa-abûhâ fî l-madînati l-munawwarati",
+   "fr": "Zaynab est à Riyad, son frère à Taïf, son père à Médine"
+  },
+  {
+   "ar": "هَذَا الطَّالِبُ أَبُوهُ وَزِيرٌ وَأَخُوهُ تَاجِرٌ كَبِيرٌ",
+   "tr": "hâḏâ ṭ-ṭâlibu abûhu wazîrun wa-aḫûhu tâjirun kabîrun",
+   "fr": "Le père de cet étudiant est ministre et son frère un grand commerçant"
+  },
+  {
+   "ar": "ذَهَبَ أَخِي إِلَى الْمَدْرَسَةِ وَذَهَبَ أَبِي إِلَى الْجَامِعَةِ",
+   "tr": "ḏahaba aḫî ilâ l-madrasati wa-ḏahaba abî ilâ l-jâmiʿati",
+   "fr": "Mon frère est allé à l'école et mon père à l'université"
+  },
+  {
+   "ar": "حَيَّ عَلَى الصَّلَاةِ",
+   "tr": "ḥayya ʿalâ ṣ-ṣalâh",
+   "fr": "(formule de l'appel à la prière, citée pour la prononciation à l'arrêt)"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "maʿa",
+   "ar": "مَعَ",
+   "fr": "avec"
+  },
+  {
+   "term": "al-asmâʾ as-sitta",
+   "ar": "الْأَسْمَاءُ السِّتَّة",
+   "fr": "les six noms"
+  },
+  {
+   "term": "abûka, aḫûka",
+   "ar": "أَبُوكَ، أَخُوكَ",
+   "fr": "ton père, ton frère"
+  },
+  {
+   "term": "ʿamm",
+   "ar": "عَمّ",
+   "fr": "oncle (paternel)"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوعٌ مِنَ الصَّرْف",
+   "fr": "interdit de tanwîn"
+  },
+  {
+   "term": "ʿalam",
+   "ar": "عَلَم",
+   "fr": "nom propre"
+  },
+  {
+   "term": "muḏakkar",
+   "ar": "مُذَكَّر",
+   "fr": "masculin"
+  },
+  {
+   "term": "tâʾ marbûṭa",
+   "ar": "تَاء مَرْبُوطَة",
+   "fr": "tâʾ « attachée », marque du féminin"
+  },
+  {
+   "term": "ṭifl",
+   "ar": "طِفْل",
+   "fr": "petit enfant, avant la puberté"
+  },
+  {
+   "term": "fatâ",
+   "ar": "فَتًى",
+   "fr": "jeune garçon, adolescent, serviteur"
+  },
+  {
+   "term": "wâḥid",
+   "ar": "وَاحِد",
+   "fr": "un, l'unique"
+  },
+  {
+   "term": "ḥarf an-nafy",
+   "ar": "حَرْف النَّفْي",
+   "fr": "particule de négation"
+  }
+ ],
+ "keyPoints": [
+  "Après maʿa, comme après ilâ, fî, ʿalâ, min, taḥta, ḫalfa et amâma, le nom prend la kasra.",
+  "abun et aḫun prennent un wâw quand on leur attache un pronom (abûka, aḫûhu), sauf avec -î (abî, aḫî).",
+  "Les adjectifs en -ân et les prénoms masculins en tâʾ marbûṭa ne prennent pas le tanwîn : ʿaṭšânu, Ḥamzatu.",
+  "À l'arrêt, la tâʾ marbûṭa se prononce « h » : ṣalâh, Ḥamzah."
+ ],
+ "cards": [
+  {
+   "term": "abî wa-ummî fî l-bayti",
+   "ar": "أَبِي وَأُمِّي فِي الْبَيْتِ",
+   "fr": "Mon père et ma mère sont à la maison"
+  },
+  {
+   "term": "ṭifl",
+   "ar": "طِفْل",
+   "fr": "petit enfant, avant la puberté"
+  },
+  {
+   "term": "Zaynabu fî r-Riyâḍi, wa-aḫûhâ fî ṭ-Ṭâʾifi, wa-abûhâ fî l-madînati l-munawwarati",
+   "ar": "زَيْنَبُ فِي الرِّيَاضِ، وَأَخُوهَا فِي الطَّائِفِ، وَأَبُوهَا فِي الْمَدِينَةِ الْمُنَوَّرَةِ",
+   "fr": "Zaynab est à Riyad, son frère à Taïf, son père à Médine"
+  },
+  {
+   "term": "ʿalam",
+   "ar": "عَلَم",
+   "fr": "nom propre"
+  },
+  {
+   "term": "ʿamm",
+   "ar": "عَمّ",
+   "fr": "oncle (paternel)"
+  },
+  {
+   "term": "jalasa l-mudarrisu maʿa l-mudîri",
+   "ar": "جَلَسَ الْمُدَرِّسُ مَعَ الْمُدِيرِ",
+   "fr": "L'enseignant s'est assis avec le directeur"
+  },
+  {
+   "term": "ḥayya ʿalâ ṣ-ṣalâh",
+   "ar": "حَيَّ عَلَى الصَّلَاةِ",
+   "fr": "(formule de l'appel à la prière, citée pour la prononciation à l'arrêt)"
+  },
+  {
+   "term": "abûka",
+   "ar": "أَبُوكَ",
+   "fr": "ton père"
+  },
+  {
+   "term": "hâḏâ ṭ-ṭâlibu abûhu wazîrun wa-aḫûhu tâjirun kabîrun",
+   "ar": "هَذَا الطَّالِبُ أَبُوهُ وَزِيرٌ وَأَخُوهُ تَاجِرٌ كَبِيرٌ",
+   "fr": "Le père de cet étudiant est ministre et son frère un grand commerçant"
+  },
+  {
+   "term": "mamnûʿ min aṣ-ṣarf",
+   "ar": "مَمْنُوعٌ مِنَ الصَّرْف",
+   "fr": "interdit de tanwîn"
+  },
+  {
+   "term": "Âminatu maʿahâ zawjuhâ",
+   "ar": "آمِنَةُ مَعَهَا زَوْجُهَا",
+   "fr": "Âmina, son époux est avec elle"
+  },
+  {
+   "term": "muḏakkar",
+   "ar": "مُذَكَّر",
+   "fr": "masculin"
+  },
+  {
+   "term": "ḏahaba ṭ-ṭabîbu maʿa l-muhandisi",
+   "ar": "ذَهَبَ الطَّبِيبُ مَعَ الْمُهَنْدِسِ",
+   "fr": "Le médecin est parti avec l'ingénieur"
+  },
+  {
+   "term": "ḥarf an-nafy",
+   "ar": "حَرْف النَّفْي",
+   "fr": "particule de négation"
+  },
+  {
+   "term": "man maʿaka yâ ʿAliyyu ? maʿî zamîlî",
+   "ar": "مَنْ مَعَكَ يَا عَلِيُّ؟ مَعِي زَمِيلِي",
+   "fr": "Qui est avec toi, ô ʿAlî ? Mon camarade est avec moi"
+  },
+  {
+   "term": "tâʾ marbûṭa",
+   "ar": "تَاء مَرْبُوطَة",
+   "fr": "tâʾ « attachée », marque du féminin"
+  },
+  {
+   "term": "al-asmâʾ as-sitta",
+   "ar": "الْأَسْمَاءُ السِّتَّة",
+   "fr": "les six noms"
+  },
+  {
+   "term": "aḫûka",
+   "ar": "أَخُوكَ",
+   "fr": "ton frère"
+  },
+  {
+   "term": "wâḥid",
+   "ar": "وَاحِد",
+   "fr": "un, l'unique"
+  },
+  {
+   "term": "fatâ",
+   "ar": "فَتًى",
+   "fr": "jeune garçon, adolescent, serviteur"
+  },
+  {
+   "term": "maʿa",
+   "ar": "مَعَ",
+   "fr": "avec"
+  },
+  {
+   "term": "ḫaraja Ḥâmidun maʿa Ḫâlidin",
+   "ar": "خَرَجَ حَامِدٌ مَعَ خَالِدٍ",
+   "fr": "Ḥâmid est sorti avec Ḫâlid"
+  },
+  {
+   "term": "ḫaraja abî mina l-bayti. man ḫaraja maʿahu ? ḫaraja maʿahu ʿammî",
+   "ar": "خَرَجَ أَبِي مِنَ الْبَيْتِ. مَنْ خَرَجَ مَعَهُ؟ خَرَجَ مَعَهُ عَمِّي",
+   "fr": "Mon père est sorti de la maison. Qui est sorti avec lui ? Mon oncle"
+  },
+  {
+   "term": "ḏahaba aḫî ilâ l-madrasati wa-ḏahaba abî ilâ l-jâmiʿati",
+   "ar": "ذَهَبَ أَخِي إِلَى الْمَدْرَسَةِ وَذَهَبَ أَبِي إِلَى الْجَامِعَةِ",
+   "fr": "Mon frère est allé à l'école et mon père à l'université"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "حَيَّ عَلَى الصَّلَاةِ",
+   "choices": [
+    "tâʾ « attachée », marque du féminin",
+    "(formule de l'appel à la prière, citée pour la prononciation à l'arrêt)",
+    "Âmina, son époux est avec elle",
+    "interdit de tanwîn"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَخُوكَ",
+   "choices": [
+    "oncle (paternel)",
+    "petit enfant, avant la puberté",
+    "jeune garçon, adolescent, serviteur",
+    "ton frère"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "تَاء مَرْبُوطَة",
+   "choices": [
+    "particule de négation",
+    "(formule de l'appel à la prière, citée pour la prononciation à l'arrêt)",
+    "les six noms",
+    "tâʾ « attachée », marque du féminin"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا الطَّالِبُ أَبُوهُ وَزِيرٌ وَأَخُوهُ تَاجِرٌ كَبِيرٌ",
+   "choices": [
+    "Le père de cet étudiant est ministre et son frère un grand commerçant",
+    "(formule de l'appel à la prière, citée pour la prononciation à l'arrêt)",
+    "Qui est avec toi, ô ʿAlî ? Mon camarade est avec moi",
+    "interdit de tanwîn"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَمْنُوعٌ مِنَ الصَّرْف",
+   "choices": [
+    "interdit de tanwîn",
+    "(formule de l'appel à la prière, citée pour la prononciation à l'arrêt)",
+    "Mon père et ma mère sont à la maison",
+    "Âmina, son époux est avec elle"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "particule de négation",
+   "choices": [
+    "حَرْف النَّفْي",
+    "تَاء مَرْبُوطَة",
+    "الْأَسْمَاءُ السِّتَّة",
+    "وَاحِد"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Ḥâmid est sorti avec Ḫâlid",
+   "choices": [
+    "خَرَجَ حَامِدٌ مَعَ خَالِدٍ",
+    "حَيَّ عَلَى الصَّلَاةِ",
+    "مَمْنُوعٌ مِنَ الصَّرْف",
+    "أَبِي وَأُمِّي فِي الْبَيْتِ"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "oncle (paternel)",
+   "choices": [
+    "عَمّ",
+    "مُذَكَّر",
+    "مَعَ",
+    "طِفْل"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ḫaraja Ḥâmidun maʿa Ḫâlidin",
+   "choices": [
+    "حَيَّ عَلَى الصَّلَاةِ",
+    "آمِنَةُ مَعَهَا زَوْجُهَا",
+    "أَبِي وَأُمِّي فِي الْبَيْتِ",
+    "خَرَجَ حَامِدٌ مَعَ خَالِدٍ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "Âminatu maʿahâ zawjuhâ",
+   "choices": [
+    "خَرَجَ حَامِدٌ مَعَ خَالِدٍ",
+    "حَيَّ عَلَى الصَّلَاةِ",
+    "أَبِي وَأُمِّي فِي الْبَيْتِ",
+    "آمِنَةُ مَعَهَا زَوْجُهَا"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "ḥayya ʿalâ ṣ-ṣalâh",
+   "choices": [
+    "خَرَجَ حَامِدٌ مَعَ خَالِدٍ",
+    "أَبِي وَأُمِّي فِي الْبَيْتِ",
+    "آمِنَةُ مَعَهَا زَوْجُهَا",
+    "حَيَّ عَلَى الصَّلَاةِ"
+   ],
+   "answer": 3
+  }
+ ]
+}

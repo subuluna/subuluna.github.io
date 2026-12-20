@@ -1,0 +1,103 @@
+import { useSyncExternalStore } from 'react'
+import type { Course } from '../data/courses'
+
+/** Progression et réglages de lecture, gardés dans ce navigateur seulement. */
+interface Store {
+  /** Chapitres terminés, par cours. */
+  done: Record<string, number[]>
+  /** Dernier chapitre ouvert, par cours. */
+  last: Record<string, number>
+  /** Meilleur score au QCM en pourcentage, par « cours/chapitre ». */
+  best: Record<string, number>
+  vowels: boolean
+  translit: boolean
+  /** Taille de l'arabe, de 0 à ARABIC_SIZES.length - 1. */
+  size: number
+}
+
+export const ARABIC_SIZES = [1.15, 1.35, 1.6, 1.9, 2.3]
+
+const KEY = 'subuluna:v1'
+const empty: Store = { done: {}, last: {}, best: {}, vowels: true, translit: true, size: 1 }
+
+const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value)
+const entries = <T>(value: unknown, valid: (item: unknown) => item is T): Record<string, T> =>
+  isRecord(value) ? Object.fromEntries(Object.entries(value).filter((entry): entry is [string, T] => valid(entry[1]))) : {}
+const isNumber = (value: unknown): value is number => Number.isInteger(value)
+const isNumbers = (value: unknown): value is number[] => Array.isArray(value) && value.every(isNumber)
+
+function load(): Store {
+  try {
+    const saved: unknown = JSON.parse(localStorage.getItem(KEY) ?? 'null')
+    if (!isRecord(saved)) return empty
+    return {
+      done: entries(saved.done, isNumbers),
+      last: entries(saved.last, isNumber),
+      best: entries(saved.best, isNumber),
+      vowels: saved.vowels !== false,
+      translit: saved.translit !== false,
+      size: isNumber(saved.size) && saved.size >= 0 && saved.size < ARABIC_SIZES.length ? saved.size : empty.size,
+    }
+  } catch {
+    return empty // stockage bloqué ou illisible
+  }
+}
+
+let store = load()
+const listeners = new Set<() => void>()
+const emit = () => listeners.forEach((listener) => listener())
+
+// Un autre onglet a avancé : on reprend son état.
+addEventListener('storage', (event) => {
+  if (event.key === KEY || event.key === null) {
+    store = load()
+    emit()
+  }
+})
+
+export function update(change: (current: Store) => Partial<Store>) {
+  store = { ...store, ...change(store) }
+  try {
+    localStorage.setItem(KEY, JSON.stringify(store))
+  } catch {
+    // Navigation privée ou quota : la progression vaut pour cette visite.
+  }
+  emit()
+}
+
+const subscribe = (listener: () => void) => {
+  listeners.add(listener)
+  return () => listeners.delete(listener)
+}
+export const useProgress = (): Store => useSyncExternalStore(subscribe, () => store)
+
+export const setDone = (course: string, chapter: number, done: boolean) =>
+  update(({ done: all }) => {
+    const others = (all[course] ?? []).filter((n) => n !== chapter)
+    return { done: { ...all, [course]: done ? [...others, chapter] : others } }
+  })
+
+export const setLast = (course: string, chapter: number) => update(({ last }) => ({ last: { ...last, [course]: chapter } }))
+
+export const saveScore = (course: string, chapter: number, percent: number) =>
+  update(({ best }) => {
+    const key = `${course}/${chapter}`
+    return { best: { ...best, [key]: Math.max(best[key] ?? 0, percent) } }
+  })
+
+export const resetCourse = (course: string) =>
+  update(({ done, last, best }) => {
+    const without = <T>(all: Record<string, T>) => Object.fromEntries(Object.entries(all).filter(([key]) => key !== course && !key.startsWith(`${course}/`)))
+    return { done: without(done), last: without(last), best: without(best) }
+  })
+
+/** Avancement d'un cours et chapitre où reprendre. */
+export function progressOf(store: Store, course: Course) {
+  const numbers = course.chapters.map((chapter) => chapter.n)
+  const done = new Set((store.done[course.slug] ?? []).filter((n) => numbers.includes(n)))
+  const last = store.last[course.slug]
+  const started = done.size > 0 || last !== undefined
+  // Le dernier chapitre ouvert, sauf s'il est terminé : alors le premier qui reste à faire.
+  const resume = last !== undefined && numbers.includes(last) && !done.has(last) ? last : (numbers.find((n) => !done.has(n)) ?? numbers[0] ?? 1)
+  return { done, started, resume, percent: Math.round((done.size / Math.max(1, numbers.length)) * 100) }
+}

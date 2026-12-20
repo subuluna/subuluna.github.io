@@ -1,0 +1,570 @@
+{
+ "n": 9,
+ "slug": "cours-5-2-2-l-annexion-et-l-appel-ya",
+ "title": "Cours 5 (2/2) : l'annexion (suite) et l'appel avec yâ",
+ "summary": "Fin du cours 5. Une vingtaine de phrases appliquent l'annexion, jusqu'à la double annexion de masjidu rasûli llâhi. Des exercices font construire et corriger des annexions. Le cours présente ensuite l'appel (an-nidâʾ) : après yâ, le nom perd son tanwîn et finit par -u.",
+ "sections": [
+  {
+   "title": "Rappel de la règle",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Un nom sans al- et sans tanwîn, terminé par -u, se traduit avec « de » : kitâbun (un livre), al-kitâbu (le livre), kitâbu (le livre de). Il attend un second nom, le muḍâf ilayh, qui prend une kasra, ou deux kasra (-in) si le nom de base finit par -un. L'enseignant ne fait pas de révision complète du vocabulaire, prévue au prochain cours. Ce qui compte ici, c'est de bien comprendre la règle."
+    }
+   ]
+  },
+  {
+   "title": "Le texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut d'abord essayer de lire et de comprendre le texte seul, puis vérifier. On s'exerce ainsi en même temps à lire sans voyelles et à comprendre. Les phrases sont reprises dans le tableau des exemples. L'enseignant souligne plusieurs points :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "On lit ayna baytu… et non ayna l-baytu, parce qu'un autre nom suit. La réponse est huwa, car bayt est masculin en arabe.",
+      "Dans الْقُرْآنُ كِتَابُ اللَّهِ, si l'on avait kitâbun sans nom après, la phrase signifierait « le Coran est un livre ». Le nom d'Allah qui suit, appelé lafẓ al-jalâla, est muḍâf ilayh et prend la kasra.",
+      "Après le nom du Prophète, on dit ṣalla llâhu ʿalayhi wa-sallam. Rasûlu llâhi signifie « le Messager d'Allah ». Rasûlun seul signifierait « un envoyé ».",
+      "Dans مِنْ غُرْفَةِ الْمُدِيرِ, ghurfati est à la fois majrûr à cause de min et muḍâf.",
+      "Dans وَابْنُ يَاسِرٍ, le alif de ibn est une hamzat al-waṣl : on l'écrit mais on ne le prononce pas, et l'on dit « wabnu ».",
+      "مَسْجِدُ رَسُولِ اللَّهِ est une double annexion. Masjidu est muḍâf et rasûli son muḍâf ilayh. Mais rasûli est à son tour muḍâf, et Allâh est son muḍâf ilayh. D'où les deux kasra : « la mosquée du Messager d'Allah ».",
+      "Al-masjid est masculin : on dit hâdhâ l-masjidu et huwa, pas hâdhihi ni hiya.",
+      "الْمَدِينَةُ الْمُنَوَّرَةُ, « la ville illuminée », désigne Médine.",
+      "مُغْلَقٌ, « fermé », se prononce mughlaqun. L'enseignant corrige la prononciation « maghlaqun ».",
+      "Dans la dernière phrase, sans annexion ni préposition, le nom garde la ḍamma (al-kalbu). Après taḥta, adverbe de lieu toujours muḍâf, le nom prend la kasra : taḥta s-sayyârati."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercices sur l'annexion",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Exercice 5, construire des phrases qui ont un sens complet en comblant les vides. Propositions de l'enseignant : بَابُ الْبَيْتِ مُغْلَقٌ, أَيْنَ مِفْتَاحُ السَّيَّارَةِ ؟, مُحَمَّدٌ ﷺ رَسُولُ اللَّهِ, بَيْتُ الطَّبِيبِ بَعِيدٌ, الْقُرْآنُ كِتَابُ اللَّهِ, خَدِيجَةُ بِنْتُ حَامِدٍ, أَنَا ابْنُ الْمُدَرِّسِ, كُرْسِيُّ الطَّالِبِ مَكْسُورٌ, بَابُ الدُّكَّانِ مَفْتُوحٌ, خَرَجَ الْمُدَرِّسُ مِنْ مَكْتَبِ الْمُدِيرِ.",
+      "Exercice 6, « صَحِّحِ التَّرْكِيبَاتِ التَّالِيَةَ » (corrige les constructions suivantes) :"
+     ]
+    },
+    {
+     "type": "table",
+     "head": [
+      "Forme fautive",
+      "Correction",
+      "Raison donnée"
+     ],
+     "rows": [
+      [
+       "الْقَلَمُ الطَّالِبِ",
+       "قَلَمُ الطَّالِبِ",
+       "le muḍâf ne prend pas al-"
+      ],
+      [
+       "بَابُ السَّيَّارَةَ",
+       "بَابُ السَّيَّارَةِ",
+       "le muḍâf ilayh prend la kasra"
+      ],
+      [
+       "بِنْتُ حَامِدٌ",
+       "بِنْتُ حَامِدٍ",
+       "idem, -un devient -in"
+      ],
+      [
+       "الرَّسُولُ اللَّهِ",
+       "رَسُولُ اللَّهِ",
+       "le muḍâf ne prend pas al-"
+      ],
+      [
+       "اسْمُ الْوَلَدَ",
+       "اسْمُ الْوَلَدِ",
+       "le muḍâf ilayh prend la kasra"
+      ],
+      [
+       "ابْنٌ الْمُدَرِّسِ",
+       "ابْنُ الْمُدَرِّسِ",
+       "le muḍâf ne prend pas le tanwîn (ibnun = un fils)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L'appel : an-nidâʾ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pour interpeller quelqu'un, on emploie يَا (yâ) : yâ Muḥammad, yâ Karîm, yâ akhî (« ô mon frère »). C'est la particule d'appel (ḥarf nidâʾ). Elle est invariable (mabnî)."
+    },
+    {
+     "type": "p",
+     "text": "La règle de l'enseignant : après yâ, le nom perd son tanwîn et finit par -u. Comme l'article « mange » le tanwîn, le yâ le « mange » aussi."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nom",
+      "Appel"
+     ],
+     "rows": [
+      [
+       "مُحَمَّدٌ",
+       "يَا مُحَمَّدُ"
+      ],
+      [
+       "أُسْتَاذٌ",
+       "يَا أُسْتَاذُ"
+      ],
+      [
+       "خَالِدٌ",
+       "يَا خَالِدُ"
+      ],
+      [
+       "وَلَدٌ",
+       "يَا وَلَدُ (ô enfant)"
+      ],
+      [
+       "عَلِيٌّ",
+       "يَا عَلِيُّ"
+      ],
+      [
+       "عَبَّاسٌ",
+       "يَا عَبَّاسُ"
+      ],
+      [
+       "رَجُلٌ",
+       "يَا رَجُلُ"
+      ],
+      [
+       "عَمَّارٌ",
+       "يَا عَمَّارُ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Attention à يَاسِرٌ (Yâsirun) : le yâ fait partie du prénom, ce n'est pas la particule d'appel. Le nom garde donc son tanwîn. L'exercice contient aussi « yâ shaykh » et « yâ duktûr »."
+    }
+   ]
+  },
+  {
+   "title": "Questions avec l'annexion et texte final",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exercice 8 entraîne à demander à qui appartient un objet, sur le modèle كِتَابُ مَنْ هَذَا ؟, « le livre de qui est-ce ? » : قَلَمُ مَنْ هَذَا ؟, قَمِيصُ مَنْ هَذَا ؟, بَيْتُ مَنْ هَذَا ؟, سَرِيرُ مَنْ هَذَا ؟"
+    },
+    {
+     "type": "p",
+     "text": "Un court texte reprend les noms et les liens de parenté : اسْمُ الْوَلَدِ مُحَمَّدٌ وَاسْمُ الْبِنْتِ زَيْنَبُ (le nom de l'enfant est Muhammad et le nom de la fille Zaynab), اسْمُ الْمُدَرِّسِ حَامِدٌ, مَا اسْمُ الْمُدِيرِ ؟ (quel est le nom du directeur ?), ابْنُ خَالِدٍ فِي الْمَدْرَسَةِ, وَابْنُ حَامِدٍ فِي الْجَامِعَةِ, ابْنُ الْمُدَرِّسِ فِي الْفَصْلِ, أَيْنَ ابْنُ الْمُدِيرِ ؟"
+    },
+    {
+     "type": "p",
+     "text": "Le dernier exercice fait lire des phrases en respectant la hamza instable (hamzat al-waṣl) : on la prononce en début de phrase (ibnu), on fait la liaison au milieu (wabnu, kharaja bnu). Phrases : ابْنُ مُحَمَّدٍ فِي الْعِرَاقِ وَابْنُ حَامِدٍ فِي الْهِنْدِ. خَرَجَ ابْنُ الطَّبِيبِ مِنَ الْبَيْتِ. ذَهَبَ ابْنُ التَّاجِرِ إِلَى السُّوقِ. اسْمُ الْمُهَنْدِسِ فَيْصَلٌ وَاسْمُ ابْنِ الطَّبِيبِ مَسْعُودٌ. مَا اسْمُ الرَّجُلِ ؟ ابْنُ مَنْ أَنْتَ ؟ أَنَا ابْنُ الْوَزِيرِ."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant conseille de noter la traduction française des phrases dans son livre et d'être capable de les retraduire en arabe."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "أَيْنَ بَيْتُ الْمُدَرِّسِ ؟ هُوَ بَعِيدٌ",
+   "tr": "ayna baytu l-mudarrisi ? huwa baʿîdun",
+   "fr": "Où est la maison de l'enseignant ? Elle est loin"
+  },
+  {
+   "ar": "الْقُرْآنُ كِتَابُ اللَّهِ",
+   "tr": "al-qurʾânu kitâbu llâhi",
+   "fr": "Le Coran est le livre d'Allah"
+  },
+  {
+   "ar": "الْكَعْبَةُ بَيْتُ اللَّهِ",
+   "tr": "al-kaʿbatu baytu llâhi",
+   "fr": "La Kaʿba est la maison d'Allah"
+  },
+  {
+   "ar": "مُحَمَّدٌ ﷺ رَسُولُ اللَّهِ",
+   "tr": "muḥammadun ṣalla llâhu ʿalayhi wa-sallam rasûlu llâhi",
+   "fr": "Muhammad ﷺ est le Messager d'Allah"
+  },
+  {
+   "ar": "خَرَجَ الْمُدَرِّسُ مِنْ غُرْفَةِ الْمُدِيرِ",
+   "tr": "kharaja l-mudarrisu min ghurfati l-mudîri",
+   "fr": "L'enseignant est sorti de la chambre (du bureau) du directeur"
+  },
+  {
+   "ar": "هَذَا بَيْتُ حَامِدٍ وَذَلِكَ بَيْتُ خَالِدٍ",
+   "tr": "hâdhâ baytu ḥâmidin wa-dhâlika baytu khâlidin",
+   "fr": "Celle-ci est la maison de Ḥâmid et celle-là la maison de Khâlid"
+  },
+  {
+   "ar": "ابْنُ عَمَّارٍ طَالِبٌ وَابْنُ يَاسِرٍ تَاجِرٌ",
+   "tr": "ibnu ʿammârin ṭâlibun wabnu yâsirin tâjirun",
+   "fr": "Le fils de ʿAmmâr est étudiant et le fils de Yâsir est commerçant"
+  },
+  {
+   "ar": "هَذَا مِفْتَاحُ السَّيَّارَةِ، أَيْنَ مِفْتَاحُ الْبَيْتِ ؟",
+   "tr": "hâdhâ miftâḥu s-sayyârati, ayna miftâḥu l-bayti ?",
+   "fr": "Voici la clé de la voiture. Où est la clé de la maison ?"
+  },
+  {
+   "ar": "مَنْ أَنْتَ يَا وَلَدُ ؟ أَنَا ابْنُ عَبَّاسٍ",
+   "tr": "man anta yâ waladu ? anâ bnu ʿabbâsin",
+   "fr": "Qui es-tu, ô enfant ? Je suis le fils de ʿAbbâs"
+  },
+  {
+   "ar": "وَابْنُ مَنْ هُوَ ؟ هُوَ ابْنُ خَالِدٍ",
+   "tr": "wabnu man huwa ? huwa bnu khâlidin",
+   "fr": "Et lui, c'est le fils de qui ? C'est le fils de Khâlid"
+  },
+  {
+   "ar": "أَيْنَ مَسْجِدُ رَسُولِ اللَّهِ ؟ هُوَ فِي الْمَدِينَةِ الْمُنَوَّرَةِ",
+   "tr": "ayna masjidu rasûli llâhi ? huwa fi l-madînati l-munawwarati",
+   "fr": "Où est la mosquée du Messager d'Allah ? Elle est à Médine, la ville illuminée"
+  },
+  {
+   "ar": "بِنْتُ حَامِدٍ فِي الْمَدْرَسَةِ وَبِنْتُ مُحَمَّدٍ فِي الْجَامِعَةِ",
+   "tr": "bintu ḥâmidin fi l-madrasati wa-bintu muḥammadin fi l-jâmiʿati",
+   "fr": "La fille de Ḥâmid est à l'école et la fille de Muhammad à l'université"
+  },
+  {
+   "ar": "اسْمُ الْمُدَرِّسِ سَعِيدٌ وَاسْمُ الْمُهَنْدِسِ خَالِدٌ",
+   "tr": "ismu l-mudarrisi saʿîdun wasmu l-muhandisi khâlidun",
+   "fr": "Le nom de l'enseignant est Saʿîd et le nom de l'ingénieur Khâlid"
+  },
+  {
+   "ar": "بَابُ الْمَسْجِدِ مَفْتُوحٌ وَبَابُ الْمَدْرَسَةِ مُغْلَقٌ",
+   "tr": "bâbu l-masjidi maftûḥun wa-bâbu l-madrasati mughlaqun",
+   "fr": "La porte de la mosquée est ouverte et la porte de l'école est fermée"
+  },
+  {
+   "ar": "عَمُّ حَامِدٍ فَقِيرٌ",
+   "tr": "ʿammu ḥâmidin faqîrun",
+   "fr": "L'oncle de Ḥâmid est pauvre"
+  },
+  {
+   "ar": "سَيَّارَةُ عَبَّاسٍ فِي الشَّارِعِ",
+   "tr": "sayyâratu ʿabbâsin fi sh-shâriʿi",
+   "fr": "La voiture de ʿAbbâs est dans la rue"
+  },
+  {
+   "ar": "ابْنُ مَنْ أَنْتَ ؟ أَنَا ابْنُ الْمُدَرِّسِ",
+   "tr": "ibnu man anta ? anâ bnu l-mudarrisi",
+   "fr": "Tu es le fils de qui ? Je suis le fils de l'enseignant"
+  },
+  {
+   "ar": "أَيْنَ الْكَلْبُ ؟ هُوَ تَحْتَ السَّيَّارَةِ",
+   "tr": "ayna l-kalbu ? huwa taḥta s-sayyârati",
+   "fr": "Où est le chien ? Il est sous la voiture"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ism",
+   "ar": "اسْم",
+   "fr": "nom"
+  },
+  {
+   "term": "ʿamm / khâl",
+   "ar": "عَمّ / خَال",
+   "fr": "oncle paternel / oncle maternel"
+  },
+  {
+   "term": "ibn / bint",
+   "ar": "ابْن / بِنْت",
+   "fr": "fils / fille"
+  },
+  {
+   "term": "shaykh",
+   "ar": "شَيْخ",
+   "fr": "personne âgée, terme de respect pour les aînés et les savants"
+  },
+  {
+   "term": "duktûr",
+   "ar": "دُكْتُور",
+   "fr": "docteur"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِس",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "wazîr",
+   "ar": "وَزِير",
+   "fr": "ministre"
+  },
+  {
+   "term": "shâriʿ",
+   "ar": "شَارِع",
+   "fr": "rue"
+  },
+  {
+   "term": "mughlaq",
+   "ar": "مُغْلَق",
+   "fr": "fermé"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَة",
+   "fr": "sacoche, sac"
+  },
+  {
+   "term": "ustâdh",
+   "ar": "أُسْتَاذ",
+   "fr": "professeur"
+  },
+  {
+   "term": "al-ʿirâq",
+   "ar": "الْعِرَاق",
+   "fr": "l'Irak"
+  },
+  {
+   "term": "al-madîna al-munawwara",
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "fr": "Médine, la ville illuminée"
+  },
+  {
+   "term": "ḥarf nidâʾ, an-nidâʾ, al-munâdâ",
+   "ar": "حَرْف نِدَاء، النِّدَاء، الْمُنَادَى",
+   "fr": "particule d'appel, l'appel, l'interpellé"
+  },
+  {
+   "term": "mabnî",
+   "ar": "مَبْنِيّ",
+   "fr": "invariable"
+  },
+  {
+   "term": "lafẓ al-jalâla",
+   "ar": "لَفْظُ الْجَلَالَةِ",
+   "fr": "le nom d'Allah"
+  }
+ ],
+ "keyPoints": [
+  "Un muḍâf ilayh peut à son tour être muḍâf : masjidu rasûli llâhi est une double annexion.",
+  "On corrige une annexion en retirant al- et le tanwîn du premier nom et en mettant la kasra au second.",
+  "Après yâ, le nom appelé perd son tanwîn et finit par -u : yâ Muḥammadu.",
+  "Pour demander à qui est un objet : كِتَابُ مَنْ هَذَا ؟",
+  "La hamza de ibn et de ism se prononce en début de phrase et disparaît dans la liaison."
+ ],
+ "cards": [
+  {
+   "term": "ismu l-mudarrisi saʿîdun wasmu l-muhandisi khâlidun",
+   "ar": "اسْمُ الْمُدَرِّسِ سَعِيدٌ وَاسْمُ الْمُهَنْدِسِ خَالِدٌ",
+   "fr": "Le nom de l'enseignant est Saʿîd et le nom de l'ingénieur Khâlid"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِس",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "mughlaq",
+   "ar": "مُغْلَق",
+   "fr": "fermé"
+  },
+  {
+   "term": "ibnu ʿammârin ṭâlibun wabnu yâsirin tâjirun",
+   "ar": "ابْنُ عَمَّارٍ طَالِبٌ وَابْنُ يَاسِرٍ تَاجِرٌ",
+   "fr": "Le fils de ʿAmmâr est étudiant et le fils de Yâsir est commerçant"
+  },
+  {
+   "term": "man anta yâ waladu ? anâ bnu ʿabbâsin",
+   "ar": "مَنْ أَنْتَ يَا وَلَدُ ؟ أَنَا ابْنُ عَبَّاسٍ",
+   "fr": "Qui es-tu, ô enfant ? Je suis le fils de ʿAbbâs"
+  },
+  {
+   "term": "al-munâdâ",
+   "ar": "الْمُنَادَى",
+   "fr": "l'interpellé"
+  },
+  {
+   "term": "al-ʿirâq",
+   "ar": "الْعِرَاق",
+   "fr": "l'Irak"
+  },
+  {
+   "term": "bintu ḥâmidin fi l-madrasati wa-bintu muḥammadin fi l-jâmiʿati",
+   "ar": "بِنْتُ حَامِدٍ فِي الْمَدْرَسَةِ وَبِنْتُ مُحَمَّدٍ فِي الْجَامِعَةِ",
+   "fr": "La fille de Ḥâmid est à l'école et la fille de Muhammad à l'université"
+  },
+  {
+   "term": "wazîr",
+   "ar": "وَزِير",
+   "fr": "ministre"
+  },
+  {
+   "term": "al-qurʾânu kitâbu llâhi",
+   "ar": "الْقُرْآنُ كِتَابُ اللَّهِ",
+   "fr": "Le Coran est le livre d'Allah"
+  },
+  {
+   "term": "ism",
+   "ar": "اسْم",
+   "fr": "nom"
+  },
+  {
+   "term": "mabnî",
+   "ar": "مَبْنِيّ",
+   "fr": "invariable"
+  },
+  {
+   "term": "sayyâratu ʿabbâsin fi sh-shâriʿi",
+   "ar": "سَيَّارَةُ عَبَّاسٍ فِي الشَّارِعِ",
+   "fr": "La voiture de ʿAbbâs est dans la rue"
+  },
+  {
+   "term": "hâdhâ baytu ḥâmidin wa-dhâlika baytu khâlidin",
+   "ar": "هَذَا بَيْتُ حَامِدٍ وَذَلِكَ بَيْتُ خَالِدٍ",
+   "fr": "Celle-ci est la maison de Ḥâmid et celle-là la maison de Khâlid"
+  },
+  {
+   "term": "ayna l-kalbu ? huwa taḥta s-sayyârati",
+   "ar": "أَيْنَ الْكَلْبُ ؟ هُوَ تَحْتَ السَّيَّارَةِ",
+   "fr": "Où est le chien ? Il est sous la voiture"
+  },
+  {
+   "term": "al-kaʿbatu baytu llâhi",
+   "ar": "الْكَعْبَةُ بَيْتُ اللَّهِ",
+   "fr": "La Kaʿba est la maison d'Allah"
+  },
+  {
+   "term": "ibnu man anta ? anâ bnu l-mudarrisi",
+   "ar": "ابْنُ مَنْ أَنْتَ ؟ أَنَا ابْنُ الْمُدَرِّسِ",
+   "fr": "Tu es le fils de qui ? Je suis le fils de l'enseignant"
+  },
+  {
+   "term": "shaykh",
+   "ar": "شَيْخ",
+   "fr": "personne âgée, terme de respect pour les aînés et les savants"
+  },
+  {
+   "term": "wabnu man huwa ? huwa bnu khâlidin",
+   "ar": "وَابْنُ مَنْ هُوَ ؟ هُوَ ابْنُ خَالِدٍ",
+   "fr": "Et lui, c'est le fils de qui ? C'est le fils de Khâlid"
+  },
+  {
+   "term": "muḥammadun ṣalla llâhu ʿalayhi wa-sallam rasûlu llâhi",
+   "ar": "مُحَمَّدٌ ﷺ رَسُولُ اللَّهِ",
+   "fr": "Muhammad ﷺ est le Messager d'Allah"
+  },
+  {
+   "term": "ayna masjidu rasûli llâhi ? huwa fi l-madînati l-munawwarati",
+   "ar": "أَيْنَ مَسْجِدُ رَسُولِ اللَّهِ ؟ هُوَ فِي الْمَدِينَةِ الْمُنَوَّرَةِ",
+   "fr": "Où est la mosquée du Messager d'Allah ? Elle est à Médine, la ville illuminée"
+  },
+  {
+   "term": "ibn",
+   "ar": "ابْن",
+   "fr": "fils"
+  },
+  {
+   "term": "ʿamm",
+   "ar": "عَمّ",
+   "fr": "oncle paternel"
+  },
+  {
+   "term": "ayna baytu l-mudarrisi ? huwa baʿîdun",
+   "ar": "أَيْنَ بَيْتُ الْمُدَرِّسِ ؟ هُوَ بَعِيدٌ",
+   "fr": "Où est la maison de l'enseignant ? Elle est loin"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "choices": [
+    "Médine, la ville illuminée",
+    "ingénieur",
+    "particule d'appel",
+    "le nom d'Allah"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُحَمَّدٌ ﷺ رَسُولُ اللَّهِ",
+   "choices": [
+    "Médine, la ville illuminée",
+    "L'oncle de Ḥâmid est pauvre",
+    "Muhammad ﷺ est le Messager d'Allah",
+    "particule d'appel"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "أُسْتَاذ",
+   "choices": [
+    "fermé",
+    "ministre",
+    "fille",
+    "professeur"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "دُكْتُور",
+   "choices": [
+    "docteur",
+    "fils",
+    "invariable",
+    "ingénieur"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "اسْم",
+   "choices": [
+    "fils",
+    "nom",
+    "l'appel",
+    "l'Irak"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "fille",
+   "choices": [
+    "حَقِيبَة",
+    "مَبْنِيّ",
+    "وَزِير",
+    "بِنْت"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "rue",
+   "choices": [
+    "وَزِير",
+    "شَيْخ",
+    "مَبْنِيّ",
+    "شَارِع"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "fils",
+   "choices": [
+    "خَال",
+    "بِنْت",
+    "مَبْنِيّ",
+    "ابْن"
+   ],
+   "answer": 3
+  }
+ ]
+}

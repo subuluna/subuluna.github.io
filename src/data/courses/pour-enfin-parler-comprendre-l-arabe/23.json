@@ -1,0 +1,735 @@
+{
+ "n": 23,
+ "slug": "cours-10-1-3-les-pronoms-personnels",
+ "title": "Cours 10 (1/3) : les pronoms personnels",
+ "summary": "La leçon 10 commence par une courte interrogation sur la leçon 9. Elle présente ensuite les pronoms personnels (aḍ-ḍamâʾir), isolés ou suffixés, et la façon dont ana, anta, anti, huwa et hiya deviennent -î, -ka, -ki, -hu et -hâ quand ils sont attachés à un nom. Le texte de la leçon, un dialogue entre Ḥâmid et Muḥammad, met ces pronoms en pratique.",
+ "sections": [
+  {
+   "title": "Révision de la leçon 9",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Comme d'habitude, l'enseignant interroge avant de commencer."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "Une clinique, un dispensaire",
+       "mustawṣafun"
+      ],
+      [
+       "Une bibliothèque, la bibliothèque",
+       "maktabatun, al-maktabatu"
+      ],
+      [
+       "Une maison, la maison",
+       "(réponse non transcrite)"
+      ],
+      [
+       "Le livre qui est sur le bureau est au professeur",
+       "al-kitâbu llaḏî ʿalâ l-maktabi li-l-mudarrisi"
+      ],
+      [
+       "Muḥammad est un nouvel étudiant",
+       "Muḥammadun ṭâlibun jadîdun"
+      ],
+      [
+       "Quelle est la fonction de jadîd ?",
+       "C'est un naʿt, un qualificatif"
+      ],
+      [
+       "Facile, difficile",
+       "sahlun, ṣaʿbun"
+      ],
+      [
+       "Assoiffé",
+       "ʿaṭšânu"
+      ],
+      [
+       "En colère, paresseux",
+       "(réponses non transcrites)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans la phrase du livre, le lâm avec une kasra (li-l-mudarrisi) montre l'appartenance. Pour ʿaṭšânu, l'enseignant rappelle une règle déjà vue : un adjectif qui finit par alif et nûn ne prend pas le tanwîn. On dit ʿaṭšânu et non ʿaṭšânun."
+    },
+    {
+     "type": "p",
+     "text": "Si ces réponses viennent facilement, on peut continuer."
+    }
+   ]
+  },
+  {
+   "title": "Les deux sortes de pronoms personnels",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Les pronoms personnels se disent aḍ-ḍamâʾir. Ils étaient déjà apparus dans le dialogue précédent avec baytun, baytuka, baytuhu, baytuki. Il en existe deux sortes :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "aḍ-ḍamâʾir al-munfaṣila, les pronoms isolés ou séparés, qui s'emploient seuls.",
+      "aḍ-ḍamâʾir al-muttaṣila, les pronoms suffixés ou liés, attachés à un mot."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Les pronoms isolés vus dans cette leçon correspondent à ceux du français :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "أَنَا",
+       "anâ",
+       "je, moi"
+      ],
+      [
+       "أَنْتَ",
+       "anta",
+       "tu, toi (masculin)"
+      ],
+      [
+       "هُوَ",
+       "huwa",
+       "il, lui"
+      ],
+      [
+       "هِيَ",
+       "hiya",
+       "elle"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Exemple avec un pronom isolé : anâ ḏahabtu ilâ l-masjidi, « moi, je suis parti à la mosquée »."
+    }
+   ]
+  },
+  {
+   "title": "Les pronoms suffixés",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pour faire court et éviter une phrase lourde, on attache le pronom au mot. Au lieu de dire baytun anta (« la maison à toi »), on dit baytuka. Le livre donne ce tableau à la page 73 :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Nom + pronom isolé",
+      "Forme suffixée",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "qalamun + anâ",
+       "قَلَمِي qalamî",
+       "mon stylo"
+      ],
+      [
+       "qalamun + anta",
+       "قَلَمُكَ qalamuka",
+       "ton stylo (à un homme)"
+      ],
+      [
+       "qalamun + anti",
+       "قَلَمُكِ qalamuki",
+       "ton stylo (à une femme)"
+      ],
+      [
+       "qalamun + huwa",
+       "قَلَمُهُ qalamuhu",
+       "son stylo (à lui)"
+      ],
+      [
+       "qalamun + hiya",
+       "قَلَمُهَا qalamuhâ",
+       "son stylo (à elle)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le pronom -î, « mon, ma », est toujours précédé d'une kasra. Pour marquer l'appartenance à soi, on finit donc toujours par -î :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Mot",
+      "Avec « mon, ma »",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "baytun",
+       "baytî",
+       "ma maison"
+      ],
+      [
+       "ummun",
+       "ummî",
+       "ma mère"
+      ],
+      [
+       "abun",
+       "abî",
+       "mon père"
+      ],
+      [
+       "sayyâratun",
+       "sayyâratî",
+       "ma voiture"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "De même, baytuka et sayyâratuka (ta maison, ta voiture) deviennent baytuki et sayyâratuki pour une femme. On dit -hu pour un homme et -hâ pour une femme."
+    }
+   ]
+  },
+  {
+   "title": "Le texte : Ḥâmid et Muḥammad",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Ḥâmid",
+       "مَنْ أَنْتَ؟",
+       "man anta ?",
+       "Qui es-tu ?"
+      ],
+      [
+       "Muḥammad",
+       "أَنَا طَالِبٌ بِالْجَامِعَةِ",
+       "anâ ṭâlibun bi-l-jâmiʿati",
+       "Je suis étudiant à l'université"
+      ],
+      [
+       "Ḥâmid",
+       "أَأَنْتَ طَالِبٌ جَدِيدٌ؟",
+       "a-anta ṭâlibun jadîdun ?",
+       "Es-tu un nouvel étudiant ?"
+      ],
+      [
+       "Muḥammad",
+       "نَعَمْ، أَنَا طَالِبٌ جَدِيدٌ",
+       "naʿam, anâ ṭâlibun jadîdun",
+       "Oui, je suis un nouvel étudiant"
+      ],
+      [
+       "Ḥâmid",
+       "مِنْ أَيْنَ أَنْتَ؟",
+       "min ayna anta ?",
+       "D'où es-tu ?"
+      ],
+      [
+       "Muḥammad",
+       "أَنَا مِنَ الْهِنْدِ",
+       "anâ mina l-hindi",
+       "Je suis de l'Inde"
+      ],
+      [
+       "Ḥâmid",
+       "مَا اسْمُكَ؟",
+       "mâ smuka ?",
+       "Quel est ton nom ?"
+      ],
+      [
+       "Muḥammad",
+       "اسْمِي مُحَمَّدٌ",
+       "ismî Muḥammadun",
+       "Mon nom est Muḥammad"
+      ],
+      [
+       "Ḥâmid",
+       "وَمَنْ هَذَا الْفَتَى الَّذِي مَعَكَ؟",
+       "wa-man hâḏâ l-fatâ llaḏî maʿaka ?",
+       "Et qui est ce jeune qui est avec toi ?"
+      ],
+      [
+       "Muḥammad",
+       "هُوَ زَمِيلِي",
+       "huwa zamîlî",
+       "C'est mon camarade"
+      ],
+      [
+       "Ḥâmid",
+       "أَهُوَ أَيْضًا مِنَ الْهِنْدِ؟",
+       "a-huwa ayḍan mina l-hindi ?",
+       "Est-il aussi de l'Inde ?"
+      ],
+      [
+       "Muḥammad",
+       "لَا، هُوَ مِنَ الْيَابَانِ",
+       "lâ, huwa mina l-yâbâni",
+       "Non, il est du Japon"
+      ],
+      [
+       "Ḥâmid",
+       "مَا اسْمُهُ؟",
+       "mâ smuhu ?",
+       "Quel est son nom ?"
+      ],
+      [
+       "Muḥammad",
+       "اسْمُهُ حَمْزَةُ",
+       "ismuhu Ḥamzatu",
+       "Son nom est Ḥamza"
+      ],
+      [
+       "Ḥâmid",
+       "مَا لُغَتُكَ يَا مُحَمَّدُ؟",
+       "mâ luġatuka yâ Muḥammadu ?",
+       "Quelle est ta langue, ô Muḥammad ?"
+      ],
+      [
+       "Muḥammad",
+       "لُغَتِي الْأُرْدِيَّةُ",
+       "luġatî l-urdiyyatu",
+       "Ma langue est l'ourdou"
+      ],
+      [
+       "Ḥâmid",
+       "أَهِيَ لُغَةٌ سَهْلَةٌ؟",
+       "a-hiya luġatun sahlatun ?",
+       "Est-ce une langue facile ?"
+      ],
+      [
+       "Muḥammad",
+       "نَعَمْ، هِيَ لُغَةٌ سَهْلَةٌ",
+       "naʿam, hiya luġatun sahlatun",
+       "Oui, c'est une langue facile"
+      ],
+      [
+       "Ḥâmid",
+       "وَحَمْزَةُ، مَا لُغَتُهُ؟",
+       "wa-Ḥamzatu, mâ luġatuhu ?",
+       "Et Ḥamza, quelle est sa langue ?"
+      ],
+      [
+       "Muḥammad",
+       "لُغَتُهُ الْيَابَانِيَّةُ، وَهِيَ لُغَةٌ صَعْبَةٌ",
+       "luġatuhu l-yâbâniyyatu, wa-hiya luġatun ṣaʿbatun",
+       "Sa langue est le japonais, et c'est une langue difficile"
+      ],
+      [
+       "Ḥâmid",
+       "أَيْنَ أَبُوكَ يَا مُحَمَّدُ؟",
+       "ayna abûka yâ Muḥammadu ?",
+       "Où est ton père, ô Muḥammad ?"
+      ],
+      [
+       "Muḥammad",
+       "أَبِي فِي الْكُوَيْتِ، هُوَ طَبِيبٌ شَهِيرٌ",
+       "abî fî l-kuwayti, huwa ṭabîbun šahîrun",
+       "Mon père est au Koweït, c'est un médecin célèbre"
+      ],
+      [
+       "Ḥâmid",
+       "وَأَيْنَ أُمُّكَ؟",
+       "wa-ayna ummuka ?",
+       "Et où est ta mère ?"
+      ],
+      [
+       "Muḥammad",
+       "هِيَ أَيْضًا فِي الْكُوَيْتِ مَعَ أَبِي، هِيَ مُدَرِّسَةٌ هُنَاكَ",
+       "hiya ayḍan fî l-kuwayti maʿa abî, hiya mudarrisatun hunâka",
+       "Elle aussi est au Koweït avec mon père, elle est enseignante là-bas"
+      ],
+      [
+       "Ḥâmid",
+       "أَذَهَبْتَ إِلَى الْكُوَيْتِ يَا مُحَمَّدُ؟",
+       "a-ḏahabta ilâ l-kuwayti yâ Muḥammadu ?",
+       "Es-tu allé au Koweït, ô Muḥammad ?"
+      ],
+      [
+       "Muḥammad",
+       "نَعَمْ، ذَهَبْتُ",
+       "naʿam, ḏahabtu",
+       "Oui, j'y suis allé"
+      ],
+      [
+       "Ḥâmid",
+       "وَزَمِيلُكَ، أَيْنَ أَبُوهُ؟",
+       "wa-zamîluka, ayna abûhu ?",
+       "Et ton camarade, où est son père ?"
+      ],
+      [
+       "Muḥammad",
+       "أَبُوهُ فِي الْيَابَانِ، هُوَ تَاجِرٌ كَبِيرٌ",
+       "abûhu fî l-yâbâni, huwa tâjirun kabîrun",
+       "Son père est au Japon, c'est un grand commerçant"
+      ],
+      [
+       "Ḥâmid",
+       "أَلَكَ أَخٌ يَا مُحَمَّدُ؟",
+       "a-laka aḫun yâ Muḥammadu ?",
+       "As-tu un frère, ô Muḥammad ?"
+      ],
+      [
+       "Muḥammad",
+       "نَعَمْ، لِي أَخٌ وَاحِدٌ، اسْمُهُ أُسَامَةُ، وَهُوَ مَعِي هُنَا فِي الْمَدِينَةِ الْمُنَوَّرَةِ. وَلِي أُخْتٌ وَاحِدَةٌ، اسْمُهَا زَيْنَبُ، وَهِيَ فِي الْعِرَاقِ مَعَ زَوْجِهَا، زَوْجُهَا مُهَنْدِسٌ",
+       "naʿam, lî aḫun wâḥidun, ismuhu Usâmatu, wa-huwa maʿî hunâ fî l-madînati l-munawwarati. wa-lî uḫtun wâḥidatun, ismuhâ Zaynabu, wa-hiya fî l-ʿirâqi maʿa zawjihâ, zawjuhâ muhandisun",
+       "Oui, j'ai un seul frère, il s'appelle Usâma, il est avec moi ici à Médine. Et j'ai une seule sœur, elle s'appelle Zaynab, elle est en Irak avec son époux. Son époux est ingénieur"
+      ],
+      [
+       "Ḥâmid",
+       "أَعِنْدَكَ سَيَّارَةٌ يَا أَخِي؟",
+       "a-ʿindaka sayyâratun yâ aḫî ?",
+       "As-tu une voiture, mon frère ?"
+      ],
+      [
+       "Muḥammad",
+       "لَا، مَا عِنْدِي سَيَّارَةٌ، عِنْدِي دَرَّاجَةٌ. حَمْزَةُ عِنْدَهُ سَيَّارَةٌ",
+       "lâ, mâ ʿindî sayyâratun, ʿindî darrâjatun. Ḥamzatu ʿindahu sayyâratun",
+       "Non, je n'ai pas de voiture, j'ai un vélo. Ḥamza, lui, a une voiture"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications du texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "bi- peut signifier « à » : anâ ṭâlibun bi-l-jâmiʿati, « je suis étudiant à l'université ». De même askunu bi-madînati Bârîs ou askunu bi-Bârîs, « j'habite à Paris ».",
+      "a- en tête de phrase marque l'interrogation : a-anta, a-huwa, a-hiya.",
+      "Dans mâ smuka, la hamza de ism est une hamzat al-waṣl, qui ne se prononce pas en liaison. ism est le nom, ismuka ton nom, ismuki ton nom à une femme, ismî mon nom, ismuhu son nom.",
+      "al-fatâ est un jeune. allaḏî maʿaka, « qui est avec toi ». Le -ka de maʿaka est le même que dans le dialecte « mʿak ». zamîl signifie camarade, zamîlî mon camarade. ayḍan signifie « aussi ».",
+      "luġa est la langue, luġatuka ta langue, luġatî ma langue, luġatuhu sa langue.",
+      "yâ Muḥammadu : l'enseignant ne se souvient plus si le vocatif a déjà été vu.",
+      "abun, le père : abûka (ton père), abî (mon père), abûhu (son père). ummun, la mère : ummuka (ta mère).",
+      "tâjirun kabîrun : le qualificatif prend la même terminaison que tâjirun.",
+      "a-laka aḫun ? « as-tu un frère ? ». L'enseignant explique qu'on emploie li ou laka pour les êtres doués de raison (les humains, la famille) et ʿinda pour les choses. D'où lî aḫun (j'ai un frère) mais ʿindaka sayyâratun (as-tu une voiture). Ce point sera revu.",
+      "al-madîna al-munawwara, « la ville illuminée », désigne Médine.",
+      "maʿa zawjihâ : après maʿa, le mot prend la kasra. hiya devient -hâ.",
+      "yâ aḫî, « ô mon frère » : le pronom de la première personne devient -î."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parenthèse sur zawj",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Normalement, on dit zawj pour l'époux et zawja pour l'épouse. L'enseignant explique qu'en arabe on peut dire zawj pour le masculin comme pour le féminin, parce qu'Allah a employé zawj pour désigner l'épouse d'Adam dans le Coran."
+    }
+   ]
+  },
+  {
+   "title": "Versets et paroles cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Source",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ",
+       "Coran 2:35 et 7:19 (évoqué par l'enseignant sous la forme « wa-zawjuka al-janna »)",
+       "Non traduit. Cité pour montrer zawj employé pour l'épouse d'Adam"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "أَنَا ذَهَبْتُ إِلَى الْمَسْجِدِ",
+   "tr": "anâ ḏahabtu ilâ l-masjidi",
+   "fr": "Moi, je suis parti à la mosquée"
+  },
+  {
+   "ar": "أَسْكُنُ بِبَارِيس",
+   "tr": "askunu bi-Bârîs",
+   "fr": "J'habite à Paris"
+  },
+  {
+   "ar": "بَيْتِي، أُمِّي، أَبِي، سَيَّارَتِي",
+   "tr": "baytî, ummî, abî, sayyâratî",
+   "fr": "Ma maison, ma mère, mon père, ma voiture"
+  },
+  {
+   "ar": "بَيْتُكَ، بَيْتُكِ، بَيْتُهُ، بَيْتُهَا",
+   "tr": "baytuka, baytuki, baytuhu, baytuhâ",
+   "fr": "Ta maison (homme, femme), sa maison (à lui, à elle)"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "aḍ-ḍamâʾir",
+   "ar": "الضَّمَائِر",
+   "fr": "les pronoms personnels"
+  },
+  {
+   "term": "ḍamîr munfaṣil",
+   "ar": "ضَمِير مُنْفَصِل",
+   "fr": "pronom isolé, séparé"
+  },
+  {
+   "term": "ḍamîr muttaṣil",
+   "ar": "ضَمِير مُتَّصِل",
+   "fr": "pronom suffixé, lié"
+  },
+  {
+   "term": "fatâ",
+   "ar": "فَتًى",
+   "fr": "jeune homme"
+  },
+  {
+   "term": "zamîl",
+   "ar": "زَمِيل",
+   "fr": "camarade"
+  },
+  {
+   "term": "ayḍan",
+   "ar": "أَيْضًا",
+   "fr": "aussi"
+  },
+  {
+   "term": "luġa",
+   "ar": "لُغَة",
+   "fr": "langue"
+  },
+  {
+   "term": "tâjir",
+   "ar": "تَاجِر",
+   "fr": "commerçant"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِس",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "zawj",
+   "ar": "زَوْج",
+   "fr": "époux (et, selon l'enseignant, épouse)"
+  },
+  {
+   "term": "darrâja",
+   "ar": "دَرَّاجَة",
+   "fr": "vélo"
+  },
+  {
+   "term": "ʿaṭšân",
+   "ar": "عَطْشَان",
+   "fr": "assoiffé"
+  }
+ ],
+ "keyPoints": [
+  "Il y a deux sortes de pronoms : isolés (anâ, anta, huwa, hiya) et suffixés (-î, -ka, -ki, -hu, -hâ).",
+  "On attache le pronom au nom pour dire « mon, ton, son » : qalamî, qalamuka, qalamuki, qalamuhu, qalamuhâ.",
+  "Le pronom -î est toujours précédé d'une kasra.",
+  "Selon l'enseignant, li sert pour posséder des personnes (lî aḫun) et ʿinda pour des choses (ʿindî darrâjatun).",
+  "Après maʿa, le nom prend la kasra : maʿa zawjihâ."
+ ],
+ "cards": [
+  {
+   "term": "baytuka, baytuki, baytuhu, baytuhâ",
+   "ar": "بَيْتُكَ، بَيْتُكِ، بَيْتُهُ، بَيْتُهَا",
+   "fr": "Ta maison (homme, femme), sa maison (à lui, à elle)"
+  },
+  {
+   "term": "ayḍan",
+   "ar": "أَيْضًا",
+   "fr": "aussi"
+  },
+  {
+   "term": "ḍamîr muttaṣil",
+   "ar": "ضَمِير مُتَّصِل",
+   "fr": "pronom suffixé, lié"
+  },
+  {
+   "term": "aḍ-ḍamâʾir",
+   "ar": "الضَّمَائِر",
+   "fr": "les pronoms personnels"
+  },
+  {
+   "term": "tâjir",
+   "ar": "تَاجِر",
+   "fr": "commerçant"
+  },
+  {
+   "term": "fatâ",
+   "ar": "فَتًى",
+   "fr": "jeune homme"
+  },
+  {
+   "term": "luġa",
+   "ar": "لُغَة",
+   "fr": "langue"
+  },
+  {
+   "term": "askunu bi-Bârîs",
+   "ar": "أَسْكُنُ بِبَارِيس",
+   "fr": "J'habite à Paris"
+  },
+  {
+   "term": "zamîl",
+   "ar": "زَمِيل",
+   "fr": "camarade"
+  },
+  {
+   "term": "ḍamîr munfaṣil",
+   "ar": "ضَمِير مُنْفَصِل",
+   "fr": "pronom isolé, séparé"
+  },
+  {
+   "term": "baytî, ummî, abî, sayyâratî",
+   "ar": "بَيْتِي، أُمِّي، أَبِي، سَيَّارَتِي",
+   "fr": "Ma maison, ma mère, mon père, ma voiture"
+  },
+  {
+   "term": "ʿaṭšân",
+   "ar": "عَطْشَان",
+   "fr": "assoiffé"
+  },
+  {
+   "term": "darrâja",
+   "ar": "دَرَّاجَة",
+   "fr": "vélo"
+  },
+  {
+   "term": "muhandis",
+   "ar": "مُهَنْدِس",
+   "fr": "ingénieur"
+  },
+  {
+   "term": "zawj",
+   "ar": "زَوْج",
+   "fr": "époux (et, selon l'enseignant, épouse)"
+  },
+  {
+   "term": "anâ ḏahabtu ilâ l-masjidi",
+   "ar": "أَنَا ذَهَبْتُ إِلَى الْمَسْجِدِ",
+   "fr": "Moi, je suis parti à la mosquée"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "زَمِيل",
+   "choices": [
+    "jeune homme",
+    "camarade",
+    "aussi",
+    "assoiffé"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُهَنْدِس",
+   "choices": [
+    "langue",
+    "aussi",
+    "ingénieur",
+    "jeune homme"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "دَرَّاجَة",
+   "choices": [
+    "époux (et, selon l'enseignant, épouse)",
+    "commerçant",
+    "camarade",
+    "vélo"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "بَيْتِي، أُمِّي، أَبِي، سَيَّارَتِي",
+   "choices": [
+    "pronom suffixé, lié",
+    "Ma maison, ma mère, mon père, ma voiture",
+    "Moi, je suis parti à la mosquée",
+    "J'habite à Paris"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "الضَّمَائِر",
+   "choices": [
+    "assoiffé",
+    "aussi",
+    "les pronoms personnels",
+    "jeune homme"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "aussi",
+   "choices": [
+    "لُغَة",
+    "أَيْضًا",
+    "الضَّمَائِر",
+    "عَطْشَان"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "commerçant",
+   "choices": [
+    "لُغَة",
+    "تَاجِر",
+    "عَطْشَان",
+    "الضَّمَائِر"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "camarade",
+   "choices": [
+    "زَمِيل",
+    "الضَّمَائِر",
+    "تَاجِر",
+    "عَطْشَان"
+   ],
+   "answer": 0
+  }
+ ]
+}

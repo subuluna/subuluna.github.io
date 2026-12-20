@@ -1,0 +1,740 @@
+{
+ "n": 10,
+ "slug": "dialogue-1-salutations",
+ "title": "Dialogue 1 : salutations",
+ "summary": "Premier dialogue de la série, tiré d'une autre méthode que les tomes de Médine. Il enseigne à saluer, à demander le nom, les nouvelles, l'origine et la nationalité, à présenter un proche et à prendre congé. Chaque échange existe au masculin et au féminin, ce qui montre les terminaisons -ka / -ki et anta / anti.",
+ "sections": [
+  {
+   "title": "Pourquoi des dialogues",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pour parler vite une langue, il faut beaucoup d'échanges et d'études de textes. Rien ne vaut l'immersion dans un pays, mais ce n'est pas le cas des élèves. L'enseignant ajoute donc, de temps en temps, des dialogues de la vie courante : salutations, restaurant, aéroport. Il les prend dans la méthode al-ʿArabiyya bayna yadayk, sans quitter le programme principal des tomes de Médine. L'objectif est d'allier la grammaire et l'expression."
+    },
+    {
+     "type": "p",
+     "text": "Il faut apprendre par cœur le plus possible de textes, de phrases et de mots. Certaines personnes qui n'ont jamais étudié la grammaire parlent et comprennent mieux une langue que d'autres, parce qu'elles ont beaucoup échangé et appris. L'enseignant interrogera sur chaque dialogue en demandant de le traduire du français vers l'arabe."
+    }
+   ]
+  },
+  {
+   "title": "Révision du cours 5",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Le livre de l'enseignant : كِتَابُ الْمُدَرِّسِ. On ne dit ni al-kitâbu (« le livre », complet) ni kitâbun (« un livre », complet), mais kitâbu, « le livre de ».",
+      "Où est le livre de Muhammad ? أَيْنَ كِتَابُ مُحَمَّدٍ ؟",
+      "Le crayon de l'enseignant est cassé : قَلَمُ الْمُدَرِّسِ مَكْسُورٌ. Le khabar prend en règle de base le tanwîn de la ḍamma.",
+      "Le Coran est le livre d'Allah : الْقُرْآنُ كِتَابُ اللَّهِ. La Kaʿba est la maison d'Allah : الْكَعْبَةُ بَيْتُ اللَّهِ.",
+      "L'enseignant est sorti de la chambre du directeur : خَرَجَ الْمُدَرِّسُ مِنْ غُرْفَةِ الْمُدِيرِ. On commence par le verbe, au passé. Min ghurfati, sans al- et sans tanwîn, annonce « de la chambre de ».",
+      "L'appel : yâ Muḥammadu, yâ waladu, yâ ustâdhu.",
+      "Vocabulaire : fille (bintun), fermé (mughlaqun), ouvert (maftûḥun), rue, sous, professeur, docteur, voiture (sayyâratun), nom (ismun), Médine (al-madînatu l-munawwaratu)."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant ajoute une remarque sur ibn et abû. On dit Ibn Muḥammad, « fils de Muhammad », et Abû ʿAbd Allâh, « père de ʿAbd Allâh ». Seuls, on dit ibnun (un fils) et abun (un père)."
+    }
+   ]
+  },
+  {
+   "title": "Dialogue entre Khâlid et Khalîl",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe vocalisé",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Khâlid",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Khalîl",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa-ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "Khâlid",
+       "اسْمِي خَالِدٌ، مَا اسْمُكَ ؟",
+       "ismî khâlidun, ma smuka ?",
+       "Mon nom est Khâlid. Quel est ton nom ?"
+      ],
+      [
+       "Khalîl",
+       "اسْمِي خَلِيلٌ",
+       "ismî khalîlun",
+       "Mon nom est Khalîl"
+      ],
+      [
+       "Khâlid",
+       "كَيْفَ حَالُكَ ؟",
+       "kayfa ḥâluka ?",
+       "Comment vas-tu ?"
+      ],
+      [
+       "Khalîl",
+       "بِخَيْرٍ وَالْحَمْدُ لِلَّهِ، وَكَيْفَ حَالُكَ أَنْتَ ؟",
+       "bi-khayrin wal-ḥamdu lillâh, wa-kayfa ḥâluka anta ?",
+       "Je vais bien, la louange appartient à Allah. Et toi, comment vas-tu ?"
+      ],
+      [
+       "Khâlid",
+       "بِخَيْرٍ وَالْحَمْدُ لِلَّهِ",
+       "bi-khayrin wal-ḥamdu lillâh",
+       "Je vais bien, la louange appartient à Allah"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dialogue entre Khawla et Khadîja",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe vocalisé",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Khawla",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Khadîja",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa-ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "Khawla",
+       "اسْمِي خَوْلَةُ، مَا اسْمُكِ ؟",
+       "ismî khawlatu, ma smuki ?",
+       "Mon nom est Khawla. Quel est ton nom ?"
+      ],
+      [
+       "Khadîja",
+       "اسْمِي خَدِيجَةُ",
+       "ismî khadîjatu",
+       "Mon nom est Khadîja"
+      ],
+      [
+       "Khawla",
+       "كَيْفَ حَالُكِ ؟",
+       "kayfa ḥâluki ?",
+       "Comment vas-tu ?"
+      ],
+      [
+       "Khadîja",
+       "بِخَيْرٍ وَالْحَمْدُ لِلَّهِ، وَكَيْفَ حَالُكِ أَنْتِ ؟",
+       "bi-khayrin wal-ḥamdu lillâh, wa-kayfa ḥâluki anti ?",
+       "Je vais bien, la louange appartient à Allah. Et toi, comment vas-tu ?"
+      ],
+      [
+       "Khawla",
+       "بِخَيْرٍ وَالْحَمْدُ لِلَّهِ",
+       "bi-khayrin wal-ḥamdu lillâh",
+       "Je vais bien, la louange appartient à Allah"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications des salutations",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Dans as-salâmu ʿalaykum, la terminaison -kum indique un pluriel : on s'adresse à plusieurs personnes. Les pronoms attachés à la fin des mots indiquent si l'on parle à un homme, à une femme ou à un groupe.",
+      "مَا اسْمُكَ ؟ se prononce « ma smuka » : la hamza de ism est une hamza de liaison. Le -ka (kâf avec fatḥa) désigne un homme seul. Pour une femme, on dit مَا اسْمُكِ ؟ (-ki, avec kasra). Pour plusieurs personnes, مَا اسْمُكُمْ ؟ « Quel est votre nom ? ».",
+      "L'enseignant résume : a pour le masculin, i pour le féminin (anta / anti, ḥâluka / ḥâluki).",
+      "كَيْفَ حَالُكَ ؟ signifie « Comment vas-tu ? ». بِخَيْرٍ signifie « je vais bien » (al-khayr est le bien). وَالْحَمْدُ لِلَّهِ s'emploie aussi pour dire que l'on va très bien.",
+      "L'ordre des mots diffère du français : on dit wa-kayfa ḥâluka anta ?, avec anta à la fin, là où le français dit « et toi, comment vas-tu ? ».",
+      "À la pause, on ne prononce pas la dernière voyelle. On peut dire « bi-khayr » au lieu de bi-khayrin, et « Khadîja » au lieu de Khadîjatu. Le tâʾ marbûṭa devient alors un son « ah ». L'enseignant compare avec la récitation du Coran (voir les versets cités).",
+      "La salutation se dit at-taḥiyya. L'enseignant rapproche le mot de la formule « at-taḥiyyâtu lillâh », « les salutations sont à Allah ». Un dialogue se dit ḥiwâr, et بَيْنَ (bayna) signifie « entre »."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dialogue entre Muhammad et Sharîf",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe vocalisé",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Muhammad",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Sharîf",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa-ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "Muhammad",
+       "مِنْ أَيْنَ أَنْتَ ؟",
+       "min ayna anta ?",
+       "D'où es-tu ?"
+      ],
+      [
+       "Sharîf",
+       "أَنَا مِنْ بَاكِسْتَانَ",
+       "anâ min bâkistâna",
+       "Je suis du Pakistan"
+      ],
+      [
+       "Muhammad",
+       "هَلْ أَنْتَ بَاكِسْتَانِيٌّ ؟",
+       "hal anta bâkistâniyyun ?",
+       "Es-tu pakistanais ?"
+      ],
+      [
+       "Sharîf",
+       "نَعَمْ، وَمَا جِنْسِيَّتُكَ أَنْتَ ؟",
+       "naʿam, wa-mâ jinsiyyatuka anta ?",
+       "Oui. Et toi, quelle est ta nationalité ?"
+      ],
+      [
+       "Muhammad",
+       "أَنَا تُرْكِيٌّ، أَنَا مِنْ تُرْكِيَا",
+       "anâ turkiyyun, anâ min turkiyâ",
+       "Je suis turc. Je suis de Turquie"
+      ],
+      [
+       "Sharîf",
+       "أَهْلًا وَسَهْلًا",
+       "ahlan wa-sahlan",
+       "Bienvenue"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On peut adapter la réponse : أَنَا مِنْ فَرَنْسَا, « je suis de France ». جِنْسِيَّة signifie « nationalité ». Muhammad dit jinsiyyatuka parce qu'il parle à un homme. À une femme, on dirait jinsiyyatuki."
+    }
+   ]
+  },
+  {
+   "title": "Dialogue entre Maryam et Zaynab",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe vocalisé",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Maryam",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Zaynab",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa-ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "Maryam",
+       "مِنْ أَيْنَ أَنْتِ ؟",
+       "min ayna anti ?",
+       "D'où es-tu ?"
+      ],
+      [
+       "Zaynab",
+       "نَعَمْ… وَمَا جِنْسِيَّتُكِ أَنْتِ ؟",
+       "naʿam… wa-mâ jinsiyyatuki anti ?",
+       "Oui, je suis égyptienne. Et quelle est ta nationalité ?"
+      ],
+      [
+       "Maryam",
+       "أَنَا سُورِيَّةٌ، أَنَا مِنْ سُورِيَا",
+       "anâ sûriyyatun, anâ min sûriyâ",
+       "Je suis syrienne. Je suis de Syrie"
+      ],
+      [
+       "Zaynab",
+       "أَهْلًا وَسَهْلًا",
+       "ahlan wa-sahlan",
+       "Bienvenue"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour un homme, Maryam aurait dit min ayna anta ?"
+    }
+   ]
+  },
+  {
+   "title": "Dialogue entre Aḥmad et Badr",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe vocalisé",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Aḥmad",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Badr",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa-ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "Aḥmad",
+       "هَذَا أَخِي…",
+       "hâdhâ akhî…",
+       "Celui-là est mon frère…"
+      ],
+      [
+       "Badr",
+       "أَهْلًا وَسَهْلًا",
+       "ahlan wa-sahlan",
+       "Bienvenue"
+      ],
+      [
+       "Aḥmad",
+       "هَذَا صَدِيقِي، هُوَ مُهَنْدِسٌ",
+       "hâdhâ ṣadîqî, huwa muhandisun",
+       "Celui-là est mon ami. Il est ingénieur"
+      ],
+      [
+       "Le frère",
+       "أَهْلًا وَسَهْلًا",
+       "ahlan wa-sahlan",
+       "Bienvenue"
+      ],
+      [
+       "Aḥmad",
+       "مَعَ السَّلَامَةِ",
+       "maʿa s-salâma",
+       "Au revoir"
+      ],
+      [
+       "Badr",
+       "مَعَ السَّلَامَةِ",
+       "maʿa s-salâma",
+       "Au revoir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dialogue entre Nadâ et Hudâ",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Locuteur",
+      "Arabe vocalisé",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "Nadâ",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Hudâ",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "wa-ʿalaykumu s-salâm",
+       "Et sur vous la paix"
+      ],
+      [
+       "Nadâ",
+       "هَذِهِ أُخْتِي، هِيَ طَبِيبَةٌ",
+       "hâdhihi ukhtî, hiya ṭabîbatun",
+       "Celle-là est ma sœur. Elle est médecin"
+      ],
+      [
+       "Hudâ",
+       "أَهْلًا وَسَهْلًا",
+       "ahlan wa-sahlan",
+       "Bienvenue"
+      ],
+      [
+       "Nadâ",
+       "هَذِهِ صَدِيقَتِي، هِيَ طَالِبَةٌ",
+       "hâdhihi ṣadîqatî, hiya ṭâlibatun",
+       "Celle-là est mon amie. Elle est étudiante"
+      ],
+      [
+       "La sœur",
+       "أَهْلًا وَسَهْلًا",
+       "ahlan wa-sahlan",
+       "Bienvenue"
+      ],
+      [
+       "Nadâ",
+       "مَعَ السَّلَامَةِ",
+       "maʿa s-salâma",
+       "Au revoir"
+      ],
+      [
+       "Hudâ",
+       "مَعَ السَّلَامَةِ",
+       "maʿa s-salâma",
+       "Au revoir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications des présentations",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Le î final marque la possession « mon, ma » : akhî (mon frère), ukhtî (ma sœur), abî (mon père), ṣadîqî (mon ami), ismî (mon nom). Sans lui : akhun (un frère), ukhtun (une sœur), abun (un père).",
+      "هَذِهِ (hâdhihi) remplace هَذَا pour le féminin.",
+      "Le tâʾ marbûṭa (-atun) est une marque du féminin : ṭabîbun (un médecin) devient ṭabîbatun (une femme médecin), ṭâlibun devient ṭâlibatun. Ce point sera étudié au cours 6.",
+      "أَهْلًا وَسَهْلًا signifie « bienvenue », et مَعَ السَّلَامَةِ, « en paix », sert à dire au revoir."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Versets et paroles cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Source",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "قُلْ هُوَ اللَّهُ أَحَدٌ",
+       "Coran 112:1",
+       "Non traduit. Cité pour montrer qu'à la pause on dit « aḥad » et non « aḥadun »"
+      ],
+      [
+       "الْقَارِعَةُ ۝ مَا الْقَارِعَةُ",
+       "Coran 101:1-2",
+       "Non traduit. Cité pour montrer que le tâʾ marbûṭa devient « ah » à la pause"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [],
+ "vocabulary": [
+  {
+   "term": "at-taḥiyya",
+   "ar": "التَّحِيَّة",
+   "fr": "la salutation"
+  },
+  {
+   "term": "ḥiwâr",
+   "ar": "حِوَار",
+   "fr": "dialogue"
+  },
+  {
+   "term": "bayna",
+   "ar": "بَيْنَ",
+   "fr": "entre"
+  },
+  {
+   "term": "kayfa ḥâluka / ḥâluki",
+   "ar": "كَيْفَ حَالُكَ / حَالُكِ",
+   "fr": "comment vas-tu (à un homme / à une femme)"
+  },
+  {
+   "term": "bi-khayr",
+   "ar": "بِخَيْر",
+   "fr": "je vais bien"
+  },
+  {
+   "term": "mâ smuka / mâ smuki",
+   "ar": "مَا اسْمُكَ / مَا اسْمُكِ",
+   "fr": "quel est ton nom (homme / femme)"
+  },
+  {
+   "term": "jinsiyya",
+   "ar": "جِنْسِيَّة",
+   "fr": "nationalité"
+  },
+  {
+   "term": "hal",
+   "ar": "هَلْ",
+   "fr": "est-ce que"
+  },
+  {
+   "term": "ahlan wa-sahlan",
+   "ar": "أَهْلًا وَسَهْلًا",
+   "fr": "bienvenue"
+  },
+  {
+   "term": "maʿa s-salâma",
+   "ar": "مَعَ السَّلَامَة",
+   "fr": "au revoir"
+  },
+  {
+   "term": "akh / ukht",
+   "ar": "أَخ / أُخْت",
+   "fr": "frère / sœur"
+  },
+  {
+   "term": "ṣadîq / ṣadîqa",
+   "ar": "صَدِيق / صَدِيقَة",
+   "fr": "ami / amie"
+  },
+  {
+   "term": "ṭabîba, ṭâliba",
+   "ar": "طَبِيبَة، طَالِبَة",
+   "fr": "femme médecin, étudiante"
+  },
+  {
+   "term": "abû / ibn",
+   "ar": "أَبُو / ابْن",
+   "fr": "père de / fils de"
+  }
+ ],
+ "keyPoints": [
+  "On salue par as-salâmu ʿalaykum et l'on répond wa-ʿalaykumu s-salâm.",
+  "On s'adresse à un homme avec -ka et anta, à une femme avec -ki et anti, à plusieurs avec -kum.",
+  "Le î final signifie « mon, ma » : ismî, akhî, ṣadîqatî.",
+  "Hâdhâ s'emploie pour le masculin, hâdhihi pour le féminin.",
+  "Le tâʾ marbûṭa marque souvent le féminin : ṭabîbatun, ṭâlibatun.",
+  "Il faut savoir dire tout le dialogue de mémoire, du français vers l'arabe."
+ ],
+ "cards": [
+  {
+   "term": "bayna",
+   "ar": "بَيْنَ",
+   "fr": "entre"
+  },
+  {
+   "term": "jinsiyya",
+   "ar": "جِنْسِيَّة",
+   "fr": "nationalité"
+  },
+  {
+   "term": "ahlan wa-sahlan",
+   "ar": "أَهْلًا وَسَهْلًا",
+   "fr": "bienvenue"
+  },
+  {
+   "term": "abû",
+   "ar": "أَبُو",
+   "fr": "père de"
+  },
+  {
+   "term": "ḥiwâr",
+   "ar": "حِوَار",
+   "fr": "dialogue"
+  },
+  {
+   "term": "at-taḥiyya",
+   "ar": "التَّحِيَّة",
+   "fr": "la salutation"
+  },
+  {
+   "term": "hal",
+   "ar": "هَلْ",
+   "fr": "est-ce que"
+  },
+  {
+   "term": "maʿa s-salâma",
+   "ar": "مَعَ السَّلَامَة",
+   "fr": "au revoir"
+  },
+  {
+   "term": "ṭabîba",
+   "ar": "طَبِيبَة",
+   "fr": "femme médecin"
+  },
+  {
+   "term": "ṭâliba",
+   "ar": "طَالِبَة",
+   "fr": "étudiante"
+  },
+  {
+   "term": "bi-khayr",
+   "ar": "بِخَيْر",
+   "fr": "je vais bien"
+  },
+  {
+   "term": "kayfa ḥâluka / ḥâluki",
+   "ar": "كَيْفَ حَالُكَ / حَالُكِ",
+   "fr": "comment vas-tu (à un homme / à une femme)"
+  },
+  {
+   "term": "ṣadîq",
+   "ar": "صَدِيق",
+   "fr": "ami"
+  },
+  {
+   "term": "ṣadîqa",
+   "ar": "صَدِيقَة",
+   "fr": "amie"
+  },
+  {
+   "term": "akh",
+   "ar": "أَخ",
+   "fr": "frère"
+  },
+  {
+   "term": "ibn",
+   "ar": "ابْن",
+   "fr": "fils de"
+  },
+  {
+   "term": "ukht",
+   "ar": "أُخْت",
+   "fr": "sœur"
+  },
+  {
+   "term": "mâ smuka / mâ smuki",
+   "ar": "مَا اسْمُكَ / مَا اسْمُكِ",
+   "fr": "quel est ton nom (homme / femme)"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "ابْن",
+   "choices": [
+    "je vais bien",
+    "femme médecin",
+    "fils de",
+    "étudiante"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "جِنْسِيَّة",
+   "choices": [
+    "nationalité",
+    "fils de",
+    "femme médecin",
+    "ami"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "بَيْنَ",
+   "choices": [
+    "frère",
+    "la salutation",
+    "amie",
+    "entre"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَا اسْمُكَ / مَا اسْمُكِ",
+   "choices": [
+    "au revoir",
+    "bienvenue",
+    "frère",
+    "quel est ton nom (homme / femme)"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَلْ",
+   "choices": [
+    "est-ce que",
+    "femme médecin",
+    "amie",
+    "dialogue"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "sœur",
+   "choices": [
+    "التَّحِيَّة",
+    "صَدِيق",
+    "حِوَار",
+    "أُخْت"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "nationalité",
+   "choices": [
+    "جِنْسِيَّة",
+    "طَالِبَة",
+    "صَدِيقَة",
+    "التَّحِيَّة"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "comment vas-tu (à un homme / à une femme)",
+   "choices": [
+    "كَيْفَ حَالُكَ / حَالُكِ",
+    "أَهْلًا وَسَهْلًا",
+    "بِخَيْر",
+    "مَعَ السَّلَامَة"
+   ],
+   "answer": 0
+  }
+ ]
+}

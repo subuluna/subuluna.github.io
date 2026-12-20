@@ -1,0 +1,547 @@
+{
+ "n": 26,
+ "slug": "dialogue-5-le-logement-2-2",
+ "title": "Dialogue 5 (2/2) : le logement",
+ "summary": "Ce dialogue clôt la thématique du logement (as-sakan). Après une révision des deux premiers textes, l'enseignant présente un troisième dialogue entre un acheteur et un vendeur de meubles. On y apprend les noms des pièces de la maison et de l'ameublement. Une remarque porte sur le verbe « acheter », dont le sens diffère entre l'arabe et les dialectes maghrébins.",
+ "sections": [
+  {
+   "title": "Révision des dialogues précédents",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Comme d'habitude, on ferme son ordinateur ou on ne regarde pas les textes, et on essaie de traduire du français vers l'arabe. Ces phrases apprises par cœur serviront dans beaucoup de conversations."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Français",
+      "Arabe",
+      "Translittération"
+     ],
+     "rows": [
+      [
+       "Où habites-tu ?",
+       "أَيْنَ تَسْكُنُ؟",
+       "ayna taskunu ? (ou ayna taskun à l'arrêt)"
+      ],
+      [
+       "J'habite dans le quartier de l'aéroport",
+       "أَسْكُنُ فِي حَيِّ الْمَطَارِ",
+       "askunu fî ḥayyi l-maṭâri"
+      ],
+      [
+       "Est-ce que tu habites dans une maison ?",
+       "هَلْ تَسْكُنُ فِي بَيْتٍ؟",
+       "hal taskunu fî baytin ?"
+      ],
+      [
+       "Non, j'habite dans un appartement",
+       "لَا، أَسْكُنُ فِي شَقَّةٍ",
+       "lâ, askunu fî šaqqatin"
+      ],
+      [
+       "Quel est le numéro de ta maison ?",
+       "(réponse non transcrite)",
+       ""
+      ],
+      [
+       "Je veux un appartement, s'il te plaît",
+       "(réponse non transcrite)",
+       ""
+      ],
+      [
+       "Combien de chambres y a-t-il dans l'appartement ?",
+       "كَمْ غُرْفَةً فِي الشَّقَّةِ؟",
+       "kam ġurfatan fî š-šaqqati ?"
+      ],
+      [
+       "Je veux voir l'appartement",
+       "أُرِيدُ مُشَاهَدَةَ الشَّقَّةِ",
+       "urîdu mušâhadata š-šaqqati"
+      ],
+      [
+       "Entre",
+       "اُدْخُلْ",
+       "udḫul"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant rappelle que ḥayy est le quartier, bayt la maison et šaqqa l'appartement. Pour le numéro de la maison, raqm est suivi d'un complément du nom et le -ka est le pronom personnel. Après fî, šaqqa prend la kasra. mušâhada s'emploie pour « voir en étant présent », et mušâhadata š-šaqqati est une annexion."
+    }
+   ]
+  },
+  {
+   "title": "L'acheteur et le vendeur",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le troisième texte met en scène al-muštarî, celui qui achète, et al-bâʾiʿ, le vendeur. bâʿa signifie « vendre »."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "L'acheteur",
+       "السَّلَامُ عَلَيْكُمْ",
+       "as-salâmu ʿalaykum",
+       "Que la paix soit sur vous"
+      ],
+      [
+       "Le vendeur",
+       "وَعَلَيْكُمُ السَّلَامُ…",
+       "wa-ʿalaykumu s-salâm… (suite avec le mot ḫidma, mal transcrite)",
+       "Et sur vous la paix. Quel service ? (que puis-je pour vous ?)"
+      ],
+      [
+       "L'acheteur",
+       "أُرِيدُ بَعْضَ الْأَثَاثِ",
+       "urîdu baʿḍa l-aṯâṯi",
+       "Je veux quelques meubles"
+      ],
+      [
+       "Le vendeur",
+       "مَاذَا تُرِيدُ لِغُرْفَةِ النَّوْمِ؟",
+       "mâḏâ turîdu li-ġurfati n-nawmi ?",
+       "Que veux-tu pour la chambre à coucher ?"
+      ],
+      [
+       "L'acheteur",
+       "أُرِيدُ سَرِيرًا وَسِتَارَةً",
+       "urîdu sarîran wa-sitâratan",
+       "Je veux un lit et des rideaux"
+      ],
+      [
+       "Le vendeur",
+       "وَمَاذَا تُرِيدُ لِغُرْفَةِ الْجُلُوسِ؟",
+       "wa-mâḏâ turîdu li-ġurfati l-julûsi ?",
+       "Et que veux-tu pour le salon ?"
+      ],
+      [
+       "L'acheteur",
+       "أُرِيدُ أَرِيكَةً وَسَجَّادَةً",
+       "urîdu arîkatan wa-sajjâdatan",
+       "Je veux un canapé et un tapis"
+      ],
+      [
+       "Le vendeur",
+       "وَمَاذَا تُرِيدُ لِلْمَطْبَخِ؟",
+       "wa-mâḏâ turîdu li-l-maṭbaḫi ?",
+       "Et que veux-tu pour la cuisine ?"
+      ],
+      [
+       "L'acheteur",
+       "أُرِيدُ فُرْنًا وَثَلَّاجَةً",
+       "urîdu furnan wa-ṯallâjatan",
+       "Je veux un four et un réfrigérateur"
+      ],
+      [
+       "Le vendeur",
+       "وَمَاذَا تُرِيدُ لِلْحَمَّامِ؟",
+       "wa-mâḏâ turîdu li-l-ḥammâmi ?",
+       "Et que veux-tu pour la salle de bain ?"
+      ],
+      [
+       "L'acheteur",
+       "أُرِيدُ سَخَّانًا وَمِرْآةً",
+       "urîdu saḫḫânan wa-mirʾâtan",
+       "Je veux un chauffe-eau et un miroir"
+      ],
+      [
+       "Le vendeur",
+       "هَلْ تُرِيدُ شَيْئًا آخَرَ؟",
+       "hal turîdu šayʾan âḫara ?",
+       "Veux-tu autre chose ?"
+      ],
+      [
+       "L'acheteur",
+       "شُكْرًا، أُرِيدُ مُشَاهَدَةَ الْأَثَاثِ",
+       "šukran, urîdu mušâhadata l-aṯâṯi",
+       "Merci, je veux voir les meubles"
+      ],
+      [
+       "Le vendeur",
+       "تَفَضَّلْ",
+       "tafaḍḍal",
+       "Après toi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "ḫidma signifie « service ». La formule du vendeur revient à « que voulez-vous, puis-je vous aider ? ».",
+      "baʿḍ signifie « quelques ». aṯâṯ désigne les meubles, l'ameublement, y compris l'électroménager.",
+      "li- marque l'appartenance et signifie ici « pour ». Il agit comme un ḥarf jarr : li-ġurfati n-nawmi.",
+      "an-nawm est le sommeil. ġurfat an-nawm, « la pièce du sommeil », est la chambre à coucher.",
+      "al-julûs vient de jalasa (s'asseoir). ġurfat al-julûs, la pièce où l'on s'assoit, est le salon.",
+      "La terminaison « -an » de sarîran et sitâratan relève d'une règle qui n'a pas encore été vue.",
+      "sitâra désigne le rideau. sajjâda est un tapis, d'où le tapis de prière.",
+      "furn rappelle le mot français « four ». ṯallâja est le réfrigérateur.",
+      "al-ḥammâm est la salle de bain, la pièce d'eau. saḫḫân est la chaudière, le chauffe-eau. L'enseignant le rapproche du dialectal « sḫûn » (chaud). mirʾâ est le miroir.",
+      "šayʾ signifie « quelque chose », âḫar « autre ».",
+      "tafaḍḍal est une formule de politesse, « après toi »."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Acheter et vendre",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant met en garde les arabophones du Maghreb. Dans le dialecte, « nšri » signifie « j'achète ». En arabe, c'est l'inverse : celui qui achète est al-muštarî, et « j'achète » se dit aštarî. Il cite le verset « wa-mina n-nâsi man yašrî nafsahu btiġâʾa marḍâti Llâh ». yašrî n'y signifie pas acheter mais vendre, échanger : il s'agit de ceux qui vendent leur propre âme contre l'agrément d'Allah. Selon l'enseignant, le verset parle de Ṣuhayb. ištarâ désigne celui qui a acheté."
+    }
+   ]
+  },
+  {
+   "title": "Fin de la thématique",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ce texte est le dernier de la thématique du logement. Les dialogues sont tirés du livre al-ʿArabiyya bayna yadayk. L'enseignant les combine avec les tomes de Médine pour obtenir une formule plus complète, avec du dialogue, de l'échange et de l'expression orale. Avec ces trois textes, on peut se débrouiller pour visiter un logement ou acheter des meubles. Il faut les apprendre par cœur."
+    }
+   ]
+  },
+  {
+   "title": "Versets et paroles cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Source",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "وَمِنَ النَّاسِ مَنْ يَشْرِي نَفْسَهُ ابْتِغَاءَ مَرْضَاتِ اللَّهِ",
+       "Coran 2:207",
+       "Il y a parmi les gens ceux qui vendent leur propre âme contre l'agrément d'Allah"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "غُرْفَةُ النَّوْمِ",
+   "tr": "ġurfatu n-nawmi",
+   "fr": "La chambre à coucher"
+  },
+  {
+   "ar": "غُرْفَةُ الْجُلُوسِ",
+   "tr": "ġurfatu l-julûsi",
+   "fr": "Le salon"
+  },
+  {
+   "ar": "أَشْتَرِي",
+   "tr": "aštarî",
+   "fr": "J'achète"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-muštarî",
+   "ar": "الْمُشْتَرِي",
+   "fr": "l'acheteur"
+  },
+  {
+   "term": "al-bâʾiʿ",
+   "ar": "الْبَائِع",
+   "fr": "le vendeur"
+  },
+  {
+   "term": "ḫidma",
+   "ar": "خِدْمَة",
+   "fr": "service"
+  },
+  {
+   "term": "aṯâṯ",
+   "ar": "أَثَاث",
+   "fr": "meubles, ameublement"
+  },
+  {
+   "term": "baʿḍ",
+   "ar": "بَعْض",
+   "fr": "quelques"
+  },
+  {
+   "term": "ġurfat an-nawm",
+   "ar": "غُرْفَةُ النَّوْمِ",
+   "fr": "chambre à coucher"
+  },
+  {
+   "term": "ġurfat al-julûs",
+   "ar": "غُرْفَةُ الْجُلُوسِ",
+   "fr": "salon"
+  },
+  {
+   "term": "maṭbaḫ",
+   "ar": "مَطْبَخ",
+   "fr": "cuisine"
+  },
+  {
+   "term": "ḥammâm",
+   "ar": "حَمَّام",
+   "fr": "salle de bain"
+  },
+  {
+   "term": "sarîr",
+   "ar": "سَرِير",
+   "fr": "lit"
+  },
+  {
+   "term": "sitâra",
+   "ar": "سِتَارَة",
+   "fr": "rideau"
+  },
+  {
+   "term": "arîka",
+   "ar": "أَرِيكَة",
+   "fr": "canapé, fauteuil"
+  },
+  {
+   "term": "sajjâda",
+   "ar": "سَجَّادَة",
+   "fr": "tapis"
+  },
+  {
+   "term": "furn",
+   "ar": "فُرْن",
+   "fr": "four"
+  },
+  {
+   "term": "ṯallâja",
+   "ar": "ثَلَّاجَة",
+   "fr": "réfrigérateur"
+  },
+  {
+   "term": "saḫḫân",
+   "ar": "سَخَّان",
+   "fr": "chaudière, chauffe-eau"
+  },
+  {
+   "term": "mirʾâ",
+   "ar": "مِرْآة",
+   "fr": "miroir"
+  },
+  {
+   "term": "šayʾ",
+   "ar": "شَيْء",
+   "fr": "quelque chose"
+  }
+ ],
+ "keyPoints": [
+  "mâḏâ turîdu li-… ? « que veux-tu pour… ? » et urîdu…, « je veux… ».",
+  "ġurfat an-nawm est la chambre à coucher, ġurfat al-julûs le salon.",
+  "al-muštarî achète, al-bâʾiʿ vend. Le dialectal « nšri » (j'achète) ne correspond pas à yašrî du Coran, qui signifie vendre.",
+  "Avec les trois textes du logement, on peut visiter un logement et acheter des meubles."
+ ],
+ "cards": [
+  {
+   "term": "saḫḫân",
+   "ar": "سَخَّان",
+   "fr": "chaudière, chauffe-eau"
+  },
+  {
+   "term": "aṯâṯ",
+   "ar": "أَثَاث",
+   "fr": "meubles, ameublement"
+  },
+  {
+   "term": "maṭbaḫ",
+   "ar": "مَطْبَخ",
+   "fr": "cuisine"
+  },
+  {
+   "term": "sajjâda",
+   "ar": "سَجَّادَة",
+   "fr": "tapis"
+  },
+  {
+   "term": "ḥammâm",
+   "ar": "حَمَّام",
+   "fr": "salle de bain"
+  },
+  {
+   "term": "mirʾâ",
+   "ar": "مِرْآة",
+   "fr": "miroir"
+  },
+  {
+   "term": "ġurfat an-nawm",
+   "ar": "غُرْفَةُ النَّوْمِ",
+   "fr": "chambre à coucher"
+  },
+  {
+   "term": "šayʾ",
+   "ar": "شَيْء",
+   "fr": "quelque chose"
+  },
+  {
+   "term": "baʿḍ",
+   "ar": "بَعْض",
+   "fr": "quelques"
+  },
+  {
+   "term": "al-bâʾiʿ",
+   "ar": "الْبَائِع",
+   "fr": "le vendeur"
+  },
+  {
+   "term": "ṯallâja",
+   "ar": "ثَلَّاجَة",
+   "fr": "réfrigérateur"
+  },
+  {
+   "term": "ḫidma",
+   "ar": "خِدْمَة",
+   "fr": "service"
+  },
+  {
+   "term": "arîka",
+   "ar": "أَرِيكَة",
+   "fr": "canapé, fauteuil"
+  },
+  {
+   "term": "sitâra",
+   "ar": "سِتَارَة",
+   "fr": "rideau"
+  },
+  {
+   "term": "sarîr",
+   "ar": "سَرِير",
+   "fr": "lit"
+  },
+  {
+   "term": "aštarî",
+   "ar": "أَشْتَرِي",
+   "fr": "J'achète"
+  },
+  {
+   "term": "furn",
+   "ar": "فُرْن",
+   "fr": "four"
+  },
+  {
+   "term": "ġurfat al-julûs",
+   "ar": "غُرْفَةُ الْجُلُوسِ",
+   "fr": "salon"
+  },
+  {
+   "term": "al-muštarî",
+   "ar": "الْمُشْتَرِي",
+   "fr": "l'acheteur"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "شَيْء",
+   "choices": [
+    "quelque chose",
+    "miroir",
+    "l'acheteur",
+    "rideau"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْمُشْتَرِي",
+   "choices": [
+    "l'acheteur",
+    "canapé, fauteuil",
+    "cuisine",
+    "service"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مِرْآة",
+   "choices": [
+    "lit",
+    "l'acheteur",
+    "salle de bain",
+    "miroir"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْبَائِع",
+   "choices": [
+    "miroir",
+    "four",
+    "le vendeur",
+    "salle de bain"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "غُرْفَةُ الْجُلُوسِ",
+   "choices": [
+    "salon",
+    "l'acheteur",
+    "chambre à coucher",
+    "chaudière, chauffe-eau"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "salle de bain",
+   "choices": [
+    "خِدْمَة",
+    "أَرِيكَة",
+    "سَجَّادَة",
+    "حَمَّام"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "le vendeur",
+   "choices": [
+    "حَمَّام",
+    "الْبَائِع",
+    "سَخَّان",
+    "أَثَاث"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "tapis",
+   "choices": [
+    "أَرِيكَة",
+    "مَطْبَخ",
+    "سَجَّادَة",
+    "أَشْتَرِي"
+   ],
+   "answer": 2
+  }
+ ]
+}

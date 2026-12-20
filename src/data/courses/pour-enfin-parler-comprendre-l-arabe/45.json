@@ -1,0 +1,656 @@
+{
+ "n": 45,
+ "slug": "cours-18-1-2-le-duel-et-l-interrogatif-kam",
+ "title": "Cours 18 (1/2) : le duel et l'interrogatif kam",
+ "summary": "L'enseignant corrige d'abord une confusion du cours 17 entre maktab (bureau) et maktaba. Il présente ensuite les deux règles de la leçon 18 du tome 1 de Médine : le duel (al-muthannâ), formé en ajoutant alif et nûn au singulier, et l'interrogatif kam, suivi d'un nom singulier, indéfini et au cas direct. Le texte et les deux premiers exercices appliquent ces règles. La leçon se termine au cours suivant.",
+ "sections": [
+  {
+   "title": "Correction : maktab et maktaba",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant revient sur une erreur d'inattention faite au cours 17. Il ne faut pas confondre maktab et maktaba. Maktab est un bureau. Maktaba est plutôt une librairie. Il cite la phrase 6 du texte du cours 17, ayna l-kutubu l-jadîdatu ? hiya fi l-maktabati, et invite à rectifier là où il aurait confondu les deux mots."
+    }
+   ]
+  },
+  {
+   "title": "Première règle : le duel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'arabe possède un duel, absent du français, pour parler de deux êtres ou de deux choses. Le duel se forme à partir du nom singulier en lui ajoutant deux lettres, alif et nûn. Le nûn porte une kasra."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Duel",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "مُسْلِمٌ muslimun, un musulman",
+       "مُسْلِمَانِ muslimâni, deux musulmans",
+       "مُسْلِمُونَ muslimûna, des musulmans"
+      ],
+      [
+       "نَافِذَةٌ nâfidhatun, une fenêtre",
+       "نَافِذَتَانِ nâfidhatâni, deux fenêtres",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour un mot féminin, on garde le tâʾ et on ajoute alif et nûn : nâfidhatâni."
+    },
+    {
+     "type": "p",
+     "text": "Le duel touche aussi les pronoms et les démonstratifs :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Duel"
+     ],
+     "rows": [
+      [
+       "هُوَ / هُمْ (il / ils)",
+       "هُمَا humâ (eux deux)"
+      ],
+      [
+       "هَذَا hâdhâ (masculin)",
+       "هَذَانِ hâdhâni"
+      ],
+      [
+       "هَذِهِ hâdhihi (féminin)",
+       "هَاتَانِ hâtâni"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant insiste : pour le duel féminin, on ne forme pas le démonstratif à partir de hâdhihi, on dit hâtâni. Cette forme reviendra souvent."
+    },
+    {
+     "type": "p",
+     "text": "L'adjectif qualificatif s'accorde avec le nom au duel, selon la règle du naʿt et du manʿût : matjarâni kabîrâni, deux grands commerces."
+    }
+   ]
+  },
+  {
+   "title": "Deuxième règle : l'interrogatif kam",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Kam (combien) interroge sur une quantité. La chose comptée s'appelle le distinctif (tamyîz). C'est un nom singulier (mufrad), indéfini (nakira) et au cas direct (manṣûb). Il prend une fatha, ou deux fathas s'il porte le tanwîn."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "« Combien de frères as-tu ? » : akhun devient akhan. كَمْ أَخًا لَكَ؟",
+      "« Combien de crayons as-tu ? » : qalamun devient qalaman. كَمْ قَلَمًا عِنْدَكَ؟"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour les personnes, on dit laka. Pour les choses, on dit ʿindaka."
+    },
+    {
+     "type": "p",
+     "text": "Il ne faut pas confondre la fatha de kam avec le duel : kam nâfidhatan (combien de fenêtres) n'a rien à voir avec nâfidhatâni (deux fenêtres)."
+    }
+   ]
+  },
+  {
+   "title": "Le texte",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Le professeur",
+       "كَمْ أَخًا لَكَ يَا مُحَمَّدُ؟",
+       "kam akhan laka yâ Muḥammad ?",
+       "Combien de frères as-tu, Muḥammad ?"
+      ],
+      [
+       "Muḥammad",
+       "لِي أَخٌ وَاحِدٌ.",
+       "lî akhun wâḥidun.",
+       "J'ai un seul frère."
+      ],
+      [
+       "Le professeur",
+       "وَكَمْ أُخْتًا لَكَ؟",
+       "wa kam ukhtan laka ?",
+       "Et combien de sœurs as-tu ?"
+      ],
+      [
+       "Muḥammad",
+       "لِي أُخْتَانِ.",
+       "lî ukhtâni.",
+       "J'ai deux sœurs."
+      ],
+      [
+       "Le professeur",
+       "كَمْ عَجَلَةً لِلدَّرَّاجَةِ يَا حَامِدُ؟",
+       "kam ʿajalatan li-d-darrâjati yâ Ḥâmid ?",
+       "Combien de roues a le vélo, Ḥâmid ?"
+      ],
+      [
+       "Ḥâmid",
+       "لَهَا عَجَلَتَانِ.",
+       "lahâ ʿajalatâni.",
+       "Il a deux roues."
+      ],
+      [
+       "Le professeur",
+       "كَمْ عِيدًا فِي السَّنَةِ يَا زَكَرِيَّا؟",
+       "kam ʿîdan fi s-sanati yâ Zakariyyâ ?",
+       "Combien de fêtes y a-t-il dans l'année, Zakariyyâ ?"
+      ],
+      [
+       "Zakariyyâ",
+       "فِي السَّنَةِ عِيدَانِ، هُمَا عِيدُ الْفِطْرِ وَعِيدُ الْأَضْحَى.",
+       "fi s-sanati ʿîdâni, humâ ʿîdu l-fiṭri wa ʿîdu l-aḍḥâ.",
+       "Il y a deux fêtes dans l'année : la fête de la rupture du jeûne et la fête du sacrifice."
+      ],
+      [
+       "Le professeur",
+       "يَا إِبْرَاهِيمُ، أَبُوكَ تَاجِرٌ كَبِيرٌ. كَمْ مَتْجَرًا لَهُ؟",
+       "yâ Ibrâhîm, abûka tâjirun kabîr. kam matjaran lahu ?",
+       "Ibrâhîm, ton père est un grand commerçant. Combien de commerces a-t-il ?"
+      ],
+      [
+       "Ibrâhîm",
+       "لَهُ مَتْجَرَانِ كَبِيرَانِ.",
+       "lahu matjarâni kabîrâni.",
+       "Il a deux grands commerces."
+      ],
+      [
+       "Le professeur",
+       "كَمْ نَافِذَةً فِي غُرْفَتِكَ يَا إِسْمَاعِيلُ؟",
+       "kam nâfidhatan fî ghurfatika yâ Ismâʿîl ?",
+       "Combien de fenêtres y a-t-il dans ta chambre, Ismâʿîl ?"
+      ],
+      [
+       "Ismâʿîl",
+       "فِيهَا نَافِذَتَانِ.",
+       "fîhâ nâfidhatâni.",
+       "Elle a deux fenêtres."
+      ],
+      [
+       "Le professeur",
+       "لِمَنْ هَذَانِ الدَّفْتَرَانِ؟",
+       "liman hâdhâni d-daftarâni ?",
+       "À qui sont ces deux cahiers ?"
+      ],
+      [
+       "ʿAlî",
+       "هُمَا لِي.",
+       "humâ lî.",
+       "Ils sont à moi."
+      ],
+      [
+       "Le professeur",
+       "لِمَنْ هَاتَانِ الْمِسْطَرَتَانِ؟",
+       "liman hâtâni l-misṭaratâni ?",
+       "À qui sont ces deux règles ?"
+      ],
+      [
+       "(élève)",
+       "هُمَا لِي.",
+       "humâ lî.",
+       "Elles sont à moi."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données au fil du texte :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Lî akhun wâḥidun : on dit lî et non ʿindî parce qu'il s'agit d'une personne. Wâḥid insiste : un seul.",
+      "Avec kam, ukhtun devient ukhtan. Pour deux sœurs, on ajoute alif et nûn : ukhtâni.",
+      "Fî est un ḥarf jarr, d'où as-sanati.",
+      "Humâ désigne deux personnes ou deux choses. Pour un groupe, on dirait hum.",
+      "ʿÎdu l-fiṭri est un muḍâf et un muḍâf ilayhi : la fête de quoi ? de la rupture du jeûne. ʿÎd al-aḍḥâ est appelé « le grand ʿîd ».",
+      "Matjarâni kabîrâni : l'adjectif se met lui aussi au duel.",
+      "Dans fîhâ, le hâʾ renvoie à al-ghurfa, féminin, pour éviter de répéter le mot."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 1 : répondre au duel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Question",
+      "Réponse donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "كَمْ قَلَمًا عِنْدَكَ؟",
+       "عِنْدِي قَلَمَانِ."
+      ],
+      [
+       "كَمْ كِتَابًا عِنْدَكَ؟",
+       "عِنْدِي كِتَابَانِ."
+      ],
+      [
+       "كَمْ سَبُّورَةً فِي فَصْلِكُمْ؟",
+       "فِيهِ سَبُّورَتَانِ."
+      ],
+      [
+       "كَمْ رِيَالًا عِنْدَكِ الْآنَ يَا لَيْلَى؟",
+       "عِنْدِي رِيَالَانِ."
+      ],
+      [
+       "كَمْ أُخْتًا لَكَ يَا عَلِيُّ؟",
+       "لِي أُخْتَانِ."
+      ],
+      [
+       "كَمْ عَمًّا لَكِ يَا آمِنَةُ؟",
+       "لِي عَمَّانِ."
+      ],
+      [
+       "كَمْ صَدِيقًا لَكَ يَا مُحَمَّدُ؟",
+       "لِي صَدِيقَانِ."
+      ],
+      [
+       "كَمْ طَالِبًا جَدِيدًا فِي فَصْلِكُمْ؟",
+       "فِيهِ طَالِبَانِ جَدِيدَانِ."
+      ],
+      [
+       "كَمْ مَسْجِدًا فِي قَرْيَتِكَ يَا زَكَرِيَّا؟",
+       "فِي قَرْيَتِي مَسْجِدَانِ، ou فِيهَا مَسْجِدَانِ."
+      ],
+      [
+       "كَمْ فُنْدُقًا فِي هَذَا الشَّارِعِ؟",
+       "فِيهِ فُنْدُقَانِ."
+      ],
+      [
+       "(question adressée à Suʿâd sur ses frères)",
+       "لِي أَخَوَانِ."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Pour éviter de répéter le nom, on emploie un pronom attaché : fîhi pour al-faṣl et ash-shâriʿ (masculins), fîhâ pour al-qarya (féminin).",
+      "Le riyâl est une monnaie.",
+      "Dans kam ṭâliban jadîdan, l'adjectif jadîdan prend la même terminaison que le nom qu'il qualifie (naʿt et manʿût). On pourrait s'en passer, il ne fait que préciser. Au duel : ṭâlibâni jadîdâni.",
+      "Akh fait au duel akhawâni et non akhâni. Il fait partie des six noms (al-asmâʾ as-sitta), qui ont cette particularité du wâw."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : lire et écrire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "خَالِدٌ لَهُ ابْنَانِ وَبِنْتَانِ.",
+       "Khâlid a deux fils et deux filles."
+      ],
+      [
+       "فِي هَذَا الْبَيْتِ غُرْفَتَانِ كَبِيرَتَانِ.",
+       "Dans cette maison, il y a deux grandes chambres."
+      ],
+      [
+       "فَاطِمَةُ لَهَا طِفْلَانِ صَغِيرَانِ.",
+       "Fâṭima a deux petits enfants."
+      ],
+      [
+       "لِي عَيْنَانِ وَأُذُنَانِ وَيَدَانِ وَرِجْلَانِ.",
+       "J'ai deux yeux, deux oreilles, deux mains et deux pieds."
+      ],
+      [
+       "صَلَاةُ الْفَجْرِ رَكْعَتَانِ.",
+       "La prière de l'aube compte deux unités de prière."
+      ],
+      [
+       "لِلْبَيْتِ مِفْتَاحَانِ.",
+       "La maison a deux clés."
+      ],
+      [
+       "لِمَنْ هَاتَانِ الْبَقَرَتَانِ؟ هُمَا لِلْفَلَّاحِ.",
+       "À qui sont ces deux vaches ? Elles sont au paysan."
+      ],
+      [
+       "أَهَذَانِ الطَّبِيبَانِ مِنْ إِنْكِلْتِرَا؟ لَا، هُمَا مِنْ فَرَنْسَا.",
+       "Ces deux médecins sont-ils d'Angleterre ? Non, ils sont de France."
+      ],
+      [
+       "فِي قَرْيَتِي مَسْجِدَانِ صَغِيرَانِ.",
+       "Dans mon village, il y a deux petites mosquées."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'adjectif s'accorde au duel : ghurfatâni kabîratâni, ṭiflâni ṣaghîrâni, masjidâni ṣaghîrâni. Ṣalâtu l-fajri est un muḍâf et un muḍâf ilayhi. Baqara signifie vache, comme dans le nom de la sourate al-Baqara."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant s'arrête avant le troisième exercice, qui sera fait au cours suivant."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "كَمْ أَخًا لَكَ؟",
+   "tr": "kam akhan laka ?",
+   "fr": "Combien de frères as-tu ?"
+  },
+  {
+   "ar": "كَمْ قَلَمًا عِنْدَكَ؟",
+   "tr": "kam qalaman ʿindaka ?",
+   "fr": "Combien de crayons as-tu ?"
+  },
+  {
+   "ar": "مُسْلِمَانِ",
+   "tr": "muslimâni",
+   "fr": "deux musulmans"
+  },
+  {
+   "ar": "نَافِذَتَانِ",
+   "tr": "nâfidhatâni",
+   "fr": "deux fenêtres"
+  },
+  {
+   "ar": "هَذَانِ / هَاتَانِ",
+   "tr": "hâdhâni / hâtâni",
+   "fr": "ces deux (masculin / féminin)"
+  },
+  {
+   "ar": "أَخَوَانِ",
+   "tr": "akhawâni",
+   "fr": "deux frères"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-muthannâ",
+   "ar": "الْمُثَنَّى",
+   "fr": "le duel"
+  },
+  {
+   "term": "kam",
+   "ar": "كَمْ",
+   "fr": "combien"
+  },
+  {
+   "term": "tamyîz",
+   "ar": "تَمْيِيز",
+   "fr": "distinctif, nom qui précise ce qui est compté"
+  },
+  {
+   "term": "manṣûb",
+   "ar": "مَنْصُوب",
+   "fr": "au cas direct, terminaison a ou an"
+  },
+  {
+   "term": "nakira",
+   "ar": "نَكِرَة",
+   "fr": "indéfini"
+  },
+  {
+   "term": "ʿajala",
+   "ar": "عَجَلَة",
+   "fr": "roue"
+  },
+  {
+   "term": "matjar",
+   "ar": "مَتْجَر",
+   "fr": "commerce, magasin"
+  },
+  {
+   "term": "rakʿa",
+   "ar": "رَكْعَة",
+   "fr": "unité de prière"
+  },
+  {
+   "term": "ḥayy",
+   "ar": "حَيّ",
+   "fr": "quartier"
+  }
+ ],
+ "keyPoints": [
+  "Le duel se forme en ajoutant alif et nûn au singulier : muslimâni, nâfidhatâni.",
+  "Le duel des démonstratifs est hâdhâni au masculin et hâtâni au féminin. Le pronom duel est humâ.",
+  "L'adjectif d'un nom au duel se met aussi au duel.",
+  "Après kam, le nom compté est singulier, indéfini et au cas direct : kam akhan, kam qalaman.",
+  "Akh fait au duel akhawâni."
+ ],
+ "cards": [
+  {
+   "term": "hâdhâni / hâtâni",
+   "ar": "هَذَانِ / هَاتَانِ",
+   "fr": "ces deux (masculin / féminin)"
+  },
+  {
+   "term": "kam akhan laka ?",
+   "ar": "كَمْ أَخًا لَكَ؟",
+   "fr": "Combien de frères as-tu ?"
+  },
+  {
+   "term": "rakʿa",
+   "ar": "رَكْعَة",
+   "fr": "unité de prière"
+  },
+  {
+   "term": "kam qalaman ʿindaka ?",
+   "ar": "كَمْ قَلَمًا عِنْدَكَ؟",
+   "fr": "Combien de crayons as-tu ?"
+  },
+  {
+   "term": "tamyîz",
+   "ar": "تَمْيِيز",
+   "fr": "distinctif, nom qui précise ce qui est compté"
+  },
+  {
+   "term": "ḥayy",
+   "ar": "حَيّ",
+   "fr": "quartier"
+  },
+  {
+   "term": "al-muthannâ",
+   "ar": "الْمُثَنَّى",
+   "fr": "le duel"
+  },
+  {
+   "term": "matjar",
+   "ar": "مَتْجَر",
+   "fr": "commerce, magasin"
+  },
+  {
+   "term": "muslimâni",
+   "ar": "مُسْلِمَانِ",
+   "fr": "deux musulmans"
+  },
+  {
+   "term": "akhawâni",
+   "ar": "أَخَوَانِ",
+   "fr": "deux frères"
+  },
+  {
+   "term": "nakira",
+   "ar": "نَكِرَة",
+   "fr": "indéfini"
+  },
+  {
+   "term": "kam",
+   "ar": "كَمْ",
+   "fr": "combien"
+  },
+  {
+   "term": "ʿajala",
+   "ar": "عَجَلَة",
+   "fr": "roue"
+  },
+  {
+   "term": "nâfidhatâni",
+   "ar": "نَافِذَتَانِ",
+   "fr": "deux fenêtres"
+  },
+  {
+   "term": "manṣûb",
+   "ar": "مَنْصُوب",
+   "fr": "au cas direct, terminaison a ou an"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "كَمْ أَخًا لَكَ؟",
+   "choices": [
+    "roue",
+    "Combien de frères as-tu ?",
+    "distinctif, nom qui précise ce qui est compté",
+    "ces deux (masculin / féminin)"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "نَافِذَتَانِ",
+   "choices": [
+    "unité de prière",
+    "deux fenêtres",
+    "le duel",
+    "au cas direct, terminaison a ou an"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَانِ / هَاتَانِ",
+   "choices": [
+    "ces deux (masculin / féminin)",
+    "au cas direct, terminaison a ou an",
+    "distinctif, nom qui précise ce qui est compté",
+    "Combien de crayons as-tu ?"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "كَمْ قَلَمًا عِنْدَكَ؟",
+   "choices": [
+    "ces deux (masculin / féminin)",
+    "Combien de crayons as-tu ?",
+    "le duel",
+    "au cas direct, terminaison a ou an"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "كَمْ",
+   "choices": [
+    "roue",
+    "indéfini",
+    "combien",
+    "distinctif, nom qui précise ce qui est compté"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "combien",
+   "choices": [
+    "مَنْصُوب",
+    "الْمُثَنَّى",
+    "كَمْ",
+    "أَخَوَانِ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "commerce, magasin",
+   "choices": [
+    "كَمْ",
+    "الْمُثَنَّى",
+    "حَيّ",
+    "مَتْجَر"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Combien de crayons as-tu ?",
+   "choices": [
+    "هَذَانِ / هَاتَانِ",
+    "رَكْعَة",
+    "كَمْ قَلَمًا عِنْدَكَ؟",
+    "تَمْيِيز"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "nâfidhatâni",
+   "choices": [
+    "هَذَانِ / هَاتَانِ",
+    "مُسْلِمَانِ",
+    "نَافِذَتَانِ",
+    "أَخَوَانِ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "muslimâni",
+   "choices": [
+    "أَخَوَانِ",
+    "نَافِذَتَانِ",
+    "هَذَانِ / هَاتَانِ",
+    "مُسْلِمَانِ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "akhawâni",
+   "choices": [
+    "مُسْلِمَانِ",
+    "أَخَوَانِ",
+    "نَافِذَتَانِ",
+    "هَذَانِ / هَاتَانِ"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "n": 49,
+ "slug": "conjugaison",
+ "title": "Conjugaison",
+ "summary": "Ce court épisode donne un premier aperçu de la conjugaison arabe à partir d'un tableau affiché à l'écran. L'enseignant présente les pronoms personnels, puis conjugue le verbe qâla (dire) au passé, au présent et à l'impératif. Le verbe bâʿa (vendre) suit le même modèle. Il ne s'agit pas d'apprendre tout par cœur mais de se faire une idée d'ensemble.",
+ "sections": [
+  {
+   "title": "Pourquoi ce cours",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dans la méthode des tomes de Médine, la conjugaison n'est abordée qu'à partir du tome 2. L'enseignant juge utile de donner dès maintenant une vue globale des pronoms et des verbes conjugués, sans entrer dans le détail, pour que l'apprenant puisse se projeter. Les détails viendront plus tard."
+    }
+   ]
+  },
+  {
+   "title": "Le verbe de base",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "En arabe, on présente un verbe à la forme du passé, troisième personne du masculin singulier. Qâla signifie « il a dit » et sert à nommer le verbe « dire ». Bâʿa signifie « il a vendu » et sert à nommer le verbe « vendre »."
+    },
+    {
+     "type": "p",
+     "text": "Le tableau a trois colonnes : al-mâḍî (le passé), al-muḍâriʿ (le présent) et al-amr (l'impératif)."
+    }
+   ]
+  },
+  {
+   "title": "Les pronoms",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Pronom",
+      "Arabe",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "anâ",
+       "أَنَا",
+       "je, moi"
+      ],
+      [
+       "naḥnu",
+       "نَحْنُ",
+       "nous"
+      ],
+      [
+       "anta",
+       "أَنْتَ",
+       "tu, toi (masculin)"
+      ],
+      [
+       "anti",
+       "أَنْتِ",
+       "tu, toi (féminin)"
+      ],
+      [
+       "antum",
+       "أَنْتُمْ",
+       "vous (masculin pluriel)"
+      ],
+      [
+       "antunna",
+       "أَنْتُنَّ",
+       "vous (féminin pluriel)"
+      ],
+      [
+       "huwa",
+       "هُوَ",
+       "il, lui"
+      ],
+      [
+       "hiya",
+       "هِيَ",
+       "elle"
+      ],
+      [
+       "hum",
+       "هُمْ",
+       "ils, eux"
+      ],
+      [
+       "hunna",
+       "هُنَّ",
+       "elles"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le verbe qâla",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Pronom",
+      "Passé (al-mâḍî)",
+      "Présent (al-muḍâriʿ)",
+      "Impératif (al-amr)"
+     ],
+     "rows": [
+      [
+       "أَنَا",
+       "قُلْتُ qultu (j'ai dit)",
+       "أَقُولُ aqûlu (je dis)",
+       ""
+      ],
+      [
+       "نَحْنُ",
+       "قُلْنَا qulnâ",
+       "نَقُولُ naqûlu",
+       ""
+      ],
+      [
+       "أَنْتَ",
+       "قُلْتَ qulta",
+       "تَقُولُ taqûlu",
+       "قُلْ qul (dis)"
+      ],
+      [
+       "أَنْتِ",
+       "قُلْتِ qulti",
+       "تَقُولِينَ taqûlîna",
+       "قُولِي qûlî"
+      ],
+      [
+       "أَنْتُمْ",
+       "قُلْتُمْ qultum",
+       "تَقُولُونَ taqûlûna",
+       "قُولُوا qûlû"
+      ],
+      [
+       "أَنْتُنَّ",
+       "قُلْتُنَّ qultunna",
+       "تَقُلْنَ taqulna",
+       "قُلْنَ qulna"
+      ],
+      [
+       "هُوَ",
+       "قَالَ qâla",
+       "يَقُولُ yaqûlu",
+       ""
+      ],
+      [
+       "هِيَ",
+       "قَالَتْ qâlat",
+       "تَقُولُ taqûlu",
+       ""
+      ],
+      [
+       "هُمْ",
+       "قَالُوا qâlû",
+       "يَقُولُونَ yaqûlûna",
+       ""
+      ],
+      [
+       "هُنَّ",
+       "قُلْنَ qulna",
+       "يَقُلْنَ yaqulna",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Remarques de l'enseignant :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Au passé, la terminaison suit le pronom : qultu, qulta, qultum, qultunna.",
+      "Au présent, la hamza de anâ se retrouve au début du verbe : aqûlu (je dis), comme âkulu (je mange) ou afʿalu (je fais).",
+      "Quand on s'adresse à une femme au présent, on ajoute le yâʾ et le nûn : taqûlîna.",
+      "Le tableau de Médine comporte deux colonnes pour le présent. Il ne faut regarder que la première pour l'instant.",
+      "L'impératif n'existe qu'à la deuxième personne (anta, anti, antum, antunna). Les tableaux de conjugaison français ne le présentent pas sous cette forme."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le verbe bâʿa",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le verbe bâʿa (vendre) figure dans le même tableau et se conjugue sur le même modèle. L'enseignant ne le détaille pas."
+    }
+   ]
+  },
+  {
+   "title": "Pour la suite",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Plus tard, l'enseignant expliquera comment former l'impératif et ce que signifient al-majzûm et al-marfûʿ. Ce cours n'est qu'un « clin d'œil » à la conjugaison. Le prochain cours reprend les leçons des tomes de Médine."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "أَنَا أَقُولُ",
+   "tr": "anâ aqûlu",
+   "fr": "je dis"
+  },
+  {
+   "ar": "أَنَا آكُلُ",
+   "tr": "anâ âkulu",
+   "fr": "je mange"
+  },
+  {
+   "ar": "أَنَا أَفْعَلُ",
+   "tr": "anâ afʿalu",
+   "fr": "je fais"
+  },
+  {
+   "ar": "قُلْ",
+   "tr": "qul",
+   "fr": "dis"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-mâḍî",
+   "ar": "الْمَاضِي",
+   "fr": "le passé"
+  },
+  {
+   "term": "al-muḍâriʿ",
+   "ar": "الْمُضَارِع",
+   "fr": "le présent (inaccompli)"
+  },
+  {
+   "term": "al-amr",
+   "ar": "الْأَمْر",
+   "fr": "l'impératif"
+  },
+  {
+   "term": "ḍamîr",
+   "ar": "ضَمِير",
+   "fr": "pronom"
+  },
+  {
+   "term": "marfûʿ / majzûm",
+   "ar": "مَرْفُوع / مَجْزُوم",
+   "fr": "indicatif / apocopé (notions annoncées pour plus tard)"
+  }
+ ],
+ "keyPoints": [
+  "Un verbe arabe se cite au passé, à la troisième personne du masculin singulier : qâla, bâʿa.",
+  "Au passé, la terminaison change selon la personne : qultu, qulta, qâla, qâlat.",
+  "Au présent, le préfixe change selon la personne : aqûlu, naqûlu, taqûlu, yaqûlu.",
+  "L'impératif n'existe qu'à la deuxième personne : qul, qûlî, qûlû, qulna."
+ ],
+ "cards": [
+  {
+   "term": "majzûm",
+   "ar": "مَجْزُوم",
+   "fr": "apocopé (notions annoncées pour plus tard)"
+  },
+  {
+   "term": "anâ âkulu",
+   "ar": "أَنَا آكُلُ",
+   "fr": "je mange"
+  },
+  {
+   "term": "qul",
+   "ar": "قُلْ",
+   "fr": "dis"
+  },
+  {
+   "term": "marfûʿ",
+   "ar": "مَرْفُوع",
+   "fr": "indicatif"
+  },
+  {
+   "term": "anâ afʿalu",
+   "ar": "أَنَا أَفْعَلُ",
+   "fr": "je fais"
+  },
+  {
+   "term": "anâ aqûlu",
+   "ar": "أَنَا أَقُولُ",
+   "fr": "je dis"
+  },
+  {
+   "term": "ḍamîr",
+   "ar": "ضَمِير",
+   "fr": "pronom"
+  },
+  {
+   "term": "al-mâḍî",
+   "ar": "الْمَاضِي",
+   "fr": "le passé"
+  },
+  {
+   "term": "al-muḍâriʿ",
+   "ar": "الْمُضَارِع",
+   "fr": "le présent (inaccompli)"
+  },
+  {
+   "term": "al-amr",
+   "ar": "الْأَمْر",
+   "fr": "l'impératif"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "أَنَا أَقُولُ",
+   "choices": [
+    "je mange",
+    "pronom",
+    "je dis",
+    "je fais"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَنَا أَفْعَلُ",
+   "choices": [
+    "je fais",
+    "je mange",
+    "pronom",
+    "je dis"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَرْفُوع",
+   "choices": [
+    "apocopé (notions annoncées pour plus tard)",
+    "le présent (inaccompli)",
+    "pronom",
+    "indicatif"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْمُضَارِع",
+   "choices": [
+    "le présent (inaccompli)",
+    "dis",
+    "indicatif",
+    "apocopé (notions annoncées pour plus tard)"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "قُلْ",
+   "choices": [
+    "pronom",
+    "le présent (inaccompli)",
+    "dis",
+    "indicatif"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "je fais",
+   "choices": [
+    "أَنَا آكُلُ",
+    "أَنَا أَفْعَلُ",
+    "أَنَا أَقُولُ",
+    "قُلْ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "je dis",
+   "choices": [
+    "أَنَا آكُلُ",
+    "قُلْ",
+    "أَنَا أَقُولُ",
+    "أَنَا أَفْعَلُ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "apocopé (notions annoncées pour plus tard)",
+   "choices": [
+    "الْمُضَارِع",
+    "مَرْفُوع",
+    "ضَمِير",
+    "مَجْزُوم"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "qul",
+   "choices": [
+    "أَنَا أَقُولُ",
+    "قُلْ",
+    "أَنَا أَفْعَلُ",
+    "أَنَا آكُلُ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "anâ âkulu",
+   "choices": [
+    "أَنَا أَفْعَلُ",
+    "أَنَا آكُلُ",
+    "قُلْ",
+    "أَنَا أَقُولُ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "anâ afʿalu",
+   "choices": [
+    "أَنَا أَفْعَلُ",
+    "أَنَا آكُلُ",
+    "قُلْ",
+    "أَنَا أَقُولُ"
+   ],
+   "answer": 0
+  }
+ ]
+}

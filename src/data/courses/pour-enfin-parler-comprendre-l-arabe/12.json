@@ -1,0 +1,560 @@
+{
+ "n": 12,
+ "slug": "cours-6-2-2-la-marque-du-feminin-suite",
+ "title": "Cours 6 (2/2) : la marque du féminin (suite)",
+ "summary": "L'enseignant termine la leçon 6. Il pose la règle d'accord en genre dans la phrase nominale : le khabar suit le mubtadaʾ, masculin avec masculin, féminin avec féminin. Il corrige trois exercices (former des phrases sur un modèle, corriger des phrases fausses, lire en marquant les terminaisons) et passe en revue le vocabulaire de la leçon.",
+ "sections": [
+  {
+   "title": "Révision rapide",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avant de reprendre, l'enseignant demande de traduire quelques phrases de la première partie."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Question en français",
+      "Réponse donnée"
+     ],
+     "rows": [
+      [
+       "Celle-là est la vache du paysan",
+       "هَذِهِ بَقَرَةُ الْفَلَّاحِ (hâdhihi baqaratu l-fallâḥi)"
+      ],
+      [
+       "Cela est un nez",
+       "هَذَا أَنْفٌ (hâdhâ anfun)"
+      ],
+      [
+       "Cela est une bouche",
+       "هَذَا فَمٌ (hâdhâ famun)"
+      ],
+      [
+       "Celle-là est la sœur de l'enseignant",
+       "هَذِهِ أُخْتُ الْمُدَرِّسِ (hâdhihi ukhtu l-mudarrisi)"
+      ],
+      [
+       "À qui appartient cela ? (masculin)",
+       "لِمَنْ هَذَا ؟ (liman hâdhâ)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "L'accord en genre dans la phrase nominale",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La phrase nominale (al-jumla al-ismiyya) se compose d'un mubtadaʾ, le nom qui commence la phrase, et d'un khabar, l'information donnée sur lui. Le mot khabar signifie information, d'où al-akhbâr, les informations. À la base, le khabar porte le tanwîn."
+    },
+    {
+     "type": "p",
+     "text": "La règle d'accord est simple : quand le mubtadaʾ est masculin, le khabar est masculin, quand il est féminin, le khabar est féminin. On dit مُحَمَّدٌ طَالِبٌ (Muḥammadun ṭâlibun, Muḥammad est étudiant) et non ṭâlibatun, parce que Muḥammad est masculin. Pour un nom féminin comme Âmina, on dit آمِنَةُ طَالِبَةٌ (Âminatu ṭâlibatun)."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : lis l'exemple et construis des phrases sur le même modèle",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est iqraʾ al-mithâl wa kawwin jumalan ʿalâ ghirârihi. À chaque phrase au masculin, l'élève forme la phrase au féminin."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Masculin",
+      "Féminin"
+     ],
+     "rows": [
+      [
+       "مُحَمَّدٌ طَالِبٌ (Muḥammad est étudiant)",
+       "آمِنَةُ طَالِبَةٌ (Âmina est étudiante)"
+      ],
+      [
+       "حَامِدٌ طَبِيبٌ (Ḥâmid est médecin)",
+       "فَاطِمَةُ طَبِيبَةٌ (Fâṭima est médecin)"
+      ],
+      [
+       "هُوَ مُسْلِمٌ (il est musulman)",
+       "هِيَ مُسْلِمَةٌ (elle est musulmane)"
+      ],
+      [
+       "الْبَابُ مُغْلَقٌ (la porte est fermée)",
+       "النَّافِذَةُ مُغْلَقَةٌ (la fenêtre est fermée)"
+      ],
+      [
+       "الْمِنْدِيلُ وَسِخٌ (le mouchoir est sale)",
+       "الْيَدُ وَسِخَةٌ (la main est sale)"
+      ],
+      [
+       "الشَّايُ حَارٌّ (le thé est chaud)",
+       "الْقَهْوَةُ حَارَّةٌ (le café est chaud)"
+      ],
+      [
+       "الْمَسْجِدُ بَعِيدٌ (la mosquée est loin)",
+       "الْمَدْرَسَةُ بَعِيدَةٌ (l'école est loin)"
+      ],
+      [
+       "الطَّالِبُ مَرِيضٌ (l'étudiant est malade)",
+       "الطَّالِبَةُ مَرِيضَةٌ (l'étudiante est malade)"
+      ],
+      [
+       "الْحِصَانُ سَرِيعٌ (le cheval est rapide)",
+       "السَّيَّارَةُ سَرِيعَةٌ (la voiture est rapide)"
+      ],
+      [
+       "الْقَمَرُ جَمِيلٌ (la lune est belle)",
+       "الشَّمْسُ جَمِيلَةٌ (le soleil est beau)"
+      ],
+      [
+       "الْأَبُ جَالِسٌ (le père est assis)",
+       "الْأُمُّ جَالِسَةٌ (la mère est assise)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Quelques remarques accompagnent l'exercice :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Al-yad (la main) est féminin sans marque, d'où wasikhatun et non wasikhun.",
+      "Ḥârr veut dire chaud. Selon la phrase, le mot peut aussi désigner autre chose, et dans le dialecte on l'emploie pour ce qui est piquant.",
+      "Al-masjid (la mosquée) est masculin en arabe alors qu'il est féminin en français. Al-madrasa porte le tâʾ, il est donc féminin.",
+      "Ash-shams (le soleil) n'a pas de marque mais il est féminin, d'où jamîlatun. Le prénom Jamîla vient de ce mot, qui veut dire belle."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : corrige les phrases suivantes",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'élève lit chaque phrase, dit si elle est juste et la corrige si besoin."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase du livre",
+      "Erreur",
+      "Correction"
+     ],
+     "rows": [
+      [
+       "حَقِيبَةُ مَنْ هَذَا ؟",
+       "ḥaqîba (sac, cartable) est féminin, il faut hâdhihi",
+       "حَقِيبَةُ مَنْ هَذِهِ ؟ (à qui est ce sac ?)"
+      ],
+      [
+       "الْغُرْفَةُ مَفْتُوحٌ",
+       "ghurfa (chambre) est féminin, le khabar doit l'être aussi",
+       "الْغُرْفَةُ مَفْتُوحَةٌ (la chambre est ouverte)"
+      ],
+      [
+       "هَذَا سَيَّارَةُ الطَّبِيبِ",
+       "on montre la voiture, qui est féminine",
+       "هَذِهِ سَيَّارَةُ الطَّبِيبِ (c'est la voiture du médecin)"
+      ],
+      [
+       "هَذِهِ مِفْتَاحُ السَّيَّارَةِ",
+       "on montre la clé (miftâḥ), qui est masculine",
+       "هَذَا مِفْتَاحُ السَّيَّارَةِ (c'est la clé de la voiture)"
+      ],
+      [
+       "أَيْنَ السَّيَّارَةُ ؟ هُوَ فِي الشَّارِعِ",
+       "sayyâra est féminin, il faut hiya",
+       "هِيَ فِي الشَّارِعِ (elle est dans la rue)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour la troisième phrase, l'enseignant précise que ṭabîb est bien masculin et ne pose pas de problème. L'erreur porte sur hâdhâ, qui doit désigner la voiture. Pour la quatrième, ce n'est pas la voiture qu'on montre mais la clé."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : lis et écris en marquant la fin des mots",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne est iqraʾ wa-ktub maʿa ḍabṭ awâkhir al-kalimât. Li est un ḥarf jarr qui indique l'appartenance (hâdhâ lî, cela est à moi). Le nom qui suit prend une kasra, ou deux si le mot porte à la base deux ḍamma. Dhâlika est le démonstratif pour ce qui est éloigné (ism al-ishâra li-l-baʿîd), alors que hâdhâ désigne ce qui est proche."
+    },
+    {
+     "type": "ol",
+     "items": [
+      "هَذَا لِمُحَمَّدٍ وَذَلِكَ لِحَامِدٍ : ceci est à Muḥammad et cela est à Ḥâmid.",
+      "لِمَنْ هَذِهِ ؟ هَذِهِ لِيَاسِرٍ : à qui est-elle ? Elle est à Yâsir.",
+      "الْحَمْدُ لِلَّهِ : la louange appartient à Allah. L'enseignant souligne que c'est la bonne traduction, puisque li indique à qui revient la louange.",
+      "لِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ : à Allah appartiennent l'Orient et l'Occident (l'est et l'ouest)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant lit la liste des nouveaux mots du livre : mikwâ (fer à repasser), qidr (récipient, marmite), fallâḥ (paysan), udhun (oreille), ukht (sœur), thallâja (réfrigérateur), muslim et muslima (musulman, musulmane), baqara (vache), anf (nez), shây (thé), jiddan (très, par exemple jamîlun jiddan, très beau), al-mashriq (l'est, l'Orient), al-ḥamd (la louange), darrâja (vélo), milʿaqa (cuillère), dajâja (poule), nâfidha (fenêtre), sarîʿ (rapide), ayḍan (aussi), umm (mère), rijl (pied), qahwa (café)."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "مُحَمَّدٌ طَالِبٌ",
+   "tr": "Muḥammadun ṭâlibun",
+   "fr": "Muḥammad est un étudiant"
+  },
+  {
+   "ar": "آمِنَةُ طَالِبَةٌ",
+   "tr": "Âminatu ṭâlibatun",
+   "fr": "Âmina est étudiante"
+  },
+  {
+   "ar": "الْيَدُ وَسِخَةٌ",
+   "tr": "al-yadu wasikhatun",
+   "fr": "La main est sale"
+  },
+  {
+   "ar": "الْقَهْوَةُ حَارَّةٌ",
+   "tr": "al-qahwatu ḥârratun",
+   "fr": "Le café est chaud"
+  },
+  {
+   "ar": "الشَّمْسُ جَمِيلَةٌ",
+   "tr": "ash-shamsu jamîlatun",
+   "fr": "Le soleil est beau"
+  },
+  {
+   "ar": "هَذِهِ سَيَّارَةُ الطَّبِيبِ",
+   "tr": "hâdhihi sayyâratu ṭ-ṭabîbi",
+   "fr": "Celle-là est la voiture du médecin"
+  },
+  {
+   "ar": "هَذَا مِفْتَاحُ السَّيَّارَةِ",
+   "tr": "hâdhâ miftâḥu s-sayyârati",
+   "fr": "C'est la clé de la voiture"
+  },
+  {
+   "ar": "هَذَا لِمُحَمَّدٍ وَذَلِكَ لِحَامِدٍ",
+   "tr": "hâdhâ li-Muḥammadin wa dhâlika li-Ḥâmidin",
+   "fr": "Ceci est à Muḥammad et cela appartient à Ḥâmid"
+  },
+  {
+   "ar": "الْحَمْدُ لِلَّهِ",
+   "tr": "al-ḥamdu li-llâhi",
+   "fr": "La louange appartient à Allah"
+  },
+  {
+   "ar": "لِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ",
+   "tr": "li-llâhi l-mashriqu wa l-maghribu",
+   "fr": "À Allah appartiennent l'est et l'ouest"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-jumla al-ismiyya",
+   "ar": "الْجُمْلَةُ الْاِسْمِيَّةُ",
+   "fr": "phrase nominale"
+  },
+  {
+   "term": "mubtadaʾ",
+   "ar": "مُبْتَدَأٌ",
+   "fr": "nom qui commence la phrase nominale"
+  },
+  {
+   "term": "khabar",
+   "ar": "خَبَرٌ",
+   "fr": "information, attribut du mubtadaʾ"
+  },
+  {
+   "term": "ism al-ishâra li-l-baʿîd",
+   "ar": "اِسْمُ الْإِشَارَةِ لِلْبَعِيدِ",
+   "fr": "démonstratif de l'éloigné (dhâlika)"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَةٌ",
+   "fr": "sac, cartable"
+  },
+  {
+   "term": "ghurfa",
+   "ar": "غُرْفَةٌ",
+   "fr": "chambre"
+  },
+  {
+   "term": "miftâḥ",
+   "ar": "مِفْتَاحٌ",
+   "fr": "clé"
+  },
+  {
+   "term": "maftûḥ",
+   "ar": "مَفْتُوحٌ",
+   "fr": "ouvert"
+  },
+  {
+   "term": "mughlaq",
+   "ar": "مُغْلَقٌ",
+   "fr": "fermé"
+  },
+  {
+   "term": "wasikh",
+   "ar": "وَسِخٌ",
+   "fr": "sale"
+  },
+  {
+   "term": "ayḍan",
+   "ar": "أَيْضًا",
+   "fr": "aussi"
+  }
+ ],
+ "keyPoints": [
+  "Dans la phrase nominale, le khabar s'accorde en genre avec le mubtadaʾ.",
+  "Le démonstratif s'accorde avec le nom qu'on montre : hâdhihi sayyâratu ṭ-ṭabîbi, mais hâdhâ miftâḥu s-sayyârati.",
+  "Les noms féminins sans marque (yad, shams) entraînent un khabar au féminin.",
+  "Li indique l'appartenance et le nom qui le suit prend la kasra."
+ ],
+ "cards": [
+  {
+   "term": "mughlaq",
+   "ar": "مُغْلَقٌ",
+   "fr": "fermé"
+  },
+  {
+   "term": "al-ḥamdu li-llâhi",
+   "ar": "الْحَمْدُ لِلَّهِ",
+   "fr": "La louange appartient à Allah"
+  },
+  {
+   "term": "khabar",
+   "ar": "خَبَرٌ",
+   "fr": "information, attribut du mubtadaʾ"
+  },
+  {
+   "term": "al-jumla al-ismiyya",
+   "ar": "الْجُمْلَةُ الْاِسْمِيَّةُ",
+   "fr": "phrase nominale"
+  },
+  {
+   "term": "al-yadu wasikhatun",
+   "ar": "الْيَدُ وَسِخَةٌ",
+   "fr": "La main est sale"
+  },
+  {
+   "term": "ghurfa",
+   "ar": "غُرْفَةٌ",
+   "fr": "chambre"
+  },
+  {
+   "term": "Âminatu ṭâlibatun",
+   "ar": "آمِنَةُ طَالِبَةٌ",
+   "fr": "Âmina est étudiante"
+  },
+  {
+   "term": "hâdhâ miftâḥu s-sayyârati",
+   "ar": "هَذَا مِفْتَاحُ السَّيَّارَةِ",
+   "fr": "C'est la clé de la voiture"
+  },
+  {
+   "term": "mubtadaʾ",
+   "ar": "مُبْتَدَأٌ",
+   "fr": "nom qui commence la phrase nominale"
+  },
+  {
+   "term": "Muḥammadun ṭâlibun",
+   "ar": "مُحَمَّدٌ طَالِبٌ",
+   "fr": "Muḥammad est un étudiant"
+  },
+  {
+   "term": "li-llâhi l-mashriqu wa l-maghribu",
+   "ar": "لِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ",
+   "fr": "À Allah appartiennent l'est et l'ouest"
+  },
+  {
+   "term": "ash-shamsu jamîlatun",
+   "ar": "الشَّمْسُ جَمِيلَةٌ",
+   "fr": "Le soleil est beau"
+  },
+  {
+   "term": "wasikh",
+   "ar": "وَسِخٌ",
+   "fr": "sale"
+  },
+  {
+   "term": "al-qahwatu ḥârratun",
+   "ar": "الْقَهْوَةُ حَارَّةٌ",
+   "fr": "Le café est chaud"
+  },
+  {
+   "term": "ayḍan",
+   "ar": "أَيْضًا",
+   "fr": "aussi"
+  },
+  {
+   "term": "hâdhâ li-Muḥammadin wa dhâlika li-Ḥâmidin",
+   "ar": "هَذَا لِمُحَمَّدٍ وَذَلِكَ لِحَامِدٍ",
+   "fr": "Ceci est à Muḥammad et cela appartient à Ḥâmid"
+  },
+  {
+   "term": "maftûḥ",
+   "ar": "مَفْتُوحٌ",
+   "fr": "ouvert"
+  },
+  {
+   "term": "hâdhihi sayyâratu ṭ-ṭabîbi",
+   "ar": "هَذِهِ سَيَّارَةُ الطَّبِيبِ",
+   "fr": "Celle-là est la voiture du médecin"
+  },
+  {
+   "term": "ism al-ishâra li-l-baʿîd",
+   "ar": "اِسْمُ الْإِشَارَةِ لِلْبَعِيدِ",
+   "fr": "démonstratif de l'éloigné (dhâlika)"
+  },
+  {
+   "term": "miftâḥ",
+   "ar": "مِفْتَاحٌ",
+   "fr": "clé"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَةٌ",
+   "fr": "sac, cartable"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "حَقِيبَةٌ",
+   "choices": [
+    "aussi",
+    "fermé",
+    "information, attribut du mubtadaʾ",
+    "sac, cartable"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "اِسْمُ الْإِشَارَةِ لِلْبَعِيدِ",
+   "choices": [
+    "Celle-là est la voiture du médecin",
+    "Le soleil est beau",
+    "À Allah appartiennent l'est et l'ouest",
+    "démonstratif de l'éloigné (dhâlika)"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "لِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ",
+   "choices": [
+    "Celle-là est la voiture du médecin",
+    "démonstratif de l'éloigné (dhâlika)",
+    "Le café est chaud",
+    "À Allah appartiennent l'est et l'ouest"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذِهِ سَيَّارَةُ الطَّبِيبِ",
+   "choices": [
+    "phrase nominale",
+    "À Allah appartiennent l'est et l'ouest",
+    "Celle-là est la voiture du médecin",
+    "démonstratif de l'éloigné (dhâlika)"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "هَذَا مِفْتَاحُ السَّيَّارَةِ",
+   "choices": [
+    "Muḥammad est un étudiant",
+    "C'est la clé de la voiture",
+    "démonstratif de l'éloigné (dhâlika)",
+    "À Allah appartiennent l'est et l'ouest"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Celle-là est la voiture du médecin",
+   "choices": [
+    "اِسْمُ الْإِشَارَةِ لِلْبَعِيدِ",
+    "لِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ",
+    "هَذَا لِمُحَمَّدٍ وَذَلِكَ لِحَامِدٍ",
+    "هَذِهِ سَيَّارَةُ الطَّبِيبِ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "fermé",
+   "choices": [
+    "أَيْضًا",
+    "مُغْلَقٌ",
+    "حَقِيبَةٌ",
+    "مَفْتُوحٌ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "La louange appartient à Allah",
+   "choices": [
+    "الشَّمْسُ جَمِيلَةٌ",
+    "الْقَهْوَةُ حَارَّةٌ",
+    "الْحَمْدُ لِلَّهِ",
+    "مُحَمَّدٌ طَالِبٌ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "Muḥammadun ṭâlibun",
+   "choices": [
+    "الْقَهْوَةُ حَارَّةٌ",
+    "الشَّمْسُ جَمِيلَةٌ",
+    "آمِنَةُ طَالِبَةٌ",
+    "مُحَمَّدٌ طَالِبٌ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "al-yadu wasikhatun",
+   "choices": [
+    "الشَّمْسُ جَمِيلَةٌ",
+    "مُحَمَّدٌ طَالِبٌ",
+    "الْيَدُ وَسِخَةٌ",
+    "الْحَمْدُ لِلَّهِ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "lecture",
+   "prompt": "al-qahwatu ḥârratun",
+   "choices": [
+    "الْحَمْدُ لِلَّهِ",
+    "الْيَدُ وَسِخَةٌ",
+    "الْقَهْوَةُ حَارَّةٌ",
+    "آمِنَةُ طَالِبَةٌ"
+   ],
+   "answer": 2
+  }
+ ]
+}

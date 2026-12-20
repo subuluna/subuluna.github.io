@@ -1,0 +1,546 @@
+{
+ "n": 30,
+ "slug": "dialogue-6-la-vie-quotidienne",
+ "title": "Dialogue 6 : la vie quotidienne",
+ "summary": "Après une révision du dialogue sur l'achat de meubles, l'enseignant ouvre une nouvelle thématique : le déroulement d'une journée, en trois courts textes. Le premier, entre Ṭâriq et Ṭâhir, parle du réveil, de la prière de l'aube, de la lecture du Coran et du trajet vers l'école. Il sert à installer la conjugaison au présent : a- pour « je », ta- pour « tu », ya- pour « il ».",
+ "sections": [
+  {
+   "title": "Révision du dialogue 5",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le dialogue précédent (dialogue 5, partie 2) se passait entre al-muštarî (celui qui achète, yaštarî) et al-bâʾiʿ (celui qui vend)."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Français",
+      "Arabe",
+      "Remarque"
+     ],
+     "rows": [
+      [
+       "Je veux quelques meubles",
+       "أُرِيدُ بَعْضَ الْأَثَاثِ, urîdu baʿḍa l-aṯâṯi",
+       "baʿḍ signifie « quelques »"
+      ],
+      [
+       "Que veux-tu pour la chambre à coucher ?",
+       "مَاذَا تُرِيدُ لِغُرْفَةِ النَّوْمِ؟ mâḏâ turîdu li-ġurfati n-nawmi ?",
+       "turîdu « tu veux », urîdu « je veux ». an-nawm est le sommeil. Après li, le mot prend la kasra."
+      ],
+      [
+       "Je veux un lit",
+       "أُرِيدُ سَرِيرًا, urîdu sarîran",
+       "sarîr est complément d'objet direct, il prend une ou deux fatḥa. Ce point sera étudié en détail."
+      ],
+      [
+       "Je veux un four et un frigo",
+       "أُرِيدُ فُرْنًا وَثَلَّاجَةً, urîdu furnan wa-ṯallâjatan",
+       "furn ressemble au français « four »"
+      ],
+      [
+       "Que veux-tu pour la cuisine ?",
+       "مَاذَا تُرِيدُ لِلْمَطْبَخِ؟ mâḏâ turîdu li-l-maṭbaḫi ?",
+       "li- se traduit par « pour », « appartient à » : li-Muḥammadin, c'est à Muḥammad"
+      ],
+      [
+       "Que veux-tu pour la salle de bain ?",
+       "(réponse non transcrite)",
+       ""
+      ],
+      [
+       "Un fauteuil, un tapis, une cuisine, une chambre à coucher",
+       "(réponses non transcrites)",
+       ""
+      ],
+      [
+       "Un salon, un séjour",
+       "غُرْفَةُ جُلُوسٍ, ġurfatu julûsin",
+       ""
+      ],
+      [
+       "Des meubles, un frigo, un miroir, le vendeur",
+       "أَثَاث، ثَلَّاجَة، مِرْآة، الْبَائِع, aṯâṯ, ṯallâja, mirʾâ, al-bâʾiʿ",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "La conjugaison sera donnée plus tard. Pour l'instant, l'enseignant la fait venir de manière naturelle."
+    },
+    {
+     "type": "p",
+     "text": "Il insiste : même les meilleurs cours ne suffisent pas si l'on ne passe pas de la théorie à la pratique. Il faut se forcer à parler, apprendre des phrases par cœur et les prononcer. Au début, on a l'impression de ne pas progresser. Puis les mots qui reviennent deviennent familiers, et l'on comprend de plus en plus facilement les textes."
+    }
+   ]
+  },
+  {
+   "title": "Une nouvelle thématique : la journée",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La thématique comprend trois textes courts sur le déroulement d'une journée chez des personnes aux activités différentes : le réveil, la prière, la lecture du Coran, les tâches ménagères. Ce cours présente le premier texte, les deux autres viendront dans les prochains dialogues. Ces textes sont simples à retenir et reviennent dans la vie de tous les jours."
+    },
+    {
+     "type": "p",
+     "text": "al-ḥiwâr signifie « le dialogue », al-awwal « le premier ». Les nombres ordinaux (premier, deuxième, troisième) seront vus dans les cours des tomes de Médine. bayna signifie « entre »."
+    }
+   ]
+  },
+  {
+   "title": "Premier dialogue : Ṭâriq et Ṭâhir",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Ṭâriq",
+       "مَتَى تَسْتَيْقِظُ؟",
+       "matâ tastayqiẓu ?",
+       "Quand te réveilles-tu ?"
+      ],
+      [
+       "Ṭâhir",
+       "أَسْتَيْقِظُ عِنْدَ الْفَجْرِ",
+       "astayqiẓu ʿinda l-fajri",
+       "Je me réveille à l'aube"
+      ],
+      [
+       "Ṭâriq",
+       "أَيْنَ تُصَلِّي الْفَجْرَ؟",
+       "ayna tuṣallî l-fajra ?",
+       "Où pries-tu le Fajr ?"
+      ],
+      [
+       "Ṭâhir",
+       "أُصَلِّي الْفَجْرَ فِي الْمَسْجِدِ",
+       "uṣallî l-fajra fî l-masjidi",
+       "Je prie le Fajr à la mosquée"
+      ],
+      [
+       "Ṭâriq",
+       "هَلْ تَنَامُ بَعْدَ الصَّلَاةِ؟",
+       "hal tanâmu baʿda ṣ-ṣalâti ?",
+       "Est-ce que tu dors après la prière ?"
+      ],
+      [
+       "Ṭâhir",
+       "لَا، لَا أَنَامُ بَعْدَ الصَّلَاةِ",
+       "lâ, lâ anâmu baʿda ṣ-ṣalâti",
+       "Non, je ne dors pas après la prière"
+      ],
+      [
+       "Ṭâriq",
+       "مَاذَا تَفْعَلُ بَعْدَ الصَّلَاةِ؟",
+       "mâḏâ tafʿalu baʿda ṣ-ṣalâti ?",
+       "Que fais-tu après la prière ?"
+      ],
+      [
+       "Ṭâhir",
+       "أَقْرَأُ الْقُرْآنَ",
+       "aqraʾu l-qurʾâna",
+       "Je lis le Coran"
+      ],
+      [
+       "Ṭâriq",
+       "وَمَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟",
+       "wa-matâ taḏhabu ilâ l-madrasati ?",
+       "Et quand vas-tu à l'école ?"
+      ],
+      [
+       "Ṭâhir",
+       "أَذْهَبُ السَّاعَةَ السَّابِعَةَ",
+       "aḏhabu s-sâʿata s-sâbiʿata",
+       "J'y vais à sept heures"
+      ],
+      [
+       "Ṭâriq",
+       "هَلْ تَذْهَبُ بِالسَّيَّارَةِ؟",
+       "hal taḏhabu bi-s-sayyârati ?",
+       "Est-ce que tu y vas en voiture ?"
+      ],
+      [
+       "Ṭâhir",
+       "لَا، أَذْهَبُ بِالْحَافِلَةِ",
+       "lâ, aḏhabu bi-l-ḥâfilati",
+       "Non, j'y vais en bus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "matâ signifie « quand ».",
+      "Un verbe qui commence par ta- s'adresse à « toi ». L'enseignant propose un moyen mnémotechnique : ta- ressemble au français « tu ». taʾkulu (tu manges), taqûlu (tu dis). qâla signifie dire, parler, prononcer.",
+      "tastayqiẓu, « tu te réveilles ». Le réveil se dit al-istîqâẓ. astayqiẓu commence par a- et signifie « je me réveille ». L'enseignant rappelle que la hamza marque « je » : âkulu, aqûlu, afʿalu, astayqiẓu, aqraʾu.",
+      "ʿinda l-fajri, « au moment de l'aube ». Comme après les autres mots de temps ou de lieu (dessus, dessous, devant, derrière, avant, après), le mot qui suit prend la kasra.",
+      "uṣallî, « je prie », tuṣallî, « tu pries ». fî l-masjidi : après fî, ʿalâ, ilâ, le mot prend la kasra.",
+      "hal, « est-ce que ». tanâmu, « tu dors ». baʿda ṣ-ṣalâti, « après la prière » : ṣalâ prend la kasra après baʿda.",
+      "mâḏâ tafʿalu ? « que fais-tu ? ».",
+      "aqraʾu l-qurʾâna : al-qurʾân prend une fatḥa parce qu'il est complément d'objet direct. On peut demander « je lis quoi ? ». Ce n'est pas le plus important pour l'instant, la leçon n'a pas encore été vue en détail.",
+      "aḏhabu, « je vais, je pars », taḏhabu, « tu vas ». Ces verbes reviennent souvent.",
+      "Pour l'heure, on dit as-sâʿa puis le rang de l'heure. as-sâʿata s-sâbiʿata, littéralement « à la septième heure », signifie « à sept heures ». sâʿa désigne aussi la montre. Un cours sera consacré à la lecture de l'heure.",
+      "bi- agit comme un ḥarf jarr. Il se traduit ici par « en » ou « avec » : bi-s-sayyârati (en voiture), bi-l-ḥâfilati (en bus). ḥâfila signifie bus."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conjugaison : je, tu, il",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Je",
+      "Tu",
+      "Il",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "أَنَامُ anâmu",
+       "تَنَامُ tanâmu",
+       "يَنَامُ yanâmu",
+       "dormir"
+      ],
+      [
+       "أَسْتَيْقِظُ astayqiẓu",
+       "تَسْتَيْقِظُ tastayqiẓu",
+       "يَسْتَيْقِظُ yastayqiẓu",
+       "se réveiller"
+      ],
+      [
+       "أَذْهَبُ aḏhabu",
+       "تَذْهَبُ taḏhabu",
+       "يَذْهَبُ yaḏhabu",
+       "partir, aller (ḏahaba au passé)"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "a- pour « je », ta- pour « tu », ya- pour « il ». Des cours de conjugaison viendront plus tard."
+    }
+   ]
+  },
+  {
+   "title": "Mots du texte et chiffres arabes",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avec l'alif-lâm, le tanwîn disparaît : « un » devient « u »."
+    },
+    {
+     "type": "p",
+     "text": "L'image montre un cadran avec les chiffres arabes de 1 à 12. Il faut les apprendre. On les trouve dans beaucoup de livres, en bas de page dans certains exemplaires du Coran, et toujours pour les numéros des versets. Les connaître jusqu'à 12 suffit pour commencer."
+    },
+    {
+     "type": "p",
+     "text": "Le prochain cours ne sera pas un dialogue. Les dialogues reviennent tous les deux à quatre cours, en parallèle des cours de grammaire des tomes de Médine, qui ont aussi leurs textes à apprendre."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "تَأْكُلُ، تَقُولُ",
+   "tr": "taʾkulu, taqûlu",
+   "fr": "Tu manges, tu dis"
+  },
+  {
+   "ar": "أَنَامُ، تَنَامُ، يَنَامُ",
+   "tr": "anâmu, tanâmu, yanâmu",
+   "fr": "Je dors, tu dors, il dort"
+  },
+  {
+   "ar": "أَذْهَبُ السَّاعَةَ السَّابِعَةَ",
+   "tr": "aḏhabu s-sâʿata s-sâbiʿata",
+   "fr": "Je pars à sept heures"
+  },
+  {
+   "ar": "١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠ ١١ ١٢",
+   "tr": "",
+   "fr": "Les chiffres arabes de 1 à 12"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-ḥiwâr",
+   "ar": "الْحِوَار",
+   "fr": "le dialogue"
+  },
+  {
+   "term": "al-awwal",
+   "ar": "الْأَوَّل",
+   "fr": "le premier"
+  },
+  {
+   "term": "bayna",
+   "ar": "بَيْنَ",
+   "fr": "entre"
+  },
+  {
+   "term": "matâ",
+   "ar": "مَتَى",
+   "fr": "quand"
+  },
+  {
+   "term": "istayqaẓa, yastayqiẓu",
+   "ar": "اسْتَيْقَظَ، يَسْتَيْقِظُ",
+   "fr": "se réveiller"
+  },
+  {
+   "term": "ṣallâ, yuṣallî",
+   "ar": "صَلَّى، يُصَلِّي",
+   "fr": "prier"
+  },
+  {
+   "term": "nâma, yanâmu",
+   "ar": "نَامَ، يَنَامُ",
+   "fr": "dormir"
+  },
+  {
+   "term": "faʿala, yafʿalu",
+   "ar": "فَعَلَ، يَفْعَلُ",
+   "fr": "faire"
+  },
+  {
+   "term": "ḏahaba, yaḏhabu",
+   "ar": "ذَهَبَ، يَذْهَبُ",
+   "fr": "partir, aller"
+  },
+  {
+   "term": "al-fajr",
+   "ar": "الْفَجْر",
+   "fr": "l'aube, la prière de l'aube"
+  },
+  {
+   "term": "baʿda",
+   "ar": "بَعْدَ",
+   "fr": "après"
+  },
+  {
+   "term": "sâʿa",
+   "ar": "سَاعَة",
+   "fr": "heure, montre"
+  },
+  {
+   "term": "as-sâbiʿa",
+   "ar": "السَّابِعَة",
+   "fr": "la septième (sept heures)"
+  },
+  {
+   "term": "ḥâfila",
+   "ar": "حَافِلَة",
+   "fr": "bus"
+  }
+ ],
+ "keyPoints": [
+  "Au présent, a- signifie « je », ta- « tu », ya- « il » : aḏhabu, taḏhabu, yaḏhabu.",
+  "matâ ? « quand ? », mâḏâ tafʿalu ? « que fais-tu ? », hal… ? « est-ce que… ? ».",
+  "Après ʿinda, baʿda, fî, ilâ ou bi-, le nom prend la kasra.",
+  "Pour l'heure : as-sâʿata puis l'ordinal, as-sâʿata s-sâbiʿata.",
+  "Le complément d'objet direct prend la fatḥa : aqraʾu l-qurʾâna."
+ ],
+ "cards": [
+  {
+   "term": "sâʿa",
+   "ar": "سَاعَة",
+   "fr": "heure, montre"
+  },
+  {
+   "term": "ḏahaba",
+   "ar": "ذَهَبَ",
+   "fr": "partir"
+  },
+  {
+   "term": "as-sâbiʿa",
+   "ar": "السَّابِعَة",
+   "fr": "la septième (sept heures)"
+  },
+  {
+   "term": "al-ḥiwâr",
+   "ar": "الْحِوَار",
+   "fr": "le dialogue"
+  },
+  {
+   "term": "al-awwal",
+   "ar": "الْأَوَّل",
+   "fr": "le premier"
+  },
+  {
+   "term": "ṣallâ, yuṣallî",
+   "ar": "صَلَّى، يُصَلِّي",
+   "fr": "prier"
+  },
+  {
+   "term": "aḏhabu s-sâʿata s-sâbiʿata",
+   "ar": "أَذْهَبُ السَّاعَةَ السَّابِعَةَ",
+   "fr": "Je pars à sept heures"
+  },
+  {
+   "term": "matâ",
+   "ar": "مَتَى",
+   "fr": "quand"
+  },
+  {
+   "term": "istayqaẓa, yastayqiẓu",
+   "ar": "اسْتَيْقَظَ، يَسْتَيْقِظُ",
+   "fr": "se réveiller"
+  },
+  {
+   "term": "faʿala, yafʿalu",
+   "ar": "فَعَلَ، يَفْعَلُ",
+   "fr": "faire"
+  },
+  {
+   "term": "baʿda",
+   "ar": "بَعْدَ",
+   "fr": "après"
+  },
+  {
+   "term": "nâma, yanâmu",
+   "ar": "نَامَ، يَنَامُ",
+   "fr": "dormir"
+  },
+  {
+   "term": "al-fajr",
+   "ar": "الْفَجْر",
+   "fr": "l'aube, la prière de l'aube"
+  },
+  {
+   "term": "anâmu, tanâmu, yanâmu",
+   "ar": "أَنَامُ، تَنَامُ، يَنَامُ",
+   "fr": "Je dors, tu dors, il dort"
+  },
+  {
+   "term": "taʾkulu, taqûlu",
+   "ar": "تَأْكُلُ، تَقُولُ",
+   "fr": "Tu manges, tu dis"
+  },
+  {
+   "term": "yaḏhabu",
+   "ar": "يَذْهَبُ",
+   "fr": "aller"
+  },
+  {
+   "term": "ḥâfila",
+   "ar": "حَافِلَة",
+   "fr": "bus"
+  },
+  {
+   "term": "bayna",
+   "ar": "بَيْنَ",
+   "fr": "entre"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "نَامَ، يَنَامُ",
+   "choices": [
+    "se réveiller",
+    "faire",
+    "dormir",
+    "Tu manges, tu dis"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "سَاعَة",
+   "choices": [
+    "quand",
+    "heure, montre",
+    "entre",
+    "le premier"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "ذَهَبَ",
+   "choices": [
+    "partir",
+    "entre",
+    "le dialogue",
+    "aller"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "الْحِوَار",
+   "choices": [
+    "l'aube, la prière de l'aube",
+    "entre",
+    "bus",
+    "le dialogue"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَنَامُ، تَنَامُ، يَنَامُ",
+   "choices": [
+    "faire",
+    "prier",
+    "Je pars à sept heures",
+    "Je dors, tu dors, il dort"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "la septième (sept heures)",
+   "choices": [
+    "السَّابِعَة",
+    "مَتَى",
+    "ذَهَبَ",
+    "الْفَجْر"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Je dors, tu dors, il dort",
+   "choices": [
+    "نَامَ، يَنَامُ",
+    "أَنَامُ، تَنَامُ، يَنَامُ",
+    "فَعَلَ، يَفْعَلُ",
+    "أَذْهَبُ السَّاعَةَ السَّابِعَةَ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "quand",
+   "choices": [
+    "بَعْدَ",
+    "مَتَى",
+    "الْأَوَّل",
+    "حَافِلَة"
+   ],
+   "answer": 1
+  }
+ ]
+}

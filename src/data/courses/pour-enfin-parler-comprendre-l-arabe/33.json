@@ -1,0 +1,643 @@
+{
+ "n": 33,
+ "slug": "cours-13-le-pluriel-3-5",
+ "title": "Cours 13 (3/5) : le pluriel",
+ "summary": "Troisième partie de la leçon 13 du tome 1 de Médine. L'enseignant corrige les exercices 3 à 6 (annexion d'un pluriel à un nom ou à un pronom, verbe au pluriel, lecture, formation du pluriel), puis donne le vocabulaire nouveau. Il lit ensuite le second texte de la leçon, qui introduit le pluriel féminin : hunna, le suffixe -hunna et le pluriel féminin régulier en -ât.",
+ "sections": [
+  {
+   "title": "Exercice 3 : annexer un pluriel à un nom ou à un pronom",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "On annexe chaque pluriel tantôt à un nom (muḍâf ilayh), tantôt à un pronom suffixe. Le complément du nom prend la kasra : Muḥammadun devient Muḥammadin, le -u devient -i et le -un devient -in. Les pluriels de schème fuʿalâʾu et afʿilâʾu gardent leur forme sans tanwin."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Pluriel",
+      "Annexé à un nom",
+      "Annexé à un pronom"
+     ],
+     "rows": [
+      [
+       "أَبْنَاءٌ (des enfants)",
+       "أَبْنَاءُ مُحَمَّدٍ, les enfants de Mohamed",
+       "أَبْنَاؤُهُ, ses enfants"
+      ],
+      [
+       "أَسْمَاءٌ (des noms)",
+       "أَسْمَاءُ الطُّلَّابِ, les noms des étudiants",
+       "أَسْمَاؤُهُمْ, leurs noms"
+      ],
+      [
+       "زُمَلَاءُ (des amis)",
+       "زُمَلَاءُ حَامِدٍ, les amis de Hamid",
+       "زُمَلَاؤُكَ, tes amis"
+      ],
+      [
+       "أَصْدِقَاءُ (des camarades)",
+       "أَصْدِقَاءُ الْمُدَرِّسِ, les camarades du professeur",
+       "أَصْدِقَاؤُهُ, ses camarades"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 4 : mettre la phrase au pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le verbe au passé prend -û au pluriel : dhahaba, dhahabû."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel",
+      "Traduction du pluriel"
+     ],
+     "rows": [
+      [
+       "الطَّالِبُ ذَهَبَ إِلَى الْمَطْعَمِ",
+       "الطُّلَّابُ ذَهَبُوا إِلَى الْمَطْعَمِ",
+       "Les étudiants sont partis au restaurant."
+      ],
+      [
+       "الطَّالِبُ جَلَسَ فِي الْفَصْلِ",
+       "الطُّلَّابُ جَلَسُوا فِي الْفَصْلِ",
+       "Les étudiants se sont assis dans la classe."
+      ],
+      [
+       "الْمُدَرِّسُ خَرَجَ مِنَ الْمَدْرَسَةِ",
+       "الْمُدَرِّسُونَ خَرَجُوا مِنَ الْمَدْرَسَةِ",
+       "Les enseignants sont sortis de l'école."
+      ],
+      [
+       "التَّاجِرُ ذَهَبَ إِلَى السُّوقِ",
+       "التُّجَّارُ ذَهَبُوا إِلَى السُّوقِ",
+       "Les commerçants sont partis au marché."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 5 : lis et écris",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exercice se lit sans voyelles. Le but est de les retrouver seul et de traduire de l'arabe vers le français."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "الطُّلَّابُ فِي الْفَصْلِ",
+       "Les étudiants sont dans la classe."
+      ],
+      [
+       "مَنْ هَؤُلَاءِ الْأَوْلَادُ؟ أَهُمْ أَبْنَاؤُكَ؟ لَا، هُمْ أَبْنَاءُ أَخِي",
+       "Qui sont ces enfants ? Sont-ce tes enfants ? Non, ce sont les enfants de mon frère."
+      ],
+      [
+       "مَنْ هَؤُلَاءِ النَّاسُ؟ هُمْ حُجَّاجٌ مِنْ تُرْكِيَا",
+       "Qui sont ces gens ? Ce sont des pèlerins de Turquie."
+      ],
+      [
+       "أَيْنَ التُّجَّارُ؟ ذَهَبُوا إِلَى السُّوقِ",
+       "Où sont les commerçants ? Ils sont partis au marché."
+      ],
+      [
+       "مَنْ هَؤُلَاءِ الرِّجَالُ؟ هُمْ ضُيُوفٌ",
+       "Qui sont ces hommes ? Ce sont des invités."
+      ],
+      [
+       "الْفَلَّاحُونَ فِي الْحُقُولِ وَأَبْنَاؤُهُمْ فِي الْمَدْرَسَةِ",
+       "Les paysans sont dans les champs et leurs enfants à l'école."
+      ],
+      [
+       "أَيْنَ الطُّلَّابُ الْجُدُدُ؟ بَعْضُهُمْ فِي الْفَصْلِ وَبَعْضُهُمْ عِنْدَ الْمُدِيرِ",
+       "Où sont les nouveaux étudiants ? Certains sont dans la classe et d'autres chez le directeur."
+      ],
+      [
+       "أَعْمَامِي تُجَّارٌ كِبَارٌ",
+       "Mes oncles sont de grands commerçants."
+      ],
+      [
+       "هَؤُلَاءِ إِخْوَتِي",
+       "Ce sont mes frères."
+      ],
+      [
+       "أَيْنَ أَبْنَاؤُكَ يَا عَلِيُّ؟ هُمْ فِي الدُّكَّانِ",
+       "Où sont tes enfants, ô Ali ? Ils sont dans le magasin."
+      ],
+      [
+       "الطُّلَّابُ الْكِبَارُ فِي الْمَلْعَبِ وَالطُّلَّابُ الصِّغَارُ فِي الْفَصْلِ",
+       "Les grands étudiants sont sur le terrain de jeu et les petits dans la classe."
+      ],
+      [
+       "هَؤُلَاءِ الْفِتْيَةُ إِخْوَةٌ، أَبُوهُمْ إِمَامُ هَذَا الْمَسْجِدِ",
+       "Ces jeunes sont des frères. Leur père est l'imam de cette mosquée."
+      ],
+      [
+       "هَؤُلَاءِ الرِّجَالُ فَلَّاحُونَ مِنْ قَرْيَتِي",
+       "Ces hommes sont des paysans de mon village."
+      ],
+      [
+       "أَيْنَ الطُّلَّابُ الْجُدُدُ؟ أَخَرَجُوا؟ نَعَمْ، خَرَجُوا وَذَهَبُوا إِلَى الْمَكْتَبَةِ",
+       "Où sont les nouveaux étudiants ? Sont-ils sortis ? Oui, ils sont sortis et partis à la bibliothèque."
+      ],
+      [
+       "هَؤُلَاءِ الْأَطِبَّاءُ مُسْلِمُونَ؟ نَعَمْ، هُمْ مُسْلِمُونَ",
+       "Ces médecins sont-ils musulmans ? Oui, ils sont musulmans."
+      ],
+      [
+       "لِي أَبْنَاءٌ صِغَارٌ، بَعْضُهُمْ فِي الْمَدْرَسَةِ الِابْتِدَائِيَّةِ وَبَعْضُهُمْ فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ",
+       "J'ai de petits enfants. Certains sont à l'école primaire, d'autres au collège."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Explications données au fil de la lecture :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Après ʿinda (auprès de, chez), le mot prend une kasra.",
+      "Aʿmâm est le pluriel de ʿamm (oncle paternel) : aʿmâmî, mes oncles.",
+      "Al-malʿab est un terrain de jeu, un endroit où l'on joue.",
+      "Al-qarya est un petit village, qaryatî mon village.",
+      "Pour « j'ai des enfants », on dit lî et non ʿindî, puisqu'on parle de personnes douées de raison."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 6 : former le pluriel",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Singulier",
+      "Pluriel"
+     ],
+     "rows": [
+      [
+       "كَبِيرٌ (grand)",
+       "كِبَارٌ"
+      ],
+      [
+       "مُسْلِمٌ (musulman)",
+       "مُسْلِمُونَ"
+      ],
+      [
+       "رَجُلٌ (homme)",
+       "رِجَالٌ"
+      ],
+      [
+       "ابْنٌ (fils, enfant)",
+       "أَبْنَاءٌ"
+      ],
+      [
+       "ضَيْفٌ (invité)",
+       "ضُيُوفٌ"
+      ],
+      [
+       "فَتًى (jeune)",
+       "فِتْيَةٌ"
+      ],
+      [
+       "حَاجٌّ (pèlerin)",
+       "حُجَّاجٌ"
+      ],
+      [
+       "أَخٌ (frère)",
+       "إِخْوَةٌ"
+      ],
+      [
+       "صَغِيرٌ (petit)",
+       "صِغَارٌ"
+      ],
+      [
+       "طَوِيلٌ (grand de taille, long)",
+       "طِوَالٌ"
+      ],
+      [
+       "غَنِيٌّ (riche)",
+       "أَغْنِيَاءُ"
+      ],
+      [
+       "فَقِيرٌ (pauvre)",
+       "فُقَرَاءُ"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On ne dit pas aghniyâʾun ni fuqarâʾun, parce que les schèmes afʿilâʾu et fuʿalâʾu ne prennent pas de tanwin."
+    }
+   ]
+  },
+  {
+   "title": "Mots nouveaux",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Pour passer du défini à l'indéfini, on retire l'article et on ajoute le tanwin : aḍ-ḍayfu, ḍayfun."
+    }
+   ]
+  },
+  {
+   "title": "Le second texte : le pluriel féminin",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "مَنْ هَؤُلَاءِ الْفَتَيَاتُ يَا مَرْيَمُ؟",
+       "man hâʾulâʾi l-fatayâtu yâ Maryamu",
+       "Qui sont ces jeunes filles, ô Maryam ?"
+      ],
+      [
+       "هُنَّ زَمِيلَاتِي",
+       "hunna zamîlâtî",
+       "Elles sont mes amies."
+      ],
+      [
+       "أَهُنَّ أَخَوَاتٌ؟",
+       "a-hunna akhawâtun",
+       "Sont-elles sœurs ?"
+      ],
+      [
+       "نَعَمْ، هُنَّ أَخَوَاتٌ",
+       "naʿam, hunna akhawâtun",
+       "Oui, ce sont des sœurs."
+      ],
+      [
+       "مَنْ أَبُوهُنَّ؟",
+       "man abûhunna",
+       "Qui est leur père ?"
+      ],
+      [
+       "أَبُوهُنَّ الشَّيْخُ بِلَالٌ",
+       "abûhunna sh-shaykhu Bilâlun",
+       "Leur père est le cheikh Bilal."
+      ],
+      [
+       "أُمُّهُنَّ أُسْتَاذَتِي",
+       "ummuhunna ustâdhatî",
+       "Leur mère est mon enseignante."
+      ],
+      [
+       "أَيْنَ بَيْتُهُنَّ؟",
+       "ayna baytuhunna",
+       "Où est leur maison ?"
+      ],
+      [
+       "بَيْتُهُنَّ قَرِيبٌ مِنَ الْمَدْرَسَةِ",
+       "baytuhunna qarîbun mina l-madrasati",
+       "Leur maison est proche de l'école."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour un groupe de garçons, on dit hum (ils), par exemple hâʾulâʾi ikhwatî, hum… Pour un groupe de femmes, on dit hunna, avec une chadda sur le nûn. Le suffixe suit la même règle : abûhum (leur père, à eux), abûhunna (leur père, à elles). L'enseignant le montre aussi avec bayt : baytî (ma maison), baytuhâ (sa maison à elle), baytuhum (leur maison), baytuhunna (leur maison, au féminin)."
+    }
+   ]
+  },
+  {
+   "title": "Le pluriel féminin régulier",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Comme le pluriel masculin régulier, le pluriel féminin régulier ne modifie pas la structure interne du nom féminin singulier. On lui ajoute alif et tâʾ."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Forme",
+      "Arabe",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "masculin singulier",
+       "مُسْلِمٌ",
+       "un musulman"
+      ],
+      [
+       "masculin pluriel",
+       "مُسْلِمُونَ",
+       "des musulmans"
+      ],
+      [
+       "féminin singulier",
+       "مُسْلِمَةٌ",
+       "une musulmane"
+      ],
+      [
+       "féminin pluriel",
+       "مُسْلِمَاتٌ",
+       "des musulmanes"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ces formes viendront à force de lire et d'entendre. La suite de la leçon continue sur le pluriel masculin et féminin."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "أَبْنَاءُ مُحَمَّدٍ / أَبْنَاؤُهُ",
+   "tr": "abnâʾu Muḥammadin / abnâʾuhu",
+   "fr": "les enfants de Mohamed / ses enfants"
+  },
+  {
+   "ar": "الطُّلَّابُ جَلَسُوا فِي الْفَصْلِ",
+   "tr": "aṭ-ṭullâbu jalasû fî l-faṣli",
+   "fr": "Les étudiants se sont assis dans la classe."
+  },
+  {
+   "ar": "أَعْمَامِي تُجَّارٌ كِبَارٌ",
+   "tr": "aʿmâmî tujjârun kibârun",
+   "fr": "Mes oncles sont de grands commerçants."
+  },
+  {
+   "ar": "هُنَّ زَمِيلَاتِي",
+   "tr": "hunna zamîlâtî",
+   "fr": "Elles sont mes amies."
+  },
+  {
+   "ar": "بَيْتُهُنَّ قَرِيبٌ مِنَ الْمَدْرَسَةِ",
+   "tr": "baytuhunna qarîbun mina l-madrasati",
+   "fr": "Leur maison est proche de l'école."
+  },
+  {
+   "ar": "مُسْلِمَةٌ / مُسْلِمَاتٌ",
+   "tr": "muslimatun / muslimâtun",
+   "fr": "une musulmane / des musulmanes"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ḥaql, pl. ḥuqûl",
+   "ar": "حَقْل، حُقُول",
+   "fr": "champ"
+  },
+  {
+   "term": "an-nâs",
+   "ar": "النَّاس",
+   "fr": "les gens"
+  },
+  {
+   "term": "qarya",
+   "ar": "قَرْيَة",
+   "fr": "village"
+  },
+  {
+   "term": "malʿab",
+   "ar": "مَلْعَب",
+   "fr": "terrain de jeu"
+  },
+  {
+   "term": "dukkân",
+   "ar": "دُكَّان",
+   "fr": "magasin, boutique"
+  },
+  {
+   "term": "ʿamm, pl. aʿmâm",
+   "ar": "عَمّ، أَعْمَام",
+   "fr": "oncle paternel"
+  },
+  {
+   "term": "al-madrasa al-ibtidâʾiyya",
+   "ar": "الْمَدْرَسَة الِابْتِدَائِيَّة",
+   "fr": "école primaire"
+  },
+  {
+   "term": "al-madrasa al-mutawassiṭa",
+   "ar": "الْمَدْرَسَة الْمُتَوَسِّطَة",
+   "fr": "collège"
+  },
+  {
+   "term": "al-madrasa ath-thânawiyya",
+   "ar": "الْمَدْرَسَة الثَّانَوِيَّة",
+   "fr": "lycée"
+  },
+  {
+   "term": "hunna",
+   "ar": "هُنَّ",
+   "fr": "elles"
+  },
+  {
+   "term": "ustâdha",
+   "ar": "أُسْتَاذَة",
+   "fr": "enseignante"
+  }
+ ],
+ "keyPoints": [
+  "Le complément du nom prend la kasra : abnâʾu Muḥammadin.",
+  "Au passé, le verbe prend -û au pluriel masculin : dhahabû, jalasû, kharajû.",
+  "Hunna (elles) et le suffixe -hunna (leur, à elles) servent pour un groupe de femmes.",
+  "Le pluriel féminin régulier ajoute -ât au singulier : muslimatun, muslimâtun."
+ ],
+ "cards": [
+  {
+   "term": "ustâdha",
+   "ar": "أُسْتَاذَة",
+   "fr": "enseignante"
+  },
+  {
+   "term": "aʿmâmî tujjârun kibârun",
+   "ar": "أَعْمَامِي تُجَّارٌ كِبَارٌ",
+   "fr": "Mes oncles sont de grands commerçants."
+  },
+  {
+   "term": "muslimatun / muslimâtun",
+   "ar": "مُسْلِمَةٌ / مُسْلِمَاتٌ",
+   "fr": "une musulmane / des musulmanes"
+  },
+  {
+   "term": "malʿab",
+   "ar": "مَلْعَب",
+   "fr": "terrain de jeu"
+  },
+  {
+   "term": "baytuhunna qarîbun mina l-madrasati",
+   "ar": "بَيْتُهُنَّ قَرِيبٌ مِنَ الْمَدْرَسَةِ",
+   "fr": "Leur maison est proche de l'école."
+  },
+  {
+   "term": "al-madrasa al-mutawassiṭa",
+   "ar": "الْمَدْرَسَة الْمُتَوَسِّطَة",
+   "fr": "collège"
+  },
+  {
+   "term": "ḥaql, pl. ḥuqûl",
+   "ar": "حَقْل، حُقُول",
+   "fr": "champ"
+  },
+  {
+   "term": "dukkân",
+   "ar": "دُكَّان",
+   "fr": "magasin, boutique"
+  },
+  {
+   "term": "qarya",
+   "ar": "قَرْيَة",
+   "fr": "village"
+  },
+  {
+   "term": "ʿamm, pl. aʿmâm",
+   "ar": "عَمّ، أَعْمَام",
+   "fr": "oncle paternel"
+  },
+  {
+   "term": "al-madrasa al-ibtidâʾiyya",
+   "ar": "الْمَدْرَسَة الِابْتِدَائِيَّة",
+   "fr": "école primaire"
+  },
+  {
+   "term": "hunna zamîlâtî",
+   "ar": "هُنَّ زَمِيلَاتِي",
+   "fr": "Elles sont mes amies."
+  },
+  {
+   "term": "hunna",
+   "ar": "هُنَّ",
+   "fr": "elles"
+  },
+  {
+   "term": "al-madrasa ath-thânawiyya",
+   "ar": "الْمَدْرَسَة الثَّانَوِيَّة",
+   "fr": "lycée"
+  },
+  {
+   "term": "an-nâs",
+   "ar": "النَّاس",
+   "fr": "les gens"
+  },
+  {
+   "term": "aṭ-ṭullâbu jalasû fî l-faṣli",
+   "ar": "الطُّلَّابُ جَلَسُوا فِي الْفَصْلِ",
+   "fr": "Les étudiants se sont assis dans la classe."
+  },
+  {
+   "term": "abnâʾu Muḥammadin / abnâʾuhu",
+   "ar": "أَبْنَاءُ مُحَمَّدٍ / أَبْنَاؤُهُ",
+   "fr": "les enfants de Mohamed / ses enfants"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "قَرْيَة",
+   "choices": [
+    "les gens",
+    "elles",
+    "magasin, boutique",
+    "village"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "عَمّ، أَعْمَام",
+   "choices": [
+    "oncle paternel",
+    "champ",
+    "collège",
+    "une musulmane / des musulmanes"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَلْعَب",
+   "choices": [
+    "village",
+    "elles",
+    "terrain de jeu",
+    "magasin, boutique"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "حَقْل، حُقُول",
+   "choices": [
+    "oncle paternel",
+    "champ",
+    "une musulmane / des musulmanes",
+    "lycée"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "دُكَّان",
+   "choices": [
+    "enseignante",
+    "magasin, boutique",
+    "terrain de jeu",
+    "les gens"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Elles sont mes amies.",
+   "choices": [
+    "حَقْل، حُقُول",
+    "الْمَدْرَسَة الْمُتَوَسِّطَة",
+    "هُنَّ زَمِيلَاتِي",
+    "عَمّ، أَعْمَام"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "elles",
+   "choices": [
+    "النَّاس",
+    "هُنَّ",
+    "قَرْيَة",
+    "مَلْعَب"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "collège",
+   "choices": [
+    "عَمّ، أَعْمَام",
+    "الْمَدْرَسَة الثَّانَوِيَّة",
+    "الْمَدْرَسَة الِابْتِدَائِيَّة",
+    "الْمَدْرَسَة الْمُتَوَسِّطَة"
+   ],
+   "answer": 3
+  }
+ ]
+}

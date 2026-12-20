@@ -1,0 +1,561 @@
+{
+ "n": 53,
+ "slug": "cours-22-les-noms-interdits-de-tanwin",
+ "title": "Cours 22 : les noms interdits de tanwîn",
+ "summary": "Après une révision de vocabulaire, l'enseignant lit le texte de la leçon 22, rempli de prénoms, de couleurs et de pluriels qui finissent par « u » et non par « un ». Il en tire un récapitulatif des noms interdits de tanwîn (al-mamnûʿ min aṣ-ṣarf), classés en sept catégories, puis corrige l'exercice d'application et lit le vocabulaire nouveau.",
+ "sections": [
+  {
+   "title": "Révision",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant interroge sur quelques mots de la leçon précédente : lawn, alwân (couleur, couleurs), lâkin (mais), kaṯîran (beaucoup), Ifrîqiyâ (Afrique), Âsiyâ (Asie), Ûrubbâ (Europe). La règle du nombre et du dénombré commence à rentrer, et le texte du jour permet de la pratiquer encore."
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon 22",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Comme d'habitude, il faut d'abord lire le texte seul, chercher les terminaisons et vérifier qu'on peut le traduire, puis reprendre avec l'enseignant. Ses remarques au fil du texte :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "zawjatuhu (son épouse à lui), ismuhâ (son nom à elle) : les pronoms suffixes s'intègrent au mot.",
+      "Ḥâmidun lahu arbaʿatu abnâʾin : pour dire « avoir » avec des êtres doués de raison, on emploie li (lî aḫun wâḥidun, j'ai un frère). ʿinda s'emploie pour les choses (ʿindî qalamun, j'ai un stylo).",
+      "Ḥamzatu wa ʿUṯmânu wa Aḥmadu wa Ibrâhîmu : ces prénoms finissent par « u » et non par un tanwîn, alors qu'on dit Rašîdun ou Karîmun. Ils sont mamnûʿ min aṣ-ṣarf, et c'est l'objet de la leçon.",
+      "Aḥmadu wa Ḥamzatu ṭâlibâni : duel, marqué par alif et nûn.",
+      "ṭâlibun mujtahidun (étudiant motivé), ṭâlibun kaslânu (étudiant paresseux).",
+      "ʿindî ḫamsatu aqlâmin : qalam est masculin, donc le numéral est au féminin, et le dénombré suit comme un complément du nom.",
+      "Les couleurs : aḥmaru (rouge), azraqu (bleu), aḫḍaru (vert), aswadu (noir), aṣfaru (jaune), abyaḍu (blanc). L'enseignant conseille de noter les mots au crayon gris dans le livre.",
+      "mafâtîḥ est le pluriel de miftâḥ (clé). miftâḥu l-ġurfati : construction muḍâf, muḍâf ilayhi. al-ḥaqîba désigne la valise ou le cartable.",
+      "fanâdiq est le pluriel de funduq (hôtel). aṭibbâʾ est le pluriel de ṭabîb (médecin)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le sens de mamnûʿ min aṣ-ṣarf",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "mamnûʿ signifie « interdit », comme dans mamnûʿu d-duḫûli (entrée interdite). aṣ-ṣarf désigne ici le tanwîn. Un nom mamnûʿ min aṣ-ṣarf ne prend pas « un » à la fin mais « u »."
+    },
+    {
+     "type": "p",
+     "text": "La règle de base reste le tanwîn : baytun, karîmun, rašîdun, masjidun. Les noms qui suivent font exception."
+    }
+   ]
+  },
+  {
+   "title": "Les catégories de noms interdits de tanwîn",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "N°",
+      "Catégorie",
+      "Exemples donnés"
+     ],
+     "rows": [
+      [
+       "1",
+       "Nom propre féminin (al-ʿalam al-muʾannaṯ), féminin par la forme ou par le sens",
+       "Fâṭimatu, ʿÂʾišatu, Makkatu, Juddatu (Djeddah). Zaynabu, Maryamu, sans tâʾ marbûṭa mais féminins par le sens"
+      ],
+      [
+       "2",
+       "Nom propre masculin terminé par alif et nûn",
+       "ʿAffânu, Sufyânu, Marwânu, Nuʿmânu"
+      ],
+      [
+       "2 bis",
+       "Nom propre masculin terminé par la tâʾ marbûṭa",
+       "Ḥamzatu, Usâmatu, Ṭalḥatu, Muʿâwiyatu"
+      ],
+      [
+       "3",
+       "Qualificatif terminé par alif et nûn",
+       "kaslânu (paresseux), jawʿânu (affamé), ʿaṭšânu (assoiffé), šabʿânu (rassasié), malʾânu (rempli)"
+      ],
+      [
+       "4",
+       "Nom propre masculin sur le schème afʿal",
+       "Aḥmadu, Anwaru, Akbaru, Asʿadu"
+      ],
+      [
+       "5",
+       "Couleurs sur le schème afʿal",
+       "abyaḍu, aswadu, aḥmaru, aṣfaru, aḫḍaru, azraqu"
+      ],
+      [
+       "6",
+       "Nom propre d'origine non arabe",
+       "Wîlyamu (William), Edouardo, Lundunu (Londres), Bârîsu (Paris), Bâkistânu, Baġdâdu, Yaʿqûbu, Ismâʿîlu, Isḥâqu, Isrâʾîlu, Ibrâhîmu, Yûnusu, Yûsufu"
+      ],
+      [
+       "7",
+       "Pluriel brisé (jamʿ at-taksîr) sur certains schèmes",
+       "voir ci-dessous"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant résume : dès qu'un nom propre porte la marque du féminin, qu'il soit masculin ou féminin, il finit par « u »."
+    },
+    {
+     "type": "p",
+     "text": "Le schème (wazn) est la structure du mot. Tout nom propre masculin construit comme afʿal est interdit de tanwîn."
+    },
+    {
+     "type": "p",
+     "text": "Les schèmes de pluriel brisé cités :"
+    },
+    {
+     "type": "table",
+     "head": [
+      "Schème",
+      "Exemples"
+     ],
+     "rows": [
+      [
+       "mafâʿil",
+       "madârisu (écoles), makâtibu (bureaux), masâjidu (mosquées)"
+      ],
+      [
+       "faʿâlil",
+       "fanâdiqu (hôtels)"
+      ],
+      [
+       "mafâʿîl",
+       "manâdîlu (mouchoirs), mafâtîḥu (clés)"
+      ],
+      [
+       "faʿâʾil",
+       "daqâʾiqu (minutes)"
+      ],
+      [
+       "faʿâlî",
+       "karâsiyyu (chaises)"
+      ],
+      [
+       "fuʿalâʾ",
+       "fuqarâʾu (pauvres), wuzarâʾu (ministres), zumalâʾu (amis), ʿulamâʾu (savants)"
+      ],
+      [
+       "afʿilâʾ",
+       "aġniyâʾu (riches), aṣdiqâʾu (camarades), aqwiyâʾu (forts), aṭibbâʾu (médecins)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Annonce : la fatha à la place de la kasra",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ces noms ont une seconde particularité, que l'enseignant annonce pour plus tard. Là où un nom normal prendrait une kasra (après un ḥarf jarr, par exemple), le nom interdit de tanwîn prend une fatha : ḫarajtu min Makkata (je suis sorti de La Mecque). Celui qui ne connaît pas la grammaire pourrait croire qu'un imam se trompe en disant min Makkata. Ce n'est pas une erreur."
+    }
+   ]
+  },
+  {
+   "title": "Exercice d'application",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Il faut lire une liste de mots et leur donner la bonne terminaison. L'enseignant juge qu'un taux de 70 à 80 % de mots compris est bon. En dessous, il faut apprendre le vocabulaire par cœur, car plus on a de vocabulaire, plus on comprend vite."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Avec tanwîn",
+      "Sans tanwîn (et raison donnée)"
+     ],
+     "rows": [
+      [
+       "Muḥammadun, Ḫâlidun, ʿAbbâsun, kutubun, aqlâmun, buyûtun, Ḥâmidun, mudarrisâtun, Maḥmûdun, jamîlun, kabîrun, mujtahidun, ṭawîlun, ṭullâbun, ʿAliyyun, ʿAmmârun, sayyârâtun, bâbun, qalamun, madrasatun, qarîbun",
+       "Maryamu, Fâṭimatu, Makkatu, Zaynabu, Juddatu (nom propre féminin). Ḥamzatu, Usâmatu (nom masculin à tâʾ marbûṭa). Sufyânu (alif et nûn). Aḥmadu (schème afʿal). Lundunu, Ibrâhîmu, Baġdâdu, Bâkistânu, Ismâʿîlu, Bârîsu (non arabe). masâjidu, manâdîlu, zumalâʾu, aṣdiqâʾu, fuqarâʾu, madârisu, mafâtîḥu, makâtibu (schème du pluriel). akbaru, aḥmaru (schème afʿal). kaslânu, malʾânu (qualificatif en -ân)"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "حَامِدٌ طَبِيبٌ، زَوْجَتُهُ مُدَرِّسَةٌ، اسْمُهَا آمِنَةُ",
+   "tr": "Ḥâmidun ṭabîbun, zawjatuhu mudarrisatun, smuhâ Âminatu",
+   "fr": "Ḥâmid est médecin, son épouse est enseignante, elle s'appelle Âmina"
+  },
+  {
+   "ar": "لِي أَخٌ وَاحِدٌ / عِنْدِي قَلَمٌ",
+   "tr": "lî aḫun wâḥidun / ʿindî qalamun",
+   "fr": "j'ai un frère / j'ai un stylo"
+  },
+  {
+   "ar": "حَامِدٌ لَهُ أَرْبَعَةُ أَبْنَاءٍ: حَمْزَةُ وَعُثْمَانُ وَأَحْمَدُ وَإِبْرَاهِيمُ",
+   "tr": "Ḥâmidun lahu arbaʿatu abnâʾin : Ḥamzatu wa ʿUṯmânu wa Aḥmadu wa Ibrâhîmu",
+   "fr": "Ḥâmid a quatre enfants : Ḥamza, ʿUṯmân, Aḥmad et Ibrâhîm"
+  },
+  {
+   "ar": "أَحْمَدُ وَحَمْزَةُ طَالِبَانِ",
+   "tr": "Aḥmadu wa Ḥamzatu ṭâlibâni",
+   "fr": "Aḥmad et Ḥamza sont deux étudiants"
+  },
+  {
+   "ar": "أَحْمَدُ طَالِبٌ مُجْتَهِدٌ، وَحَمْزَةُ طَالِبٌ كَسْلَانُ",
+   "tr": "Aḥmadu ṭâlibun mujtahidun, wa Ḥamzatu ṭâlibun kaslânu",
+   "fr": "Aḥmad est un étudiant motivé, Ḥamza un étudiant paresseux"
+  },
+  {
+   "ar": "قَالَ يُوسُفُ: عِنْدِي خَمْسَةُ أَقْلَامٍ",
+   "tr": "qâla Yûsufu : ʿindî ḫamsatu aqlâmin",
+   "fr": "Yûsuf a dit : j'ai cinq crayons"
+  },
+  {
+   "ar": "هَذَا قَلَمٌ أَحْمَرُ، وَهَذَا قَلَمٌ أَزْرَقُ، وَهَذَا قَلَمٌ أَخْضَرُ، وَهَذَا قَلَمٌ أَسْوَدُ، وَهَذَا قَلَمٌ أَصْفَرُ",
+   "tr": "hâḏâ qalamun aḥmaru, wa hâḏâ qalamun azraqu, wa hâḏâ qalamun aḫḍaru, wa hâḏâ qalamun aswadu, wa hâḏâ qalamun aṣfaru",
+   "fr": "celui-ci est un crayon rouge, bleu, vert, noir, jaune"
+  },
+  {
+   "ar": "قَالَتْ زَيْنَبُ: عِنْدِي مَنَادِيلُ كَثِيرَةٌ. هَذَا أَبْيَضُ، وَهَذَا أَصْفَرُ، وَهَذَا أَحْمَرُ، وَهَذَا أَزْرَقُ",
+   "tr": "qâlat Zaynabu : ʿindî manâdîlu kaṯîratun. hâḏâ abyaḍu, wa hâḏâ aṣfaru, wa hâḏâ aḥmaru, wa hâḏâ azraqu",
+   "fr": "Zaynab a dit : j'ai beaucoup de mouchoirs. Celui-ci est blanc, jaune, rouge, bleu"
+  },
+  {
+   "ar": "قَالَتْ لَهَا فَاطِمَةُ: أَعِنْدَكِ مِنْدِيلٌ أَخْضَرُ؟ قَالَتْ: لَا، مَا عِنْدِي مِنْدِيلٌ أَخْضَرُ",
+   "tr": "qâlat lahâ Fâṭimatu : a-ʿindaki mindîlun aḫḍaru ? qâlat : lâ, mâ ʿindî mindîlun aḫḍaru",
+   "fr": "Fâṭima lui a dit : as-tu un mouchoir vert ? Elle a dit : non, je n'ai pas de mouchoir vert"
+  },
+  {
+   "ar": "قَالَ طَلْحَةُ: عِنْدِي مَفَاتِيحُ كَثِيرَةٌ. هَذَا مِفْتَاحُ الْغُرْفَةِ، وَهَذَا مِفْتَاحُ الْحَقِيبَةِ، وَهَذَا مِفْتَاحُ السَّيَّارَةِ",
+   "tr": "qâla Ṭalḥatu : ʿindî mafâtîḥu kaṯîratun. hâḏâ miftâḥu l-ġurfati, wa hâḏâ miftâḥu l-ḥaqîbati, wa hâḏâ miftâḥu s-sayyârati",
+   "fr": "Ṭalḥa a dit : j'ai beaucoup de clés. Voici la clé de la chambre, celle de la valise, celle de la voiture"
+  },
+  {
+   "ar": "قَالَ سُفْيَانُ: فِي بَلَدِنَا مَسَاجِدُ وَمَدَارِسُ كَثِيرَةٌ، وَفَنَادِقُ قَلِيلَةٌ",
+   "tr": "qâla Sufyânu : fî baladinâ masâjidu wa madârisu kaṯîratun, wa fanâdiqu qalîlatun",
+   "fr": "Sufyân a dit : dans notre pays il y a beaucoup de mosquées et d'écoles, et peu d'hôtels"
+  },
+  {
+   "ar": "أَهَؤُلَاءِ أَطِبَّاءُ؟ لَا، هُمْ مُدَرِّسُونَ، وَهُمْ عُلَمَاءُ كِبَارٌ",
+   "tr": "a-hâʾulâʾi aṭibbâʾu ? lâ, hum mudarrisûna, wa hum ʿulamâʾu kibârun",
+   "fr": "ceux-là sont-ils des médecins ? Non, ce sont des enseignants et de grands savants"
+  },
+  {
+   "ar": "مَمْنُوعُ الدُّخُولِ",
+   "tr": "mamnûʿu d-duḫûli",
+   "fr": "entrée interdite"
+  },
+  {
+   "ar": "خَرَجْتُ مِنْ مَكَّةَ",
+   "tr": "ḫarajtu min Makkata",
+   "fr": "je suis sorti de La Mecque"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "al-mamnûʿ min aṣ-ṣarf",
+   "ar": "الْمَمْنُوعُ مِنَ الصَّرْفِ",
+   "fr": "nom interdit de tanwîn"
+  },
+  {
+   "term": "tanwîn",
+   "ar": "تَنْوِين",
+   "fr": "nunation, terminaison « un, an, in »"
+  },
+  {
+   "term": "wazn",
+   "ar": "وَزْن",
+   "fr": "schème"
+  },
+  {
+   "term": "jamʿ at-taksîr",
+   "ar": "جَمْعُ التَّكْسِيرِ",
+   "fr": "pluriel brisé"
+  },
+  {
+   "term": "finjân, fanâjîn",
+   "ar": "فِنْجَان، فَنَاجِين",
+   "fr": "tasse, tasses"
+  },
+  {
+   "term": "mindîl, manâdîl",
+   "ar": "مِنْدِيل، مَنَادِيل",
+   "fr": "mouchoir, mouchoirs"
+  },
+  {
+   "term": "daqîqa, daqâʾiq",
+   "ar": "دَقِيقَة، دَقَائِق",
+   "fr": "minute, minutes"
+  },
+  {
+   "term": "miftâḥ, mafâtîḥ",
+   "ar": "مِفْتَاح، مَفَاتِيح",
+   "fr": "clé, clés"
+  },
+  {
+   "term": "funduq, fanâdiq",
+   "ar": "فُنْدُق، فَنَادِق",
+   "fr": "hôtel, hôtels"
+  },
+  {
+   "term": "ḥaqîba",
+   "ar": "حَقِيبَة",
+   "fr": "valise, cartable"
+  },
+  {
+   "term": "aḥmar, azraq, aḫḍar, aswad, aṣfar, abyaḍ",
+   "ar": "أَحْمَر، أَزْرَق، أَخْضَر، أَسْوَد، أَصْفَر، أَبْيَض",
+   "fr": "rouge, bleu, vert, noir, jaune, blanc"
+  },
+  {
+   "term": "kaslân",
+   "ar": "كَسْلَان",
+   "fr": "paresseux"
+  },
+  {
+   "term": "šabʿân",
+   "ar": "شَبْعَان",
+   "fr": "rassasié"
+  },
+  {
+   "term": "mujtahid",
+   "ar": "مُجْتَهِد",
+   "fr": "motivé, appliqué"
+  },
+  {
+   "term": "ṭabîb, aṭibbâʾ",
+   "ar": "طَبِيب، أَطِبَّاء",
+   "fr": "médecin, médecins"
+  }
+ ],
+ "keyPoints": [
+  "Un nom mamnûʿ min aṣ-ṣarf finit par « u » et non par « un ».",
+  "Sont concernés les noms propres féminins, les noms propres masculins en -ân ou à tâʾ marbûṭa, les noms propres sur afʿal, les noms propres non arabes, les couleurs et les qualificatifs en -ân, et certains pluriels brisés.",
+  "Pour « avoir », li s'emploie pour les êtres doués de raison et ʿinda pour les choses.",
+  "Ces noms prennent une fatha là où les autres prennent une kasra (min Makkata). La règle est détaillée au cours suivant."
+ ],
+ "cards": [
+  {
+   "term": "qâlat lahâ Fâṭimatu : a-ʿindaki mindîlun aḫḍaru ? qâlat : lâ, mâ ʿindî mindîlun aḫḍaru",
+   "ar": "قَالَتْ لَهَا فَاطِمَةُ: أَعِنْدَكِ مِنْدِيلٌ أَخْضَرُ؟ قَالَتْ: لَا، مَا عِنْدِي مِنْدِيلٌ أَخْضَرُ",
+   "fr": "Fâṭima lui a dit : as-tu un mouchoir vert ? Elle a dit : non, je n'ai pas de mouchoir vert"
+  },
+  {
+   "term": "Aḥmadu wa Ḥamzatu ṭâlibâni",
+   "ar": "أَحْمَدُ وَحَمْزَةُ طَالِبَانِ",
+   "fr": "Aḥmad et Ḥamza sont deux étudiants"
+  },
+  {
+   "term": "fanâdiq",
+   "ar": "فَنَادِق",
+   "fr": "hôtels"
+  },
+  {
+   "term": "aswad",
+   "ar": "أَسْوَد",
+   "fr": "noir"
+  },
+  {
+   "term": "mindîl",
+   "ar": "مِنْدِيل",
+   "fr": "mouchoir"
+  },
+  {
+   "term": "hâḏâ qalamun aḥmaru, wa hâḏâ qalamun azraqu, wa hâḏâ qalamun aḫḍaru, wa hâḏâ qalamun aswadu, wa hâḏâ qalamun aṣfaru",
+   "ar": "هَذَا قَلَمٌ أَحْمَرُ، وَهَذَا قَلَمٌ أَزْرَقُ، وَهَذَا قَلَمٌ أَخْضَرُ، وَهَذَا قَلَمٌ أَسْوَدُ، وَهَذَا قَلَمٌ أَصْفَرُ",
+   "fr": "celui-ci est un crayon rouge, bleu, vert, noir, jaune"
+  },
+  {
+   "term": "qâla Ṭalḥatu : ʿindî mafâtîḥu kaṯîratun. hâḏâ miftâḥu l-ġurfati, wa hâḏâ miftâḥu l-ḥaqîbati, wa hâḏâ miftâḥu s-sayyârati",
+   "ar": "قَالَ طَلْحَةُ: عِنْدِي مَفَاتِيحُ كَثِيرَةٌ. هَذَا مِفْتَاحُ الْغُرْفَةِ، وَهَذَا مِفْتَاحُ الْحَقِيبَةِ، وَهَذَا مِفْتَاحُ السَّيَّارَةِ",
+   "fr": "Ṭalḥa a dit : j'ai beaucoup de clés. Voici la clé de la chambre, celle de la valise, celle de la voiture"
+  },
+  {
+   "term": "daqîqa",
+   "ar": "دَقِيقَة",
+   "fr": "minute"
+  },
+  {
+   "term": "a-hâʾulâʾi aṭibbâʾu ? lâ, hum mudarrisûna, wa hum ʿulamâʾu kibârun",
+   "ar": "أَهَؤُلَاءِ أَطِبَّاءُ؟ لَا، هُمْ مُدَرِّسُونَ، وَهُمْ عُلَمَاءُ كِبَارٌ",
+   "fr": "ceux-là sont-ils des médecins ? Non, ce sont des enseignants et de grands savants"
+  },
+  {
+   "term": "šabʿân",
+   "ar": "شَبْعَان",
+   "fr": "rassasié"
+  },
+  {
+   "term": "fanâjîn",
+   "ar": "فَنَاجِين",
+   "fr": "tasses"
+  },
+  {
+   "term": "finjân",
+   "ar": "فِنْجَان",
+   "fr": "tasse"
+  },
+  {
+   "term": "al-mamnûʿ min aṣ-ṣarf",
+   "ar": "الْمَمْنُوعُ مِنَ الصَّرْفِ",
+   "fr": "nom interdit de tanwîn"
+  },
+  {
+   "term": "daqâʾiq",
+   "ar": "دَقَائِق",
+   "fr": "minutes"
+  },
+  {
+   "term": "qâlat Zaynabu : ʿindî manâdîlu kaṯîratun. hâḏâ abyaḍu, wa hâḏâ aṣfaru, wa hâḏâ aḥmaru, wa hâḏâ azraqu",
+   "ar": "قَالَتْ زَيْنَبُ: عِنْدِي مَنَادِيلُ كَثِيرَةٌ. هَذَا أَبْيَضُ، وَهَذَا أَصْفَرُ، وَهَذَا أَحْمَرُ، وَهَذَا أَزْرَقُ",
+   "fr": "Zaynab a dit : j'ai beaucoup de mouchoirs. Celui-ci est blanc, jaune, rouge, bleu"
+  },
+  {
+   "term": "wazn",
+   "ar": "وَزْن",
+   "fr": "schème"
+  },
+  {
+   "term": "mafâtîḥ",
+   "ar": "مَفَاتِيح",
+   "fr": "clés"
+  },
+  {
+   "term": "Aḥmadu ṭâlibun mujtahidun, wa Ḥamzatu ṭâlibun kaslânu",
+   "ar": "أَحْمَدُ طَالِبٌ مُجْتَهِدٌ، وَحَمْزَةُ طَالِبٌ كَسْلَانُ",
+   "fr": "Aḥmad est un étudiant motivé, Ḥamza un étudiant paresseux"
+  },
+  {
+   "term": "mamnûʿu d-duḫûli",
+   "ar": "مَمْنُوعُ الدُّخُولِ",
+   "fr": "entrée interdite"
+  },
+  {
+   "term": "mujtahid",
+   "ar": "مُجْتَهِد",
+   "fr": "motivé, appliqué"
+  },
+  {
+   "term": "qâla Sufyânu : fî baladinâ masâjidu wa madârisu kaṯîratun, wa fanâdiqu qalîlatun",
+   "ar": "قَالَ سُفْيَانُ: فِي بَلَدِنَا مَسَاجِدُ وَمَدَارِسُ كَثِيرَةٌ، وَفَنَادِقُ قَلِيلَةٌ",
+   "fr": "Sufyân a dit : dans notre pays il y a beaucoup de mosquées et d'écoles, et peu d'hôtels"
+  },
+  {
+   "term": "kaslân",
+   "ar": "كَسْلَان",
+   "fr": "paresseux"
+  },
+  {
+   "term": "funduq",
+   "ar": "فُنْدُق",
+   "fr": "hôtel"
+  },
+  {
+   "term": "ḫarajtu min Makkata",
+   "ar": "خَرَجْتُ مِنْ مَكَّةَ",
+   "fr": "je suis sorti de La Mecque"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "جَمْعُ التَّكْسِيرِ",
+   "choices": [
+    "clé",
+    "entrée interdite",
+    "mouchoir",
+    "pluriel brisé"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "شَبْعَان",
+   "choices": [
+    "tasse",
+    "rouge",
+    "hôtel",
+    "rassasié"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَنَادِيل",
+   "choices": [
+    "hôtels",
+    "mouchoirs",
+    "hôtel",
+    "clés"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "فَنَادِق",
+   "choices": [
+    "bleu",
+    "schème",
+    "blanc",
+    "hôtels"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "خَرَجْتُ مِنْ مَكَّةَ",
+   "choices": [
+    "nom interdit de tanwîn",
+    "je suis sorti de La Mecque",
+    "Aḥmad et Ḥamza sont deux étudiants",
+    "pluriel brisé"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "nom interdit de tanwîn",
+   "choices": [
+    "جَمْعُ التَّكْسِيرِ",
+    "أَحْمَدُ وَحَمْزَةُ طَالِبَانِ",
+    "الْمَمْنُوعُ مِنَ الصَّرْفِ",
+    "خَرَجْتُ مِنْ مَكَّةَ"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "tasses",
+   "choices": [
+    "حَقِيبَة",
+    "طَبِيب",
+    "فَنَاجِين",
+    "أَزْرَق"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "clé",
+   "choices": [
+    "فُنْدُق",
+    "أَزْرَق",
+    "أَسْوَد",
+    "مِفْتَاح"
+   ],
+   "answer": 3
+  }
+ ]
+}

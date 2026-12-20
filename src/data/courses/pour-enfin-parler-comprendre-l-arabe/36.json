@@ -1,0 +1,526 @@
+{
+ "n": 36,
+ "slug": "dialogue-7-la-vie-quotidienne",
+ "title": "Dialogue 7 : la vie quotidienne",
+ "summary": "Après une révision du dialogue 6 (le réveil, la prière, l'école), l'enseignant présente un dialogue familial sur le partage des tâches ménagères un jour de congé. Chaque membre de la famille dit ce qu'il va faire. Le dialogue introduit le futur avec le préfixe sa- et la forme féminine du verbe à la deuxième personne (tafʿalîna).",
+ "sections": [
+  {
+   "title": "Révision du dialogue 6",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant fait traduire du français vers l'arabe. Il rappelle que cet exercice d'apprentissage par cœur permet de parler vite et d'emmagasiner du vocabulaire."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Français",
+      "Arabe",
+      "Translittération"
+     ],
+     "rows": [
+      [
+       "Quand te réveilles-tu ?",
+       "مَتَى تَسْتَيْقِظُ؟",
+       "matâ tastayqiẓu"
+      ],
+      [
+       "Je me réveille au moment du fajr.",
+       "أَسْتَيْقِظُ عِنْدَ الْفَجْرِ",
+       "astayqiẓu ʿinda l-fajri"
+      ],
+      [
+       "Où pries-tu le fajr ?",
+       "أَيْنَ تُصَلِّي الْفَجْرَ؟",
+       "ayna tuṣallî l-fajra"
+      ],
+      [
+       "Je prie le fajr à la mosquée.",
+       "أُصَلِّي الْفَجْرَ فِي الْمَسْجِدِ",
+       "uṣallî l-fajra fî l-masjidi"
+      ],
+      [
+       "Dors-tu après la prière ?",
+       "هَلْ تَنَامُ بَعْدَ الصَّلَاةِ؟",
+       "hal tanâmu baʿda ṣ-ṣalâti"
+      ],
+      [
+       "Oui, je dors après la prière.",
+       "نَعَمْ، أَنَامُ بَعْدَ الصَّلَاةِ",
+       "naʿam, anâmu baʿda ṣ-ṣalâti"
+      ],
+      [
+       "Quand vas-tu à l'école ?",
+       "مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟",
+       "matâ tadhhabu ilâ l-madrasati"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Rappels : matâ veut dire « quand », ʿinda « au moment de ». Fî, ʿalâ et ilâ font partie des prépositions (ḥurûf al-jarr), et le mot qui suit prend une kasra. Hal veut dire « est-ce que ». An-nawm est le sommeil. Le tâʾ de tanâmu désigne « tu »."
+    },
+    {
+     "type": "p",
+     "text": "Vocabulaire révisé : ḥâfila (bus), sayyâra (voiture), yanâmu (il dort), tanâmu (tu dors), taʾkulu (tu manges), yaʾkulu (il mange), tadhhabu (tu pars), yadhhabu (il part)."
+    }
+   ]
+  },
+  {
+   "title": "Le dialogue",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "La mère",
+       "هَذَا يَوْمُ الْعُطْلَةِ",
+       "hâdhâ yawmu l-ʿuṭlati",
+       "C'est le jour de congé."
+      ],
+      [
+       "Le père",
+       "هَذَا يَوْمُ الْعَمَلِ",
+       "hâdhâ yawmu l-ʿamali",
+       "C'est le jour du travail."
+      ],
+      [
+       "La mère",
+       "مَاذَا سَتَفْعَلُ يَا طَارِقُ؟",
+       "mâdhâ sa-tafʿalu yâ Ṭâriqu",
+       "Que vas-tu faire, ô Tariq ?"
+      ],
+      [
+       "Tariq",
+       "سَأَكْنُسُ غُرْفَةَ الْجُلُوسِ",
+       "sa-aknusu ghurfata l-julûsi",
+       "Je vais balayer (passer l'aspirateur dans) le salon."
+      ],
+      [
+       "La mère",
+       "وَمَاذَا سَتَفْعَلِينَ يَا فَاطِمَةُ؟",
+       "wa mâdhâ sa-tafʿalîna yâ Fâṭimatu",
+       "Et toi, que vas-tu faire, ô Fatima ?"
+      ],
+      [
+       "La mère",
+       "وَمَاذَا سَتَفْعَلُ يَا أَحْمَدُ؟",
+       "wa mâdhâ sa-tafʿalu yâ Aḥmadu",
+       "Et que vas-tu faire, ô Ahmed ?"
+      ],
+      [
+       "Ahmed",
+       "سَأَغْسِلُ الْمَلَابِسَ",
+       "sa-aghsilu l-malâbisa",
+       "Je vais laver les vêtements."
+      ],
+      [
+       "La mère",
+       "وَمَاذَا سَتَفْعَلِينَ يَا لَطِيفَةُ؟",
+       "wa mâdhâ sa-tafʿalîna yâ Laṭîfatu",
+       "Et que feras-tu, ô Latifa ?"
+      ],
+      [
+       "Latifa",
+       "سَأَكْوِي الْمَلَابِسَ",
+       "sa-akwî l-malâbisa",
+       "Je repasserai les vêtements."
+      ],
+      [
+       "Le grand-père",
+       "وَأَنَا سَأَقْرَأُ الْقُرْآنَ",
+       "wa anâ sa-aqraʾu l-Qurʾâna",
+       "Et moi, je lirai le Coran."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 2,
+   "blocks": []
+  },
+  {
+   "title": "L'annexion : yawmu l-ʿuṭlati",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Al-ʿuṭla veut dire les vacances, le congé. Dans yawmu l-ʿuṭlati, le second mot est complément du nom et prend une kasra. La phrase n'est pas complète sans lui : « le jour de… » appelle une suite. Hâdhâ yawmun voudrait dire « c'est un jour ». Hâdhâ yawmu… veut dire « c'est le jour de… ». De même yawmu l-ʿamali, le jour du travail. Al-ʿamal veut dire le travail, le fait d'être en action. Sur les images, yawm sans article se lit « le jour de », al-yawm avec article « le jour »."
+    }
+   ]
+  },
+  {
+   "title": "Le futur avec sa-",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le préfixe sa- marque le futur. Anâ aqraʾu veut dire « je lis » maintenant. Anâ sa-aqraʾu veut dire « je lirai ». Autres exemples donnés : sa-adhhabu (je partirai), sa-aqûlu (je dirai), sa-âkulu (je mangerai). Mâdhâ sa-tafʿalu ? veut dire « que vas-tu faire ? »."
+    }
+   ]
+  },
+  {
+   "title": "Le féminin tafʿalîna",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "À un homme, on dit tafʿalu (tu fais). À une femme, on dit tafʿalîna. C'est la marque du féminin dans la conjugaison. D'où « mâdhâ sa-tafʿalîna yâ Fâṭimatu ? »."
+    }
+   ]
+  },
+  {
+   "title": "Les mots du ménage",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Aknusu (je balaie) s'emploie pour le balai comme pour l'aspirateur.",
+      "Ghurfat al-julûs est la pièce où l'on s'assoit, le salon. L'enseignant dit d'abord « salle à manger », puis se reprend.",
+      "Ghurfat an-nawm est la chambre à coucher.",
+      "Al-malâbis sont les vêtements, singulier libâs.",
+      "Akwî veut dire « je repasse », al-mikwâ est le fer à repasser.",
+      "Al-aṭbâq désigne la vaisselle."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant signale que la raison de la terminaison de « al-Qurʾâna » sera vue dans une prochaine leçon de grammaire."
+    }
+   ]
+  },
+  {
+   "title": "Les images du livre",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Arabe",
+      "Translittération",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "يَوْمُ الْعَمَلِ",
+       "yawmu l-ʿamali",
+       "jour de travail (deux personnes qui discutent)"
+      ],
+      [
+       "يَوْمُ الْعُطْلَةِ",
+       "yawmu l-ʿuṭlati",
+       "jour de congé (la mer)"
+      ],
+      [
+       "أَطْبَاقٌ",
+       "aṭbâqun",
+       "vaisselle"
+      ],
+      [
+       "يَكْنُسُ",
+       "yaknusu",
+       "il balaie, il passe l'aspirateur"
+      ],
+      [
+       "مَلَابِسُ",
+       "malâbisu",
+       "vêtements"
+      ],
+      [
+       "يَغْسِلُ",
+       "yaghsilu",
+       "il lave"
+      ],
+      [
+       "يَكْوِي",
+       "yakwî",
+       "il repasse"
+      ],
+      [
+       "مِكْوَاة",
+       "mikwât",
+       "fer à repasser"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "مَاذَا سَتَفْعَلُ؟",
+   "tr": "mâdhâ sa-tafʿalu",
+   "fr": "Que vas-tu faire ? (à un homme)"
+  },
+  {
+   "ar": "مَاذَا سَتَفْعَلِينَ؟",
+   "tr": "mâdhâ sa-tafʿalîna",
+   "fr": "Que vas-tu faire ? (à une femme)"
+  },
+  {
+   "ar": "سَأَغْسِلُ الْمَلَابِسَ",
+   "tr": "sa-aghsilu l-malâbisa",
+   "fr": "Je vais laver les vêtements."
+  },
+  {
+   "ar": "سَأَكْوِي الْمَلَابِسَ",
+   "tr": "sa-akwî l-malâbisa",
+   "fr": "Je repasserai les vêtements."
+  },
+  {
+   "ar": "أَنَا أَقْرَأُ / أَنَا سَأَقْرَأُ",
+   "tr": "anâ aqraʾu / anâ sa-aqraʾu",
+   "fr": "je lis / je lirai"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ʿuṭla",
+   "ar": "عُطْلَة",
+   "fr": "congé, vacances"
+  },
+  {
+   "term": "ʿamal",
+   "ar": "عَمَل",
+   "fr": "travail"
+  },
+  {
+   "term": "sa-",
+   "ar": "سَـ",
+   "fr": "préfixe du futur"
+  },
+  {
+   "term": "kanasa, yaknusu",
+   "ar": "كَنَسَ، يَكْنُسُ",
+   "fr": "balayer"
+  },
+  {
+   "term": "ghasala, yaghsilu",
+   "ar": "غَسَلَ، يَغْسِلُ",
+   "fr": "laver"
+  },
+  {
+   "term": "kawâ, yakwî",
+   "ar": "كَوَى، يَكْوِي",
+   "fr": "repasser"
+  },
+  {
+   "term": "mikwâ",
+   "ar": "مِكْوَاة",
+   "fr": "fer à repasser"
+  },
+  {
+   "term": "libâs, pl. malâbis",
+   "ar": "لِبَاس، مَلَابِس",
+   "fr": "vêtement"
+  },
+  {
+   "term": "ṭabaq, pl. aṭbâq",
+   "ar": "طَبَق، أَطْبَاق",
+   "fr": "assiette, vaisselle"
+  },
+  {
+   "term": "ghurfat al-julûs",
+   "ar": "غُرْفَة الْجُلُوس",
+   "fr": "salon"
+  },
+  {
+   "term": "ghurfat an-nawm",
+   "ar": "غُرْفَة النَّوْم",
+   "fr": "chambre à coucher"
+  }
+ ],
+ "keyPoints": [
+  "Sa- devant le verbe au présent marque le futur : sa-aqraʾu, je lirai.",
+  "On demande « que vas-tu faire ? » par mâdhâ sa-tafʿalu à un homme et mâdhâ sa-tafʿalîna à une femme.",
+  "Yawmu l-ʿuṭlati : le premier mot appelle un complément, qui prend la kasra."
+ ],
+ "cards": [
+  {
+   "term": "kawâ, yakwî",
+   "ar": "كَوَى، يَكْوِي",
+   "fr": "repasser"
+  },
+  {
+   "term": "mâdhâ sa-tafʿalu",
+   "ar": "مَاذَا سَتَفْعَلُ؟",
+   "fr": "Que vas-tu faire ? (à un homme)"
+  },
+  {
+   "term": "ṭabaq",
+   "ar": "طَبَق",
+   "fr": "assiette"
+  },
+  {
+   "term": "ʿuṭla",
+   "ar": "عُطْلَة",
+   "fr": "congé, vacances"
+  },
+  {
+   "term": "ghasala, yaghsilu",
+   "ar": "غَسَلَ، يَغْسِلُ",
+   "fr": "laver"
+  },
+  {
+   "term": "mâdhâ sa-tafʿalîna",
+   "ar": "مَاذَا سَتَفْعَلِينَ؟",
+   "fr": "Que vas-tu faire ? (à une femme)"
+  },
+  {
+   "term": "pl. aṭbâq",
+   "ar": "أَطْبَاق",
+   "fr": "vaisselle"
+  },
+  {
+   "term": "libâs, pl. malâbis",
+   "ar": "لِبَاس، مَلَابِس",
+   "fr": "vêtement"
+  },
+  {
+   "term": "mikwâ",
+   "ar": "مِكْوَاة",
+   "fr": "fer à repasser"
+  },
+  {
+   "term": "anâ aqraʾu / anâ sa-aqraʾu",
+   "ar": "أَنَا أَقْرَأُ / أَنَا سَأَقْرَأُ",
+   "fr": "je lis / je lirai"
+  },
+  {
+   "term": "kanasa, yaknusu",
+   "ar": "كَنَسَ، يَكْنُسُ",
+   "fr": "balayer"
+  },
+  {
+   "term": "ghurfat al-julûs",
+   "ar": "غُرْفَة الْجُلُوس",
+   "fr": "salon"
+  },
+  {
+   "term": "sa-akwî l-malâbisa",
+   "ar": "سَأَكْوِي الْمَلَابِسَ",
+   "fr": "Je repasserai les vêtements."
+  },
+  {
+   "term": "ʿamal",
+   "ar": "عَمَل",
+   "fr": "travail"
+  },
+  {
+   "term": "ghurfat an-nawm",
+   "ar": "غُرْفَة النَّوْم",
+   "fr": "chambre à coucher"
+  },
+  {
+   "term": "sa-aghsilu l-malâbisa",
+   "ar": "سَأَغْسِلُ الْمَلَابِسَ",
+   "fr": "Je vais laver les vêtements."
+  },
+  {
+   "term": "sa-",
+   "ar": "سَـ",
+   "fr": "préfixe du futur"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "طَبَق",
+   "choices": [
+    "vaisselle",
+    "travail",
+    "congé, vacances",
+    "assiette"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَاذَا سَتَفْعَلُ؟",
+   "choices": [
+    "vêtement",
+    "laver",
+    "chambre à coucher",
+    "Que vas-tu faire ? (à un homme)"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَاذَا سَتَفْعَلِينَ؟",
+   "choices": [
+    "Je repasserai les vêtements.",
+    "laver",
+    "balayer",
+    "Que vas-tu faire ? (à une femme)"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "أَطْبَاق",
+   "choices": [
+    "préfixe du futur",
+    "congé, vacances",
+    "assiette",
+    "vaisselle"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "عَمَل",
+   "choices": [
+    "préfixe du futur",
+    "travail",
+    "assiette",
+    "congé, vacances"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "repasser",
+   "choices": [
+    "مَاذَا سَتَفْعَلِينَ؟",
+    "لِبَاس، مَلَابِس",
+    "غُرْفَة الْجُلُوس",
+    "كَوَى، يَكْوِي"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Je repasserai les vêtements.",
+   "choices": [
+    "سَأَكْوِي الْمَلَابِسَ",
+    "غُرْفَة النَّوْم",
+    "كَنَسَ، يَكْنُسُ",
+    "لِبَاس، مَلَابِس"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "laver",
+   "choices": [
+    "كَوَى، يَكْوِي",
+    "غَسَلَ، يَغْسِلُ",
+    "غُرْفَة النَّوْم",
+    "سَأَكْوِي الْمَلَابِسَ"
+   ],
+   "answer": 1
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "n": 21,
+ "slug": "cours-9-4-4-regles-d-accord",
+ "title": "Cours 9 (4/4) : règles d'accord",
+ "summary": "Cette dernière partie de la leçon 9 corrige les trois exercices de la page 69 du livre. Tous portent sur le qualificatif (naʿt), qui s'accorde avec le nom qu'il qualifie. L'enseignant présente aussi le nom relatif (al-ism al-mawṣûl) allaḏî, « qui, celui qui », et termine par le nouveau vocabulaire de la leçon.",
+ "sections": [
+  {
+   "title": "Exercice 1 : lire et écrire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'exercice s'intitule iqraʾ wa-ktub (lis et écris). Dans chaque phrase, il repère le qualificatif et rappelle la même règle : il prend le même genre, la même détermination et la même terminaison que le nom qualifié."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Ce que l'enseignant souligne"
+     ],
+     "rows": [
+      [
+       "1. Le nouveau médecin est à l'hôpital et l'ancien médecin est au dispensaire.",
+       "al-jadîd et al-qadîm qualifient aṭ-ṭabîb, au masculin et avec la même terminaison. al-mustašfâ s'écrit avec un alif maqṣûra final, une des exceptions de l'écriture. On commence par « wa » parce qu'on sait qu'on a affaire à aṭ-ṭabîb."
+      ],
+      [
+       "2. Le stylo cassé est sur le bureau.",
+       "al-qalam est le mubtadaʾ. On aurait pu dire directement « al-qalam ʿalâ l-maktab », mais on ajoute le qualificatif al-maksûr. ʿalâ est un ḥarf jarr."
+      ],
+      [
+       "3. Le nouveau ventilateur est dans la grande chambre.",
+       "al-mirwaḥa (ventilateur) est féminin, donc al-jadîda aussi. fî l-ġurfa (dans la chambre) est complet, on aurait pu s'arrêter là. On ajoute al-kabîra. kabîr au masculin devient kabîra au féminin avec la tâʾ marbûṭa."
+      ],
+      [
+       "4. La langue arabe est facile.",
+       "al-ʿarabiyya qualifie al-luġa. sahla est l'information, sans alif-lâm, donc à l'indéfini."
+      ],
+      [
+       "5. Le grand garçon qui est sorti de la classe maintenant est un étudiant de l'Inde.",
+       "allaḏî signifie « qui ». al-âna (maintenant) est indéclinable, il garde toujours la même forme. min est un ḥarf jarr."
+      ],
+      [
+       "6. Je suis au lycée.",
+       "al-madrasa aṯ-ṯânawiyya, l'école secondaire ou lycée."
+      ],
+      [
+       "7. L'homme pauvre est allé chez le ministre.",
+       "ḏahaba signifie « il est parti ». On aurait pu s'arrêter à « ḏahaba r-rajul », mais on ajoute le détail al-faqîr. Après ilâ, al-wazîr prend une kasra."
+      ],
+      [
+       "8. Le nouvel étudiant s'est assis derrière Ḥâmid.",
+       "jalasa (il s'est assis). Après amâma (devant) ou ḫalfa (derrière), le mot qui suit prend une kasra."
+      ],
+      [
+       "9. Le grand couteau est très aiguisé.",
+       "sikkîn (couteau), al-kabîr est le qualificatif, ḥâdd jiddan (très aiguisé)."
+      ],
+      [
+       "10. Qui est ce petit garçon ? Réponse : c'est le fils du nouvel enseignant.",
+       "Dans la réponse, « fils de » attend un complément : c'est la construction muḍâf, muḍâf ilayhi. al-mudarris prend une kasra. Le qualificatif al-jadîd regarde le mot qui le précède et prend donc aussi la kasra."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Au passage, l'enseignant donne quelques mots en plus :"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "ḏahaba ilâ l-masjid, « il est parti à la mosquée », en réponse à « Où est Muḥammad ? ».",
+      "wazîr ad-dâḫiliyya, « le ministre de l'Intérieur », et ar-raʾîs, « le président ».",
+      "Les dialectes maghrébins ont des mots proches de l'arabe littéraire, plus « mâchés ». Il cite « glis » en marocain pour ijlis (assieds-toi)."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exercice 2 : compléter avec le qualificatif",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La consigne demande de remplir le vide avec le qualificatif donné entre parenthèses (bayna qawsayn), en lui ajoutant l'alif-lâm si nécessaire. Les qualificatifs proposés sont par exemple jadîd (nouveau), kabîr (grand), qadîm (ancien), ṭawîl (grand, long)."
+    },
+    {
+     "type": "p",
+     "text": "La règle est simple. Le qualificatif prend le même genre que le nom qualifié. Si le nom a l'alif-lâm, le qualificatif le prend aussi. Si le nom a une terminaison donnée, le qualificatif a la même."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Explication"
+     ],
+     "rows": [
+      [
+       "1. Où est le nouvel enseignant ?",
+       "al-mudarrisu a l'alif-lâm et finit par une ḍamma, donc al-jadîdu aussi."
+      ],
+      [
+       "2. Le grand commerçant est au marché.",
+       "at-tâjir, le commerçant. as-sûq, le marché. fî est un ḥarf jarr."
+      ],
+      [
+       "3. Je suis un ancien étudiant.",
+       "ṭâlib est indéfini (nakira). Le qualificatif qadîm reste sans alif-lâm et finit par « un » comme ṭâlibun."
+      ],
+      [
+       "4. Le nouvel étudiant s'est assis derrière Muḥammad.",
+       "aṭ-ṭâlib commence par une lettre solaire : on écrit l'alif-lâm mais on ne le prononce pas. Après ḫalfa, Muḥammadun devient Muḥammadin."
+      ],
+      [
+       "5. Qui est le grand garçon qui est sorti maintenant de la classe ?",
+       "al-faṣl est majrûr par la kasra après min."
+      ],
+      [
+       "6. ʿAmmâr est un garçon petit.",
+       "walad est indéfini, qaṣîr reste indéfini."
+      ],
+      [
+       "7. Fayṣal est un médecin célèbre.",
+       "ṭabîbun šahîrun, même accord."
+      ],
+      [
+       "8. À qui est ce lit cassé ?",
+       "On ne dit pas sarîrun maksûrun. Il faut l'alif-lâm : as-sarîru l-maksûru."
+      ],
+      [
+       "10. Où est le couteau aiguisé ?",
+       "Le nom a l'alif-lâm, donc al-ḥâddu, avec « u » et non « un »."
+      ],
+      [
+       "Dernière phrase. À qui est cette belle voiture ?",
+       "as-sayyâra a l'alif-lâm, donc al-jamîla."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le nom relatif allaḏî",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Avant le dernier exercice, le livre présente le nom relatif (al-ism al-mawṣûl). Il relie un être ou un objet à une proposition relative (ṣila) qui complète son sens. Le nom auquel il renvoie s'appelle l'antécédent. Le relatif s'accorde avec lui en genre et en nombre."
+    },
+    {
+     "type": "p",
+     "text": "Cette leçon ne voit que le relatif masculin singulier, allaḏî, « qui, celui qui ». Au féminin, on dira allatî, avec un t. Ce point sera vu plus tard."
+    },
+    {
+     "type": "p",
+     "text": "Exemple du livre : al-kitâbu llaḏî ʿalâ l-maktabi li-l-mudarrisi, « le livre qui est sur le bureau est au professeur ». allaḏî renvoie à al-kitâb."
+    },
+    {
+     "type": "p",
+     "text": "La proposition relative peut prendre différentes formes. Dans l'exercice suivant, c'est soit un verbe à l'accompli, soit une préposition et son complément. L'étude de la phrase relative viendra dans le tome 3."
+    }
+   ]
+  },
+  {
+   "title": "Exercice 3 : lire",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Explication"
+     ],
+     "rows": [
+      [
+       "1. L'étudiant qui est sorti de la classe maintenant est d'Indonésie.",
+       "allaḏî ḫaraja, « qui est sorti ». min est un ḥarf jarr."
+      ],
+      [
+       "2. Le livre qui est sur le bureau est à l'enseignant.",
+       "al-kitâb est le mubtadaʾ. li marque l'appartenance et le mot qui suit prend obligatoirement une kasra."
+      ],
+      [
+       "3. À qui est ce beau stylo qui est sur le bureau ?",
+       "al-jamîl qualifie al-qalam."
+      ],
+      [
+       "4. La grande maison qui est dans cette rue est au ministre.",
+       "« cette rue » est exprimé avec le démonstratif de l'éloignement."
+      ],
+      [
+       "5. Le lit qui est dans la chambre de Ḫâlid est cassé.",
+       "Voir ci-dessous."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Pour la dernière phrase, l'enseignant reprend une règle qu'il juge importante. Un nom après un ḥarf jarr peut se présenter de trois façons :"
+    },
+    {
+     "type": "ol",
+     "items": [
+      "Avec l'alif-lâm : fî l-ġurfati, « dans la chambre ». La phrase est complète.",
+      "Avec le tanwîn : fî ġurfatin, « dans une chambre ». Le nom est indéfini.",
+      "Sans alif-lâm ni tanwîn : fî ġurfati. La traduction est « dans la chambre de ». On attend un complément, qui est un muḍâf ilayhi et prend une kasra : fî ġurfati Ḫâlidin."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Le mot maksûrun (cassé) est l'information (ḫabar)."
+    }
+   ]
+  },
+  {
+   "title": "Nouveau vocabulaire de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le livre donne souvent les mots à l'indéfini. Il signale que wazîr ne figure pas dans le livre et que le livre ajoute hunâ (ici), à distinguer de hunâka (là-bas). Le livre donne aussi les termes de grammaire de la leçon : an-naʿt (le qualificatif), at-taʿrîf et at-tankîr (la détermination et l'indétermination). Il est bon de les connaître, mais ce n'est pas le plus important."
+    },
+    {
+     "type": "p",
+     "text": "Au début de la leçon 10, comme d'habitude, il interrogera rapidement sur des phrases, des mots et des règles pour vérifier que l'on peut continuer."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "الطَّبِيبُ الْجَدِيدُ فِي الْمُسْتَشْفَى وَالطَّبِيبُ الْقَدِيمُ فِي الْمُسْتَوْصَفِ",
+   "tr": "aṭ-ṭabîbu l-jadîdu fî l-mustašfâ wa-ṭ-ṭabîbu l-qadîmu fî l-mustawṣafi",
+   "fr": "Le médecin nouveau est à l'hôpital, l'ancien est au dispensaire"
+  },
+  {
+   "ar": "الْقَلَمُ الْمَكْسُورُ عَلَى الْمَكْتَبِ",
+   "tr": "al-qalamu l-maksûru ʿalâ l-maktabi",
+   "fr": "Le stylo cassé est sur le bureau"
+  },
+  {
+   "ar": "الْمِرْوَحَةُ الْجَدِيدَةُ فِي الْغُرْفَةِ الْكَبِيرَةِ",
+   "tr": "al-mirwaḥatu l-jadîdatu fî l-ġurfati l-kabîrati",
+   "fr": "Le nouveau ventilateur est dans la grande chambre"
+  },
+  {
+   "ar": "اللُّغَةُ الْعَرَبِيَّةُ سَهْلَةٌ",
+   "tr": "al-luġatu l-ʿarabiyyatu sahlatun",
+   "fr": "La langue arabe est facile"
+  },
+  {
+   "ar": "أَنَا فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ",
+   "tr": "anâ fî l-madrasati ṯ-ṯânawiyyati",
+   "fr": "Je suis au lycée"
+  },
+  {
+   "ar": "ذَهَبَ الرَّجُلُ الْفَقِيرُ إِلَى الْوَزِيرِ",
+   "tr": "ḏahaba r-rajulu l-faqîru ilâ l-wazîri",
+   "fr": "L'homme pauvre est parti chez le ministre"
+  },
+  {
+   "ar": "جَلَسَ الطَّالِبُ الْجَدِيدُ خَلْفَ حَامِدٍ",
+   "tr": "jalasa ṭ-ṭâlibu l-jadîdu ḫalfa Ḥâmidin",
+   "fr": "Le nouvel étudiant s'est assis derrière Ḥâmid"
+  },
+  {
+   "ar": "مَنْ هَذَا الْوَلَدُ الصَّغِيرُ؟ هُوَ ابْنُ الْمُدَرِّسِ الْجَدِيدِ",
+   "tr": "man hâḏâ l-waladu ṣ-ṣaġîru ? huwa bnu l-mudarrisi l-jadîdi",
+   "fr": "Qui est ce petit enfant ? C'est le fils du nouvel enseignant"
+  },
+  {
+   "ar": "أَيْنَ الْمُدَرِّسُ الْجَدِيدُ؟",
+   "tr": "ayna l-mudarrisu l-jadîdu ?",
+   "fr": "Où est le nouvel enseignant ?"
+  },
+  {
+   "ar": "فَيْصَلٌ طَبِيبٌ شَهِيرٌ",
+   "tr": "Fayṣalun ṭabîbun šahîrun",
+   "fr": "Fayṣal est un médecin célèbre"
+  },
+  {
+   "ar": "لِمَنْ هَذِهِ السَّيَّارَةُ الْجَمِيلَةُ؟",
+   "tr": "li-man hâḏihi s-sayyâratu l-jamîlatu ?",
+   "fr": "À qui est cette belle voiture ?"
+  },
+  {
+   "ar": "الْكِتَابُ الَّذِي عَلَى الْمَكْتَبِ لِلْمُدَرِّسِ",
+   "tr": "al-kitâbu llaḏî ʿalâ l-maktabi li-l-mudarrisi",
+   "fr": "Le livre qui est sur le bureau est à l'enseignant"
+  },
+  {
+   "ar": "الطَّالِبُ الَّذِي خَرَجَ مِنَ الْفَصْلِ الْآنَ مِنْ إِنْدُونِيسِيَا",
+   "tr": "aṭ-ṭâlibu llaḏî ḫaraja mina l-faṣli l-âna min Indûnîsiyâ",
+   "fr": "L'étudiant qui est sorti de la classe maintenant est d'Indonésie"
+  },
+  {
+   "ar": "السَّرِيرُ الَّذِي فِي غُرْفَةِ خَالِدٍ مَكْسُورٌ",
+   "tr": "as-sarîru llaḏî fî ġurfati Ḫâlidin maksûrun",
+   "fr": "Le lit qui est dans la chambre de Ḫâlid est cassé"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "naʿt",
+   "ar": "نَعْت",
+   "fr": "qualificatif"
+  },
+  {
+   "term": "al-ism al-mawṣûl",
+   "ar": "الِاسْمُ الْمَوْصُولُ",
+   "fr": "nom relatif"
+  },
+  {
+   "term": "allaḏî / allatî",
+   "ar": "الَّذِي / الَّتِي",
+   "fr": "qui, celui qui (masculin / féminin)"
+  },
+  {
+   "term": "taʿrîf, tankîr",
+   "ar": "تَعْرِيف، تَنْكِير",
+   "fr": "détermination, indétermination"
+  },
+  {
+   "term": "maktaba",
+   "ar": "مَكْتَبَة",
+   "fr": "bibliothèque"
+  },
+  {
+   "term": "al-âna",
+   "ar": "الْآنَ",
+   "fr": "maintenant (indéclinable)"
+  },
+  {
+   "term": "mirwaḥa",
+   "ar": "مِرْوَحَة",
+   "fr": "ventilateur"
+  },
+  {
+   "term": "mustawṣaf",
+   "ar": "مُسْتَوْصَف",
+   "fr": "dispensaire, clinique"
+  },
+  {
+   "term": "mustašfâ",
+   "ar": "مُسْتَشْفَى",
+   "fr": "hôpital"
+  },
+  {
+   "term": "madrasa ṯânawiyya",
+   "ar": "مَدْرَسَة ثَانَوِيَّة",
+   "fr": "lycée"
+  },
+  {
+   "term": "wazîr",
+   "ar": "وَزِير",
+   "fr": "ministre"
+  },
+  {
+   "term": "šahîr",
+   "ar": "شَهِير",
+   "fr": "célèbre, connu"
+  },
+  {
+   "term": "ḥâdd",
+   "ar": "حَادّ",
+   "fr": "tranchant, aiguisé"
+  },
+  {
+   "term": "hunâ, hunâka",
+   "ar": "هُنَا، هُنَاكَ",
+   "fr": "ici, là-bas"
+  },
+  {
+   "term": "ḏahaba",
+   "ar": "ذَهَبَ",
+   "fr": "il est parti"
+  },
+  {
+   "term": "jalasa",
+   "ar": "جَلَسَ",
+   "fr": "il s'est assis"
+  }
+ ],
+ "keyPoints": [
+  "Le qualificatif suit le nom qualifié en genre, en détermination (alif-lâm ou tanwîn) et en terminaison.",
+  "Après amâma, ḫalfa ou un ḥarf jarr, le nom prend une kasra.",
+  "Un nom sans alif-lâm ni tanwîn attend un complément du nom (muḍâf ilayhi) au cas indirect.",
+  "allaḏî est le relatif masculin singulier, allatî le féminin.",
+  "al-âna (maintenant) ne change jamais de forme."
+ ],
+ "cards": [
+  {
+   "term": "taʿrîf",
+   "ar": "تَعْرِيف",
+   "fr": "détermination"
+  },
+  {
+   "term": "al-luġatu l-ʿarabiyyatu sahlatun",
+   "ar": "اللُّغَةُ الْعَرَبِيَّةُ سَهْلَةٌ",
+   "fr": "La langue arabe est facile"
+  },
+  {
+   "term": "jalasa ṭ-ṭâlibu l-jadîdu ḫalfa Ḥâmidin",
+   "ar": "جَلَسَ الطَّالِبُ الْجَدِيدُ خَلْفَ حَامِدٍ",
+   "fr": "Le nouvel étudiant s'est assis derrière Ḥâmid"
+  },
+  {
+   "term": "al-ism al-mawṣûl",
+   "ar": "الِاسْمُ الْمَوْصُولُ",
+   "fr": "nom relatif"
+  },
+  {
+   "term": "šahîr",
+   "ar": "شَهِير",
+   "fr": "célèbre, connu"
+  },
+  {
+   "term": "aṭ-ṭabîbu l-jadîdu fî l-mustašfâ wa-ṭ-ṭabîbu l-qadîmu fî l-mustawṣafi",
+   "ar": "الطَّبِيبُ الْجَدِيدُ فِي الْمُسْتَشْفَى وَالطَّبِيبُ الْقَدِيمُ فِي الْمُسْتَوْصَفِ",
+   "fr": "Le médecin nouveau est à l'hôpital, l'ancien est au dispensaire"
+  },
+  {
+   "term": "al-âna",
+   "ar": "الْآنَ",
+   "fr": "maintenant (indéclinable)"
+  },
+  {
+   "term": "mirwaḥa",
+   "ar": "مِرْوَحَة",
+   "fr": "ventilateur"
+  },
+  {
+   "term": "madrasa ṯânawiyya",
+   "ar": "مَدْرَسَة ثَانَوِيَّة",
+   "fr": "lycée"
+  },
+  {
+   "term": "al-mirwaḥatu l-jadîdatu fî l-ġurfati l-kabîrati",
+   "ar": "الْمِرْوَحَةُ الْجَدِيدَةُ فِي الْغُرْفَةِ الْكَبِيرَةِ",
+   "fr": "Le nouveau ventilateur est dans la grande chambre"
+  },
+  {
+   "term": "ḏahaba",
+   "ar": "ذَهَبَ",
+   "fr": "il est parti"
+  },
+  {
+   "term": "hunâka",
+   "ar": "هُنَاكَ",
+   "fr": "là-bas"
+  },
+  {
+   "term": "allaḏî / allatî",
+   "ar": "الَّذِي / الَّتِي",
+   "fr": "qui, celui qui (masculin / féminin)"
+  },
+  {
+   "term": "ḏahaba r-rajulu l-faqîru ilâ l-wazîri",
+   "ar": "ذَهَبَ الرَّجُلُ الْفَقِيرُ إِلَى الْوَزِيرِ",
+   "fr": "L'homme pauvre est parti chez le ministre"
+  },
+  {
+   "term": "al-qalamu l-maksûru ʿalâ l-maktabi",
+   "ar": "الْقَلَمُ الْمَكْسُورُ عَلَى الْمَكْتَبِ",
+   "fr": "Le stylo cassé est sur le bureau"
+  },
+  {
+   "term": "anâ fî l-madrasati ṯ-ṯânawiyyati",
+   "ar": "أَنَا فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ",
+   "fr": "Je suis au lycée"
+  },
+  {
+   "term": "mustašfâ",
+   "ar": "مُسْتَشْفَى",
+   "fr": "hôpital"
+  },
+  {
+   "term": "as-sarîru llaḏî fî ġurfati Ḫâlidin maksûrun",
+   "ar": "السَّرِيرُ الَّذِي فِي غُرْفَةِ خَالِدٍ مَكْسُورٌ",
+   "fr": "Le lit qui est dans la chambre de Ḫâlid est cassé"
+  },
+  {
+   "term": "hunâ",
+   "ar": "هُنَا",
+   "fr": "ici"
+  },
+  {
+   "term": "li-man hâḏihi s-sayyâratu l-jamîlatu ?",
+   "ar": "لِمَنْ هَذِهِ السَّيَّارَةُ الْجَمِيلَةُ؟",
+   "fr": "À qui est cette belle voiture ?"
+  },
+  {
+   "term": "man hâḏâ l-waladu ṣ-ṣaġîru ? huwa bnu l-mudarrisi l-jadîdi",
+   "ar": "مَنْ هَذَا الْوَلَدُ الصَّغِيرُ؟ هُوَ ابْنُ الْمُدَرِّسِ الْجَدِيدِ",
+   "fr": "Qui est ce petit enfant ? C'est le fils du nouvel enseignant"
+  },
+  {
+   "term": "tankîr",
+   "ar": "تَنْكِير",
+   "fr": "indétermination"
+  },
+  {
+   "term": "aṭ-ṭâlibu llaḏî ḫaraja mina l-faṣli l-âna min Indûnîsiyâ",
+   "ar": "الطَّالِبُ الَّذِي خَرَجَ مِنَ الْفَصْلِ الْآنَ مِنْ إِنْدُونِيسِيَا",
+   "fr": "L'étudiant qui est sorti de la classe maintenant est d'Indonésie"
+  },
+  {
+   "term": "naʿt",
+   "ar": "نَعْت",
+   "fr": "qualificatif"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "الْقَلَمُ الْمَكْسُورُ عَلَى الْمَكْتَبِ",
+   "choices": [
+    "À qui est cette belle voiture ?",
+    "Le stylo cassé est sur le bureau",
+    "L'homme pauvre est parti chez le ministre",
+    "Je suis au lycée"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "وَزِير",
+   "choices": [
+    "ministre",
+    "il est parti",
+    "détermination",
+    "qualificatif"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "لِمَنْ هَذِهِ السَّيَّارَةُ الْجَمِيلَةُ؟",
+   "choices": [
+    "Je suis au lycée",
+    "À qui est cette belle voiture ?",
+    "Le stylo cassé est sur le bureau",
+    "Le nouveau ventilateur est dans la grande chambre"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "فَيْصَلٌ طَبِيبٌ شَهِيرٌ",
+   "choices": [
+    "Où est le nouvel enseignant ?",
+    "La langue arabe est facile",
+    "nom relatif",
+    "Fayṣal est un médecin célèbre"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "مُسْتَشْفَى",
+   "choices": [
+    "bibliothèque",
+    "là-bas",
+    "qualificatif",
+    "hôpital"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "À qui est cette belle voiture ?",
+   "choices": [
+    "الْقَلَمُ الْمَكْسُورُ عَلَى الْمَكْتَبِ",
+    "أَنَا فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ",
+    "اللُّغَةُ الْعَرَبِيَّةُ سَهْلَةٌ",
+    "لِمَنْ هَذِهِ السَّيَّارَةُ الْجَمِيلَةُ؟"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "détermination",
+   "choices": [
+    "هُنَا",
+    "نَعْت",
+    "تَنْكِير",
+    "تَعْرِيف"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "L'homme pauvre est parti chez le ministre",
+   "choices": [
+    "الْكِتَابُ الَّذِي عَلَى الْمَكْتَبِ لِلْمُدَرِّسِ",
+    "ذَهَبَ الرَّجُلُ الْفَقِيرُ إِلَى الْوَزِيرِ",
+    "جَلَسَ الطَّالِبُ الْجَدِيدُ خَلْفَ حَامِدٍ",
+    "الْمِرْوَحَةُ الْجَدِيدَةُ فِي الْغُرْفَةِ الْكَبِيرَةِ"
+   ],
+   "answer": 1
+  }
+ ]
+}

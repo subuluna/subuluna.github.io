@@ -1,0 +1,482 @@
+{
+ "n": 20,
+ "slug": "cours-9-3-4-regles-d-accord",
+ "title": "Cours 9 (3/4) : règles d'accord",
+ "summary": "L'enseignant complète la règle du qualificatif : le naʿt copie le nom qu'il qualifie en genre, en détermination (article al-) et en terminaison. Il distingue ensuite le naʿt du khabar, qui est un pilier de la phrase nominale. Il lit enfin le texte de la leçon 9, où apparaît alladhî (qui), et explique la rencontre de deux sukûn.",
+ "sections": [
+  {
+   "title": "Le qualificatif copie le nom qualifié",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant répète souvent les règles déjà vues pour qu'elles deviennent fluides. Le naʿt s'accorde en genre avec le nom qualifié (al-manʿût). Il s'accorde aussi en détermination. Baytun (une maison) est indéfini (nakira). Avec l'article de détermination (ḥarf at-taʿrîf), on dit al-baytu (la maison) : l'article « mange » le tanwîn."
+    },
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "مُحَمَّدٌ طَالِبٌ جَدِيدٌ (Muḥammadun ṭâlibun jadîdun)",
+       "Muḥammad est un nouvel étudiant"
+      ],
+      [
+       "الطَّالِبُ الْجَدِيدُ مُجْتَهِدٌ (aṭ-ṭâlibu l-jadîdu mujtahidun)",
+       "Le nouvel étudiant est studieux"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans la seconde phrase, aṭ-ṭâlibu porte l'article, donc son qualificatif al-jadîdu le porte aussi. Sans voyelles, on pourrait hésiter sur la fin de al-jadîd. Celui qui reconnaît un naʿt sait qu'il prend la même terminaison que le nom qu'il qualifie."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant résume : le qualificatif fait un « copier-coller » du nom qui le précède, sur trois points."
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Le genre : masculin avec masculin, féminin avec féminin.",
+      "La détermination : avec al- si le nom a al-, sans al- si le nom n'en a pas.",
+      "La terminaison (iʿrâb) : -u avec -u, -un avec -un, -i avec -i."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exemple du livre",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La page 66 du livre donne l'exemple « le grand professeur est le fils du nouveau directeur ». Al-mudarrisu est le manʿût et son qualificatif prend l'article et la ḍamma comme lui. Ibnu (le fils de) appelle un complément du nom : al-mudîri prend la kasra. Al-jadîdi qualifie al-mudîri et prend donc lui aussi la kasra : ibnu l-mudîri l-jadîdi."
+    }
+   ]
+  },
+  {
+   "title": "La différence entre naʿt et khabar",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "La page 67 du livre compare le naʿt et le khabar. L'enseignant reconnaît que les règles deviennent plus techniques. Il veut que l'élève en ait la notion, mais insiste surtout sur les dialogues et le par-cœur. Un enfant de maternelle fait des phrases correctes sans connaître la grammaire, parce qu'il les a entendues."
+    },
+    {
+     "type": "table",
+     "head": [
+      "",
+      "Naʿt (qualificatif)",
+      "Khabar (information)"
+     ],
+     "rows": [
+      [
+       "Rôle",
+       "indique une qualité de l'être ou de l'objet décrit (grand, petit, studieux)",
+       "donne une information sur le mubtadaʾ"
+      ],
+      [
+       "Connaissance",
+       "précise une chose déjà connue de l'interlocuteur",
+       "apporte une information inconnue de l'interlocuteur"
+      ],
+      [
+       "Nécessité",
+       "supplément qui apporte une nuance, on peut le supprimer sans toucher au sens principal",
+       "pilier (ʿumda) de la phrase nominale, indispensable"
+      ],
+      [
+       "Accord",
+       "s'accorde avec le manʿût en genre, détermination et terminaison",
+       "ne s'accorde pas toujours : il est en général indéfini, le mubtadaʾ en principe défini"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Dans الْقَلَمُ مَكْسُورٌ (le stylo est cassé), maksûrun est le khabar. Sans lui, al-qalamu seul ne fait pas une phrase. Dans مُحَمَّدٌ طَالِبٌ مُجْتَهِدٌ, la phrase muḥammadun ṭâlibun est déjà complète, et mujtahidun est un ajout."
+    }
+   ]
+  },
+  {
+   "title": "Le texte de la leçon",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant n'est pas sûr de finir la leçon dans ce cours, ce qui n'est pas grave. Il lit le texte pour fixer les règles."
+    },
+    {
+     "type": "ol",
+     "items": [
+      "أَيْنَ الْمُدَرِّسُ ؟ هُوَ فِي الْفَصْلِ : où est l'enseignant ? Il est dans la classe. Al-faṣli prend la kasra après fî.",
+      "وَأَيْنَ الْمُدَرِّسُ الْجَدِيدُ ؟ هُوَ عِنْدَ الْمُدِيرِ : et où est le nouvel enseignant ? Il est chez le directeur. Il ne faut pas lire al-jadîdi comme un complément du nom : c'est un qualificatif, il prend la ḍamma comme al-mudarrisu.",
+      "وَأَيْنَ الطَّالِبُ الْجَدِيدُ ؟ ذَهَبَ إِلَى الْمَكْتَبَةِ : et où est le nouvel étudiant ? Il est allé à la bibliothèque.",
+      "مَنْ ذَلِكَ الرَّجُلُ الطَّوِيلُ الَّذِي خَرَجَ الْآنَ مِنَ الْمَدْرَسَةِ ؟ هُوَ الْمُدِيرُ الْجَدِيدُ : qui est cet homme grand qui vient de sortir de l'école ? C'est le nouveau directeur.",
+      "وَمَنِ الْوَلَدُ الصَّغِيرُ الَّذِي خَرَجَ الْآنَ مِنَ الْفَصْلِ ؟ هُوَ ابْنُ الْمُدِيرِ الْجَدِيدِ : et qui est le petit garçon qui vient de sortir de la classe ? C'est le fils du nouveau directeur.",
+      "لِمَنْ تِلْكَ السَّيَّارَةُ الْجَمِيلَةُ ؟ هِيَ لِلْمُدِيرِ الْجَدِيدِ : à qui est cette belle voiture là-bas ? Elle est au nouveau directeur.",
+      "لِمَنْ هَذَا الْكِتَابُ الْكَبِيرُ ؟ أَهُوَ لِلْمُدَرِّسِ ؟ لَا، هُوَ لِلطَّالِبِ الْجَدِيدِ : à qui est ce grand livre ? Est-il à l'enseignant ? Non, il est au nouvel étudiant.",
+      "أَيْنَ الْمِلْعَقَةُ الصَّغِيرَةُ ؟ هِيَ فِي الْكُوبِ : où est la petite cuillère ? Elle est dans le verre.",
+      "أَيْنَ الْكُرْسِيُّ الْمَكْسُورُ ؟ هُوَ هُنَاكَ : où est la chaise cassée ? Elle est là-bas."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Le verbe arabe n'a pas d'infinitif comme en français. On cite le verbe au passé : dhahaba (il est parti), faʿala (il a fait), akala (il a mangé), kharaja (il est sorti)."
+    },
+    {
+     "type": "p",
+     "text": "Ṭawîl désigne la grande taille, la hauteur, et non la grandeur en général."
+    },
+    {
+     "type": "p",
+     "text": "Alladhî (qui) relie deux parties de phrase. On dit par exemple مَنِ الَّذِي مَعَكَ ؟ (qui est celui qui est avec toi ?). Sans ce mot, on ne peut pas construire des phrases complètes, il manque une pièce du puzzle."
+    },
+    {
+     "type": "p",
+     "text": "Quand deux sukûn se suivent, il faut faire la liaison. Dans wa man suivi de al-waladu, le nûn de man et le lâm de l'article portent tous deux un sukûn. La première lettre prend alors une kasra : wa mani l-waladu."
+    },
+    {
+     "type": "p",
+     "text": "Dans huwa bnu, la hamza de ibn est une hamzat waṣl, on ne dit pas huwa ibnu. Ibnu sans article annonce un complément du nom : ibnu l-mudîri. On pourrait s'arrêter là, mais al-jadîdi ajoute une précision non indispensable : c'est ainsi qu'on reconnaît le qualificatif."
+    },
+    {
+     "type": "p",
+     "text": "Li marque l'appartenance et agit comme un ḥarf jarr. L'enseignant rappelle le verset où Allah demande à qui appartient la royauté ce jour-là, et répond Lui-même : à Allah, l'Unique, le Dominateur suprême. Ce sera dit au jour de la résurrection."
+    },
+    {
+     "type": "p",
+     "text": "Kursî (chaise) est masculin en arabe, d'où huwa hunâka et non hiya. Hunâ veut dire ici et hunâka là-bas. La dernière partie de la leçon 9 suivra au cours suivant."
+    }
+   ]
+  },
+  {
+   "title": "Versets cités",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Texte",
+      "Référence",
+      "Traduction donnée dans le cours"
+     ],
+     "rows": [
+      [
+       "لِمَنِ الْمُلْكُ الْيَوْمَ ۖ لِلَّهِ الْوَاحِدِ الْقَهَّارِ",
+       "Coran 40:16",
+       "À qui est la royauté aujourd'hui ? À Allah, l'Unique, le Dominateur suprême"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "الطَّالِبُ الْجَدِيدُ مُجْتَهِدٌ",
+   "tr": "aṭ-ṭâlibu l-jadîdu mujtahidun",
+   "fr": "Le nouvel étudiant est studieux"
+  },
+  {
+   "ar": "ابْنُ الْمُدِيرِ الْجَدِيدِ",
+   "tr": "ibnu l-mudîri l-jadîdi",
+   "fr": "Le fils du nouveau directeur"
+  },
+  {
+   "ar": "الْقَلَمُ مَكْسُورٌ",
+   "tr": "al-qalamu maksûrun",
+   "fr": "Le stylo est cassé"
+  },
+  {
+   "ar": "مَنِ الَّذِي مَعَكَ ؟",
+   "tr": "mani lladhî maʿaka ?",
+   "fr": "Qui est celui qui est avec toi ?"
+  },
+  {
+   "ar": "مَنْ ذَلِكَ الرَّجُلُ الطَّوِيلُ الَّذِي خَرَجَ الْآنَ مِنَ الْمَدْرَسَةِ ؟",
+   "tr": "man dhâlika r-rajulu ṭ-ṭawîlu lladhî kharaja l-âna mina l-madrasati ?",
+   "fr": "Qui est cet homme grand qui vient de sortir de l'école ?"
+  },
+  {
+   "ar": "وَمَنِ الْوَلَدُ الصَّغِيرُ ؟",
+   "tr": "wa mani l-waladu ṣ-ṣaghîru ?",
+   "fr": "Et qui est le petit garçon ?"
+  },
+  {
+   "ar": "لِمَنْ تِلْكَ السَّيَّارَةُ الْجَمِيلَةُ ؟",
+   "tr": "liman tilka s-sayyâratu l-jamîlatu ?",
+   "fr": "À qui est cette belle voiture ?"
+  },
+  {
+   "ar": "أَيْنَ الْكُرْسِيُّ الْمَكْسُورُ ؟ هُوَ هُنَاكَ",
+   "tr": "ayna l-kursiyyu l-maksûru ? huwa hunâka",
+   "fr": "Où est la chaise cassée ? Elle est là-bas"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "nakira",
+   "ar": "نَكِرَةٌ",
+   "fr": "nom indéfini"
+  },
+  {
+   "term": "maʿrifa",
+   "ar": "مَعْرِفَةٌ",
+   "fr": "nom défini"
+  },
+  {
+   "term": "iʿrâb",
+   "ar": "إِعْرَابٌ",
+   "fr": "déclinaison, terminaison casuelle"
+  },
+  {
+   "term": "ʿumda",
+   "ar": "عُمْدَةٌ",
+   "fr": "pilier, élément indispensable de la phrase"
+  },
+  {
+   "term": "sukûn",
+   "ar": "سُكُونٌ",
+   "fr": "absence de voyelle"
+  },
+  {
+   "term": "faṣl",
+   "ar": "فَصْلٌ",
+   "fr": "classe"
+  },
+  {
+   "term": "maktaba",
+   "ar": "مَكْتَبَةٌ",
+   "fr": "bibliothèque"
+  },
+  {
+   "term": "ṭawîl",
+   "ar": "طَوِيلٌ",
+   "fr": "grand de taille, long"
+  },
+  {
+   "term": "kharaja",
+   "ar": "خَرَجَ",
+   "fr": "il est sorti"
+  },
+  {
+   "term": "ʿinda",
+   "ar": "عِنْدَ",
+   "fr": "chez, auprès de"
+  },
+  {
+   "term": "hunâ, hunâka",
+   "ar": "هُنَا، هُنَاكَ",
+   "fr": "ici, là-bas"
+  }
+ ],
+ "keyPoints": [
+  "Le naʿt copie le manʿût en genre, en détermination et en terminaison.",
+  "Le khabar est indispensable à la phrase nominale, le naʿt est un ajout qu'on peut supprimer.",
+  "Le khabar est en général indéfini et ne s'accorde pas toujours en détermination avec le mubtadaʾ.",
+  "Alladhî (qui) relie une proposition au nom qui précède.",
+  "Quand deux sukûn se suivent, la première lettre prend une kasra : wa mani l-waladu."
+ ],
+ "cards": [
+  {
+   "term": "wa mani l-waladu ṣ-ṣaghîru ?",
+   "ar": "وَمَنِ الْوَلَدُ الصَّغِيرُ ؟",
+   "fr": "Et qui est le petit garçon ?"
+  },
+  {
+   "term": "liman tilka s-sayyâratu l-jamîlatu ?",
+   "ar": "لِمَنْ تِلْكَ السَّيَّارَةُ الْجَمِيلَةُ ؟",
+   "fr": "À qui est cette belle voiture ?"
+  },
+  {
+   "term": "sukûn",
+   "ar": "سُكُونٌ",
+   "fr": "absence de voyelle"
+  },
+  {
+   "term": "ayna l-kursiyyu l-maksûru ? huwa hunâka",
+   "ar": "أَيْنَ الْكُرْسِيُّ الْمَكْسُورُ ؟ هُوَ هُنَاكَ",
+   "fr": "Où est la chaise cassée ? Elle est là-bas"
+  },
+  {
+   "term": "kharaja",
+   "ar": "خَرَجَ",
+   "fr": "il est sorti"
+  },
+  {
+   "term": "faṣl",
+   "ar": "فَصْلٌ",
+   "fr": "classe"
+  },
+  {
+   "term": "nakira",
+   "ar": "نَكِرَةٌ",
+   "fr": "nom indéfini"
+  },
+  {
+   "term": "iʿrâb",
+   "ar": "إِعْرَابٌ",
+   "fr": "déclinaison, terminaison casuelle"
+  },
+  {
+   "term": "al-qalamu maksûrun",
+   "ar": "الْقَلَمُ مَكْسُورٌ",
+   "fr": "Le stylo est cassé"
+  },
+  {
+   "term": "ibnu l-mudîri l-jadîdi",
+   "ar": "ابْنُ الْمُدِيرِ الْجَدِيدِ",
+   "fr": "Le fils du nouveau directeur"
+  },
+  {
+   "term": "aṭ-ṭâlibu l-jadîdu mujtahidun",
+   "ar": "الطَّالِبُ الْجَدِيدُ مُجْتَهِدٌ",
+   "fr": "Le nouvel étudiant est studieux"
+  },
+  {
+   "term": "ʿinda",
+   "ar": "عِنْدَ",
+   "fr": "chez, auprès de"
+  },
+  {
+   "term": "hunâ",
+   "ar": "هُنَا",
+   "fr": "ici"
+  },
+  {
+   "term": "maktaba",
+   "ar": "مَكْتَبَةٌ",
+   "fr": "bibliothèque"
+  },
+  {
+   "term": "mani lladhî maʿaka ?",
+   "ar": "مَنِ الَّذِي مَعَكَ ؟",
+   "fr": "Qui est celui qui est avec toi ?"
+  },
+  {
+   "term": "man dhâlika r-rajulu ṭ-ṭawîlu lladhî kharaja l-âna mina l-madrasati ?",
+   "ar": "مَنْ ذَلِكَ الرَّجُلُ الطَّوِيلُ الَّذِي خَرَجَ الْآنَ مِنَ الْمَدْرَسَةِ ؟",
+   "fr": "Qui est cet homme grand qui vient de sortir de l'école ?"
+  },
+  {
+   "term": "ṭawîl",
+   "ar": "طَوِيلٌ",
+   "fr": "grand de taille, long"
+  },
+  {
+   "term": "maʿrifa",
+   "ar": "مَعْرِفَةٌ",
+   "fr": "nom défini"
+  },
+  {
+   "term": "hunâka",
+   "ar": "هُنَاكَ",
+   "fr": "là-bas"
+  },
+  {
+   "term": "ʿumda",
+   "ar": "عُمْدَةٌ",
+   "fr": "pilier, élément indispensable de la phrase"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "أَيْنَ الْكُرْسِيُّ الْمَكْسُورُ ؟ هُوَ هُنَاكَ",
+   "choices": [
+    "Le nouvel étudiant est studieux",
+    "Où est la chaise cassée ? Elle est là-bas",
+    "À qui est cette belle voiture ?",
+    "Et qui est le petit garçon ?"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "sens",
+   "prompt": "مَعْرِفَةٌ",
+   "choices": [
+    "nom défini",
+    "grand de taille, long",
+    "nom indéfini",
+    "il est sorti"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "هُنَا",
+   "choices": [
+    "ici",
+    "là-bas",
+    "nom indéfini",
+    "absence de voyelle"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "sens",
+   "prompt": "ابْنُ الْمُدِيرِ الْجَدِيدِ",
+   "choices": [
+    "Et qui est le petit garçon ?",
+    "Le nouvel étudiant est studieux",
+    "Qui est celui qui est avec toi ?",
+    "Le fils du nouveau directeur"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "إِعْرَابٌ",
+   "choices": [
+    "déclinaison, terminaison casuelle",
+    "chez, auprès de",
+    "nom indéfini",
+    "grand de taille, long"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Le fils du nouveau directeur",
+   "choices": [
+    "وَمَنِ الْوَلَدُ الصَّغِيرُ ؟",
+    "الطَّالِبُ الْجَدِيدُ مُجْتَهِدٌ",
+    "ابْنُ الْمُدِيرِ الْجَدِيدِ",
+    "مَنِ الَّذِي مَعَكَ ؟"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "déclinaison, terminaison casuelle",
+   "choices": [
+    "فَصْلٌ",
+    "إِعْرَابٌ",
+    "مَعْرِفَةٌ",
+    "هُنَا"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Et qui est le petit garçon ?",
+   "choices": [
+    "وَمَنِ الْوَلَدُ الصَّغِيرُ ؟",
+    "ابْنُ الْمُدِيرِ الْجَدِيدِ",
+    "الطَّالِبُ الْجَدِيدُ مُجْتَهِدٌ",
+    "مَنِ الَّذِي مَعَكَ ؟"
+   ],
+   "answer": 0
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "n": 48,
+ "slug": "dialogue-10-nourriture-et-boisson-2-2",
+ "title": "Dialogue 10 (2/2) : nourriture et boisson",
+ "summary": "Après une révision rapide du dialogue 9, l'enseignant présente deux courts dialogues sur le thème de la nourriture et de la boisson. Dans le premier, un employé prend la commande d'une voyageuse, ce qui permet de voir la terminaison -îna du verbe adressé à une femme. Dans le second, un mari affamé découvre que le repas est préparé pour des invités. L'enseignant annonce un petit cours récapitulatif de conjugaison pour la séance suivante.",
+ "sections": [
+  {
+   "title": "Révision du dialogue 9",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Phrase",
+      "Arabe",
+      "Remarque"
+     ],
+     "rows": [
+      [
+       "Où vas-tu, Sâlim ?",
+       "أَيْنَ تَذْهَبُ يَا سَالِمُ؟",
+       "Du verbe dhahaba. Au présent : ayna tadhhabu ? Au passé, on dirait ayna dhahabta ?"
+      ],
+      [
+       "Au restaurant",
+       "إِلَى الْمَطْعَمِ",
+       "Al-maṭʿam, le restaurant"
+      ],
+      [
+       "Beaucoup",
+       "كَثِيرٌ",
+       ""
+      ],
+      [
+       "Peu",
+       "قَلِيلٌ",
+       ""
+      ],
+      [
+       "Mince, maigre",
+       "نَحِيفٌ",
+       ""
+      ],
+      [
+       "Fort, gros",
+       "سَمِينٌ",
+       "Anâ samînun, je suis gros"
+      ],
+      [
+       "Je mange du poisson et de la salade",
+       "آكُلُ السَّمَكَ وَالسَّلَطَةَ",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant fait aussi traduire « je suis maigre », « il mange », « tu manges », « du pain » et « du poisson »."
+    }
+   ]
+  },
+  {
+   "title": "Premier dialogue : au restaurant",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "L'employé",
+       "مَاذَا تَطْلُبِينَ مِنَ الطَّعَامِ؟",
+       "mâdhâ taṭlubîna mina ṭ-ṭaʿâm ?",
+       "Que demandes-tu comme nourriture ?"
+      ],
+      [
+       "La voyageuse",
+       "بَعْضَ السَّمَكِ وَالْأَرُزِّ مِنْ فَضْلِكَ.",
+       "baʿḍa s-samaki wa l-aruzzi min faḍlik.",
+       "Du poisson et du riz, s'il te plaît."
+      ],
+      [
+       "L'employé",
+       "وَمَاذَا تَطْلُبِينَ مِنَ الشَّرَابِ؟",
+       "wa mâdhâ taṭlubîna mina sh-sharâb ?",
+       "Et que demandes-tu comme boisson ?"
+      ],
+      [
+       "La voyageuse",
+       "مَاءً مِنْ فَضْلِكَ.",
+       "mâʾan min faḍlik.",
+       "De l'eau, s'il te plaît."
+      ],
+      [
+       "L'employé",
+       "وَمَاذَا تُفَضِّلِينَ مِنَ الْفَاكِهَةِ؟",
+       "wa mâdhâ tufaḍḍilîna mina l-fâkiha ?",
+       "Et que préfères-tu comme fruits ?"
+      ],
+      [
+       "La voyageuse",
+       "(des dattes et du raisin)",
+       "",
+       "Des dattes et du raisin."
+      ],
+      [
+       "L'employé",
+       "(bois-tu du thé ?)",
+       "",
+       "Est-ce que tu bois du thé ?"
+      ],
+      [
+       "La voyageuse",
+       "لَا، أُفَضِّلُ الْقَهْوَةَ.",
+       "lâ, ufaḍḍilu l-qahwa.",
+       "Non, je préfère du café."
+      ],
+      [
+       "L'employé",
+       "الْقَهْوَةَ بِالْحَلِيبِ؟",
+       "al-qahwata bi-l-ḥalîb ?",
+       "Du café au lait ?"
+      ],
+      [
+       "La voyageuse",
+       "نَعَمْ، الْقَهْوَةَ بِالْحَلِيبِ.",
+       "naʿam, al-qahwata bi-l-ḥalîb.",
+       "Oui, du café au lait."
+      ],
+      [
+       "L'employé",
+       "هَلْ تُرِيدِينَ شَيْئًا آخَرَ؟",
+       "hal turîdîna shayʾan âkhar ?",
+       "Veux-tu autre chose ?"
+      ],
+      [
+       "La voyageuse",
+       "لَا، وَشُكْرًا.",
+       "lâ, wa shukran.",
+       "Non, merci."
+      ],
+      [
+       "L'employé",
+       "عَفْوًا.",
+       "ʿafwan.",
+       "Je vous en prie."
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Les répliques entre parenthèses ne sont pas lisibles en arabe dans la transcription. Seul leur sens est donné."
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Taṭlubîna : quand on s'adresse à une femme au présent, on ajoute le yâʾ et le nûn. À un homme, on dirait mâdhâ taṭlubu ?",
+      "Min faḍlik est une expression qui veut dire « s'il te plaît ».",
+      "Tufaḍḍilîna exprime la préférence : que préfères-tu ? C'est aussi une manière de dire « que veux-tu ? ». À un homme, on dirait tufaḍḍilu, avec une ḍamma.",
+      "Bi-l-ḥalîb : bi signifie « avec ».",
+      "Shayʾan âkhar : quelque chose d'autre.",
+      "ʿAfwan veut dire à la base « pardon ». C'est ici une formule de politesse pour conclure."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mots illustrés",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "L'enseignant lit les mots affichés : mâʾ (eau), qahwa (café), shây (thé), ḥalîb (lait), sharâb (boisson), tamr (dattes), ʿinab (raisin), ṭaʿâm (nourriture), yaṭlubu (il demande), yashrabu (il boit)."
+    }
+   ]
+  },
+  {
+   "title": "Second dialogue : le mari et l'épouse",
+   "level": 2,
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "Personnage",
+      "Arabe",
+      "Translittération",
+      "Traduction"
+     ],
+     "rows": [
+      [
+       "Le mari",
+       "أَنَا جَوْعَانُ جِدًّا.",
+       "anâ jawʿânu jiddan.",
+       "J'ai très faim."
+      ],
+      [
+       "L'épouse",
+       "الْغَدَاءُ عَلَى الْمَائِدَةِ.",
+       "al-ghadâʾu ʿalâ l-mâʾida.",
+       "Le déjeuner est sur la table."
+      ],
+      [
+       "Le mari",
+       "مَا هَذَا؟ سَمَكٌ وَلَحْمٌ وَدَجَاجٌ وَأَرُزٌّ وَسَلَطَةٌ وَفَاكِهَةٌ! هَذَا كَثِيرٌ جِدًّا.",
+       "mâ hâdhâ ? samakun wa laḥmun wa dajâjun wa aruzzun wa salaṭatun wa fâkiha ! hâdhâ kathîrun jiddan.",
+       "Qu'est-ce que c'est ? Du poisson, de la viande, du poulet, du riz, de la salade et des fruits ! C'est beaucoup."
+      ],
+      [
+       "L'épouse",
+       "لَا تَأْكُلْ، اجْلِسْ.",
+       "lâ taʾkul, ijlis.",
+       "Ne mange pas, assieds-toi."
+      ],
+      [
+       "Le mari",
+       "لِمَاذَا؟ أَنَا جَوْعَانُ.",
+       "limâdhâ ? anâ jawʿân.",
+       "Pourquoi ? J'ai faim."
+      ],
+      [
+       "L'épouse",
+       "لَدَيْنَا ضُيُوفٌ.",
+       "ladaynâ ḍuyûf.",
+       "Nous avons des invités."
+      ],
+      [
+       "Le mari",
+       "لَدَيْنَا ضُيُوفٌ؟ مَنْ؟",
+       "ladaynâ ḍuyûf ? man ?",
+       "Nous avons des invités ? Qui ?"
+      ],
+      [
+       "L'épouse",
+       "وَالِدِي وَوَالِدَتِي وَأَخِي.",
+       "wâlidî wa wâlidatî wa akhî.",
+       "Mon père, ma mère et mon frère."
+      ],
+      [
+       "Le mari",
+       "أَيْنَ الضُّيُوفُ؟",
+       "ayna ḍ-ḍuyûf ?",
+       "Où sont les invités ?"
+      ],
+      [
+       "L'épouse",
+       "فِي غُرْفَةِ الْجُلُوسِ.",
+       "fî ghurfati l-julûs.",
+       "Au salon."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explications",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "ul",
+     "items": [
+      "Jawʿân vient de al-jûʿ, la faim. Il veut dire affamé.",
+      "Il y a deux façons de dire « la table » : aṭ-ṭâwila et al-mâʾida. Al-mâʾida désigne la table garnie, sur laquelle on sert le repas.",
+      "Limâdhâ veut dire « pourquoi ».",
+      "Ladaynâ est une expression qui sera revue dans les cours. Elle indique que les invités sont là, présents, proches : « nous avons ».",
+      "Ḍuyûf est le pluriel de ḍayf, invité.",
+      "Wâlidî et wâlidatî signifient « mon père » et « ma mère ». On dit aussi abî et ummî.",
+      "Ghurfat al-julûs est le salon."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mots illustrés",
+   "level": 3,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Ḍuyûf (invités), jawʿân (affamé), mâʾida (table), salaṭa (salade), yajlisu (il s'assoit), zawja (épouse), zawj (époux), dajâj (poulet), laḥm (viande)."
+    },
+    {
+     "type": "p",
+     "text": "L'enseignant annonce pour le cours suivant un récapitulatif de conjugaison, avec quelques verbes conjugués à toutes les personnes dans des tableaux."
+    }
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "ar": "أَيْنَ ذَهَبْتَ؟",
+   "tr": "ayna dhahabta ?",
+   "fr": "Où es-tu allé ?"
+  },
+  {
+   "ar": "أَنَا سَمِينٌ",
+   "tr": "anâ samîn",
+   "fr": "Je suis gros"
+  },
+  {
+   "ar": "مِنْ فَضْلِكَ",
+   "tr": "min faḍlik",
+   "fr": "S'il te plaît"
+  },
+  {
+   "ar": "الْقَهْوَةُ بِالْحَلِيبِ",
+   "tr": "al-qahwa bi-l-ḥalîb",
+   "fr": "Du café au lait"
+  },
+  {
+   "ar": "لَا تَأْكُلْ، اجْلِسْ",
+   "tr": "lâ taʾkul, ijlis",
+   "fr": "Ne mange pas, assieds-toi"
+  }
+ ],
+ "vocabulary": [
+  {
+   "term": "ṭalaba, yaṭlubu",
+   "ar": "طَلَبَ، يَطْلُبُ",
+   "fr": "demander, commander"
+  },
+  {
+   "term": "faḍḍala, yufaḍḍilu",
+   "ar": "فَضَّلَ، يُفَضِّلُ",
+   "fr": "préférer"
+  },
+  {
+   "term": "min faḍlik",
+   "ar": "مِنْ فَضْلِكَ",
+   "fr": "s'il te plaît"
+  },
+  {
+   "term": "ʿafwan",
+   "ar": "عَفْوًا",
+   "fr": "pardon, je vous en prie"
+  },
+  {
+   "term": "jawʿân",
+   "ar": "جَوْعَان",
+   "fr": "affamé"
+  },
+  {
+   "term": "mâʾida",
+   "ar": "مَائِدَة",
+   "fr": "table servie"
+  },
+  {
+   "term": "ḍayf / ḍuyûf",
+   "ar": "ضَيْف / ضُيُوف",
+   "fr": "invité / invités"
+  },
+  {
+   "term": "wâlid / wâlida",
+   "ar": "وَالِد / وَالِدَة",
+   "fr": "père / mère"
+  }
+ ],
+ "keyPoints": [
+  "Au présent, le verbe adressé à une femme prend -îna : taṭlubîna, tufaḍḍilîna, turîdîna.",
+  "Min faḍlik veut dire « s'il te plaît » et ʿafwan sert de formule de politesse.",
+  "Al-mâʾida est la table servie, aṭ-ṭâwila la table en général.",
+  "Ladaynâ ḍuyûf : nous avons des invités."
+ ],
+ "cards": [
+  {
+   "term": "anâ samîn",
+   "ar": "أَنَا سَمِينٌ",
+   "fr": "Je suis gros"
+  },
+  {
+   "term": "ayna dhahabta ?",
+   "ar": "أَيْنَ ذَهَبْتَ؟",
+   "fr": "Où es-tu allé ?"
+  },
+  {
+   "term": "ḍayf",
+   "ar": "ضَيْف",
+   "fr": "invité"
+  },
+  {
+   "term": "ṭalaba",
+   "ar": "طَلَبَ",
+   "fr": "demander"
+  },
+  {
+   "term": "yaṭlubu",
+   "ar": "يَطْلُبُ",
+   "fr": "commander"
+  },
+  {
+   "term": "min faḍlik",
+   "ar": "مِنْ فَضْلِكَ",
+   "fr": "s'il te plaît"
+  },
+  {
+   "term": "faḍḍala, yufaḍḍilu",
+   "ar": "فَضَّلَ، يُفَضِّلُ",
+   "fr": "préférer"
+  },
+  {
+   "term": "al-qahwa bi-l-ḥalîb",
+   "ar": "الْقَهْوَةُ بِالْحَلِيبِ",
+   "fr": "Du café au lait"
+  },
+  {
+   "term": "wâlid",
+   "ar": "وَالِد",
+   "fr": "père"
+  },
+  {
+   "term": "jawʿân",
+   "ar": "جَوْعَان",
+   "fr": "affamé"
+  },
+  {
+   "term": "mâʾida",
+   "ar": "مَائِدَة",
+   "fr": "table servie"
+  },
+  {
+   "term": "lâ taʾkul, ijlis",
+   "ar": "لَا تَأْكُلْ، اجْلِسْ",
+   "fr": "Ne mange pas, assieds-toi"
+  },
+  {
+   "term": "ʿafwan",
+   "ar": "عَفْوًا",
+   "fr": "pardon, je vous en prie"
+  },
+  {
+   "term": "ḍuyûf",
+   "ar": "ضُيُوف",
+   "fr": "invités"
+  },
+  {
+   "term": "wâlida",
+   "ar": "وَالِدَة",
+   "fr": "mère"
+  }
+ ],
+ "quiz": [
+  {
+   "kind": "sens",
+   "prompt": "وَالِد",
+   "choices": [
+    "affamé",
+    "commander",
+    "table servie",
+    "père"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "جَوْعَان",
+   "choices": [
+    "invités",
+    "commander",
+    "mère",
+    "affamé"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "sens",
+   "prompt": "وَالِدَة",
+   "choices": [
+    "invités",
+    "invité",
+    "mère",
+    "demander"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "ضَيْف",
+   "choices": [
+    "invités",
+    "demander",
+    "invité",
+    "table servie"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "sens",
+   "prompt": "مِنْ فَضْلِكَ",
+   "choices": [
+    "Je suis gros",
+    "Du café au lait",
+    "préférer",
+    "s'il te plaît"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "mère",
+   "choices": [
+    "ضُيُوف",
+    "وَالِد",
+    "وَالِدَة",
+    "مَائِدَة"
+   ],
+   "answer": 2
+  },
+  {
+   "kind": "arabe",
+   "prompt": "Ne mange pas, assieds-toi",
+   "choices": [
+    "أَنَا سَمِينٌ",
+    "الْقَهْوَةُ بِالْحَلِيبِ",
+    "فَضَّلَ، يُفَضِّلُ",
+    "لَا تَأْكُلْ، اجْلِسْ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "arabe",
+   "prompt": "commander",
+   "choices": [
+    "يَطْلُبُ",
+    "وَالِدَة",
+    "جَوْعَان",
+    "عَفْوًا"
+   ],
+   "answer": 0
+  },
+  {
+   "kind": "lecture",
+   "prompt": "lâ taʾkul, ijlis",
+   "choices": [
+    "أَيْنَ ذَهَبْتَ؟",
+    "الْقَهْوَةُ بِالْحَلِيبِ",
+    "أَنَا سَمِينٌ",
+    "لَا تَأْكُلْ، اجْلِسْ"
+   ],
+   "answer": 3
+  },
+  {
+   "kind": "lecture",
+   "prompt": "min faḍlik",
+   "choices": [
+    "أَنَا سَمِينٌ",
+    "مِنْ فَضْلِكَ",
+    "أَيْنَ ذَهَبْتَ؟",
+    "الْقَهْوَةُ بِالْحَلِيبِ"
+   ],
+   "answer": 1
+  },
+  {
+   "kind": "lecture",
+   "prompt": "anâ samîn",
+   "choices": [
+    "مِنْ فَضْلِكَ",
+    "أَنَا سَمِينٌ",
+    "أَيْنَ ذَهَبْتَ؟",
+    "الْقَهْوَةُ بِالْحَلِيبِ"
+   ],
+   "answer": 1
+  }
+ ]
+}
