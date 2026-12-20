@@ -12,6 +12,7 @@ const links = [
 export function Logo() {
   return (
     <span className="flex items-center gap-3">
+      <img src="/emblem.webp" alt="" width={144} height={176} className="h-14 w-auto" />
       <span className="font-serif text-2xl font-semibold">Subuluna</span>
       <span aria-hidden className="h-5 w-px bg-gold/40" />
       <span lang="ar" dir="rtl" className="text-xl text-gold-light">

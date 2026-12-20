@@ -1,11 +1,9 @@
-import { Logo } from './Header'
-
 export function Footer() {
   return (
     <footer className="girih relative isolate overflow-hidden border-t border-gold/15">
       <div className="shell flex flex-col gap-10 py-14 md:flex-row md:items-end md:justify-between">
         <div>
-          <Logo />
+          <img src="/logo.webp" alt="Subuluna" width={424} height={560} loading="lazy" className="h-56 w-auto" />
           <p className="mt-4 font-serif text-xl">Subuluna — Chemins de savoir</p>
           <p className="mt-2 text-sm text-slate-soft">Tous les cours sont gratuits.</p>
         </div>
