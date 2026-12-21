@@ -6,7 +6,7 @@ import { plural } from '../lib/text'
 import { Arabic, Rich } from './Arabic'
 import { Chip, ghostButton, primaryButton } from './ui'
 
-const panel = 'flex min-h-80 flex-col rounded-2xl border border-gold/18 bg-panel/70 p-6 md:p-8'
+const panel = 'flex min-h-80 flex-col rounded-3xl border-2 border-line bg-card p-6 md:p-8'
 
 /** À monter avec une `key` par chapitre : tout l'état repart alors de zéro. */
 export function Review({ course, chapter, cards, quiz }: { course: string; chapter: number; cards: Flashcard[]; quiz: Question[] }) {
@@ -17,7 +17,7 @@ export function Review({ course, chapter, cards, quiz }: { course: string; chapt
   const restart = () => setRound(round + 1)
   return (
     <section id="revision" tabIndex={-1} aria-labelledby="revision-titre" className="mt-14 scroll-mt-36 outline-none">
-      <h2 id="revision-titre" className="font-serif text-3xl font-semibold">
+      <h2 id="revision-titre" className="text-3xl font-semibold">
         Révision rapide
       </h2>
       <div className="my-5 flex flex-wrap items-center gap-2">
@@ -31,7 +31,7 @@ export function Review({ course, chapter, cards, quiz }: { course: string; chapt
             {`Cartes mémoire (${cards.length})`}
           </Chip>
         )}
-        {best !== undefined && <span className="ml-1 text-sm text-slate-soft">Meilleur score : {best} %</span>}
+        {best !== undefined && <span className="ml-1 text-sm text-muted">Meilleur score : {best} %</span>}
       </div>
       {tab === 'quiz' ? (
         <Quiz key={round} questions={quiz} onDone={(percent) => saveScore(course, chapter, percent)} onRestart={restart} />
@@ -57,10 +57,10 @@ function Quiz({ questions, onDone, onRestart }: { questions: Question[]; onDone:
   if (!question) {
     return (
       <div className={`${panel} items-center justify-center text-center`} role="status">
-        <p className="font-serif text-5xl font-semibold text-gold-light lining-nums">
+        <p className="text-5xl font-semibold text-teal-deep ">
           {score} / {questions.length}
         </p>
-        <p className="mt-3 text-slate-soft">{score === questions.length ? 'Sans faute.' : 'Relisez les points manqués, puis recommencez.'}</p>
+        <p className="mt-3 text-muted">{score === questions.length ? 'Sans faute.' : 'Relisez les points manqués, puis recommencez.'}</p>
         <button type="button" onClick={onRestart} className={`${ghostButton} mt-6`}>
           <RotateCcw size={16} aria-hidden />
           Recommencer
@@ -82,7 +82,7 @@ function Quiz({ questions, onDone, onRestart }: { questions: Question[]; onDone:
 
   return (
     <div className={panel}>
-      <p className="text-sm text-slate-soft">
+      <p className="text-sm text-muted">
         Question {index + 1} sur {questions.length}. {instructions[question.kind]}
       </p>
       <p className="my-6 text-center text-2xl">
@@ -92,19 +92,19 @@ function Quiz({ questions, onDone, onRestart }: { questions: Question[]; onDone:
         {question.choices.map((choice, i) => {
           const state =
             picked === null
-              ? 'border-gold/20 hover:border-gold-light/70'
+              ? 'border-line hover:border-teal'
               : i === question.answer
-                ? 'border-emerald-400/70 bg-emerald-400/12'
+                ? 'border-garden bg-garden/12'
                 : i === picked
-                  ? 'border-rose-400/70 bg-rose-400/12'
-                  : 'border-gold/10 opacity-55'
+                  ? 'border-rose bg-rose/10'
+                  : 'border-line opacity-55'
           return (
-            <button key={`${index}-${i}`} type="button" aria-disabled={picked !== null} onClick={() => picked === null && pick(i)} className={`flex min-h-14 items-center justify-center gap-2 rounded-xl border px-4 py-2 transition-colors ${state}`}>
+            <button key={`${index}-${i}`} type="button" aria-disabled={picked !== null} onClick={() => picked === null && pick(i)} className={`flex min-h-14 items-center justify-center gap-2 rounded-2xl border px-4 py-2 transition-colors ${state}`}>
               <span>
                 <Rich alwaysVowelled>{choice}</Rich>
               </span>
-              {picked !== null && i === question.answer && <Check size={18} className="shrink-0 text-emerald-300" aria-label="bonne réponse" />}
-              {picked === i && !right && <X size={18} className="shrink-0 text-rose-300" aria-label="votre réponse" />}
+              {picked !== null && i === question.answer && <Check size={18} className="shrink-0 text-garden" aria-label="bonne réponse" />}
+              {picked === i && !right && <X size={18} className="shrink-0 text-rose" aria-label="votre réponse" />}
             </button>
           )
         })}
@@ -132,7 +132,7 @@ function Cards({ cards, onRestart }: { cards: Flashcard[]; onRestart: () => void
   if (!card) {
     return (
       <div className={`${panel} items-center justify-center text-center`} role="status">
-        <p className="font-serif text-3xl">Toutes les cartes sont sues.</p>
+        <p className="text-3xl">Toutes les cartes sont sues.</p>
         <button type="button" onClick={onRestart} className={`${ghostButton} mt-6`}>
           <RotateCcw size={16} aria-hidden />
           Reprendre les cartes
@@ -146,20 +146,20 @@ function Cards({ cards, onRestart }: { cards: Flashcard[]; onRestart: () => void
   }
   return (
     <div className={panel}>
-      <p className="text-sm text-slate-soft">{plural(queue.length, 'carte')} à voir</p>
-      <button type="button" onClick={() => setFlipped(!flipped)} aria-label={flipped ? undefined : `${card.ar}. Retourner la carte`} className="my-4 flex flex-1 flex-col items-center justify-center rounded-xl py-4 text-center">
+      <p className="text-sm text-muted">{plural(queue.length, 'carte')} à voir</p>
+      <button type="button" onClick={() => setFlipped(!flipped)} aria-label={flipped ? undefined : `${card.ar}. Retourner la carte`} className="my-4 flex flex-1 flex-col items-center justify-center rounded-2xl py-4 text-center">
         <span className="text-3xl">
           <Arabic>{card.ar}</Arabic>
         </span>
         {flipped ? (
           <span role="status" className="mt-2 block">
-            <span className="block text-slate-soft italic">{card.term}</span>
-            <span className="mt-1 block font-serif text-2xl text-gold-light">
+            <span className="block text-muted italic">{card.term}</span>
+            <span className="mt-1 block text-2xl text-teal-deep">
               <Rich>{card.fr}</Rich>
             </span>
           </span>
         ) : (
-          <span className="mt-4 block text-sm text-slate-soft">Toucher pour retourner</span>
+          <span className="mt-4 block text-sm text-muted">Toucher pour retourner</span>
         )}
       </button>
       <div className="flex flex-wrap justify-center gap-3">

@@ -44,17 +44,32 @@ Si le dépôt source est ailleurs : `SUBULUNA_DIR=/chemin npm run lessons`.
 
 `transcriptions/`, `logs/`, `session/`, `inventaire.json` et `progress.json` ne sont jamais lus.
 
+### Les portes de « Lire l'arabe »
+
+```bash
+npm run adventures
+```
+
+Lit `data/chapter_XX.json` (fiche leçon tirée du PDF validé : lettres, voyelles, mot-repère) et, s'il existe,
+le minutage de la voix, puis écrit `src/data/adventures/lire-l-arabe.json`. Un chapitre sans validation
+éditoriale ou dont le mot-repère n'est pas « ok » et conforme au PDF est écarté.
+
 ## Organisation
 
 | Fichier | Rôle |
 |---|---|
 | `scripts/build-lessons.mjs` | extraction et questions de révision |
+| `scripts/build-adventures.mjs` | portes jouables de « Lire l'arabe » |
+| `src/data/adventures.ts` | portes, fiches des voyelles, images des mots |
+| `src/assets/media/` | médias validés (manifeste, fallback SVG/CSS, < 1 Mo) |
+| `src/components/Hub.tsx` | accueil style console : onglets, bandeau, niveau et étoiles |
+| `src/components/Scene.tsx` | la ruelle animée en SVG, la porte, les enfants |
 | `src/data/catalog.ts` | les 57 manuels et leurs thèmes |
 | `src/data/courses.ts` | types et chargement des cours |
 | `src/lib/progress.ts` | progression et réglages, dans `localStorage` |
-| `src/components/Reader.tsx` | lecteur de chapitre |
+| `src/components/Reader.tsx` | lecteur : scène, atelier, mini-jeu, coin des parents |
 
-Le build échoue si un PDF se trouve dans `public/` ou `dist/`.
+Le build échoue si un PDF se trouve dans `public/` ou `dist/`, ou si un média de `public/` ou `src/assets/media/` dépasse 1 Mo.
 
 ## Déploiement
 

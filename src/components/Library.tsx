@@ -47,7 +47,7 @@ export function Library({ onPreview }: { onPreview: (book: Book) => void }) {
     })
 
   return (
-    <section id="bibliotheque" className="border-y border-gold/10 bg-night/50 py-20 md:py-28">
+    <section id="bibliotheque" className="border-y-2 border-line bg-sand/60 py-20 md:py-28">
       <div className="shell">
         <SectionHeading title="La bibliothèque">
           {stats.books} manuels en {stats.themes} thèmes. Chacun devient un cours interactif dès qu’il est validé.
@@ -57,13 +57,13 @@ export function Library({ onPreview }: { onPreview: (book: Book) => void }) {
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <label className="relative block w-full lg:max-w-md">
               <span className="sr-only">Rechercher un manuel</span>
-              <Search size={18} aria-hidden className="absolute top-1/2 left-4 -translate-y-1/2 text-slate-soft" />
+              <Search size={18} aria-hidden className="absolute top-1/2 left-4 -translate-y-1/2 text-muted" />
               <input
                 type="search"
                 value={query}
                 onChange={(event) => filter(() => setQuery(event.target.value))}
                 placeholder="Titre, thème ou mot-clé"
-                className="h-12 w-full rounded-full border border-gold/20 bg-panel/70 pr-4 pl-11 text-base placeholder:text-slate-soft"
+                className="h-12 w-full rounded-full border border-line bg-card pr-4 pl-11 text-base placeholder:text-muted"
               />
             </label>
             <div role="group" aria-label="Filtrer par statut" className="flex flex-wrap gap-2">
@@ -84,14 +84,14 @@ export function Library({ onPreview }: { onPreview: (book: Book) => void }) {
               </Chip>
             ))}
           </div>
-          <p role="status" className="text-sm text-slate-soft">
+          <p role="status" className="text-sm text-muted">
             {results.length ? plural(results.length, 'manuel') : 'Aucun manuel'}
           </p>
         </div>
 
         {results.length === 0 && (
-          <div className="glass rounded-2xl p-10 text-center">
-            <p className="font-serif text-2xl">Aucun manuel ne correspond à ces critères.</p>
+          <div className="card rounded-3xl p-10 text-center">
+            <p className="text-2xl">Aucun manuel ne correspond à ces critères.</p>
             <button type="button" onClick={reset} className={`${ghostButton} mt-6`}>
               Effacer les filtres
             </button>
@@ -129,17 +129,17 @@ export function Library({ onPreview }: { onPreview: (book: Book) => void }) {
 
 function BookCard({ book, onPreview }: { book: Book; onPreview: (book: Book) => void }) {
   return (
-    <article className="book-hover relative flex h-full flex-col rounded-2xl border border-gold/18 bg-panel/70 p-5 transition-colors hover:border-gold/45">
+    <article className="relative flex h-full flex-col rounded-3xl border-2 border-line soft-shadow transition-transform hover:-translate-y-1 bg-card p-5 transition-colors hover:border-teal">
       <BookCover book={book} className="mx-auto mt-2 mb-7 w-36" />
       <StatusBadge book={book} />
-      <h3 className="mt-3 font-serif text-2xl leading-tight font-semibold">
+      <h3 className="mt-3 text-2xl leading-tight font-semibold">
         {/* Toute la carte ouvre l'aperçu, sauf le bouton du cours. */}
-        <button type="button" onClick={() => onPreview(book)} className="text-left after:absolute after:inset-0 after:rounded-2xl hover:text-gold-light">
+        <button type="button" onClick={() => onPreview(book)} className="text-left after:absolute after:inset-0 after:rounded-3xl hover:text-teal">
           {book.title}
         </button>
       </h3>
-      <p className="mt-1.5 text-sm text-gold-light/90">{book.subtitle}</p>
-      <p className="mt-1.5 mb-5 text-sm text-slate-soft">
+      <p className="mt-1.5 text-sm text-teal-deep/90">{book.subtitle}</p>
+      <p className="mt-1.5 mb-5 text-sm text-muted">
         {plural(book.chapters, 'chapitre')}
       </p>
       <CourseProgress book={book} className="mb-5" />

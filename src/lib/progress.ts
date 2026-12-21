@@ -13,12 +13,16 @@ interface Store {
   translit: boolean
   /** Taille de l'arabe, de 0 à ARABIC_SIZES.length - 1. */
   size: number
+  /** Étoiles gagnées au mini-jeu (0 à 3), par « cours/chapitre ». */
+  stars: Record<string, number>
+  /** Mode Nuit / Parents. */
+  night: boolean
 }
 
 export const ARABIC_SIZES = [1.15, 1.35, 1.6, 1.9, 2.3]
 
 const KEY = 'subuluna:v1'
-const empty: Store = { done: {}, last: {}, best: {}, vowels: true, translit: true, size: 1 }
+const empty: Store = { done: {}, last: {}, best: {}, vowels: true, translit: true, size: 1, stars: {}, night: false }
 
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value)
 const entries = <T>(value: unknown, valid: (item: unknown) => item is T): Record<string, T> =>
@@ -37,6 +41,8 @@ function load(): Store {
       vowels: saved.vowels !== false,
       translit: saved.translit !== false,
       size: isNumber(saved.size) && saved.size >= 0 && saved.size < ARABIC_SIZES.length ? saved.size : empty.size,
+      stars: entries(saved.stars, isNumber),
+      night: saved.night === true,
     }
   } catch {
     return empty // stockage bloqué ou illisible
@@ -85,11 +91,29 @@ export const saveScore = (course: string, chapter: number, percent: number) =>
     return { best: { ...best, [key]: Math.max(best[key] ?? 0, percent) } }
   })
 
-export const resetCourse = (course: string) =>
-  update(({ done, last, best }) => {
-    const without = <T>(all: Record<string, T>) => Object.fromEntries(Object.entries(all).filter(([key]) => key !== course && !key.startsWith(`${course}/`)))
-    return { done: without(done), last: without(last), best: without(best) }
+/** Garde le meilleur nombre d'étoiles ; trois étoiles ouvrent la porte et terminent le chapitre. */
+export const saveStars = (course: string, chapter: number, count: number) =>
+  update(({ stars, done }) => {
+    const key = `${course}/${chapter}`
+    const others = (done[course] ?? []).filter((n) => n !== chapter)
+    const finished = count >= 2 || (done[course] ?? []).includes(chapter)
+    return {
+      stars: { ...stars, [key]: Math.max(stars[key] ?? 0, Math.min(3, count)) },
+      done: { ...done, [course]: finished ? [...others, chapter] : others },
+    }
   })
+
+export const resetCourse = (course: string) =>
+  update(({ done, last, best, stars }) => {
+    const without = <T>(all: Record<string, T>) => Object.fromEntries(Object.entries(all).filter(([key]) => key !== course && !key.startsWith(`${course}/`)))
+    return { done: without(done), last: without(last), best: without(best), stars: without(stars) }
+  })
+
+/** Étoiles d'un cours : total gagné et maximum possible. */
+export function starsOf(store: Store, course: Course) {
+  const earned = course.chapters.reduce((sum, chapter) => sum + (store.stars[`${course.slug}/${chapter.n}`] ?? 0), 0)
+  return { earned, max: course.chapters.length * 3 }
+}
 
 /** Avancement d'un cours et chapitre où reprendre. */
 export function progressOf(store: Store, course: Course) {

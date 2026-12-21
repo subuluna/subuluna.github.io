@@ -1,24 +1,53 @@
-import { Menu, X } from 'lucide-react'
+import { Menu, Moon, Star, Sun, X } from 'lucide-react'
 import { useState } from 'react'
+import { allAdventures, ADVENTURE_COURSE } from '../data/adventures'
+import { update, useProgress } from '../lib/progress'
 import { Dialog } from './Dialog'
 
 const links = [
+  ['#accueil', 'Jouer'],
   ['#bibliotheque', 'Bibliothèque'],
-  ['#methode', 'Méthode'],
-  ['#parcours', 'Parcours'],
-  ['#a-propos', 'À propos'],
+  ['#parents', 'Parents'],
 ] as const
 
 export function Logo() {
   return (
-    <span className="flex items-center gap-3">
-      <img src="/emblem.webp" alt="" width={144} height={176} className="h-14 w-auto" />
-      <span className="font-serif text-2xl font-semibold">Subuluna</span>
-      <span aria-hidden className="h-5 w-px bg-gold/40" />
-      <span lang="ar" dir="rtl" className="text-xl text-gold-light">
+    <span className="flex items-center gap-2.5">
+      <img src="/emblem.webp" alt="" width={144} height={176} className="h-11 w-auto drop-shadow-sm" />
+      <span className="font-display text-2xl font-semibold text-ink">Subuluna</span>
+      <span lang="ar" dir="rtl" className="hidden text-xl text-teal-deep sm:inline night:text-teal">
         سُبُلُنَا
       </span>
     </span>
+  )
+}
+
+/** Total d'étoiles gagnées dans les portes. */
+function StarCount() {
+  const { stars } = useProgress()
+  const earned = allAdventures.reduce((sum, door) => sum + (stars[`${ADVENTURE_COURSE}/${door.n}`] ?? 0), 0)
+  return (
+    <span className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-sun/15 px-3.5 font-display font-semibold text-sun" aria-label={`${earned} étoiles gagnées`}>
+      <Star size={18} aria-hidden className="fill-sun" />
+      {earned}
+    </span>
+  )
+}
+
+export function NightToggle() {
+  const { night } = useProgress()
+  return (
+    <button
+      type="button"
+      aria-pressed={night}
+      onClick={() => update(({ night }) => ({ night: !night }))}
+      className="inline-flex min-h-11 items-center gap-2 rounded-full border-2 border-line bg-card px-3.5 font-display text-sm font-semibold text-ink transition-colors hover:border-teal"
+      title="Mode Nuit / Parents : couleurs plus calmes pour lire"
+    >
+      {night ? <Sun size={18} aria-hidden className="text-sun" /> : <Moon size={18} aria-hidden className="text-teal-deep" />}
+      <span className="hidden sm:inline">{night ? 'Mode Soleil' : 'Mode Nuit'}</span>
+      <span className="sr-only sm:hidden">Mode Nuit / Parents</span>
+    </button>
   )
 }
 
@@ -26,32 +55,36 @@ export function Header() {
   const [open, setOpen] = useState(false)
   const close = () => setOpen(false)
   return (
-    <header className="sticky top-0 z-40 border-b border-gold/15 bg-night/70 backdrop-blur-xl">
-      <div className="shell flex h-18 items-center justify-between">
+    <header className="sticky top-0 z-40 border-b-2 border-line/70 bg-page/85 backdrop-blur-xl">
+      <div className="shell flex h-18 items-center justify-between gap-3">
         <a href="#accueil" aria-label="Subuluna, retour à l’accueil">
           <Logo />
         </a>
-        <nav aria-label="Navigation principale" className="hidden gap-8 md:flex">
+        <nav aria-label="Navigation principale" className="hidden gap-1 md:flex">
           {links.map(([href, label]) => (
-            <a key={href} href={href} className="py-2 text-sm text-slate-soft transition-colors hover:text-gold-light">
+            <a key={href} href={href} className="rounded-full px-4 py-2 font-display font-medium text-muted transition-colors hover:bg-sand hover:text-ink">
               {label}
             </a>
           ))}
         </nav>
-        <button type="button" onClick={() => setOpen(true)} aria-label="Ouvrir le menu" className="-mr-2 grid size-11 place-items-center md:hidden">
-          <Menu aria-hidden />
-        </button>
+        <div className="flex items-center gap-2">
+          <StarCount />
+          <NightToggle />
+          <button type="button" onClick={() => setOpen(true)} aria-label="Ouvrir le menu" className="-mr-2 grid size-11 place-items-center md:hidden">
+            <Menu aria-hidden />
+          </button>
+        </div>
       </div>
-      <Dialog open={open} onClose={close} label="Menu" className="h-dvh max-h-none w-full max-w-none bg-night md:hidden">
+      <Dialog open={open} onClose={close} label="Menu" className="h-dvh max-h-none w-full max-w-none bg-page md:hidden">
         <div className="shell flex h-18 items-center justify-between">
           <Logo />
           <button type="button" onClick={close} aria-label="Fermer le menu" className="-mr-2 grid size-11 place-items-center">
             <X aria-hidden />
           </button>
         </div>
-        <nav aria-label="Navigation mobile" className="shell mt-8 flex flex-col">
+        <nav aria-label="Navigation mobile" className="shell mt-8 flex flex-col gap-3">
           {links.map(([href, label]) => (
-            <a key={href} href={href} onClick={close} className="border-b border-gold/15 py-5 font-serif text-3xl">
+            <a key={href} href={href} onClick={close} className="card px-6 py-5 font-display text-2xl font-semibold">
               {label}
             </a>
           ))}

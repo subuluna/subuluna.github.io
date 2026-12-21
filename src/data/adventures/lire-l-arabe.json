@@ -1,0 +1,1490 @@
+{
+ "course": "lire-l-arabe",
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Introduction, voyelles courtes et longues, lettre bâʾ",
+   "letters": [
+    {
+     "ar": "ب",
+     "tr": "bâʾ"
+    }
+   ],
+   "workshop": {
+    "kind": "voyelles",
+    "title": "bâʾ",
+    "items": [
+     {
+      "ar": "بَ",
+      "tr": "ba"
+     },
+     {
+      "ar": "بِ",
+      "tr": "bi"
+     },
+     {
+      "ar": "بُ",
+      "tr": "bu"
+     },
+     {
+      "ar": "بَا",
+      "tr": "bâ"
+     },
+     {
+      "ar": "بِي",
+      "tr": "bî"
+     },
+     {
+      "ar": "بُو",
+      "tr": "bû"
+     },
+     {
+      "ar": "بً",
+      "tr": "ban"
+     },
+     {
+      "ar": "بٍ",
+      "tr": "bin"
+     },
+     {
+      "ar": "بٌ",
+      "tr": "bun"
+     }
+    ]
+   },
+   "notions": [],
+   "word": {
+    "ar": "بَابٌ",
+    "tr": "bâbun",
+    "fr": "une porte"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0.35,
+     "end": 2.09,
+     "fr": "Leçon 1 : la lettre bâʾ."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 2.09,
+     "end": 3.24,
+     "ar": "ب",
+     "tr": "bâʾ"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 3.74,
+     "end": 5.24,
+     "fr": "Avec les voyelles courtes :"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 5.24,
+     "end": 6.11,
+     "ar": "بَ",
+     "tr": "ba"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 6.11,
+     "end": 6.85,
+     "ar": "بِ",
+     "tr": "bi"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 6.85,
+     "end": 7.82,
+     "ar": "بُ",
+     "tr": "bu"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 7.82,
+     "end": 9.25,
+     "fr": "Avec les voyelles longues :"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 9.25,
+     "end": 10.18,
+     "ar": "بَا",
+     "tr": "bâ"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 10.18,
+     "end": 11.04,
+     "ar": "بِي",
+     "tr": "bî"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 11.04,
+     "end": 12.15,
+     "ar": "بُو",
+     "tr": "bû"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 12.15,
+     "end": 13.34,
+     "fr": "Avec le tanwîn :"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 13.34,
+     "end": 14.32,
+     "ar": "بً",
+     "tr": "ban"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 14.32,
+     "end": 15.05,
+     "ar": "بٍ",
+     "tr": "bin"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 15.05,
+     "end": 16.2,
+     "ar": "بٌ",
+     "tr": "bun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 16.7,
+     "end": 17.88,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 17.88,
+     "end": 19.06,
+     "ar": "بَابٌ",
+     "tr": "bâbun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 19.06,
+     "end": 20.14,
+     "ar": "بَابٌ",
+     "tr": "bâbun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 20.14,
+     "end": 23.14,
+     "fr": "bâbun : « une porte »."
+    }
+   ],
+   "timed": true
+  },
+  {
+   "n": 2,
+   "title": "Lettres tâʾ, dâl et râʾ",
+   "letters": [
+    {
+     "ar": "ت",
+     "tr": "tâʾ"
+    },
+    {
+     "ar": "د",
+     "tr": "dâl"
+    },
+    {
+     "ar": "ر",
+     "tr": "râʾ"
+    }
+   ],
+   "workshop": null,
+   "notions": [],
+   "word": {
+    "ar": "دَارٌ",
+    "tr": "dârun",
+    "fr": "la maison"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 2.83,
+     "fr": "Leçon 2 : les lettres tâʾ, dâl et râʾ."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 2.83,
+     "end": 3.98,
+     "ar": "ت",
+     "tr": "tâʾ"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 3.98,
+     "end": 5.13,
+     "ar": "د",
+     "tr": "dâl"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 5.13,
+     "end": 6.28,
+     "ar": "ر",
+     "tr": "râʾ"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 6.28,
+     "end": 7.95,
+     "fr": "Lisons quelques mots :"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 7.95,
+     "end": 9.35,
+     "ar": "دُودٌ",
+     "tr": "dûdun"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 9.35,
+     "end": 10.75,
+     "ar": "دَادَا",
+     "tr": "dâdâ"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 10.75,
+     "end": 12.35,
+     "ar": "دَادِي",
+     "tr": "dâdî"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 12.35,
+     "end": 13.88,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 13.88,
+     "end": 15.18,
+     "ar": "دَارٌ",
+     "tr": "dârun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 15.18,
+     "end": 16.38,
+     "ar": "دَارٌ",
+     "tr": "dârun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 16.38,
+     "end": 19.05,
+     "fr": "dârun : « la maison »."
+    }
+   ],
+   "timed": false
+  },
+  {
+   "n": 3,
+   "title": "Lettres kâf, sîn, lâm et jîm",
+   "letters": [
+    {
+     "ar": "ك",
+     "tr": "kâf"
+    },
+    {
+     "ar": "س",
+     "tr": "sîn"
+    },
+    {
+     "ar": "ل",
+     "tr": "lâm"
+    },
+    {
+     "ar": "ج",
+     "tr": "jîm"
+    }
+   ],
+   "workshop": null,
+   "notions": [
+    {
+     "title": "Le sukûn",
+     "text": "Le petit rond, c'est le sukûn : la lettre se lit sans voyelle.",
+     "items": [
+      {
+       "ar": "كُلْ",
+       "tr": "kul"
+      }
+     ]
+    }
+   ],
+   "word": {
+    "ar": "كِتَابٌ",
+    "tr": "kitâbun",
+    "fr": "un livre"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 3.17,
+     "fr": "Leçon 3 : les lettres kâf, sîn, lâm et jîm."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 3.17,
+     "end": 4.32,
+     "ar": "ك",
+     "tr": "kâf"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 4.32,
+     "end": 5.47,
+     "ar": "س",
+     "tr": "sîn"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 5.47,
+     "end": 6.62,
+     "ar": "ل",
+     "tr": "lâm"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 6.62,
+     "end": 7.77,
+     "ar": "ج",
+     "tr": "jîm"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 7.77,
+     "end": 9.43,
+     "fr": "Lisons quelques mots :"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 9.43,
+     "end": 10.83,
+     "ar": "كَتَبَ",
+     "tr": "kataba"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 10.83,
+     "end": 12.23,
+     "ar": "كَاتِبٌ",
+     "tr": "kâtibun"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 12.23,
+     "end": 13.83,
+     "ar": "كِتَابًا",
+     "tr": "kitâban"
+    },
+    {
+     "segment": "notion-sukun",
+     "plan": "garcon",
+     "start": 13.83,
+     "end": 18.22,
+     "fr": "Le petit rond, c'est le sukûn : la lettre se lit sans voyelle."
+    },
+    {
+     "segment": "notion-sukun",
+     "plan": "garcon",
+     "start": 18.22,
+     "end": 19.62,
+     "ar": "كُلْ",
+     "tr": "kul"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 19.62,
+     "end": 21.15,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 21.15,
+     "end": 22.45,
+     "ar": "كِتَابٌ",
+     "tr": "kitâbun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 22.45,
+     "end": 23.65,
+     "ar": "كِتَابٌ",
+     "tr": "kitâbun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 23.65,
+     "end": 26.38,
+     "fr": "kitâbun : « un livre »."
+    }
+   ],
+   "timed": false
+  },
+  {
+   "n": 4,
+   "title": "Lettres mîm, ḥâʾ et khâʾ",
+   "letters": [
+    {
+     "ar": "م",
+     "tr": "mîm"
+    },
+    {
+     "ar": "ح",
+     "tr": "ḥâʾ"
+    },
+    {
+     "ar": "خ",
+     "tr": "khâʾ"
+    }
+   ],
+   "workshop": null,
+   "notions": [
+    {
+     "title": "La shadda",
+     "text": "La shadda double la lettre.",
+     "items": [
+      {
+       "ar": "بَكَّرَ",
+       "tr": "bakkara"
+      }
+     ]
+    }
+   ],
+   "word": {
+    "ar": "مَسْجِدٌ",
+    "tr": "masjidun",
+    "fr": "une mosquée"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 2.9,
+     "fr": "Leçon 4 : les lettres mîm, ḥâʾ et khâʾ."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 2.9,
+     "end": 4.05,
+     "ar": "م",
+     "tr": "mîm"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 4.05,
+     "end": 5.2,
+     "ar": "ح",
+     "tr": "ḥâʾ"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 5.2,
+     "end": 6.35,
+     "ar": "خ",
+     "tr": "khâʾ"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 6.35,
+     "end": 8.02,
+     "fr": "Lisons quelques mots :"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 8.02,
+     "end": 9.42,
+     "ar": "كَمْ",
+     "tr": "kam"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 9.42,
+     "end": 10.82,
+     "ar": "سُمٌّ",
+     "tr": "summun"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 10.82,
+     "end": 12.42,
+     "ar": "مَسَكَ",
+     "tr": "masaka"
+    },
+    {
+     "segment": "notion-shadda",
+     "plan": "garcon",
+     "start": 12.42,
+     "end": 14.47,
+     "fr": "La shadda double la lettre."
+    },
+    {
+     "segment": "notion-shadda",
+     "plan": "garcon",
+     "start": 14.47,
+     "end": 15.87,
+     "ar": "بَكَّرَ",
+     "tr": "bakkara"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 15.87,
+     "end": 17.4,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 17.4,
+     "end": 18.7,
+     "ar": "مَسْجِدٌ",
+     "tr": "masjidun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 18.7,
+     "end": 19.9,
+     "ar": "مَسْجِدٌ",
+     "tr": "masjidun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 19.9,
+     "end": 22.9,
+     "fr": "masjidun : « une mosquée »."
+    }
+   ],
+   "timed": false
+  },
+  {
+   "n": 5,
+   "title": "Lettres hamza, wâw et yâʾ",
+   "letters": [
+    {
+     "ar": "ء",
+     "tr": "hamza"
+    },
+    {
+     "ar": "و",
+     "tr": "wâw"
+    },
+    {
+     "ar": "ي",
+     "tr": "yâʾ"
+    }
+   ],
+   "workshop": {
+    "kind": "voyelles",
+    "title": "yâʾ",
+    "items": [
+     {
+      "ar": "يَ",
+      "tr": "ya"
+     },
+     {
+      "ar": "يِ",
+      "tr": "yi"
+     },
+     {
+      "ar": "يُ",
+      "tr": "yu"
+     }
+    ]
+   },
+   "notions": [
+    {
+     "title": "La hamza",
+     "text": "La hamza bloque le son, puis on lit la voyelle.",
+     "items": [
+      {
+       "ar": "رَأْسٌ",
+       "tr": "raʾsun"
+      }
+     ]
+    }
+   ],
+   "word": {
+    "ar": "الْبَيْتُ",
+    "tr": "al-baytu",
+    "fr": "La maison"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 2.97,
+     "fr": "Leçon 5 : les lettres hamza, wâw et yâʾ."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 2.97,
+     "end": 4.12,
+     "ar": "ء",
+     "tr": "hamza"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 4.12,
+     "end": 5.27,
+     "ar": "و",
+     "tr": "wâw"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 5.27,
+     "end": 6.42,
+     "ar": "ي",
+     "tr": "yâʾ"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 6.42,
+     "end": 8.42,
+     "fr": "Avec les voyelles courtes :"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 8.42,
+     "end": 9.82,
+     "ar": "يَ",
+     "tr": "ya"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 9.82,
+     "end": 11.22,
+     "ar": "يِ",
+     "tr": "yi"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 11.22,
+     "end": 12.82,
+     "ar": "يُ",
+     "tr": "yu"
+    },
+    {
+     "segment": "notion-hamza",
+     "plan": "garcon",
+     "start": 12.82,
+     "end": 16.2,
+     "fr": "La hamza bloque le son, puis on lit la voyelle."
+    },
+    {
+     "segment": "notion-hamza",
+     "plan": "garcon",
+     "start": 16.2,
+     "end": 17.6,
+     "ar": "رَأْسٌ",
+     "tr": "raʾsun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 17.6,
+     "end": 19.13,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 19.13,
+     "end": 20.43,
+     "ar": "الْبَيْتُ",
+     "tr": "al-baytu"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 20.43,
+     "end": 21.63,
+     "ar": "الْبَيْتُ",
+     "tr": "al-baytu"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 21.63,
+     "end": 24.5,
+     "fr": "al-baytu : « la maison »."
+    }
+   ],
+   "timed": false
+  },
+  {
+   "n": 6,
+   "title": "Lettres nûn, thâʾ, qâf et hâʾ",
+   "letters": [
+    {
+     "ar": "ن",
+     "tr": "nûn"
+    },
+    {
+     "ar": "ث",
+     "tr": "thâʾ"
+    },
+    {
+     "ar": "ق",
+     "tr": "qâf"
+    },
+    {
+     "ar": "ه",
+     "tr": "hâʾ"
+    }
+   ],
+   "workshop": {
+    "kind": "voyelles",
+    "title": "nûn",
+    "items": [
+     {
+      "ar": "نَ",
+      "tr": "na"
+     },
+     {
+      "ar": "نِ",
+      "tr": "ni"
+     },
+     {
+      "ar": "نُ",
+      "tr": "nu"
+     }
+    ]
+   },
+   "notions": [
+    {
+     "title": "L'alif maqṣûra",
+     "text": "L'alif maqṣûra, en fin de mot, se prononce comme l'alif.",
+     "items": [
+      {
+       "ar": "الْمَثْوَى",
+       "tr": "al-mathwâ"
+      }
+     ]
+    }
+   ],
+   "word": {
+    "ar": "نَخْلَةٌ",
+    "tr": "nakhlatun",
+    "fr": "Un palmier"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 3.23,
+     "fr": "Leçon 6 : les lettres nûn, thâʾ, qâf et hâʾ."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 3.23,
+     "end": 4.38,
+     "ar": "ن",
+     "tr": "nûn"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 4.38,
+     "end": 5.53,
+     "ar": "ث",
+     "tr": "thâʾ"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 5.53,
+     "end": 6.68,
+     "ar": "ق",
+     "tr": "qâf"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 6.68,
+     "end": 7.83,
+     "ar": "ه",
+     "tr": "hâʾ"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 7.83,
+     "end": 9.83,
+     "fr": "Avec les voyelles courtes :"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 9.83,
+     "end": 11.23,
+     "ar": "نَ",
+     "tr": "na"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 11.23,
+     "end": 12.63,
+     "ar": "نِ",
+     "tr": "ni"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 12.63,
+     "end": 14.23,
+     "ar": "نُ",
+     "tr": "nu"
+    },
+    {
+     "segment": "notion-alif-maqsura",
+     "plan": "garcon",
+     "start": 14.23,
+     "end": 18.22,
+     "fr": "L'alif maqṣûra, en fin de mot, se prononce comme l'alif."
+    },
+    {
+     "segment": "notion-alif-maqsura",
+     "plan": "garcon",
+     "start": 18.22,
+     "end": 19.62,
+     "ar": "الْمَثْوَى",
+     "tr": "al-mathwâ"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 19.62,
+     "end": 21.15,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 21.15,
+     "end": 22.45,
+     "ar": "نَخْلَةٌ",
+     "tr": "nakhlatun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 22.45,
+     "end": 23.65,
+     "ar": "نَخْلَةٌ",
+     "tr": "nakhlatun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 23.65,
+     "end": 26.65,
+     "fr": "nakhlatun : « un palmier »."
+    }
+   ],
+   "timed": false
+  },
+  {
+   "n": 7,
+   "title": "Lettres shîn et fâʾ, lettres solaires et lunaires",
+   "letters": [
+    {
+     "ar": "ش",
+     "tr": "shîn"
+    },
+    {
+     "ar": "ف",
+     "tr": "fâʾ"
+    }
+   ],
+   "workshop": {
+    "kind": "voyelles",
+    "title": "shîn",
+    "items": [
+     {
+      "ar": "شَ",
+      "tr": "sha"
+     },
+     {
+      "ar": "شِ",
+      "tr": "shi"
+     },
+     {
+      "ar": "شُ",
+      "tr": "shu"
+     }
+    ]
+   },
+   "notions": [
+    {
+     "title": "Les lettres solaires et lunaires",
+     "text": "Si la lettre après l'article porte une shadda, on ne prononce pas le lâm.",
+     "items": [
+      {
+       "ar": "التِّينُ",
+       "tr": "at-tînu"
+      }
+     ]
+    }
+   ],
+   "word": {
+    "ar": "شَمْسٌ",
+    "tr": "shamsun",
+    "fr": "Un soleil"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 2.57,
+     "fr": "Leçon 7 : les lettres shîn et fâʾ."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 2.57,
+     "end": 3.72,
+     "ar": "ش",
+     "tr": "shîn"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 3.72,
+     "end": 4.87,
+     "ar": "ف",
+     "tr": "fâʾ"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 4.87,
+     "end": 6.87,
+     "fr": "Avec les voyelles courtes :"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 6.87,
+     "end": 8.27,
+     "ar": "شَ",
+     "tr": "sha"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 8.27,
+     "end": 9.67,
+     "ar": "شِ",
+     "tr": "shi"
+    },
+    {
+     "segment": "voyelles",
+     "plan": "grande_soeur",
+     "start": 9.67,
+     "end": 11.27,
+     "ar": "شُ",
+     "tr": "shu"
+    },
+    {
+     "segment": "notion-solaires",
+     "plan": "garcon",
+     "start": 11.27,
+     "end": 16.38,
+     "fr": "Si la lettre après l'article porte une shadda, on ne prononce pas le lâm."
+    },
+    {
+     "segment": "notion-solaires",
+     "plan": "garcon",
+     "start": 16.38,
+     "end": 17.78,
+     "ar": "التِّينُ",
+     "tr": "at-tînu"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 17.78,
+     "end": 19.32,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 19.32,
+     "end": 20.62,
+     "ar": "شَمْسٌ",
+     "tr": "shamsun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 20.62,
+     "end": 21.82,
+     "ar": "شَمْسٌ",
+     "tr": "shamsun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 21.82,
+     "end": 24.62,
+     "fr": "shamsun : « un soleil »."
+    }
+   ],
+   "timed": false
+  },
+  {
+   "n": 8,
+   "title": "Lettres zây, ṭâʾ, ʿayn et ghayn",
+   "letters": [
+    {
+     "ar": "ز",
+     "tr": "zây"
+    },
+    {
+     "ar": "ط",
+     "tr": "ṭâʾ"
+    },
+    {
+     "ar": "ع",
+     "tr": "ʿayn"
+    },
+    {
+     "ar": "غ",
+     "tr": "ghayn"
+    }
+   ],
+   "workshop": null,
+   "notions": [
+    {
+     "title": "Le tâʾ marbûṭa à la pause",
+     "text": "La tâʾ marbûṭa : un tâʾ final en forme de rond fermé.",
+     "items": [
+      {
+       "ar": "دَعْوَةٌ",
+       "tr": "daʿwatun"
+      }
+     ]
+    }
+   ],
+   "word": {
+    "ar": "طَائِرَةٌ",
+    "tr": "ṭâʾiratun",
+    "fr": "un avion"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 3.37,
+     "fr": "Leçon 8 : les lettres zây, ṭâʾ, ʿayn et ghayn."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 3.37,
+     "end": 4.52,
+     "ar": "ز",
+     "tr": "zây"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 4.52,
+     "end": 5.67,
+     "ar": "ط",
+     "tr": "ṭâʾ"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 5.67,
+     "end": 6.82,
+     "ar": "ع",
+     "tr": "ʿayn"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 6.82,
+     "end": 7.97,
+     "ar": "غ",
+     "tr": "ghayn"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 7.97,
+     "end": 9.63,
+     "fr": "Lisons quelques mots :"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 9.63,
+     "end": 11.03,
+     "ar": "خُطْبَةٌ",
+     "tr": "khuṭbatun"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 11.03,
+     "end": 12.43,
+     "ar": "طَيْرٌ",
+     "tr": "ṭayrun"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 12.43,
+     "end": 14.03,
+     "ar": "طَيِّبٌ",
+     "tr": "ṭayyibun"
+    },
+    {
+     "segment": "notion-ta-marbuta",
+     "plan": "garcon",
+     "start": 14.03,
+     "end": 17.82,
+     "fr": "La tâʾ marbûṭa : un tâʾ final en forme de rond fermé."
+    },
+    {
+     "segment": "notion-ta-marbuta",
+     "plan": "garcon",
+     "start": 17.82,
+     "end": 19.22,
+     "ar": "دَعْوَةٌ",
+     "tr": "daʿwatun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 19.22,
+     "end": 20.75,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 20.75,
+     "end": 22.05,
+     "ar": "طَائِرَةٌ",
+     "tr": "ṭâʾiratun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 22.05,
+     "end": 23.25,
+     "ar": "طَائِرَةٌ",
+     "tr": "ṭâʾiratun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 23.25,
+     "end": 26.12,
+     "fr": "ṭâʾiratun : « un avion »."
+    }
+   ],
+   "timed": false
+  },
+  {
+   "n": 9,
+   "title": "Lettres dhâl, ṣâd, ḍâd et ẓâʾ",
+   "letters": [
+    {
+     "ar": "ذ",
+     "tr": "dhâl"
+    },
+    {
+     "ar": "ص",
+     "tr": "ṣâd"
+    },
+    {
+     "ar": "ض",
+     "tr": "ḍâd"
+    },
+    {
+     "ar": "ظ",
+     "tr": "ẓâʾ"
+    }
+   ],
+   "workshop": null,
+   "notions": [],
+   "word": {
+    "ar": "صُنْدُوقٌ",
+    "tr": "ṣundûqun",
+    "fr": "une caisse"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 3.23,
+     "fr": "Leçon 9 : les lettres dhâl, ṣâd, ḍâd et ẓâʾ."
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 3.23,
+     "end": 4.38,
+     "ar": "ذ",
+     "tr": "dhâl"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 4.38,
+     "end": 5.53,
+     "ar": "ص",
+     "tr": "ṣâd"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 5.53,
+     "end": 6.68,
+     "ar": "ض",
+     "tr": "ḍâd"
+    },
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 6.68,
+     "end": 7.83,
+     "ar": "ظ",
+     "tr": "ẓâʾ"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 7.83,
+     "end": 9.5,
+     "fr": "Lisons quelques mots :"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 9.5,
+     "end": 10.9,
+     "ar": "مَصْنُوعٌ",
+     "tr": "maṣnûʿun"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 10.9,
+     "end": 12.3,
+     "ar": "تَبَصَّرَ",
+     "tr": "tabaṣṣara"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 12.3,
+     "end": 13.9,
+     "ar": "صَوْتٌ",
+     "tr": "ṣawtun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 13.9,
+     "end": 15.43,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 15.43,
+     "end": 16.73,
+     "ar": "صُنْدُوقٌ",
+     "tr": "ṣundûqun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 16.73,
+     "end": 17.93,
+     "ar": "صُنْدُوقٌ",
+     "tr": "ṣundûqun"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 17.93,
+     "end": 20.87,
+     "fr": "ṣundûqun : « une caisse »."
+    }
+   ],
+   "timed": false
+  },
+  {
+   "n": 10,
+   "title": "Lecture",
+   "letters": [],
+   "workshop": null,
+   "notions": [],
+   "word": {
+    "ar": "السَّنَةُ",
+    "tr": "as-sanatu",
+    "fr": "l'année"
+   },
+   "cues": [
+    {
+     "segment": "intro",
+     "plan": "groupe",
+     "start": 0,
+     "end": 1.77,
+     "fr": "Leçon 10 : la lecture."
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 1.77,
+     "end": 3.43,
+     "fr": "Lisons quelques mots :"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 3.43,
+     "end": 4.83,
+     "ar": "الصَّيْفُ",
+     "tr": "aṣ-ṣayfu"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 4.83,
+     "end": 6.23,
+     "ar": "السَّيْفُ",
+     "tr": "as-sayfu"
+    },
+    {
+     "segment": "mots",
+     "plan": "grande_soeur",
+     "start": 6.23,
+     "end": 7.83,
+     "ar": "فَازَ",
+     "tr": "fâza"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 7.83,
+     "end": 9.37,
+     "fr": "Le mot de la leçon :"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 9.37,
+     "end": 10.67,
+     "ar": "السَّنَةُ",
+     "tr": "as-sanatu"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 10.67,
+     "end": 11.87,
+     "ar": "السَّنَةُ",
+     "tr": "as-sanatu"
+    },
+    {
+     "segment": "mot-repere",
+     "plan": "porte",
+     "start": 11.87,
+     "end": 14.67,
+     "fr": "as-sanatu : « l'année »."
+    }
+   ],
+   "timed": false
+  }
+ ]
+}

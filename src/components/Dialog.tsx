@@ -17,7 +17,7 @@ export function Dialog({ open, onClose, label, className = '', children }: { ope
       aria-label={label}
       onClose={onClose}
       onClick={(event) => event.target === event.currentTarget && onClose()}
-      className={`text-ivory ${className}`}
+      className={`text-ink ${className}`}
     >
       {children}
     </dialog>

@@ -4,9 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Subuluna — Chemins de savoir</title>
-    <meta name="description" content="Des cours interactifs et gratuits pour apprendre l’islam et la langue arabe : leçons, cartes mémoire et QCM." />
-    <meta name="theme-color" content="#070D1F" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Des cours interactifs et gratuits pour apprendre l’arabe et l’islam en jouant : portes à ouvrir, ateliers des voyelles, mini-jeux et étoiles." />
+    <meta name="theme-color" content="#FFF8EE" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Mode Nuit / Parents appliqué avant le premier rendu, sans flash.
+      try {
+        document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('subuluna:v1') || '{}').night === true ? 'night' : 'soleil'
+      } catch {}
+    </script>
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

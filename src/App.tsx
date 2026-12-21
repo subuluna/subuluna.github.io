@@ -1,32 +1,39 @@
 import { MotionConfig } from 'motion/react'
 import { useEffect, useState } from 'react'
 import { About } from './components/About'
-import { Featured } from './components/Featured'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
-import { Hero } from './components/Hero'
+import { Hub } from './components/Hub'
 import { Library } from './components/Library'
-import { Method } from './components/Method'
-import { Paths } from './components/Paths'
 import { Preview } from './components/Preview'
 import { Reader } from './components/Reader'
 import type { Book } from './data/catalog'
+import { useProgress } from './lib/progress'
 import { useRoute } from './lib/route'
 
 export function App() {
   const route = useRoute()
+  const { night } = useProgress()
+  useEffect(() => {
+    document.documentElement.dataset.theme = night ? 'night' : 'soleil'
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', night ? '#14161f' : '#fff8ee')
+  }, [night])
   return (
     <MotionConfig reducedMotion="user">
       <button
         type="button"
         onClick={() => document.getElementById('contenu')?.focus()}
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-gold focus:px-5 focus:py-3 focus:text-night"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-teal-deep focus:px-5 focus:py-3 focus:text-white"
       >
         Aller au contenu
       </button>
       <Header />
       <main id="contenu" tabIndex={-1} className="outline-none">
-        {route.page === 'chapter' ? <Reader slug={route.course} n={route.chapter} /> : <Home anchor={route.anchor} />}
+        {route.page === 'chapter' ? (
+          <Reader slug={route.course} n={route.chapter} section={route.section} />
+        ) : (
+          <Home anchor={route.anchor} />
+        )}
       </main>
       <Footer />
     </MotionConfig>
@@ -43,11 +50,8 @@ function Home({ anchor }: { anchor: string }) {
   }, [anchor])
   return (
     <>
-      <Hero />
-      <Featured onPreview={setPreview} />
+      <Hub onPreview={setPreview} />
       <Library onPreview={setPreview} />
-      <Method />
-      <Paths onPreview={setPreview} />
       <About />
       <Preview book={preview} onClose={() => setPreview(null)} />
     </>
