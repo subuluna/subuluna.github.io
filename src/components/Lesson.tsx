@@ -65,7 +65,7 @@ function Table({ head, rows }: { head: string[]; rows: string[][] }) {
   )
 }
 
-function BlockView({ block }: { block: Block }) {
+export function BlockView({ block }: { block: Block }) {
   switch (block.type) {
     case 'p':
       return (

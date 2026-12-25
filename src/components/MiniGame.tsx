@@ -1,7 +1,10 @@
 import { ArrowRight, Check, RotateCcw, Star, X } from 'lucide-react'
-import { useState } from 'react'
-import { allAdventures, iconOf, vowelCard, type Adventure, type WordIcon } from '../data/adventures'
-import type { Question } from '../data/courses'
+import { useEffect, useState } from 'react'
+import { moveOn, play, prepare, sfx } from '../audio/soundEngine'
+import { answerTrack, letterTrack, quizTrack, syllableTrack, wordTrack, type AudioTrack } from '../data/audioManifest'
+import { allAdventures, iconOf, type Adventure, type Letter, type WordIcon } from '../data/adventures'
+import { syllablesOf, type Syllable } from '../data/letters'
+import type { Chapter, Question } from '../data/courses'
 import { saveStars, useProgress } from '../lib/progress'
 import { chapterHref } from '../lib/route'
 import { Rich } from './Arabic'
@@ -11,6 +14,8 @@ import { funButton, ghostButton, primaryButton, Stars } from './ui'
 interface Choice {
   label: string
   icon?: WordIcon
+  /** Ce qu'on entend en choisissant cette case. */
+  sound?: AudioTrack
 }
 
 interface Round {
@@ -19,6 +24,8 @@ interface Round {
   prompt: string
   choices: Choice[]
   answer: number
+  /** Corrigé affiché aussitôt après la réponse. */
+  explain: string
 }
 
 /** Mélange stable : même chapitre, même ordre, d'une visite à l'autre. */
@@ -33,26 +40,39 @@ function shuffle<T>(items: T[], seed: number): T[] {
   return copy
 }
 
-function ask(instruction: string, prompt: string, right: Choice, wrong: Choice[], seed: number): Round {
+function ask(instruction: string, prompt: string, right: Choice, wrong: Choice[], seed: number, explain: string): Round {
   const choices = shuffle([right, ...wrong.slice(0, 2)], seed)
-  return { instruction, prompt, choices, answer: choices.indexOf(right) }
+  return { instruction, prompt, choices: choices.map((choice) => ({ ...choice, sound: choice.sound && quizTrack(choice.sound) })), answer: choices.indexOf(right), explain }
 }
 
-function adventureRounds(adventure: Adventure, quiz: Question[]): Round[] {
+const syllableChoice = (letter: Letter, syllable: Syllable): Choice => ({ label: syllable.tr, sound: syllableTrack(letter, syllable) })
+
+function adventureRounds(adventure: Adventure, content: Chapter): Round[] {
   const rounds: Round[] = []
   const seed = adventure.n
-  const items = adventure.workshop?.items ?? []
-  // 1-2. Reconnaître la voyelle (ou le mot) : trois lectures proches.
-  shuffle(items, seed)
-    .slice(0, 2)
-    .forEach((item, k) => {
-      const others = shuffle(
-        items.filter((other) => other.tr !== item.tr),
-        seed + k,
-      ).map((other) => ({ label: other.tr }))
-      const card = vowelCard(item)
-      rounds.push(ask(card ? 'Quelle voyelle entends-tu avec cette lettre ?' : 'Comment se lit ce mot ?', item.ar, { label: item.tr }, others, seed + k + 1))
-    })
+  // 1-2. Reconnaître deux syllabes du chapitre (une lettre différente si possible), ou deux mots à lire.
+  const letters = shuffle(adventure.letters, seed)
+  if (letters.length) {
+    for (let k = 0; k < 2; k++) {
+      const letter = letters[k % letters.length]!
+      const syllables = shuffle(syllablesOf(letter), seed + k * 3)
+      const item = syllables.find((syllable) => syllable.kind === (k ? 'courte' : 'longue'))!
+      // Le premier piège est toujours la même voyelle, plus courte ou plus longue.
+      const twin = syllables.find((other) => other.family === item.family && other.kind === (k ? 'longue' : 'courte'))!
+      const wrong = [twin, ...syllables.filter((other) => other !== item && other !== twin)].map((other) => syllableChoice(letter, other))
+      rounds.push(ask('Comment se lit cette syllabe ?', item.ar, syllableChoice(letter, item), wrong, seed + k + 1, `${item.ar} se lit « ${item.tr} » : ${item.look}, ${item.beats === 2 ? 'deux temps' : 'un temps'}.`))
+    }
+  } else {
+    shuffle(adventure.reading, seed)
+      .slice(0, 2)
+      .forEach((item, k) => {
+        const others = shuffle(
+          adventure.reading.filter((other) => other.tr !== item.tr),
+          seed + k,
+        ).map((other) => ({ label: other.tr, sound: wordTrack(other) }))
+        rounds.push(ask('Comment se lit ce mot ?', item.ar, { label: item.tr, sound: wordTrack(item) }, others, seed + k + 1, `${item.ar} se lit « ${item.tr} ».`))
+      })
+  }
   // 3. Associer le mot magique à son image.
   const icon = iconOf(adventure.word.fr)
   if (icon) {
@@ -61,9 +81,13 @@ function adventureRounds(adventure: Adventure, quiz: Question[]): Round[] {
       ask(
         'Quelle image va avec le mot magique ?',
         adventure.word.ar,
-        { label: adventure.word.fr, icon },
-        shuffle(others, seed).map((other) => ({ label: allAdventures.find((door) => iconOf(door.word.fr) === other)!.word.fr, icon: other })),
+        { label: adventure.word.fr, icon, sound: wordTrack(adventure.word) },
+        shuffle(others, seed).map((other) => {
+          const { word } = allAdventures.find((door) => iconOf(door.word.fr) === other)!
+          return { label: word.fr, icon: other, sound: wordTrack(word) }
+        }),
         seed + 7,
+        `${adventure.word.ar} se lit « ${adventure.word.tr} » : ${adventure.word.fr}.`,
       ),
     )
   }
@@ -71,12 +95,21 @@ function adventureRounds(adventure: Adventure, quiz: Question[]): Round[] {
   const letter = adventure.letters[0]
   if (letter) {
     const names = allAdventures.flatMap((door) => door.letters).filter((other) => other.tr !== letter.tr)
-    rounds.push(ask('Comment s’appelle cette lettre ?', letter.ar, { label: letter.tr }, shuffle(names, seed + 3).map((other) => ({ label: other.tr })), seed + 5))
+    rounds.push(ask('Comment s’appelle cette lettre ?', letter.ar, { label: letter.tr, sound: letterTrack(letter) }, shuffle(names, seed + 3).map((other) => ({ label: other.tr, sound: letterTrack(other) })), seed + 5, `${letter.ar} s’appelle ${letter.tr}.`))
   }
-  // 5. Une question du QCM validé du chapitre.
-  const extra = quiz.find((question) => question.kind === 'lecture') ?? quiz[0]
-  if (extra) rounds.push(fromQuiz(extra, seed + 11))
-  return rounds.slice(0, 5)
+  // 5. Révision : une syllabe d'une porte déjà passée, pour ne pas oublier.
+  const before = allAdventures.filter((door) => door.n < adventure.n).flatMap((door) => door.letters)
+  const old = shuffle(before, seed * 5)[0]
+  if (old) {
+    const item = shuffle(syllablesOf(old), seed)[0]!
+    const others = shuffle(before.filter((other) => other !== old), seed + 9).map((other) => syllableChoice(other, syllablesOf(other).find((syllable) => syllable.file === item.file)!))
+    const wrong = others.length ? others : syllablesOf(old).filter((other) => other !== item).map((other) => syllableChoice(old, other))
+    rounds.push(ask('Tu t’en souviens ? Comment se lit cette syllabe ?', item.ar, syllableChoice(old, item), wrong, seed + 13, `${item.ar} se lit « ${item.tr} » : c’est ${old.tr}.`))
+  }
+  // 6. Une question du QCM validé du chapitre.
+  const extra = content.quiz.find((question) => question.kind === 'lecture') ?? content.quiz[0]
+  if (extra) rounds.push(fromQuiz(extra, seed + 11, content))
+  return rounds
 }
 
 const QUIZ_INSTRUCTIONS: Record<Question['kind'], string> = {
@@ -85,26 +118,33 @@ const QUIZ_INSTRUCTIONS: Record<Question['kind'], string> = {
   lecture: 'Quel mot arabe se lit ainsi ?',
 }
 
-function fromQuiz(question: Question, seed: number): Round {
-  const right = question.choices[question.answer]!
-  const wrong = question.choices.filter((_, i) => i !== question.answer).map((label) => ({ label }))
-  return ask(QUIZ_INSTRUCTIONS[question.kind], question.prompt, { label: right }, shuffle(wrong, seed), seed + 1)
+function fromQuiz(question: Question, seed: number, content: Chapter): Round {
+  const choices = question.choices.map((label, i): Choice => ({ label, sound: answerTrack(content, question, i) }))
+  const right = choices[question.answer]!
+  const wrong = choices.filter((choice) => choice !== right)
+  return ask(QUIZ_INSTRUCTIONS[question.kind], question.prompt, right, shuffle(wrong, seed), seed + 1, `${question.prompt} : ${right.label}`)
 }
 
 const starsFor = (score: number, total: number) => (score >= total ? 3 : score >= total - 1 ? 2 : score >= Math.ceil(total / 2) ? 1 : 0)
 
-/** Mini-jeu de fin de chapitre : 3 à 5 questions rapides pour gagner des étoiles. */
-export function MiniGame({ course, chapter, adventure, quiz, next }: { course: string; chapter: number; adventure?: Adventure; quiz: Question[]; next?: number }) {
-  const [rounds] = useState(() => (adventure ? adventureRounds(adventure, quiz) : shuffle(quiz, chapter).slice(0, 4).map((question, i) => fromQuiz(question, chapter + i))))
+/** Mini-jeu de fin de chapitre : 3 à 6 questions rapides pour gagner des étoiles. */
+export function MiniGame({ course, chapter, adventure, content, next }: { course: string; chapter: number; adventure?: Adventure; content: Chapter; next?: number }) {
+  const [all] = useState(() => (adventure ? adventureRounds(adventure, content) : shuffle(content.quiz, chapter).slice(0, 4).map((question, i) => fromQuiz(question, chapter + i, content))))
+  /** Questions de la partie : toutes, ou seulement celles à refaire. */
+  const [rounds, setRounds] = useState(all)
+  const [missed, setMissed] = useState<Round[]>([])
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<number | null>(null)
   const [score, setScore] = useState(0)
   const [game, setGame] = useState(0)
   const best = useProgress().stars[`${course}/${chapter}`] ?? 0
-  if (rounds.length < 3) return null
   const round = rounds[index]
+  useEffect(() => prepare(round?.choices.map((choice) => choice.sound) ?? []), [round])
+  if (all.length < 3) return null
 
-  const restart = () => {
+  const restart = (next = all) => {
+    setRounds(next)
+    setMissed([])
     setIndex(0)
     setPicked(null)
     setScore(0)
@@ -115,7 +155,7 @@ export function MiniGame({ course, chapter, adventure, quiz, next }: { course: s
     <section id="jeu" tabIndex={-1} aria-labelledby="jeu-titre" className="scroll-mt-28 outline-none">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="font-display text-sm font-semibold tracking-wide text-mango uppercase">Mini-jeu</p>
+          <p className="kicker">Étape 4 · Mini-exercice</p>
           <h2 id="jeu-titre" className="text-3xl font-semibold md:text-4xl">
             Gagne tes étoiles !
           </h2>
@@ -152,11 +192,16 @@ export function MiniGame({ course, chapter, adventure, quiz, next }: { course: s
                 <button
                   key={i}
                   type="button"
-                  aria-disabled={picked !== null}
+                  aria-disabled={picked !== null && !choice.sound}
                   onClick={() => {
+                    // Choisir une case, c'est l'entendre aussitôt ; la réponse donnée, on peut toucher chaque case pour comparer.
+                    const right = picked === null && i === round.answer
+                    if (choice.sound) void play(choice.sound, { quiet: picked === null, finale: right ? 'success' : undefined })
+                    else if (right) sfx('success')
                     if (picked !== null) return
                     setPicked(i)
-                    if (i === round.answer) setScore(score + 1)
+                    if (right) setScore(score + 1)
+                    else setMissed([...missed, round])
                   }}
                   aria-label={choice.icon ? choice.label : undefined}
                   className={`relative flex min-h-20 flex-col items-center justify-center gap-1 rounded-3xl border-4 bg-card px-4 py-3 font-display text-xl font-semibold transition ${state}`}
@@ -171,13 +216,20 @@ export function MiniGame({ course, chapter, adventure, quiz, next }: { course: s
           <div className="mt-6 flex min-h-12 flex-wrap items-center justify-between gap-3">
             <p role="status" className="font-display text-lg font-semibold">
               {picked !== null && (picked === round.answer ? '🎉 Bravo !' : 'Presque ! La bonne réponse est en vert.')}
+              {picked !== null && (
+                <span className="block text-base font-medium text-muted">
+                  <Rich alwaysVowelled>{round.explain}</Rich>
+                </span>
+              )}
             </p>
             {picked !== null && (
               <button
                 type="button"
                 className={primaryButton}
                 onClick={() => {
-                  if (index + 1 === rounds.length) saveStars(course, chapter, starsFor(score, rounds.length))
+                  moveOn()
+                  // Refaire ses erreurs entraîne, mais seule la partie complète donne des étoiles.
+                  if (index + 1 === rounds.length && rounds === all) saveStars(course, chapter, starsFor(score, rounds.length))
                   setIndex(index + 1)
                   setPicked(null)
                 }}
@@ -189,20 +241,24 @@ export function MiniGame({ course, chapter, adventure, quiz, next }: { course: s
           </div>
         </div>
       ) : (
-        <Result score={score} total={rounds.length} onRestart={restart} course={course} next={next} adventure={adventure !== undefined} />
+        <Result score={score} total={rounds.length} missed={missed.length} full={rounds === all} onRestart={() => restart()} onRedo={() => restart(missed)} course={course} next={next} adventure={adventure !== undefined} theme={chapter} />
       )}
     </section>
   )
 }
 
-function Result({ score, total, onRestart, course, next, adventure }: { score: number; total: number; onRestart: () => void; course: string; next?: number; adventure: boolean }) {
-  const stars = starsFor(score, total)
+function Result({ score, total, missed, full, onRestart, onRedo, course, next, adventure, theme }: { score: number; total: number; missed: number; full: boolean; onRestart: () => void; onRedo: () => void; course: string; next?: number; adventure: boolean; theme: number }) {
+  const stars = full ? starsFor(score, total) : 0
   const open = stars >= 2
+  // Étoiles gagnées : petit arpège, une fois à l'affichage du résultat.
+  useEffect(() => {
+    if (stars > 0) sfx('reward')
+  }, [stars])
   return (
     <div className="card mt-6 grid overflow-hidden p-0 md:grid-cols-2" role="status">
-      <Scene plan="porte" open={open} className="aspect-[16/10] md:aspect-auto md:min-h-72" />
+      <Scene theme={theme} plan="porte" open={open} className="aspect-[16/10] md:aspect-auto md:min-h-72" />
       <div className="flex flex-col items-center justify-center p-8 text-center">
-        <div className="flex gap-2">
+        <div className={`flex gap-2 ${full ? '' : 'hidden'}`}>
           {[0, 1, 2].map((i) => (
             <Star key={i} size={52} aria-hidden className={`pop ${i < stars ? 'fill-sun text-sun' : 'text-line'}`} style={{ animationDelay: `${i * 180}ms` }} />
           ))}
@@ -211,9 +267,14 @@ function Result({ score, total, onRestart, course, next, adventure }: { score: n
           {score} / {total}
         </p>
         <p className="mt-1 text-lg font-semibold text-muted">
-          {stars === 3 ? 'Parfait ! La porte est grande ouverte.' : open ? (adventure ? 'Bravo, la porte s’ouvre !' : 'Bravo, chapitre réussi !') : 'Encore un petit effort : rejoue pour ouvrir la porte.'}
+          {!full ? (missed ? 'Encore un essai sur celles qui restent.' : 'Tes erreurs sont corrigées. Rejoue pour gagner tes étoiles !') : stars === 3 ? 'Parfait ! La porte est grande ouverte.' : open ? (adventure ? 'Bravo, la porte s’ouvre !' : 'Bravo, chapitre réussi !') : 'Encore un petit effort : rejoue pour ouvrir la porte.'}
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
+          {missed > 0 && (
+            <button type="button" onClick={onRedo} className={primaryButton}>
+              Refaire mes erreurs ({missed})
+            </button>
+          )}
           <button type="button" onClick={onRestart} className={ghostButton}>
             <RotateCcw size={18} aria-hidden />
             Rejouer

@@ -6,9 +6,14 @@
   "scripts": {
     "dev": "vite",
     "lessons": "node scripts/build-lessons.mjs",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && npm run doors && npm run audio && vite build",
     "preview": "vite preview",
-    "adventures": "node scripts/build-adventures.mjs"
+    "adventures": "node scripts/build-adventures.mjs",
+    "doors": "node scripts/check-doors.mjs",
+    "audio": "node scripts/audio-check.mjs",
+    "voices": "node scripts/voices.mjs",
+    "voices:test": "node scripts/voices-test.mjs",
+    "listen": "node scripts/listen.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fredoka": "^5.3.1",

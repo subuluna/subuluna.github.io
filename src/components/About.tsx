@@ -1,33 +1,39 @@
-import { BookOpenText, HeartHandshake, Moon, ShieldCheck } from 'lucide-react'
+import { Moon } from 'lucide-react'
+import { Fragment, type ReactNode } from 'react'
+import voices from 'virtual:audio-voices'
 import { NightToggle } from './Header'
+import { Timeline } from './Story'
 import { Reveal, SectionHeading } from './ui'
 
-const pillars = [
-  { icon: ShieldCheck, title: 'Des contenus vérifiés', text: 'Chaque cours vient d’un manuel validé. Les passages douteux ou sans source sont retirés avant la mise en ligne.' },
-  { icon: BookOpenText, title: 'La leçon complète, à côté du jeu', text: 'Sous chaque porte, le « Coin des parents » garde la leçon détaillée, le vocabulaire, le QCM et les cartes mémoire.' },
-  { icon: HeartHandshake, title: 'Gratuit, sans compte ni publicité', text: 'Les étoiles et la progression restent dans ce navigateur : rien n’est envoyé.' },
-]
+/** Les voix de synthèse se présentent comme telles ; les voix humaines sont créditées. */
+const credits = voices.filter((voice) => voice.name)
+
+/** Ce que permet chaque licence libre, expliqué en français. */
+const TERMS: Record<string, string | undefined> = {
+  'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/deed.fr',
+  'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/deed.fr',
+}
+
+/** Un lien vers l'extérieur quand l'adresse est connue, sinon le texte seul. */
+function Linked({ href, children }: { href?: string; children: ReactNode }) {
+  if (!href) return children
+  return (
+    <a href={href} target="_blank" rel="noreferrer" className="underline underline-offset-2">
+      {children}
+    </a>
+  )
+}
 
 export function About() {
   return (
     <section id="parents" className="shell py-16 md:py-24">
-      <SectionHeading kicker="Espace parents" title="Subuluna, « nos chemins »">
-        Des cours gratuits pour apprendre la langue arabe et la religion islamique, en jouant et à son rythme.
+      <SectionHeading kicker="Espace parents · À propos" title="La démarche" accent="Subuluna">
+        « Subuluna » veut dire « nos chemins ». Des cours gratuits, sans compte ni publicité : la progression reste dans ce navigateur.
       </SectionHeading>
-      <div className="grid gap-5 md:grid-cols-3">
-        {pillars.map(({ icon: Icon, title, text }, i) => (
-          <Reveal key={title} delay={i * 0.08} className="h-full">
-            <article className="card flex h-full flex-col p-6">
-              <span className="grid size-12 place-items-center rounded-2xl bg-teal/15 text-teal-deep night:text-teal">
-                <Icon aria-hidden />
-              </span>
-              <h3 className="mt-4 text-2xl font-semibold">{title}</h3>
-              <p className="mt-2 leading-relaxed text-muted">{text}</p>
-            </article>
-          </Reveal>
-        ))}
-      </div>
-      <Reveal className="card mt-5 flex flex-wrap items-center justify-between gap-4 p-6">
+      <Reveal>
+        <Timeline />
+      </Reveal>
+      <Reveal className="card mt-12 flex flex-wrap items-center justify-between gap-4 p-6">
         <p className="flex items-center gap-3 font-semibold">
           <Moon aria-hidden className="text-teal-deep night:text-teal" />
           Le Mode Nuit / Parents adoucit les couleurs pour une lecture plus calme.
@@ -36,6 +42,24 @@ export function About() {
       </Reveal>
       <p className="mt-6 text-sm leading-relaxed text-muted">
         « Validé » désigne une validation éditoriale par le responsable du projet. Elle ne remplace ni la relecture d’un spécialiste, ni l’accompagnement d’un enseignant.
+      </p>
+      <p className="mt-3 text-sm leading-relaxed text-muted">
+        {credits.length > 0 && 'Voix arabes : '}
+        {credits.map((voice, i) => (
+          <Fragment key={voice.name}>
+            {i > 0 && ' ; '}
+            <Linked href={voice.link}>{voice.name}</Linked>
+            {voice.kind === 'synthèse' ? (
+              ' (voix de synthèse)'
+            ) : (
+              <>
+                , <Linked href={TERMS[voice.licence ?? '']}>{voice.licence}</Linked>
+              </>
+            )}
+          </Fragment>
+        ))}
+        {credits.length > 0 && '. '}
+        Un son arabe sans enregistrement est lu par la voix du navigateur, signalée « Voix de secours ».
       </p>
     </section>
   )

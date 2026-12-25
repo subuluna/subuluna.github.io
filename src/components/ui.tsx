@@ -4,7 +4,7 @@ import type { ReactNode } from 'react'
 import type { Book } from '../data/catalog'
 import { courseOf } from '../data/courses'
 import { progressOf, useProgress } from '../lib/progress'
-import { chapterHref } from '../lib/route'
+import { chapterHref, courseHref } from '../lib/route'
 
 const button =
   'inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 font-display text-base font-semibold transition-[transform,background-color,box-shadow] duration-200 active:scale-95'
@@ -26,11 +26,14 @@ export function Reveal({ children, className, delay = 0 }: { children: ReactNode
   )
 }
 
-export function SectionHeading({ title, kicker, children }: { title: string; kicker?: string; children?: ReactNode }) {
+export function SectionHeading({ title, accent, kicker, center = false, children }: { title: string; /** Fin du titre, en couleur. */ accent?: string; kicker?: string; center?: boolean; children?: ReactNode }) {
   return (
-    <Reveal className="mb-8 max-w-2xl md:mb-12">
-      {kicker && <p className="font-display text-sm font-semibold tracking-wide text-mango uppercase">{kicker}</p>}
-      <h2 className="mt-1 text-4xl leading-tight font-semibold md:text-5xl">{title}</h2>
+    <Reveal className={`mb-10 max-w-2xl md:mb-14 ${center ? 'mx-auto text-center' : ''}`}>
+      {kicker && <p className="kicker">{kicker}</p>}
+      <h2 className="mt-1 text-4xl leading-tight font-semibold md:text-5xl">
+        {title}
+        {accent && <span className="text-teal-deep night:text-teal"> {accent}</span>}
+      </h2>
       {children && <p className="mt-3 text-lg leading-relaxed text-muted">{children}</p>}
     </Reveal>
   )
@@ -106,6 +109,17 @@ export function StartButton({ book, className = '' }: { book: Book; className?: 
     <a href={chapterHref(course.slug, resume)} className={`${primaryButton} ${className}`} aria-label={`${label} « ${book.title} », chapitre ${resume}`}>
       {label}
       <ArrowRight size={18} aria-hidden />
+    </a>
+  )
+}
+
+/** Lien vers la page du cours, à côté du bouton de reprise. */
+export function CourseLink({ book, className = '' }: { book: Book; className?: string }) {
+  const course = courseOf(book)
+  if (!course) return null
+  return (
+    <a href={courseHref(course.slug)} aria-label={`Sommaire de « ${book.title} »`} className={`${ghostButton} ${className}`}>
+      Voir le sommaire
     </a>
   )
 }

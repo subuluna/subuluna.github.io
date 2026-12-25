@@ -2,11 +2,29 @@
  * Les « portes » jouables de « Lire l'arabe », générées par `npm run adventures`
  * à partir des fiches leçon validées du dépôt Subuluna.
  */
+import type { VowelFamily } from './letters'
 import data from './adventures/lire-l-arabe.json'
 
 export interface Glyph {
   ar: string
   tr: string
+}
+
+export type FormPlace = 'isolee' | 'debut' | 'milieu' | 'fin'
+
+/** Un mot validé du manuel ; `fr` seulement si le cours le traduit. */
+export interface Word extends Glyph {
+  fr?: string
+}
+
+export interface Letter extends Glyph {
+  /** Son de la consonne, en translittération (`b`, `th`, `ʿ`…). */
+  sound: string
+  /** Écriture selon la place dans le mot, avec un mot validé quand il existe. */
+  forms: { place: FormPlace; ar: string; word?: Glyph }[]
+  words: Word[]
+  /** Syllabes présentes telles quelles dans la source validée : le contrôle des portes les compare aux nôtres. */
+  validated: Glyph[]
 }
 
 export interface Cue {
@@ -22,8 +40,9 @@ export interface Cue {
 export interface Adventure {
   n: number
   title: string
-  letters: Glyph[]
-  workshop: { kind: 'voyelles' | 'mots'; title: string; items: Glyph[] } | null
+  letters: Letter[]
+  /** Mots de l'atelier d'une porte sans lettre nouvelle (la grande lecture) ; vide ailleurs. */
+  reading: Word[]
   notions: { title: string; text: string; items: Glyph[] }[]
   word: { ar: string; tr: string; fr: string }
   cues: Cue[]
@@ -38,6 +57,9 @@ export const adventureOf = (course: string, n: number): Adventure | undefined =>
 
 export const allAdventures = adventures
 
+/** « lettres » : atelier complet, lettre par lettre ; « lecture » : la porte n'apporte pas de lettre, on lit des mots. */
+export const workshopKind = (adventure: Adventure): 'lettres' | 'lecture' => (adventure.letters.length ? 'lettres' : 'lecture')
+
 const list = (names: string[]) => (names.length > 1 ? `${names.slice(0, -1).join(', ')} et ${names.at(-1)}` : (names[0] ?? ''))
 
 /** « La lettre bâʾ », « Les lettres tâʾ, dâl et râʾ », ou « Grande lecture ». */
@@ -47,38 +69,7 @@ export function doorName(adventure: Adventure): string {
   return names.length === 1 ? `La lettre ${names[0]}` : `Les lettres ${list(names)}`
 }
 
-// ---------- Fiches des voyelles ----------
-
-export type VowelFamily = 'fatha' | 'kasra' | 'damma'
-
-export interface VowelCard {
-  family: VowelFamily
-  kind: 'courte' | 'longue' | 'tanwin'
-  /** Nom du signe, en translittération. */
-  sign: string
-  /** Où le trouver, dit simplement. */
-  look: string
-  /** Le son produit, en translittération. */
-  sound: string
-}
-
-const FAMILIES: Record<VowelFamily, { short: string; tanwin: string; long: string; shortLook: string; tanwinLook: string; longLook: string }> = {
-  fatha: { short: 'fatḥa', tanwin: 'fatḥatân', long: 'fatḥa + alif', shortLook: 'un petit trait au-dessus', tanwinLook: 'deux petits traits au-dessus', longLook: 'un trait au-dessus, puis un alif ا' },
-  kasra: { short: 'kasra', tanwin: 'kasratân', long: 'kasra + yâʾ', shortLook: 'un petit trait en dessous', tanwinLook: 'deux petits traits en dessous', longLook: 'un trait en dessous, puis un yâʾ ي' },
-  damma: { short: 'ḍamma', tanwin: 'ḍammatân', long: 'ḍamma + wâw', shortLook: 'une petite boucle au-dessus', tanwinLook: 'une double boucle au-dessus', longLook: 'une boucle au-dessus, puis un wâw و' },
-}
-
-/** Fiche d'une syllabe de l'atelier (بَ, بِي, بٌ…), ou `undefined` si ce n'est pas une voyelle simple. */
-export function vowelCard(glyph: Glyph): VowelCard | undefined {
-  const marks = [...glyph.ar]
-  const has = (mark: string) => marks.includes(mark)
-  const family: VowelFamily | undefined = has('\u064E') || has('\u064B') ? 'fatha' : has('\u0650') || has('\u064D') ? 'kasra' : has('\u064F') || has('\u064C') ? 'damma' : undefined
-  if (!family) return undefined
-  const f = FAMILIES[family]
-  if (has('\u064B') || has('\u064D') || has('\u064C')) return { family, kind: 'tanwin', sign: f.tanwin, look: f.tanwinLook, sound: glyph.tr }
-  if (marks.length > 2) return { family, kind: 'longue', sign: f.long, look: f.longLook, sound: glyph.tr }
-  return { family, kind: 'courte', sign: f.short, look: f.shortLook, sound: glyph.tr }
-}
+// ---------- Couleurs des voyelles ----------
 
 export const familyColor: Record<VowelFamily, string> = {
   fatha: 'var(--teal)',

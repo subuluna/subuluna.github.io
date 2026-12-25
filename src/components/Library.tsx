@@ -5,35 +5,37 @@ import { books, themeOf, themes, type Book, type ThemeId } from '../data/catalog
 import { courseOf, stats } from '../data/courses'
 import { normalize, plural } from '../lib/text'
 import { BookCover } from './BookCover'
-import { Chip, CourseProgress, ghostButton, SectionHeading, StartButton, StatusBadge } from './ui'
+import { Chip, CourseLink, CourseProgress, ghostButton, SectionHeading, StartButton, StatusBadge } from './ui'
 
-type Status = 'tous' | 'disponibles' | 'relecture'
+type Status = 'disponibles' | 'preparation' | 'tous'
 
 const PAGE = 12
 const statuses: [Status, string][] = [
-  ['tous', 'Tous'],
   ['disponibles', 'Disponibles'],
-  ['relecture', 'En relecture'],
+  ['preparation', 'En préparation'],
+  ['tous', 'Tous'],
 ]
+const hasStatus = (book: Book, status: Status) => status === 'tous' || (courseOf(book) !== undefined) === (status === 'disponibles')
+const countLabel = (count: number, status: Status) =>
+  status === 'disponibles' ? plural(count, 'cours disponible') : status === 'preparation' ? `${count} cours en préparation` : plural(count, 'manuel')
 const searchIndex = new Map(
   books.map((book) => [book.id, normalize([book.title, book.subtitle, themeOf(book).label, book.audience, book.description, ...(courseOf(book)?.chapters.map((chapter) => chapter.title) ?? [])].join(' '))]),
 )
 
 export function Library({ onPreview }: { onPreview: (book: Book) => void }) {
   const [theme, setTheme] = useState<ThemeId | 'tous'>('tous')
-  const [status, setStatus] = useState<Status>('tous')
+  // On arrive sur ce qui se joue ; les autres manuels restent à un lien de là.
+  const [status, setStatus] = useState<Status>('disponibles')
   const [query, setQuery] = useState('')
   const [limit, setLimit] = useState(PAGE)
 
-  const results = useMemo(() => {
+  const matches = useMemo(() => {
     const words = normalize(query).split(/\s+/).filter(Boolean)
-    return books.filter(
-      (book) =>
-        (theme === 'tous' || book.theme === theme) &&
-        (status === 'tous' || (courseOf(book) !== undefined) === (status === 'disponibles')) &&
-        words.every((word) => searchIndex.get(book.id)!.includes(word)),
-    )
-  }, [theme, status, query])
+    return books.filter((book) => (theme === 'tous' || book.theme === theme) && words.every((word) => searchIndex.get(book.id)!.includes(word)))
+  }, [theme, query])
+  const results = matches.filter((book) => hasStatus(book, status))
+  /** Manuels en préparation qui répondent à la même recherche. */
+  const upcoming = matches.filter((book) => hasStatus(book, 'preparation')).length
 
   const filter = (apply: () => void) => {
     apply()
@@ -42,14 +44,14 @@ export function Library({ onPreview }: { onPreview: (book: Book) => void }) {
   const reset = () =>
     filter(() => {
       setTheme('tous')
-      setStatus('tous')
+      setStatus('disponibles')
       setQuery('')
     })
 
   return (
     <section id="bibliotheque" className="border-y-2 border-line bg-sand/60 py-20 md:py-28">
       <div className="shell">
-        <SectionHeading title="La bibliothèque">
+        <SectionHeading kicker="Cours et manuels" title="Explorer" accent="la bibliothèque">
           {stats.books} manuels en {stats.themes} thèmes. Chacun devient un cours interactif dès qu’il est validé.
         </SectionHeading>
 
@@ -74,7 +76,7 @@ export function Library({ onPreview }: { onPreview: (book: Book) => void }) {
               ))}
             </div>
           </div>
-          <div role="group" aria-label="Filtrer par thème" className="-mx-5 flex gap-2 overflow-x-auto px-5 py-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0">
+          <div role="group" aria-label="Filtrer par thème" className="-mx-4 flex gap-2 overflow-x-auto px-4 py-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0">
             <Chip active={theme === 'tous'} onClick={() => filter(() => setTheme('tous'))}>
               Tous
             </Chip>
@@ -84,14 +86,23 @@ export function Library({ onPreview }: { onPreview: (book: Book) => void }) {
               </Chip>
             ))}
           </div>
-          <p role="status" className="text-sm text-muted">
-            {results.length ? plural(results.length, 'manuel') : 'Aucun manuel'}
-          </p>
+          <div className="flex flex-wrap items-center gap-x-4 text-sm text-muted">
+            <p role="status">{countLabel(results.length, status)}</p>
+            {(status !== 'disponibles' || upcoming > 0) && (
+              <button
+                type="button"
+                onClick={() => filter(() => setStatus(status === 'disponibles' ? 'preparation' : 'disponibles'))}
+                className="min-h-11 underline underline-offset-4 hover:text-ink"
+              >
+                {status === 'disponibles' ? `Voir les cours en préparation (${upcoming})` : 'Revenir aux cours disponibles'}
+              </button>
+            )}
+          </div>
         </div>
 
         {results.length === 0 && (
           <div className="card rounded-3xl p-10 text-center">
-            <p className="text-2xl">Aucun manuel ne correspond à ces critères.</p>
+            <p className="text-2xl">{status === 'disponibles' ? 'Aucun cours disponible ne correspond pour l’instant.' : 'Aucun manuel ne correspond à ces critères.'}</p>
             <button type="button" onClick={reset} className={`${ghostButton} mt-6`}>
               Effacer les filtres
             </button>
@@ -144,6 +155,7 @@ function BookCard({ book, onPreview }: { book: Book; onPreview: (book: Book) => 
       </p>
       <CourseProgress book={book} className="mb-5" />
       <StartButton book={book} className="relative z-10 mt-auto w-full" />
+      <CourseLink book={book} className="relative z-10 mt-3 w-full" />
     </article>
   )
 }

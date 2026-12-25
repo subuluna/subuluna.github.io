@@ -6,9 +6,13 @@ dist/
 *.log
 .env
 .env.*
+!.env.example
 .vscode/
 .idea/
 .claude/
+
+# Essais de voix (npm run voices -- --out essai) : jamais publiés
+/essai/
 
 # Jamais de données de travail du dépôt Subuluna ici
 transcriptions/

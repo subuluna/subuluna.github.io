@@ -7,51 +7,106 @@
    "letters": [
     {
      "ar": "ب",
-     "tr": "bâʾ"
+     "tr": "bâʾ",
+     "sound": "b",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ب"
+      },
+      {
+       "place": "debut",
+       "ar": "ب‍",
+       "word": {
+        "ar": "بَابٌ",
+        "tr": "bâbun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ب‍",
+       "word": {
+        "ar": "بَابَا",
+        "tr": "bâbâ"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ب",
+       "word": {
+        "ar": "بِيبٌ",
+        "tr": "bîbun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "بَابٌ",
+       "tr": "bâbun",
+       "fr": "une porte"
+      },
+      {
+       "ar": "بِيبٌ",
+       "tr": "bîbun"
+      },
+      {
+       "ar": "بُوبٌ",
+       "tr": "bûbun"
+      },
+      {
+       "ar": "بَابَا",
+       "tr": "bâbâ"
+      },
+      {
+       "ar": "بَابِي",
+       "tr": "bâbî"
+      },
+      {
+       "ar": "بُوبِي",
+       "tr": "bûbî"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "بَ",
+       "tr": "ba"
+      },
+      {
+       "ar": "بِ",
+       "tr": "bi"
+      },
+      {
+       "ar": "بُ",
+       "tr": "bu"
+      },
+      {
+       "ar": "بَا",
+       "tr": "bâ"
+      },
+      {
+       "ar": "بِي",
+       "tr": "bî"
+      },
+      {
+       "ar": "بُو",
+       "tr": "bû"
+      },
+      {
+       "ar": "بً",
+       "tr": "ban"
+      },
+      {
+       "ar": "بٍ",
+       "tr": "bin"
+      },
+      {
+       "ar": "بٌ",
+       "tr": "bun"
+      }
+     ]
     }
    ],
-   "workshop": {
-    "kind": "voyelles",
-    "title": "bâʾ",
-    "items": [
-     {
-      "ar": "بَ",
-      "tr": "ba"
-     },
-     {
-      "ar": "بِ",
-      "tr": "bi"
-     },
-     {
-      "ar": "بُ",
-      "tr": "bu"
-     },
-     {
-      "ar": "بَا",
-      "tr": "bâ"
-     },
-     {
-      "ar": "بِي",
-      "tr": "bî"
-     },
-     {
-      "ar": "بُو",
-      "tr": "bû"
-     },
-     {
-      "ar": "بً",
-      "tr": "ban"
-     },
-     {
-      "ar": "بٍ",
-      "tr": "bin"
-     },
-     {
-      "ar": "بٌ",
-      "tr": "bun"
-     }
-    ]
-   },
+   "reading": [],
    "notions": [],
    "word": {
     "ar": "بَابٌ",
@@ -62,139 +117,139 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0.35,
-     "end": 2.09,
+     "start": 0.39,
+     "end": 4.75,
      "fr": "Leçon 1 : la lettre bâʾ."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 2.09,
-     "end": 3.24,
+     "start": 5.58,
+     "end": 6.8,
      "ar": "ب",
      "tr": "bâʾ"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 3.74,
-     "end": 5.24,
+     "start": 7.63,
+     "end": 9.28,
      "fr": "Avec les voyelles courtes :"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 5.24,
-     "end": 6.11,
+     "start": 10.11,
+     "end": 10.73,
      "ar": "بَ",
      "tr": "ba"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 6.11,
-     "end": 6.85,
+     "start": 11.56,
+     "end": 12.07,
      "ar": "بِ",
      "tr": "bi"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 6.85,
-     "end": 7.82,
+     "start": 12.9,
+     "end": 13.3,
      "ar": "بُ",
      "tr": "bu"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 7.82,
-     "end": 9.25,
+     "start": 14.13,
+     "end": 15.69,
      "fr": "Avec les voyelles longues :"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 9.25,
-     "end": 10.18,
+     "start": 16.52,
+     "end": 17.53,
      "ar": "بَا",
      "tr": "bâ"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 10.18,
-     "end": 11.04,
+     "start": 18.36,
+     "end": 19.22,
      "ar": "بِي",
      "tr": "bî"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 11.04,
-     "end": 12.15,
+     "start": 20.05,
+     "end": 21.02,
      "ar": "بُو",
      "tr": "bû"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 12.15,
-     "end": 13.34,
+     "start": 21.85,
+     "end": 23.35,
      "fr": "Avec le tanwîn :"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 13.34,
-     "end": 14.32,
+     "start": 24.18,
+     "end": 24.77,
      "ar": "بً",
      "tr": "ban"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 14.32,
-     "end": 15.05,
+     "start": 25.6,
+     "end": 26.2,
      "ar": "بٍ",
      "tr": "bin"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 15.05,
-     "end": 16.2,
+     "start": 27.03,
+     "end": 27.65,
      "ar": "بٌ",
      "tr": "bun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 16.7,
-     "end": 17.88,
+     "start": 28.48,
+     "end": 29.68,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 17.88,
-     "end": 19.06,
+     "start": 30.51,
+     "end": 31.6,
      "ar": "بَابٌ",
      "tr": "bâbun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 19.06,
-     "end": 20.14,
+     "start": 32.43,
+     "end": 33.73,
      "ar": "بَابٌ",
      "tr": "bâbun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 20.14,
-     "end": 23.14,
+     "start": 34.56,
+     "end": 36.92,
      "fr": "bâbun : « une porte »."
     }
    ],
@@ -206,18 +261,194 @@
    "letters": [
     {
      "ar": "ت",
-     "tr": "tâʾ"
+     "tr": "tâʾ",
+     "sound": "t",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ت"
+      },
+      {
+       "place": "debut",
+       "ar": "ت‍",
+       "word": {
+        "ar": "تُوتٌ",
+        "tr": "tûtun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ت‍",
+       "word": {
+        "ar": "رَتَبَ",
+        "tr": "rataba"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ت",
+       "word": {
+        "ar": "تُوتٌ",
+        "tr": "tûtun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "تُوتٌ",
+       "tr": "tûtun"
+      },
+      {
+       "ar": "رَتَبَ",
+       "tr": "rataba"
+      },
+      {
+       "ar": "تُوبٌ",
+       "tr": "tûbun"
+      },
+      {
+       "ar": "تِيبٌ",
+       "tr": "tîbun"
+      },
+      {
+       "ar": "تُورٌ",
+       "tr": "tûrun"
+      },
+      {
+       "ar": "رَاتِبٌ",
+       "tr": "râtibun"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "د",
-     "tr": "dâl"
+     "tr": "dâl",
+     "sound": "d",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "د"
+      },
+      {
+       "place": "debut",
+       "ar": "د",
+       "word": {
+        "ar": "دُودٌ",
+        "tr": "dûdun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍د",
+       "word": {
+        "ar": "بِدُودٍ",
+        "tr": "bidûdin"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍د",
+       "word": {
+        "ar": "دِيدَ",
+        "tr": "dîda"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "دَارٌ",
+       "tr": "dârun",
+       "fr": "la maison"
+      },
+      {
+       "ar": "بَدَرَ",
+       "tr": "badara"
+      },
+      {
+       "ar": "بِدُودٍ",
+       "tr": "bidûdin"
+      },
+      {
+       "ar": "دُودٌ",
+       "tr": "dûdun"
+      },
+      {
+       "ar": "دَادَا",
+       "tr": "dâdâ"
+      },
+      {
+       "ar": "دَادِي",
+       "tr": "dâdî"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ر",
-     "tr": "râʾ"
+     "tr": "râʾ",
+     "sound": "r",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ر"
+      },
+      {
+       "place": "debut",
+       "ar": "ر",
+       "word": {
+        "ar": "رَتَبَ",
+        "tr": "rataba"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ر",
+       "word": {
+        "ar": "بَرَدَ",
+        "tr": "barada"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ر",
+       "word": {
+        "ar": "دَارٌ",
+        "tr": "dârun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "رَتَبَ",
+       "tr": "rataba"
+      },
+      {
+       "ar": "بَرَدَ",
+       "tr": "barada"
+      },
+      {
+       "ar": "دَارٌ",
+       "tr": "dârun",
+       "fr": "la maison"
+      },
+      {
+       "ar": "بَدَرَ",
+       "tr": "badara"
+      },
+      {
+       "ar": "دَارِي",
+       "tr": "dârî"
+      },
+      {
+       "ar": "تُورٌ",
+       "tr": "tûrun"
+      }
+     ],
+     "validated": []
     }
    ],
-   "workshop": null,
+   "reading": [],
    "notions": [],
    "word": {
     "ar": "دَارٌ",
@@ -228,97 +459,97 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 2.83,
+     "start": 0.39,
+     "end": 7.21,
      "fr": "Leçon 2 : les lettres tâʾ, dâl et râʾ."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 2.83,
-     "end": 3.98,
+     "start": 8.04,
+     "end": 8.94,
      "ar": "ت",
      "tr": "tâʾ"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 3.98,
-     "end": 5.13,
+     "start": 9.77,
+     "end": 10.77,
      "ar": "د",
      "tr": "dâl"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 5.13,
-     "end": 6.28,
+     "start": 11.6,
+     "end": 12.63,
      "ar": "ر",
      "tr": "râʾ"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 6.28,
-     "end": 7.95,
+     "start": 13.46,
+     "end": 14.39,
      "fr": "Lisons quelques mots :"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 7.95,
-     "end": 9.35,
+     "start": 15.22,
+     "end": 16.34,
      "ar": "دُودٌ",
      "tr": "dûdun"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 9.35,
-     "end": 10.75,
+     "start": 17.17,
+     "end": 18.63,
      "ar": "دَادَا",
      "tr": "dâdâ"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 10.75,
-     "end": 12.35,
+     "start": 19.46,
+     "end": 20.76,
      "ar": "دَادِي",
      "tr": "dâdî"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 12.35,
-     "end": 13.88,
+     "start": 21.59,
+     "end": 22.69,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 13.88,
-     "end": 15.18,
+     "start": 23.52,
+     "end": 24.66,
      "ar": "دَارٌ",
      "tr": "dârun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 15.18,
-     "end": 16.38,
+     "start": 25.49,
+     "end": 26.66,
      "ar": "دَارٌ",
      "tr": "dârun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 16.38,
-     "end": 19.05,
+     "start": 27.49,
+     "end": 30.01,
      "fr": "dârun : « la maison »."
     }
    ],
-   "timed": false
+   "timed": true
   },
   {
    "n": 3,
@@ -326,22 +557,266 @@
    "letters": [
     {
      "ar": "ك",
-     "tr": "kâf"
+     "tr": "kâf",
+     "sound": "k",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ك"
+      },
+      {
+       "place": "debut",
+       "ar": "ك‍",
+       "word": {
+        "ar": "كِتَابٌ",
+        "tr": "kitâbun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ك‍",
+       "word": {
+        "ar": "بَكَرَ",
+        "tr": "bakara"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ك",
+       "word": {
+        "ar": "دِيكٌ",
+        "tr": "dîkun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "كِتَابٌ",
+       "tr": "kitâbun",
+       "fr": "un livre"
+      },
+      {
+       "ar": "بَكَرَ",
+       "tr": "bakara"
+      },
+      {
+       "ar": "دِيكٌ",
+       "tr": "dîkun"
+      },
+      {
+       "ar": "كَتَبَ",
+       "tr": "kataba",
+       "fr": "il a écrit"
+      },
+      {
+       "ar": "كُلْ",
+       "tr": "kul",
+       "fr": "mange"
+      },
+      {
+       "ar": "كَاتِبٌ",
+       "tr": "kâtibun"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "س",
-     "tr": "sîn"
+     "tr": "sîn",
+     "sound": "s",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "س"
+      },
+      {
+       "place": "debut",
+       "ar": "س‍",
+       "word": {
+        "ar": "سَرِيرٌ",
+        "tr": "sarîrun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍س‍",
+       "word": {
+        "ar": "كَسَبَ",
+        "tr": "kasaba"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍س",
+       "word": {
+        "ar": "رِجْسٌ",
+        "tr": "rijsun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "سَرِيرٌ",
+       "tr": "sarîrun",
+       "fr": "le lit"
+      },
+      {
+       "ar": "كَسَبَ",
+       "tr": "kasaba"
+      },
+      {
+       "ar": "لِبَاسٌ",
+       "tr": "libâsun",
+       "fr": "un vêtement, un habit"
+      },
+      {
+       "ar": "رِجْسٌ",
+       "tr": "rijsun",
+       "fr": "souillure, impureté"
+      },
+      {
+       "ar": "سَكَتَ",
+       "tr": "sakata"
+      },
+      {
+       "ar": "رُسُوبًا",
+       "tr": "rusûban"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ل",
-     "tr": "lâm"
+     "tr": "lâm",
+     "sound": "l",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ل"
+      },
+      {
+       "place": "debut",
+       "ar": "ل‍",
+       "word": {
+        "ar": "لِبَاسٌ",
+        "tr": "libâsun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ل‍",
+       "word": {
+        "ar": "بِلَالٌ",
+        "tr": "bilâlun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ل",
+       "word": {
+        "ar": "كُلْ",
+        "tr": "kul"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "لِبَاسٌ",
+       "tr": "libâsun",
+       "fr": "un vêtement, un habit"
+      },
+      {
+       "ar": "كَلْبًا",
+       "tr": "kalban"
+      },
+      {
+       "ar": "كُلْ",
+       "tr": "kul",
+       "fr": "mange"
+      },
+      {
+       "ar": "جَبَلٌ",
+       "tr": "jabalun",
+       "fr": "une montagne"
+      },
+      {
+       "ar": "رَكَلَ",
+       "tr": "rakala"
+      },
+      {
+       "ar": "بِلَالٌ",
+       "tr": "bilâlun"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ج",
-     "tr": "jîm"
+     "tr": "jîm",
+     "sound": "j",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ج"
+      },
+      {
+       "place": "debut",
+       "ar": "ج‍",
+       "word": {
+        "ar": "جَبَلٌ",
+        "tr": "jabalun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ج‍",
+       "word": {
+        "ar": "سَجَدَ",
+        "tr": "sajada"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ج",
+       "word": {
+        "ar": "سِرَاجٌ",
+        "tr": "sirâjun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "جَبَلٌ",
+       "tr": "jabalun",
+       "fr": "une montagne"
+      },
+      {
+       "ar": "رِجْسٌ",
+       "tr": "rijsun",
+       "fr": "souillure, impureté"
+      },
+      {
+       "ar": "سِرَاجٌ",
+       "tr": "sirâjun"
+      },
+      {
+       "ar": "تَاجِرٌ",
+       "tr": "tâjirun",
+       "fr": "un commerçant"
+      },
+      {
+       "ar": "جَرَسٌ",
+       "tr": "jarasun"
+      },
+      {
+       "ar": "جَدِيدٌ",
+       "tr": "jadîdun"
+      }
+     ],
+     "validated": []
     }
    ],
-   "workshop": null,
+   "reading": [],
    "notions": [
     {
      "title": "Le sukûn",
@@ -363,120 +838,120 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 3.17,
+     "start": 0.39,
+     "end": 6.8,
      "fr": "Leçon 3 : les lettres kâf, sîn, lâm et jîm."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 3.17,
-     "end": 4.32,
+     "start": 7.63,
+     "end": 8.38,
      "ar": "ك",
      "tr": "kâf"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 4.32,
-     "end": 5.47,
+     "start": 9.21,
+     "end": 10.28,
      "ar": "س",
      "tr": "sîn"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 5.47,
-     "end": 6.62,
+     "start": 11.11,
+     "end": 12.11,
      "ar": "ل",
      "tr": "lâm"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 6.62,
-     "end": 7.77,
+     "start": 12.94,
+     "end": 13.73,
      "ar": "ج",
      "tr": "jîm"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 7.77,
-     "end": 9.43,
+     "start": 14.56,
+     "end": 15.85,
      "fr": "Lisons quelques mots :"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 9.43,
-     "end": 10.83,
+     "start": 16.68,
+     "end": 17.61,
      "ar": "كَتَبَ",
      "tr": "kataba"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 10.83,
-     "end": 12.23,
+     "start": 18.44,
+     "end": 19.48,
      "ar": "كَاتِبٌ",
      "tr": "kâtibun"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 12.23,
-     "end": 13.83,
+     "start": 20.31,
+     "end": 21.39,
      "ar": "كِتَابًا",
      "tr": "kitâban"
     },
     {
      "segment": "notion-sukun",
      "plan": "garcon",
-     "start": 13.83,
-     "end": 18.22,
+     "start": 22.22,
+     "end": 27.34,
      "fr": "Le petit rond, c'est le sukûn : la lettre se lit sans voyelle."
     },
     {
      "segment": "notion-sukun",
      "plan": "garcon",
-     "start": 18.22,
-     "end": 19.62,
+     "start": 28.17,
+     "end": 28.54,
      "ar": "كُلْ",
      "tr": "kul"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 19.62,
-     "end": 21.15,
+     "start": 29.37,
+     "end": 30.6,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 21.15,
-     "end": 22.45,
+     "start": 31.43,
+     "end": 32.27,
      "ar": "كِتَابٌ",
      "tr": "kitâbun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 22.45,
-     "end": 23.65,
+     "start": 33.1,
+     "end": 34.06,
      "ar": "كِتَابٌ",
      "tr": "kitâbun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 23.65,
-     "end": 26.38,
+     "start": 34.89,
+     "end": 36.84,
      "fr": "kitâbun : « un livre »."
     }
    ],
-   "timed": false
+   "timed": true
   },
   {
    "n": 4,
@@ -484,18 +959,198 @@
    "letters": [
     {
      "ar": "م",
-     "tr": "mîm"
+     "tr": "mîm",
+     "sound": "m",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "م"
+      },
+      {
+       "place": "debut",
+       "ar": "م‍",
+       "word": {
+        "ar": "مَسْجِدٌ",
+        "tr": "masjidun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍م‍",
+       "word": {
+        "ar": "سَمِيرٌ",
+        "tr": "samîrun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍م",
+       "word": {
+        "ar": "كَمْ",
+        "tr": "kam"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "مَسْجِدٌ",
+       "tr": "masjidun",
+       "fr": "une mosquée"
+      },
+      {
+       "ar": "سَمِيرٌ",
+       "tr": "samîrun",
+       "fr": "prénom Samîr"
+      },
+      {
+       "ar": "كَرِيمٌ",
+       "tr": "karîmun",
+       "fr": "prénom Karîm"
+      },
+      {
+       "ar": "كَمْ",
+       "tr": "kam"
+      },
+      {
+       "ar": "سُمٌّ",
+       "tr": "summun"
+      },
+      {
+       "ar": "مَسَكَ",
+       "tr": "masaka"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ح",
-     "tr": "ḥâʾ"
+     "tr": "ḥâʾ",
+     "sound": "ḥ",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ح"
+      },
+      {
+       "place": "debut",
+       "ar": "ح‍",
+       "word": {
+        "ar": "حَمَامَةٌ",
+        "tr": "ḥamâmatun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ح‍",
+       "word": {
+        "ar": "بَحْرٌ",
+        "tr": "baḥrun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ح",
+       "word": {
+        "ar": "سِحْ",
+        "tr": "siḥ"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "حُوتٌ",
+       "tr": "ḥûtun",
+       "fr": "un poisson"
+      },
+      {
+       "ar": "بَحْرٌ",
+       "tr": "baḥrun"
+      },
+      {
+       "ar": "سِحْ",
+       "tr": "siḥ"
+      },
+      {
+       "ar": "دَحَّ",
+       "tr": "daḥḥa"
+      },
+      {
+       "ar": "جُرِحَتْ",
+       "tr": "juriḥat"
+      },
+      {
+       "ar": "حَمَامَةٌ",
+       "tr": "ḥamâmatun"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "خ",
-     "tr": "khâʾ"
+     "tr": "khâʾ",
+     "sound": "kh",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "خ"
+      },
+      {
+       "place": "debut",
+       "ar": "خ‍",
+       "word": {
+        "ar": "خَدِيجَةُ",
+        "tr": "khadîjatu"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍خ‍",
+       "word": {
+        "ar": "بِخِمَارٍ",
+        "tr": "bikhimârin"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍خ",
+       "word": {
+        "ar": "بَخْ",
+        "tr": "bakh"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "خَدِيجَةُ",
+       "tr": "khadîjatu",
+       "fr": "prénom Khadîja"
+      },
+      {
+       "ar": "بِخِمَارٍ",
+       "tr": "bikhimârin"
+      },
+      {
+       "ar": "بَخْ",
+       "tr": "bakh"
+      },
+      {
+       "ar": "خَالِي",
+       "tr": "khâlî",
+       "fr": "mon oncle"
+      },
+      {
+       "ar": "مُخٌّ",
+       "tr": "mukhkhun"
+      },
+      {
+       "ar": "بَخِلَ",
+       "tr": "bakhila"
+      }
+     ],
+     "validated": []
     }
    ],
-   "workshop": null,
+   "reading": [],
    "notions": [
     {
      "title": "La shadda",
@@ -517,112 +1172,112 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 2.9,
+     "start": 0.39,
+     "end": 7.78,
      "fr": "Leçon 4 : les lettres mîm, ḥâʾ et khâʾ."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 2.9,
-     "end": 4.05,
+     "start": 8.61,
+     "end": 9.47,
      "ar": "م",
      "tr": "mîm"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 4.05,
-     "end": 5.2,
+     "start": 10.3,
+     "end": 11.18,
      "ar": "ح",
      "tr": "ḥâʾ"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 5.2,
-     "end": 6.35,
+     "start": 12.01,
+     "end": 12.87,
      "ar": "خ",
      "tr": "khâʾ"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 6.35,
-     "end": 8.02,
+     "start": 13.7,
+     "end": 14.66,
      "fr": "Lisons quelques mots :"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 8.02,
-     "end": 9.42,
+     "start": 15.49,
+     "end": 15.94,
      "ar": "كَمْ",
      "tr": "kam"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 9.42,
-     "end": 10.82,
+     "start": 16.77,
+     "end": 18.01,
      "ar": "سُمٌّ",
      "tr": "summun"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 10.82,
-     "end": 12.42,
+     "start": 18.84,
+     "end": 19.75,
      "ar": "مَسَكَ",
      "tr": "masaka"
     },
     {
      "segment": "notion-shadda",
      "plan": "garcon",
-     "start": 12.42,
-     "end": 14.47,
+     "start": 20.58,
+     "end": 22.23,
      "fr": "La shadda double la lettre."
     },
     {
      "segment": "notion-shadda",
      "plan": "garcon",
-     "start": 14.47,
-     "end": 15.87,
+     "start": 23.06,
+     "end": 24.55,
      "ar": "بَكَّرَ",
      "tr": "bakkara"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 15.87,
-     "end": 17.4,
+     "start": 25.38,
+     "end": 26.41,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 17.4,
-     "end": 18.7,
+     "start": 27.24,
+     "end": 28.72,
      "ar": "مَسْجِدٌ",
      "tr": "masjidun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 18.7,
-     "end": 19.9,
+     "start": 29.55,
+     "end": 31.04,
      "ar": "مَسْجِدٌ",
      "tr": "masjidun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 19.9,
-     "end": 22.9,
+     "start": 31.87,
+     "end": 34.79,
      "fr": "masjidun : « une mosquée »."
     }
    ],
-   "timed": false
+   "timed": true
   },
   {
    "n": 5,
@@ -630,35 +1285,246 @@
    "letters": [
     {
      "ar": "ء",
-     "tr": "hamza"
+     "tr": "hamza",
+     "sound": "ʾ",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ء"
+      },
+      {
+       "place": "debut",
+       "ar": "أ",
+       "word": {
+        "ar": "أَكَلَ",
+        "tr": "akala"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍أ",
+       "word": {
+        "ar": "رَأْسٌ",
+        "tr": "raʾsun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "ء"
+      }
+     ],
+     "words": [
+      {
+       "ar": "أَكَلَ",
+       "tr": "akala"
+      },
+      {
+       "ar": "رَأْسٌ",
+       "tr": "raʾsun"
+      },
+      {
+       "ar": "أَسَدٌ",
+       "tr": "asadun"
+      },
+      {
+       "ar": "أُكْرِمَ",
+       "tr": "ukrima"
+      },
+      {
+       "ar": "الْبِئْرُ",
+       "tr": "al-biʾru"
+      },
+      {
+       "ar": "إِلَى",
+       "tr": "ilâ",
+       "fr": "vers"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "ءٍ",
+       "tr": "ʾin"
+      }
+     ]
     },
     {
      "ar": "و",
-     "tr": "wâw"
+     "tr": "wâw",
+     "sound": "w",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "و"
+      },
+      {
+       "place": "debut",
+       "ar": "و",
+       "word": {
+        "ar": "وَرْدَةٌ",
+        "tr": "wardatun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍و",
+       "word": {
+        "ar": "لَوْحَةٌ",
+        "tr": "lawḥatun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍و"
+      }
+     ],
+     "words": [
+      {
+       "ar": "وَرْدَةٌ",
+       "tr": "wardatun",
+       "fr": "Une rose, une fleur"
+      },
+      {
+       "ar": "لَوْحَةٌ",
+       "tr": "lawḥatun"
+      },
+      {
+       "ar": "وَحْيٌ",
+       "tr": "waḥyun"
+      },
+      {
+       "ar": "يَوْمٌ",
+       "tr": "yawmun"
+      },
+      {
+       "ar": "حُوتٌ",
+       "tr": "ḥûtun",
+       "fr": "un poisson"
+      },
+      {
+       "ar": "كُورٌ",
+       "tr": "kûrun"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "وَ",
+       "tr": "wa"
+      },
+      {
+       "ar": "وِ",
+       "tr": "wi"
+      },
+      {
+       "ar": "وُ",
+       "tr": "wu"
+      },
+      {
+       "ar": "وً",
+       "tr": "wan"
+      },
+      {
+       "ar": "وٍ",
+       "tr": "win"
+      },
+      {
+       "ar": "وٌ",
+       "tr": "wun"
+      }
+     ]
     },
     {
      "ar": "ي",
-     "tr": "yâʾ"
+     "tr": "yâʾ",
+     "sound": "y",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ي"
+      },
+      {
+       "place": "debut",
+       "ar": "ي‍",
+       "word": {
+        "ar": "يَدٌ",
+        "tr": "yadun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ي‍",
+       "word": {
+        "ar": "الْبَيْتُ",
+        "tr": "al-baytu"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ي",
+       "word": {
+        "ar": "وَحْيٌ",
+        "tr": "waḥyun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "يَدٌ",
+       "tr": "yadun",
+       "fr": "Une main"
+      },
+      {
+       "ar": "الْبَيْتُ",
+       "tr": "al-baytu",
+       "fr": "La maison"
+      },
+      {
+       "ar": "وَحْيٌ",
+       "tr": "waḥyun"
+      },
+      {
+       "ar": "بَيْتٌ",
+       "tr": "baytun",
+       "fr": "Une maison"
+      },
+      {
+       "ar": "يَوْمٌ",
+       "tr": "yawmun"
+      },
+      {
+       "ar": "كَرِيمٌ",
+       "tr": "karîmun",
+       "fr": "prénom Karîm"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "يَ",
+       "tr": "ya"
+      },
+      {
+       "ar": "يِ",
+       "tr": "yi"
+      },
+      {
+       "ar": "يُ",
+       "tr": "yu"
+      },
+      {
+       "ar": "يً",
+       "tr": "yan"
+      },
+      {
+       "ar": "يٍ",
+       "tr": "yin"
+      },
+      {
+       "ar": "يٌ",
+       "tr": "yun"
+      }
+     ]
     }
    ],
-   "workshop": {
-    "kind": "voyelles",
-    "title": "yâʾ",
-    "items": [
-     {
-      "ar": "يَ",
-      "tr": "ya"
-     },
-     {
-      "ar": "يِ",
-      "tr": "yi"
-     },
-     {
-      "ar": "يُ",
-      "tr": "yu"
-     }
-    ]
-   },
+   "reading": [],
    "notions": [
     {
      "title": "La hamza",
@@ -680,112 +1546,112 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 2.97,
+     "start": 0.39,
+     "end": 6.71,
      "fr": "Leçon 5 : les lettres hamza, wâw et yâʾ."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 2.97,
-     "end": 4.12,
+     "start": 7.54,
+     "end": 8.33,
      "ar": "ء",
      "tr": "hamza"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 4.12,
-     "end": 5.27,
+     "start": 9.16,
+     "end": 10.06,
      "ar": "و",
      "tr": "wâw"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 5.27,
-     "end": 6.42,
+     "start": 10.89,
+     "end": 11.88,
      "ar": "ي",
      "tr": "yâʾ"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 6.42,
-     "end": 8.42,
+     "start": 12.71,
+     "end": 13.86,
      "fr": "Avec les voyelles courtes :"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 8.42,
-     "end": 9.82,
+     "start": 14.69,
+     "end": 15.22,
      "ar": "يَ",
      "tr": "ya"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 9.82,
-     "end": 11.22,
+     "start": 16.05,
+     "end": 16.57,
      "ar": "يِ",
      "tr": "yi"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 11.22,
-     "end": 12.82,
+     "start": 17.4,
+     "end": 17.91,
      "ar": "يُ",
      "tr": "yu"
     },
     {
      "segment": "notion-hamza",
      "plan": "garcon",
-     "start": 12.82,
-     "end": 16.2,
+     "start": 18.74,
+     "end": 23.14,
      "fr": "La hamza bloque le son, puis on lit la voyelle."
     },
     {
      "segment": "notion-hamza",
      "plan": "garcon",
-     "start": 16.2,
-     "end": 17.6,
+     "start": 23.97,
+     "end": 24.93,
      "ar": "رَأْسٌ",
      "tr": "raʾsun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 17.6,
-     "end": 19.13,
+     "start": 25.76,
+     "end": 26.94,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 19.13,
-     "end": 20.43,
+     "start": 27.77,
+     "end": 28.69,
      "ar": "الْبَيْتُ",
      "tr": "al-baytu"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 20.43,
-     "end": 21.63,
+     "start": 29.52,
+     "end": 30.53,
      "ar": "الْبَيْتُ",
      "tr": "al-baytu"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 21.63,
-     "end": 24.5,
+     "start": 31.36,
+     "end": 33.67,
      "fr": "al-baytu : « la maison »."
     }
    ],
-   "timed": false
+   "timed": true
   },
   {
    "n": 6,
@@ -793,39 +1659,325 @@
    "letters": [
     {
      "ar": "ن",
-     "tr": "nûn"
+     "tr": "nûn",
+     "sound": "n",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ن"
+      },
+      {
+       "place": "debut",
+       "ar": "ن‍",
+       "word": {
+        "ar": "نَخْلَةٌ",
+        "tr": "nakhlatun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ن‍",
+       "word": {
+        "ar": "جَنَّةٌ",
+        "tr": "jannatun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ن",
+       "word": {
+        "ar": "مِنْ",
+        "tr": "min"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "نَخْلَةٌ",
+       "tr": "nakhlatun",
+       "fr": "Un palmier"
+      },
+      {
+       "ar": "جَنَّةٌ",
+       "tr": "jannatun"
+      },
+      {
+       "ar": "قُرْآنٌ",
+       "tr": "qurʾânun",
+       "fr": "Le Coran"
+      },
+      {
+       "ar": "نَوْبَةٌ",
+       "tr": "nawbatun"
+      },
+      {
+       "ar": "نِسْيَانٌ",
+       "tr": "nisyânun"
+      },
+      {
+       "ar": "مِنْ",
+       "tr": "min"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "نَ",
+       "tr": "na"
+      },
+      {
+       "ar": "نِ",
+       "tr": "ni"
+      },
+      {
+       "ar": "نُ",
+       "tr": "nu"
+      },
+      {
+       "ar": "نً",
+       "tr": "nan"
+      },
+      {
+       "ar": "نٍ",
+       "tr": "nin"
+      },
+      {
+       "ar": "نٌ",
+       "tr": "nun"
+      }
+     ]
     },
     {
      "ar": "ث",
-     "tr": "thâʾ"
+     "tr": "thâʾ",
+     "sound": "th",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ث"
+      },
+      {
+       "place": "debut",
+       "ar": "ث‍",
+       "word": {
+        "ar": "ثَوْبٌ",
+        "tr": "thawbun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ث‍",
+       "word": {
+        "ar": "نَثْرٌ",
+        "tr": "nathrun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ث",
+       "word": {
+        "ar": "بَثَّ",
+        "tr": "baththa"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "ثَوْبٌ",
+       "tr": "thawbun"
+      },
+      {
+       "ar": "نَثْرٌ",
+       "tr": "nathrun"
+      },
+      {
+       "ar": "بَثَّ",
+       "tr": "baththa"
+      },
+      {
+       "ar": "الْمَثْوَى",
+       "tr": "al-mathwâ"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "ثَا",
+       "tr": "thâ"
+      },
+      {
+       "ar": "ثِي",
+       "tr": "thî"
+      },
+      {
+       "ar": "ثُو",
+       "tr": "thû"
+      }
+     ]
     },
     {
      "ar": "ق",
-     "tr": "qâf"
+     "tr": "qâf",
+     "sound": "q",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ق"
+      },
+      {
+       "place": "debut",
+       "ar": "ق‍",
+       "word": {
+        "ar": "قُرْآنٌ",
+        "tr": "qurʾânun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ق‍",
+       "word": {
+        "ar": "يَقُولُ",
+        "tr": "yaqûlu"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ق"
+      }
+     ],
+     "words": [
+      {
+       "ar": "قُرْآنٌ",
+       "tr": "qurʾânun",
+       "fr": "Le Coran"
+      },
+      {
+       "ar": "اقْرَأْ",
+       "tr": "iqraʾ",
+       "fr": "Lis (impératif)"
+      },
+      {
+       "ar": "قَالَ",
+       "tr": "qâla",
+       "fr": "Il a dit"
+      },
+      {
+       "ar": "يَقُولُ",
+       "tr": "yaqûlu",
+       "fr": "Il dit"
+      },
+      {
+       "ar": "قَوْسٌ",
+       "tr": "qawsun"
+      },
+      {
+       "ar": "قَيْنَةٌ",
+       "tr": "qaynatun"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "قَ",
+       "tr": "qa"
+      },
+      {
+       "ar": "قِ",
+       "tr": "qi"
+      },
+      {
+       "ar": "قُ",
+       "tr": "qu"
+      },
+      {
+       "ar": "قً",
+       "tr": "qan"
+      },
+      {
+       "ar": "قٍ",
+       "tr": "qin"
+      },
+      {
+       "ar": "قٌ",
+       "tr": "qun"
+      }
+     ]
     },
     {
      "ar": "ه",
-     "tr": "hâʾ"
+     "tr": "hâʾ",
+     "sound": "h",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ه"
+      },
+      {
+       "place": "debut",
+       "ar": "ه‍",
+       "word": {
+        "ar": "هِلَالٌ",
+        "tr": "hilâlun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ه‍",
+       "word": {
+        "ar": "نَهْرٌ",
+        "tr": "nahrun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ه"
+      }
+     ],
+     "words": [
+      {
+       "ar": "هِلَالٌ",
+       "tr": "hilâlun",
+       "fr": "Un croissant de lune"
+      },
+      {
+       "ar": "نَهْرٌ",
+       "tr": "nahrun"
+      },
+      {
+       "ar": "هَوْدَجٌ",
+       "tr": "hawdajun"
+      },
+      {
+       "ar": "هَيْئَةٌ",
+       "tr": "hayʾatun"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "هَ",
+       "tr": "ha"
+      },
+      {
+       "ar": "هِ",
+       "tr": "hi"
+      },
+      {
+       "ar": "هُ",
+       "tr": "hu"
+      },
+      {
+       "ar": "هً",
+       "tr": "han"
+      },
+      {
+       "ar": "هٍ",
+       "tr": "hin"
+      },
+      {
+       "ar": "هٌ",
+       "tr": "hun"
+      }
+     ]
     }
    ],
-   "workshop": {
-    "kind": "voyelles",
-    "title": "nûn",
-    "items": [
-     {
-      "ar": "نَ",
-      "tr": "na"
-     },
-     {
-      "ar": "نِ",
-      "tr": "ni"
-     },
-     {
-      "ar": "نُ",
-      "tr": "nu"
-     }
-    ]
-   },
+   "reading": [],
    "notions": [
     {
      "title": "L'alif maqṣûra",
@@ -847,120 +1999,120 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 3.23,
+     "start": 0.39,
+     "end": 8.4,
      "fr": "Leçon 6 : les lettres nûn, thâʾ, qâf et hâʾ."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 3.23,
-     "end": 4.38,
+     "start": 9.23,
+     "end": 10.29,
      "ar": "ن",
      "tr": "nûn"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 4.38,
-     "end": 5.53,
+     "start": 11.12,
+     "end": 12.07,
      "ar": "ث",
      "tr": "thâʾ"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 5.53,
-     "end": 6.68,
+     "start": 12.9,
+     "end": 13.85,
      "ar": "ق",
      "tr": "qâf"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 6.68,
-     "end": 7.83,
+     "start": 14.68,
+     "end": 15.95,
      "ar": "ه",
      "tr": "hâʾ"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 7.83,
-     "end": 9.83,
+     "start": 16.78,
+     "end": 18.27,
      "fr": "Avec les voyelles courtes :"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 9.83,
-     "end": 11.23,
+     "start": 19.1,
+     "end": 19.6,
      "ar": "نَ",
      "tr": "na"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 11.23,
-     "end": 12.63,
+     "start": 20.43,
+     "end": 20.95,
      "ar": "نِ",
      "tr": "ni"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 12.63,
-     "end": 14.23,
+     "start": 21.78,
+     "end": 22.27,
      "ar": "نُ",
      "tr": "nu"
     },
     {
      "segment": "notion-alif-maqsura",
      "plan": "garcon",
-     "start": 14.23,
-     "end": 18.22,
+     "start": 23.1,
+     "end": 27.67,
      "fr": "L'alif maqṣûra, en fin de mot, se prononce comme l'alif."
     },
     {
      "segment": "notion-alif-maqsura",
      "plan": "garcon",
-     "start": 18.22,
-     "end": 19.62,
+     "start": 28.5,
+     "end": 30.06,
      "ar": "الْمَثْوَى",
      "tr": "al-mathwâ"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 19.62,
-     "end": 21.15,
+     "start": 30.89,
+     "end": 32.11,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 21.15,
-     "end": 22.45,
+     "start": 32.94,
+     "end": 34.13,
      "ar": "نَخْلَةٌ",
      "tr": "nakhlatun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 22.45,
-     "end": 23.65,
+     "start": 34.96,
+     "end": 36.21,
      "ar": "نَخْلَةٌ",
      "tr": "nakhlatun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 23.65,
-     "end": 26.65,
+     "start": 37.04,
+     "end": 39.56,
      "fr": "nakhlatun : « un palmier »."
     }
    ],
-   "timed": false
+   "timed": true
   },
   {
    "n": 7,
@@ -968,31 +2120,165 @@
    "letters": [
     {
      "ar": "ش",
-     "tr": "shîn"
+     "tr": "shîn",
+     "sound": "sh",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ش"
+      },
+      {
+       "place": "debut",
+       "ar": "ش‍",
+       "word": {
+        "ar": "شَمْسٌ",
+        "tr": "shamsun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ش‍",
+       "word": {
+        "ar": "بُشْرَى",
+        "tr": "bushrâ"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ش"
+      }
+     ],
+     "words": [
+      {
+       "ar": "شَمْسٌ",
+       "tr": "shamsun",
+       "fr": "Un soleil"
+      },
+      {
+       "ar": "بُشْرَى",
+       "tr": "bushrâ"
+      },
+      {
+       "ar": "شَوْكٌ",
+       "tr": "shawkun"
+      },
+      {
+       "ar": "شَيْخٌ",
+       "tr": "shaykhun"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "شَ",
+       "tr": "sha"
+      },
+      {
+       "ar": "شِ",
+       "tr": "shi"
+      },
+      {
+       "ar": "شُ",
+       "tr": "shu"
+      },
+      {
+       "ar": "شً",
+       "tr": "shan"
+      },
+      {
+       "ar": "شٍ",
+       "tr": "shin"
+      },
+      {
+       "ar": "شٌ",
+       "tr": "shun"
+      }
+     ]
     },
     {
      "ar": "ف",
-     "tr": "fâʾ"
+     "tr": "fâʾ",
+     "sound": "f",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ف"
+      },
+      {
+       "place": "debut",
+       "ar": "ف‍",
+       "word": {
+        "ar": "فَوَاكِهُ",
+        "tr": "fawâkihu"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ف‍",
+       "word": {
+        "ar": "حَفْلَةٌ",
+        "tr": "ḥaflatun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ف",
+       "word": {
+        "ar": "دُفٌّ",
+        "tr": "duffun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "فَوَاكِهُ",
+       "tr": "fawâkihu"
+      },
+      {
+       "ar": "حَفْلَةٌ",
+       "tr": "ḥaflatun"
+      },
+      {
+       "ar": "دُفٌّ",
+       "tr": "duffun"
+      },
+      {
+       "ar": "فَوْرًا",
+       "tr": "fawran"
+      }
+     ],
+     "validated": [
+      {
+       "ar": "فَ",
+       "tr": "fa"
+      },
+      {
+       "ar": "فِ",
+       "tr": "fi"
+      },
+      {
+       "ar": "فُ",
+       "tr": "fu"
+      },
+      {
+       "ar": "فِي",
+       "tr": "fî"
+      },
+      {
+       "ar": "فً",
+       "tr": "fan"
+      },
+      {
+       "ar": "فٍ",
+       "tr": "fin"
+      },
+      {
+       "ar": "فٌ",
+       "tr": "fun"
+      }
+     ]
     }
    ],
-   "workshop": {
-    "kind": "voyelles",
-    "title": "shîn",
-    "items": [
-     {
-      "ar": "شَ",
-      "tr": "sha"
-     },
-     {
-      "ar": "شِ",
-      "tr": "shi"
-     },
-     {
-      "ar": "شُ",
-      "tr": "shu"
-     }
-    ]
-   },
+   "reading": [],
    "notions": [
     {
      "title": "Les lettres solaires et lunaires",
@@ -1014,104 +2300,104 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 2.57,
+     "start": 0.39,
+     "end": 5.19,
      "fr": "Leçon 7 : les lettres shîn et fâʾ."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 2.57,
-     "end": 3.72,
+     "start": 6.02,
+     "end": 7.05,
      "ar": "ش",
      "tr": "shîn"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 3.72,
-     "end": 4.87,
+     "start": 7.88,
+     "end": 9.13,
      "ar": "ف",
      "tr": "fâʾ"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 4.87,
-     "end": 6.87,
+     "start": 9.96,
+     "end": 11.54,
      "fr": "Avec les voyelles courtes :"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 6.87,
-     "end": 8.27,
+     "start": 12.37,
+     "end": 13.06,
      "ar": "شَ",
      "tr": "sha"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 8.27,
-     "end": 9.67,
+     "start": 13.89,
+     "end": 14.4,
      "ar": "شِ",
      "tr": "shi"
     },
     {
      "segment": "voyelles",
      "plan": "grande_soeur",
-     "start": 9.67,
-     "end": 11.27,
+     "start": 15.23,
+     "end": 15.74,
      "ar": "شُ",
      "tr": "shu"
     },
     {
      "segment": "notion-solaires",
      "plan": "garcon",
-     "start": 11.27,
-     "end": 16.38,
+     "start": 16.57,
+     "end": 23.03,
      "fr": "Si la lettre après l'article porte une shadda, on ne prononce pas le lâm."
     },
     {
      "segment": "notion-solaires",
      "plan": "garcon",
-     "start": 16.38,
-     "end": 17.78,
+     "start": 23.86,
+     "end": 25.26,
      "ar": "التِّينُ",
      "tr": "at-tînu"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 17.78,
-     "end": 19.32,
+     "start": 26.09,
+     "end": 27.37,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 19.32,
-     "end": 20.62,
+     "start": 28.2,
+     "end": 29.1,
      "ar": "شَمْسٌ",
      "tr": "shamsun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 20.62,
-     "end": 21.82,
+     "start": 29.93,
+     "end": 30.89,
      "ar": "شَمْسٌ",
      "tr": "shamsun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 21.82,
-     "end": 24.62,
+     "start": 31.72,
+     "end": 33.96,
      "fr": "shamsun : « un soleil »."
     }
    ],
-   "timed": false
+   "timed": true
   },
   {
    "n": 8,
@@ -1119,22 +2405,238 @@
    "letters": [
     {
      "ar": "ز",
-     "tr": "zây"
+     "tr": "zây",
+     "sound": "z",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ز"
+      },
+      {
+       "place": "debut",
+       "ar": "ز",
+       "word": {
+        "ar": "زَيْتُونٌ",
+        "tr": "zaytûnun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ز",
+       "word": {
+        "ar": "جَزَّارٌ",
+        "tr": "jazzârun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ز",
+       "word": {
+        "ar": "جَهَّزَ",
+        "tr": "jahhaza"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "زَيْتُونٌ",
+       "tr": "zaytûnun"
+      },
+      {
+       "ar": "جَزَّارٌ",
+       "tr": "jazzârun"
+      },
+      {
+       "ar": "جَهَّزَ",
+       "tr": "jahhaza"
+      },
+      {
+       "ar": "زَوْجٌ",
+       "tr": "zawjun"
+      },
+      {
+       "ar": "الزَّيْتُ",
+       "tr": "az-zaytu"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ط",
-     "tr": "ṭâʾ"
+     "tr": "ṭâʾ",
+     "sound": "ṭ",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ط"
+      },
+      {
+       "place": "debut",
+       "ar": "ط‍",
+       "word": {
+        "ar": "طَائِرَةٌ",
+        "tr": "ṭâʾiratun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ط‍",
+       "word": {
+        "ar": "خُطْبَةٌ",
+        "tr": "khuṭbatun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ط",
+       "word": {
+        "ar": "رَبَطَ",
+        "tr": "rabaṭa"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "طَائِرَةٌ",
+       "tr": "ṭâʾiratun",
+       "fr": "un avion"
+      },
+      {
+       "ar": "خُطْبَةٌ",
+       "tr": "khuṭbatun",
+       "fr": "une khuṭba"
+      },
+      {
+       "ar": "رَبَطَ",
+       "tr": "rabaṭa"
+      },
+      {
+       "ar": "طَيْرٌ",
+       "tr": "ṭayrun"
+      },
+      {
+       "ar": "طَيِّبٌ",
+       "tr": "ṭayyibun"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ع",
-     "tr": "ʿayn"
+     "tr": "ʿayn",
+     "sound": "ʿ",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ع"
+      },
+      {
+       "place": "debut",
+       "ar": "ع‍",
+       "word": {
+        "ar": "عَلَمٌ",
+        "tr": "ʿalamun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ع‍",
+       "word": {
+        "ar": "نَعَسَ",
+        "tr": "naʿasa"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ع"
+      }
+     ],
+     "words": [
+      {
+       "ar": "عَلَمٌ",
+       "tr": "ʿalamun",
+       "fr": "un drapeau"
+      },
+      {
+       "ar": "دَعْوَةٌ",
+       "tr": "daʿwatun",
+       "fr": "un appel"
+      },
+      {
+       "ar": "نَعَسَ",
+       "tr": "naʿasa"
+      },
+      {
+       "ar": "عَوْدَةٌ",
+       "tr": "ʿawdatun"
+      },
+      {
+       "ar": "عَيْبٌ",
+       "tr": "ʿaybun"
+      },
+      {
+       "ar": "سَعِيدٌ",
+       "tr": "saʿîdun"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "غ",
-     "tr": "ghayn"
+     "tr": "ghayn",
+     "sound": "gh",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "غ"
+      },
+      {
+       "place": "debut",
+       "ar": "غ‍",
+       "word": {
+        "ar": "غَمَامٌ",
+        "tr": "ghamâmun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍غ‍",
+       "word": {
+        "ar": "مَغْرِبٌ",
+        "tr": "maghribun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍غ"
+      }
+     ],
+     "words": [
+      {
+       "ar": "غَمَامٌ",
+       "tr": "ghamâmun"
+      },
+      {
+       "ar": "مَغْرِبٌ",
+       "tr": "maghribun"
+      },
+      {
+       "ar": "رَغَّبَ",
+       "tr": "raghghaba"
+      },
+      {
+       "ar": "غَوْثٌ",
+       "tr": "ghawthun"
+      },
+      {
+       "ar": "غَيْمٌ",
+       "tr": "ghaymun"
+      }
+     ],
+     "validated": []
     }
    ],
-   "workshop": null,
+   "reading": [],
    "notions": [
     {
      "title": "Le tâʾ marbûṭa à la pause",
@@ -1156,120 +2658,120 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 3.37,
+     "start": 0.39,
+     "end": 8.57,
      "fr": "Leçon 8 : les lettres zây, ṭâʾ, ʿayn et ghayn."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 3.37,
-     "end": 4.52,
+     "start": 9.4,
+     "end": 10.48,
      "ar": "ز",
      "tr": "zây"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 4.52,
-     "end": 5.67,
+     "start": 11.31,
+     "end": 12.32,
      "ar": "ط",
      "tr": "ṭâʾ"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 5.67,
-     "end": 6.82,
+     "start": 13.15,
+     "end": 14.12,
      "ar": "ع",
      "tr": "ʿayn"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 6.82,
-     "end": 7.97,
+     "start": 14.95,
+     "end": 15.99,
      "ar": "غ",
      "tr": "ghayn"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 7.97,
-     "end": 9.63,
+     "start": 16.82,
+     "end": 17.79,
      "fr": "Lisons quelques mots :"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 9.63,
-     "end": 11.03,
+     "start": 18.62,
+     "end": 19.96,
      "ar": "خُطْبَةٌ",
      "tr": "khuṭbatun"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 11.03,
-     "end": 12.43,
+     "start": 20.79,
+     "end": 21.94,
      "ar": "طَيْرٌ",
      "tr": "ṭayrun"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 12.43,
-     "end": 14.03,
+     "start": 22.77,
+     "end": 23.87,
      "ar": "طَيِّبٌ",
      "tr": "ṭayyibun"
     },
     {
      "segment": "notion-ta-marbuta",
      "plan": "garcon",
-     "start": 14.03,
-     "end": 17.82,
+     "start": 24.7,
+     "end": 29.02,
      "fr": "La tâʾ marbûṭa : un tâʾ final en forme de rond fermé."
     },
     {
      "segment": "notion-ta-marbuta",
      "plan": "garcon",
-     "start": 17.82,
-     "end": 19.22,
+     "start": 29.85,
+     "end": 31.02,
      "ar": "دَعْوَةٌ",
      "tr": "daʿwatun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 19.22,
-     "end": 20.75,
+     "start": 31.85,
+     "end": 33.12,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 20.75,
-     "end": 22.05,
+     "start": 33.95,
+     "end": 35.68,
      "ar": "طَائِرَةٌ",
      "tr": "ṭâʾiratun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 22.05,
-     "end": 23.25,
+     "start": 36.51,
+     "end": 38.39,
      "ar": "طَائِرَةٌ",
      "tr": "ṭâʾiratun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 23.25,
-     "end": 26.12,
+     "start": 39.22,
+     "end": 41.88,
      "fr": "ṭâʾiratun : « un avion »."
     }
    ],
-   "timed": false
+   "timed": true
   },
   {
    "n": 9,
@@ -1277,22 +2779,230 @@
    "letters": [
     {
      "ar": "ذ",
-     "tr": "dhâl"
+     "tr": "dhâl",
+     "sound": "dh",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ذ"
+      },
+      {
+       "place": "debut",
+       "ar": "ذ",
+       "word": {
+        "ar": "ذِرَاعٌ",
+        "tr": "dhirâʿun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ذ",
+       "word": {
+        "ar": "مَذْهَبٌ",
+        "tr": "madhhabun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ذ"
+      }
+     ],
+     "words": [
+      {
+       "ar": "ذِرَاعٌ",
+       "tr": "dhirâʿun"
+      },
+      {
+       "ar": "مَذْهَبٌ",
+       "tr": "madhhabun"
+      },
+      {
+       "ar": "مُبَذِّرُونَ",
+       "tr": "mubadhdhirûna"
+      },
+      {
+       "ar": "ذَوْقٌ",
+       "tr": "dhawqun"
+      },
+      {
+       "ar": "ذَيْلٌ",
+       "tr": "dhaylun"
+      },
+      {
+       "ar": "شَذًى",
+       "tr": "chadhan"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ص",
-     "tr": "ṣâd"
+     "tr": "ṣâd",
+     "sound": "ṣ",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ص"
+      },
+      {
+       "place": "debut",
+       "ar": "ص‍",
+       "word": {
+        "ar": "صُنْدُوقٌ",
+        "tr": "ṣundûqun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ص‍",
+       "word": {
+        "ar": "مَصْنُوعٌ",
+        "tr": "maṣnûʿun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ص",
+       "word": {
+        "ar": "حِرْصٌ",
+        "tr": "ḥirṣun"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "صُنْدُوقٌ",
+       "tr": "ṣundûqun",
+       "fr": "une caisse"
+      },
+      {
+       "ar": "مَصْنُوعٌ",
+       "tr": "maṣnûʿun"
+      },
+      {
+       "ar": "حِرْصٌ",
+       "tr": "ḥirṣun"
+      },
+      {
+       "ar": "صَوْتٌ",
+       "tr": "ṣawtun",
+       "fr": "un son"
+      },
+      {
+       "ar": "تَبَصَّرَ",
+       "tr": "tabaṣṣara"
+      },
+      {
+       "ar": "صَيْدٌ",
+       "tr": "ṣaydun"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ض",
-     "tr": "ḍâd"
+     "tr": "ḍâd",
+     "sound": "ḍ",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ض"
+      },
+      {
+       "place": "debut",
+       "ar": "ض‍",
+       "word": {
+        "ar": "ضَيْفٌ",
+        "tr": "ḍayfun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ض‍",
+       "word": {
+        "ar": "مَضْمُونٌ",
+        "tr": "maḍmûnun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ض",
+       "word": {
+        "ar": "عَضَّ",
+        "tr": "ʿaḍḍa"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "ضَيْفٌ",
+       "tr": "ḍayfun",
+       "fr": "un invité"
+      },
+      {
+       "ar": "مَضْمُونٌ",
+       "tr": "maḍmûnun"
+      },
+      {
+       "ar": "عَضَّ",
+       "tr": "ʿaḍḍa"
+      }
+     ],
+     "validated": []
     },
     {
      "ar": "ظ",
-     "tr": "ẓâʾ"
+     "tr": "ẓâʾ",
+     "sound": "ẓ",
+     "forms": [
+      {
+       "place": "isolee",
+       "ar": "ظ"
+      },
+      {
+       "place": "debut",
+       "ar": "ظ‍",
+       "word": {
+        "ar": "ظَرْفٌ",
+        "tr": "ẓarfun"
+       }
+      },
+      {
+       "place": "milieu",
+       "ar": "‍ظ‍",
+       "word": {
+        "ar": "مَظْهَرٌ",
+        "tr": "maẓharun"
+       }
+      },
+      {
+       "place": "fin",
+       "ar": "‍ظ",
+       "word": {
+        "ar": "حَفِظَ",
+        "tr": "ḥafiẓa"
+       }
+      }
+     ],
+     "words": [
+      {
+       "ar": "ظَرْفٌ",
+       "tr": "ẓarfun",
+       "fr": "une enveloppe"
+      },
+      {
+       "ar": "مَظْهَرٌ",
+       "tr": "maẓharun"
+      },
+      {
+       "ar": "حَفِظَ",
+       "tr": "ḥafiẓa"
+      }
+     ],
+     "validated": []
     }
    ],
-   "workshop": null,
+   "reading": [],
    "notions": [],
    "word": {
     "ar": "صُنْدُوقٌ",
@@ -1303,111 +3013,142 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 3.23,
+     "start": 0.39,
+     "end": 9.13,
      "fr": "Leçon 9 : les lettres dhâl, ṣâd, ḍâd et ẓâʾ."
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 3.23,
-     "end": 4.38,
+     "start": 9.96,
+     "end": 11.14,
      "ar": "ذ",
      "tr": "dhâl"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 4.38,
-     "end": 5.53,
+     "start": 11.97,
+     "end": 13.14,
      "ar": "ص",
      "tr": "ṣâd"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 5.53,
-     "end": 6.68,
+     "start": 13.97,
+     "end": 15.16,
      "ar": "ض",
      "tr": "ḍâd"
     },
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 6.68,
-     "end": 7.83,
+     "start": 15.99,
+     "end": 17.14,
      "ar": "ظ",
      "tr": "ẓâʾ"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 7.83,
-     "end": 9.5,
+     "start": 17.97,
+     "end": 19.04,
      "fr": "Lisons quelques mots :"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 9.5,
-     "end": 10.9,
+     "start": 19.87,
+     "end": 21.75,
      "ar": "مَصْنُوعٌ",
      "tr": "maṣnûʿun"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 10.9,
-     "end": 12.3,
+     "start": 22.58,
+     "end": 24.24,
      "ar": "تَبَصَّرَ",
      "tr": "tabaṣṣara"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 12.3,
-     "end": 13.9,
+     "start": 25.07,
+     "end": 25.95,
      "ar": "صَوْتٌ",
      "tr": "ṣawtun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 13.9,
-     "end": 15.43,
+     "start": 26.78,
+     "end": 27.97,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 15.43,
-     "end": 16.73,
+     "start": 28.8,
+     "end": 30.34,
      "ar": "صُنْدُوقٌ",
      "tr": "ṣundûqun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 16.73,
-     "end": 17.93,
+     "start": 31.17,
+     "end": 32.78,
      "ar": "صُنْدُوقٌ",
      "tr": "ṣundûqun"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 17.93,
-     "end": 20.87,
+     "start": 33.61,
+     "end": 36.15,
      "fr": "ṣundûqun : « une caisse »."
     }
    ],
-   "timed": false
+   "timed": true
   },
   {
    "n": 10,
    "title": "Lecture",
    "letters": [],
-   "workshop": null,
+   "reading": [
+    {
+     "ar": "السَّنَةُ",
+     "tr": "as-sanatu",
+     "fr": "l'année"
+    },
+    {
+     "ar": "الرَّبِيعُ",
+     "tr": "ar-rabîʿu",
+     "fr": "le printemps"
+    },
+    {
+     "ar": "الصَّيْفُ",
+     "tr": "aṣ-ṣayfu",
+     "fr": "l'été"
+    },
+    {
+     "ar": "السَّيْفُ",
+     "tr": "as-sayfu",
+     "fr": "l'épée"
+    },
+    {
+     "ar": "فَازَ",
+     "tr": "fâza",
+     "fr": "il a réussi"
+    },
+    {
+     "ar": "الْمُسْتَقْبَلُ",
+     "tr": "al-mustaqbalu",
+     "fr": "le futur"
+    }
+   ],
    "notions": [],
    "word": {
     "ar": "السَّنَةُ",
@@ -1418,73 +3159,73 @@
     {
      "segment": "intro",
      "plan": "groupe",
-     "start": 0,
-     "end": 1.77,
+     "start": 0.39,
+     "end": 3.56,
      "fr": "Leçon 10 : la lecture."
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 1.77,
-     "end": 3.43,
+     "start": 4.39,
+     "end": 5.42,
      "fr": "Lisons quelques mots :"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 3.43,
-     "end": 4.83,
+     "start": 6.25,
+     "end": 7.55,
      "ar": "الصَّيْفُ",
      "tr": "aṣ-ṣayfu"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 4.83,
-     "end": 6.23,
+     "start": 8.38,
+     "end": 9.69,
      "ar": "السَّيْفُ",
      "tr": "as-sayfu"
     },
     {
      "segment": "mots",
      "plan": "grande_soeur",
-     "start": 6.23,
-     "end": 7.83,
+     "start": 10.52,
+     "end": 11.5,
      "ar": "فَازَ",
      "tr": "fâza"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 7.83,
-     "end": 9.37,
+     "start": 12.33,
+     "end": 13.57,
      "fr": "Le mot de la leçon :"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 9.37,
-     "end": 10.67,
+     "start": 14.4,
+     "end": 15.49,
      "ar": "السَّنَةُ",
      "tr": "as-sanatu"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 10.67,
-     "end": 11.87,
+     "start": 16.32,
+     "end": 17.48,
      "ar": "السَّنَةُ",
      "tr": "as-sanatu"
     },
     {
      "segment": "mot-repere",
      "plan": "porte",
-     "start": 11.87,
-     "end": 14.67,
+     "start": 18.31,
+     "end": 20.5,
      "fr": "as-sanatu : « l'année »."
     }
    ],
-   "timed": false
+   "timed": true
   }
  ]
 }

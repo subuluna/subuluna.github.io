@@ -1,16 +1,18 @@
 import { Fragment } from 'react'
-import { useProgress } from '../lib/progress'
+import { useProgress, type Density } from '../lib/progress'
 
 /** Une suite arabe, ponctuation intérieure comprise. La barre oblique sépare deux suites. */
 const ARABIC = /(\p{Script=Arabic}(?:[\p{Script=Arabic}\p{M}\s،؛؟۝…]*[\p{Script=Arabic}\p{M}؟…])?)/gu
-const VOWELS = /[\u064B-\u0652\u0670]/g
+/** Signes retirés selon la densité ; l'allégé garde la shadda, le tanwîn et l'alif suscrit, qui changent la lecture. */
+const HIDDEN: Record<Density, RegExp | null> = { tout: null, allege: /[\u064E-\u0650\u0652]/g, sans: /[\u064B-\u0652\u0670]/g }
 
 /** Arabe seul. `alwaysVowelled` sert aux exercices, où les voyelles distinguent les réponses. */
 export function Arabic({ children, alwaysVowelled = false, className = '' }: { children: string; alwaysVowelled?: boolean; className?: string }) {
-  const { vowels } = useProgress()
+  const { density } = useProgress()
+  const hidden = alwaysVowelled ? null : HIDDEN[density]
   return (
     <bdi lang="ar" dir="rtl" className={`ar ${className}`}>
-      {vowels || alwaysVowelled ? children : children.replace(VOWELS, '')}
+      {hidden ? children.replace(hidden, '') : children}
     </bdi>
   )
 }

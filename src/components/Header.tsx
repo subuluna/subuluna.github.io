@@ -1,11 +1,14 @@
-import { Menu, Moon, Star, Sun, X } from 'lucide-react'
+import { Menu, Moon, Star, Sun, Volume2, VolumeX, X } from 'lucide-react'
 import { useState } from 'react'
+import { setEnabled, sfx } from '../audio/soundEngine'
+import { useSoundState } from '../audio/useAudio'
 import { allAdventures, ADVENTURE_COURSE } from '../data/adventures'
 import { update, useProgress } from '../lib/progress'
 import { Dialog } from './Dialog'
 
 const links = [
   ['#accueil', 'Jouer'],
+  ['#chemins', 'Chemins'],
   ['#bibliotheque', 'Bibliothèque'],
   ['#parents', 'Parents'],
 ] as const
@@ -14,7 +17,7 @@ export function Logo() {
   return (
     <span className="flex items-center gap-2.5">
       <img src="/emblem.webp" alt="" width={144} height={176} className="h-11 w-auto drop-shadow-sm" />
-      <span className="font-display text-2xl font-semibold text-ink">Subuluna</span>
+      <span className="font-display text-2xl font-semibold text-ink max-[409px]:sr-only">Subuluna</span>
       <span lang="ar" dir="rtl" className="hidden text-xl text-teal-deep sm:inline night:text-teal">
         سُبُلُنَا
       </span>
@@ -51,6 +54,27 @@ export function NightToggle() {
   )
 }
 
+/** Son ON/OFF pour tout le site (voix, petits sons, vidéos), gardé dans ce navigateur. */
+export function SoundToggle() {
+  const { enabled } = useSoundState()
+  return (
+    <button
+      type="button"
+      aria-pressed={enabled}
+      onClick={() => {
+        setEnabled(!enabled)
+        if (!enabled) sfx('tap')
+      }}
+      className="inline-flex min-h-11 items-center gap-2 rounded-full border-2 border-line bg-card px-3.5 font-display text-sm font-semibold text-ink transition-colors hover:border-teal"
+      title={enabled ? 'Couper le son' : 'Activer le son'}
+    >
+      {enabled ? <Volume2 size={18} aria-hidden className="text-teal-deep night:text-teal" /> : <VolumeX size={18} aria-hidden className="text-muted" />}
+      <span className="hidden lg:inline">{enabled ? 'Son ON' : 'Son OFF'}</span>
+      <span className="sr-only lg:hidden">Son</span>
+    </button>
+  )
+}
+
 export function Header() {
   const [open, setOpen] = useState(false)
   const close = () => setOpen(false)
@@ -67,8 +91,9 @@ export function Header() {
             </a>
           ))}
         </nav>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
           <StarCount />
+          <SoundToggle />
           <NightToggle />
           <button type="button" onClick={() => setOpen(true)} aria-label="Ouvrir le menu" className="-mr-2 grid size-11 place-items-center md:hidden">
             <Menu aria-hidden />

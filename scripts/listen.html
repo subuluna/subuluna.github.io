@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Écoute des voix</title>
+    <style>
+      @font-face {
+        font-family: Amiri;
+        src: url(/amiri.woff2);
+      }
+      :root {
+        color-scheme: light dark;
+        --page: light-dark(#fbf6ec, #171c26);
+        --card: light-dark(#fff, #212836);
+        --ink: light-dark(#2b2420, #f3ece0);
+        --muted: light-dark(#6b6058, #b3aca0);
+        --line: light-dark(#e6dac6, #3a4354);
+        --teal: light-dark(#0f766e, #4fc3b6);
+        --rose: light-dark(#b3224d, #ff8fae);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0 auto;
+        max-width: 60rem;
+        padding: 1.25rem 1rem 4rem;
+        background: var(--page);
+        color: var(--ink);
+        font: 1rem/1.5 system-ui, sans-serif;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.6rem;
+      }
+      [lang='ar'] {
+        font-family: Amiri, serif;
+        line-height: 1.9;
+      }
+      button,
+      select,
+      input {
+        min-height: 2.75rem;
+        border: 1px solid var(--line);
+        border-radius: 0.75rem;
+        background: var(--card);
+        color: inherit;
+        font: inherit;
+        padding: 0 0.9rem;
+      }
+      button {
+        cursor: pointer;
+        font-weight: 600;
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      :focus-visible {
+        outline: 3px solid var(--teal);
+        outline-offset: 2px;
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        align-items: center;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      #now {
+        position: sticky;
+        top: 0.5rem;
+        z-index: 1;
+        margin: 1rem 0;
+        padding: 1.1rem;
+        border: 1px solid var(--line);
+        border-radius: 1.25rem;
+        background: var(--card);
+        text-align: center;
+      }
+      #text {
+        margin: 0;
+        font-size: 2.6rem;
+        overflow-wrap: anywhere;
+      }
+      #now .row {
+        justify-content: center;
+        margin-top: 0.8rem;
+      }
+      #ok {
+        background: var(--teal);
+        color: var(--card);
+      }
+      #redo {
+        color: var(--rose);
+      }
+      ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      li button {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 0.1rem 1rem;
+        width: 100%;
+        margin-top: 0.4rem;
+        padding: 0.5rem 0.9rem;
+        text-align: left;
+        font-weight: 400;
+      }
+      li button[aria-current='true'] {
+        border-color: var(--teal);
+        box-shadow: 0 0 0 1px var(--teal);
+      }
+      li [lang='ar'] {
+        font-size: 1.4rem;
+      }
+      li code {
+        color: var(--muted);
+        font-size: 0.8rem;
+        overflow-wrap: anywhere;
+      }
+      @media print {
+        #now,
+        #filters {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Écoute des voix</h1>
+    <p id="count" class="muted" role="status"></p>
+    <p>
+      Comparer mes prises en A/B <a href="/test" style="color: var(--teal)">avec la voix d’aujourd’hui</a>,
+      <a href="/test#extraits" style="color: var(--teal)">avec des extraits de vidéos</a>, ou
+      <a href="/test#parler" style="color: var(--teal)">avec ceux de « Parler et comprendre »</a>
+    </p>
+    <div id="filters" class="row">
+      <label>Priorité <select id="priority"><option value="">toutes</option></select></label>
+      <label>
+        Montrer
+        <select id="show">
+          <option value="à écouter">à écouter</option>
+          <option value="à refaire">à refaire</option>
+          <option value="validé">validées</option>
+          <option value="manquante">sans fichier (à enregistrer)</option>
+          <option value="">tout</option>
+        </select>
+      </label>
+      <label>Voix <select id="voice"><option value="">toutes</option></select></label>
+      <label><input id="chain" type="checkbox" checked style="min-height: 0" /> enchaîner</label>
+    </div>
+
+    <section id="now" aria-label="Piste en cours" hidden>
+      <p id="text" lang="ar" dir="rtl"></p>
+      <p id="info" class="muted" style="margin: 0"></p>
+      <div class="row">
+        <button id="play">▶ Écouter (espace)</button>
+        <button id="compare">Comparer à la courte (C)</button>
+        <button id="ok">Valider (V)</button>
+        <button id="redo">À refaire (R)</button>
+      </div>
+      <div class="row"><input id="note" maxlength="300" placeholder="Ce qui ne va pas (facultatif)" aria-label="Ce qui ne va pas" style="flex: 1 1 18rem" /></div>
+      <p id="message" role="alert" style="margin: 0.5rem 0 0; color: var(--rose)"></p>
+    </section>
+    <ol id="list"></ol>
+    <p id="empty" class="muted" hidden>Aucune piste ici.</p>
+
+    <script type="module">
+      const $ = (id) => document.getElementById(id)
+      const { voices, tracks, priorities } = await (await fetch('/book')).json()
+      const all = Object.entries(tracks).map(([path, track]) => Object.assign(track, { path }))
+      const audio = new Audio()
+      const SHOWN = 300
+      let list = []
+      let current = null
+
+      for (const [value, label] of Object.entries(priorities)) $('priority').add(new Option(`${value}. ${label}`, value))
+      for (const key of new Set(all.map((track) => track.voice).filter(Boolean))) $('voice').add(new Option(voices[key]?.name ?? key, key))
+
+      const play = (path) =>
+        new Promise((done) => {
+          audio.onended = done
+          audio.onerror = () => (($('message').textContent = 'Ce fichier ne se lit pas.'), done())
+          audio.src = `/audio/${path}`
+          audio.play().catch((error) => error.name !== 'AbortError' && ($('message').textContent = 'Le navigateur bloque le son : cliquer sur Écouter.'))
+        })
+      const shortOf = (path) => path.replace(/\/(a|i|u)\1\.mp3$/, '/$1.mp3')
+
+      function select(track, sound = true) {
+        // La piste d'avant ne doit pas se faire entendre sous le nom de celle-ci.
+        audio.pause()
+        current = track
+        $('now').hidden = !track
+        for (const button of $('list').querySelectorAll('button')) button.setAttribute('aria-current', button.dataset.path === track?.path)
+        if (!track) return
+        $('text').textContent = track.text
+        const voice = track.voice ? (voices[track.voice]?.name ?? track.voice) : 'aucun fichier, rien à écouter ici : le site prend la voix du navigateur'
+        $('info').textContent = [track.tr, track.where, voice, track.status].filter(Boolean).join(' · ')
+        $('note').value = track.note ?? ''
+        $('message').textContent = ''
+        for (const id of ['play', 'ok', 'redo', 'note']) $(id).disabled = !track.voice
+        $('compare').hidden = shortOf(track.path) === track.path || !tracks[shortOf(track.path)]?.voice
+        if (sound && track.voice) play(track.path)
+      }
+
+      function draw() {
+        const [priority, show, voice] = ['priority', 'show', 'voice'].map((id) => $(id).value)
+        list = all.filter((track) => (!priority || String(track.priority) === priority) && (!voice || track.voice === voice) && (!show || (show === 'manquante' ? !track.voice : track.status === show)))
+        const count = (test) => all.filter(test).length
+        $('count').textContent = `${count((track) => track.status === 'validé')} validées, ${count((track) => track.status === 'à écouter')} à écouter, ${count((track) => track.status === 'à refaire')} à refaire, ${count((track) => !track.voice)} sans fichier. Ici : ${list.length}${list.length > SHOWN ? `, dont ${SHOWN} affichées` : ''}.`
+        $('empty').hidden = list.length > 0
+        $('list').replaceChildren(
+          ...list.slice(0, SHOWN).map((track) => {
+            const item = document.createElement('li')
+            const button = document.createElement('button')
+            button.dataset.path = track.path
+            const text = Object.assign(document.createElement('span'), { lang: 'ar', dir: 'rtl', textContent: track.say ?? track.text })
+            const tr = Object.assign(document.createElement('span'), { textContent: track.tr })
+            const file = Object.assign(document.createElement('code'), { textContent: track.path })
+            const status = Object.assign(document.createElement('span'), { className: 'muted', textContent: track.status ?? track.where })
+            button.append(tr, text, file, status)
+            button.onclick = () => select(track)
+            item.append(button)
+            return item
+          }),
+        )
+      }
+
+      async function judge(status) {
+        if (!current?.voice) return
+        const track = current
+        const response = await fetch('/track', { method: 'POST', body: JSON.stringify({ path: track.path, status, note: status === 'validé' ? '' : $('note').value }) })
+        if (!response.ok) return void ($('message').textContent = `Avis non enregistré : ${await response.text()}`)
+        const saved = await response.json()
+        delete track.note
+        Object.assign(track, saved)
+        const next = list[list.indexOf(track) + 1] ?? null
+        draw()
+        select(next, $('chain').checked)
+        $('list').querySelector('[aria-current=true]')?.scrollIntoView({ block: 'nearest' })
+      }
+
+      for (const id of ['priority', 'show', 'voice']) $(id).onchange = () => (draw(), select(list[0] ?? null, false))
+      $('play').onclick = () => play(current.path)
+      $('compare').onclick = async () => {
+        await play(shortOf(current.path))
+        play(current.path)
+      }
+      $('ok').onclick = () => judge('validé')
+      $('redo').onclick = () => judge('à refaire')
+      addEventListener('keydown', (event) => {
+        if (event.target.matches('input, select') || event.metaKey || event.ctrlKey || !current) return
+        const action = { ' ': 'play', c: 'compare', v: 'ok', r: 'redo' }[event.key.toLowerCase()]
+        if (!action || $(action).disabled || $(action).hidden) return
+        event.preventDefault()
+        $(action).click()
+      })
+      // Espace rejoue le son, et rien d'autre : relâché sur « Valider », il validerait aussi la piste.
+      addEventListener('keyup', (event) => event.key === ' ' && !event.target.matches('input, select') && event.preventDefault())
+      draw()
+      select(list[0] ?? null, false)
+    </script>
+  </body>
+</html>

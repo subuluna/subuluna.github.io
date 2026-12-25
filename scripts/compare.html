@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Comparer les voix</title>
+    <style>
+      @font-face {
+        font-family: Amiri;
+        src: url(/amiri.woff2);
+      }
+      :root {
+        color-scheme: light dark;
+        --page: light-dark(#fbf6ec, #171c26);
+        --card: light-dark(#fff, #212836);
+        --ink: light-dark(#2b2420, #f3ece0);
+        --muted: light-dark(#6b6058, #b3aca0);
+        --line: light-dark(#e6dac6, #3a4354);
+        --teal: light-dark(#0f766e, #4fc3b6);
+        --rose: light-dark(#b3224d, #ff8fae);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0 auto;
+        max-width: 60rem;
+        padding: 1.25rem 1rem 4rem;
+        background: var(--page);
+        color: var(--ink);
+        font: 1rem/1.5 system-ui, sans-serif;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.6rem;
+      }
+      h2 {
+        margin: 2rem 0 0;
+        font-size: 1.25rem;
+      }
+      h2:only-child {
+        display: none;
+      }
+      h3 {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0 0.8rem;
+        margin: 0;
+        font-size: 1.1rem;
+      }
+      h3 .muted {
+        margin-left: auto;
+        font-size: 0.9rem;
+        font-weight: 400;
+      }
+      a {
+        color: var(--teal);
+      }
+      .modes,
+      .filters,
+      .pair {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin: 1rem 0;
+      }
+      .modes a {
+        padding: 0.6rem 0.9rem;
+        border: 1px solid var(--line);
+        border-radius: 0.75rem;
+        background: var(--card);
+        color: inherit;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .modes a[aria-current='true'] {
+        border-color: var(--teal);
+        background: var(--teal);
+        color: var(--card);
+      }
+      .filters label {
+        flex: 1 1 14rem;
+        min-width: 0;
+      }
+      .filters select {
+        width: 100%;
+        margin-top: 0.2rem;
+      }
+      .spots {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.4rem 0.8rem;
+        margin: 0.6rem 0 0;
+      }
+      article > audio {
+        width: 100%;
+        margin-top: 0.6rem;
+      }
+      .sure {
+        color: var(--teal);
+      }
+      .pair article {
+        flex: 1 1 20rem;
+        min-width: 0;
+        margin: 0;
+      }
+      .pair h2 {
+        margin: 0;
+      }
+      .pair select,
+      .pair audio {
+        width: 100%;
+        margin-top: 0.6rem;
+      }
+      code {
+        font-size: 0.9em;
+        overflow-wrap: anywhere;
+      }
+      [lang='ar'] {
+        font-family: Amiri, serif;
+        font-size: 2.4rem;
+        line-height: 1.6;
+      }
+      article,
+      #state {
+        margin-top: 1rem;
+        padding: 0.9rem 1rem;
+        border: 1px solid var(--line);
+        border-radius: 1.25rem;
+        background: var(--card);
+      }
+      #state > * {
+        margin: 0;
+      }
+      #state ul {
+        padding-left: 1.2rem;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      .sound {
+        display: grid;
+        grid-template-columns: 9.5rem minmax(0, 1fr);
+        gap: 0.2rem 0.9rem;
+        align-items: start;
+        margin-top: 0.9rem;
+      }
+      .sound p {
+        grid-column: 2;
+        margin: 0;
+      }
+      .buttons {
+        display: flex;
+        flex-direction: column;
+        grid-row: span 2;
+        gap: 0.4rem;
+      }
+      button,
+      select {
+        min-height: 2.75rem;
+        padding: 0 0.8rem;
+        border: 1px solid var(--line);
+        border-radius: 0.75rem;
+        background: var(--card);
+        color: inherit;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        border-color: var(--teal);
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      .on .play {
+        border-color: var(--teal);
+        background: var(--teal);
+        color: var(--card);
+      }
+      :focus-visible {
+        outline: 3px solid var(--teal);
+        outline-offset: 2px;
+      }
+      svg {
+        display: block;
+        width: 100%;
+        height: 4.5rem;
+      }
+      .ticks {
+        position: relative;
+        height: 1.3rem;
+        overflow: hidden;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.75rem;
+      }
+      .ticks span {
+        position: absolute;
+        transform: translateX(-50%);
+      }
+      .ticks span:first-child {
+        transform: none;
+      }
+      .wave {
+        fill: var(--teal);
+      }
+      .cursor {
+        stroke: var(--ink);
+      }
+      .cut {
+        stroke: var(--rose);
+        stroke-width: 2;
+      }
+      .doubt {
+        color: var(--rose);
+      }
+      details {
+        margin-top: 0.4rem;
+      }
+      summary {
+        min-height: 2.75rem;
+        padding: 0.6rem 0;
+        cursor: pointer;
+      }
+      pre {
+        margin: 0.2rem 0 0.8rem;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+        font-size: 0.85rem;
+      }
+      @media (max-width: 40rem) {
+        .sound {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .sound p {
+          grid-column: 1;
+        }
+        .buttons {
+          flex-direction: row;
+          grid-row: auto;
+        }
+        .buttons button {
+          flex: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Comparer les voix</h1>
+    <nav class="modes" aria-label="Que comparer">
+      <a href="#sons">Voix du site</a>
+      <a href="#extraits">Extraits de vidéos</a>
+      <a href="#parler">Parler et comprendre</a>
+    </nav>
+    <main data-mode="sons">
+      <p>
+        <strong>A</strong> est la voix d’aujourd’hui, <strong>B</strong> ta prise : «&nbsp;A puis B&nbsp;» les enchaîne. Les silences sont coupés et le volume est le même
+        partout. Une voyelle longue doit tenir deux temps sans qu’on entende de «&nbsp;r&nbsp;» à la fin.
+      </p>
+      <p class="muted">La mesure signale ce qu’il faut écouter de près ; elle ne valide rien. <a href="/">Retour à la page d’écoute</a></p>
+      <div id="state" role="status">Lecture des sons…</div>
+      <section data-group="voyelles-longues"><h2>Cinq alifs longs</h2></section>
+      <section data-group="porte-1"><h2>Porte 1</h2></section>
+      <section data-group="autres"><h2>Autres sons du site</h2></section>
+    </main>
+    <main data-mode="extraits" hidden>
+      <p>
+        <strong>A</strong> est ta prise, <strong>B</strong> un extrait de vidéo. Ta voix passe toujours d’abord : l’extrait ne sert que de repère et ne va pas sur le site.
+        Le volume est le même des deux côtés.
+      </p>
+      <p class="muted"><a href="/">Retour à la page d’écoute</a></p>
+      <div class="pair">
+        <article id="takes">
+          <h2>A · Ta prise</h2>
+          <p class="muted">Aucune prise pour l’instant : glisse un fichier dans essai/humain/, il apparaît ici tout seul. Tout nom et toute durée conviennent.</p>
+          <select aria-label="Prise A"></select>
+          <audio controls preload="metadata"></audio>
+        </article>
+        <article id="extracts">
+          <h2>B · Extrait</h2>
+          <p class="muted">Aucun extrait : les pistes d’un dossier de essai/, par exemple essai/audio-test/, apparaissent ici.</p>
+          <select aria-label="Extrait B"></select>
+          <audio controls preload="metadata"></audio>
+        </article>
+      </div>
+      <button id="chain" type="button">▶ A puis B</button>
+      <span class="muted">Chacun repart de l’endroit choisi sur sa barre.</span>
+      <p id="problem" class="doubt" role="alert"></p>
+    </main>
+    <main data-mode="parler" hidden>
+      <p>
+        Les sons de «&nbsp;Pour enfin parler et comprendre l’arabe&nbsp;». <strong>A</strong> est ta prise dès qu’elle existe, les autres lettres sont les extraits des épisodes :
+        «&nbsp;A puis B&nbsp;» les enchaîne. Ta voix passe toujours d’abord.
+      </p>
+      <p class="muted">
+        «&nbsp;Bonne&nbsp;» : une écoute automatique, faite sans connaître le texte, l’a reconnu deux fois, et le son est entier. Personne n’a validé la prononciation : c’est à ton oreille de le
+        faire. «&nbsp;Garder&nbsp;» retient un extrait pour ce son, sans rien mettre sur le site : sa copie sans numéro, dans le même dossier, passe devant les autres.
+        <a href="/">Retour à la page d’écoute</a>
+      </p>
+      <div class="filters">
+        <label>Chapitre<select id="chapter"></select></label>
+        <label
+          >Montrer<select id="which">
+            <option value="">Tous les sons</option>
+            <option value="bonne,à vérifier">Extraits à trier</option>
+            <option value="bonne">Bonnes</option>
+            <option value="à vérifier">À vérifier</option>
+            <option value="manquante">Manquantes</option>
+            <option value="ta voix,extrait gardé,voix libre">Déjà choisies</option>
+          </select></label
+        >
+      </div>
+      <p id="course" role="status">Lecture des sons…</p>
+      <section id="sounds"></section>
+    </main>
+
+    <script type="module">
+      const SVG = 'http://www.w3.org/2000/svg'
+      const WIDTH = 640
+      const HEIGHT = 72
+      const STEP = 0.004
+      const svg = (name, attributes) => {
+        const node = document.createElementNS(SVG, name)
+        for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, value)
+        return node
+      }
+      const html = (name, text, properties = {}) => Object.assign(document.createElement(name), { textContent: text, ...properties })
+      const ms = (seconds) => `${Math.round(seconds * 1000)} ms`
+      const wait = (time) => new Promise((done) => setTimeout(done, time))
+
+      // ---------- Écoute ----------
+
+      let turn = 0
+      let audio = null
+      const hush = () => {
+        turn++
+        audio?.pause()
+      }
+      /** Joue ces voix l'une après l'autre ; tout nouvel appel coupe le précédent. */
+      async function play(rows) {
+        hush()
+        const mine = turn
+        for (const [i, { row, sound, move }] of rows.entries()) {
+          if (i) await wait(400)
+          if (mine !== turn) return
+          const current = (audio = new Audio(`/test/audio/${encodeURIComponent(sound.id)}?${sound.stamp}`))
+          const over = new Promise((done) => (current.onended = current.onpause = current.onerror = done))
+          const follow = () => {
+            if (current.paused || current.ended) return move(-1)
+            move(current.currentTime - sound.lead)
+            requestAnimationFrame(follow)
+          }
+          row.classList.add('on')
+          try {
+            await current.play()
+            follow()
+            await over
+          } catch {
+            // Coupé avant d'avoir commencé.
+          }
+          move(-1)
+          row.classList.remove('on')
+        }
+      }
+
+      // ---------- Dessin ----------
+
+      /** Même échelle de temps pour toutes les voix d'un son : les durées se comparent d'un coup d'œil. */
+      function wave(sound, span, label) {
+        const x = (seconds) => (seconds / span) * WIDTH
+        const y = (value) => HEIGHT / 2 - value * (HEIGHT / 2 - 2)
+        const root = svg('svg', { viewBox: `0 0 ${WIDTH} ${HEIGHT}`, preserveAspectRatio: 'none', role: 'img', 'aria-label': `Forme d’onde, ${label} : ${ms(sound.duration)}` })
+        const up = sound.envelope.map(([, high], i) => `${x(i * STEP).toFixed(1)},${y(high).toFixed(1)}`)
+        const down = sound.envelope.map(([low], i) => `${x(i * STEP).toFixed(1)},${y(low).toFixed(1)}`).reverse()
+        const bar = (name, at) => svg('line', { class: name, x1: x(at), x2: x(at), y1: 0, y2: HEIGHT, 'vector-effect': 'non-scaling-stroke' })
+        const cursor = bar('cursor', 0)
+        const move = (at) => {
+          cursor.setAttribute('visibility', at >= 0 && at <= span ? 'visible' : 'hidden')
+          for (const end of ['x1', 'x2']) cursor.setAttribute(end, x(Math.max(0, at)))
+        }
+        move(-1)
+        root.append(svg('path', { class: 'wave', d: `M${[...up, ...down].join('L')}Z` }), ...(sound.doubt?.startsWith('coupure') ? [bar('cut', sound.at)] : []), cursor)
+        const ticks = html('div', '', { className: 'ticks', ariaHidden: 'true' })
+        const every = span <= 1 ? 0.1 : span <= 3 ? 0.5 : span <= 12 ? 1 : 5
+        for (let i = 0; i * every < span - every / 5; i++) ticks.append(html('span', i ? `${Math.round(i * every * 1000)}` : '0 ms', { style: `left: ${((i * every) / span) * 100}%` }))
+        return { root, ticks, move }
+      }
+
+      /** Un son qui manque : les passages de l'épisode où ses mots sont écrits, à écouter sur place. */
+      function passages(spots, node) {
+        const line = html('p', 'Où l’entendre\u00a0: ', { className: 'spots muted' })
+        for (const { id, from, episode, at, ecrit } of spots) {
+          const label = `Épisode ${episode} à ${at}`
+          if (!id) line.append(html('span', label))
+          else
+            line.append(
+              html('button', `▶ ${label}`, {
+                type: 'button',
+                onclick: () => {
+                  hush()
+                  node.querySelector('audio')?.remove()
+                  audio = Object.assign(document.createElement('audio'), { controls: true, src: `/test/audio/${encodeURIComponent(id)}` })
+                  audio.onloadedmetadata = ({ target }) => {
+                    target.currentTime = from
+                    target.play().catch(() => {})
+                  }
+                  node.append(audio)
+                },
+              }),
+            )
+          if (ecrit) line.append(html('span', `« ${ecrit} »`))
+        }
+        return line
+      }
+
+      function card(item) {
+        const node = document.createElement('article')
+        const title = document.createElement('h3')
+        const hint = html('span', 'Fichier à déposer\u00a0: ', { className: 'muted' })
+        hint.append(html('code', `${item.name}.wav`))
+        title.append(html('span', item.text, { lang: 'ar', dir: 'rtl' }), html('span', item.tr), hint)
+        node.append(title)
+        if (!item.sounds.length) node.append(html('p', 'Aucun son pour l’instant.', { className: 'muted', style: 'margin: 0' }))
+        if (item.spots?.length) node.append(passages(item.spots, node))
+        const span = Math.max(...item.sounds.map(({ envelope }) => envelope.length)) * STEP
+        const rows = item.sounds.map((sound, i) => {
+          const letter = String.fromCharCode(65 + i)
+          const row = html('div', '', { className: 'sound' })
+          const { root, ticks, move } = wave(sound, span, `${letter}, ${item.tr}, ${sound.voice}`)
+          const mine = { row, sound, move }
+          const buttons = html('div', '', { className: 'buttons' })
+          buttons.append(html('button', `▶ ${letter}`, { type: 'button', className: 'play', ariaLabel: `Écouter ${letter}, ${sound.voice}, ${item.tr}`, onclick: () => play([mine]) }))
+          if (i) buttons.append(html('button', `A puis ${letter}`, { type: 'button', ariaLabel: `Écouter A puis ${letter}, ${item.tr}`, onclick: () => play([rows[0], mine]) }))
+          const line = document.createElement('p')
+          const reading = html('span', '', { className: 'muted' })
+          const refusal = html('strong', '', { className: 'doubt', role: 'alert' })
+          if (sound.choice) {
+            const label = sound.choice.kept ? 'Ne plus garder' : 'Garder'
+            const button = html('button', label, { type: 'button', value: sound.choice.file, ariaLabel: `${label} ${letter}, ${item.tr}` })
+            button.onclick = async () => {
+              button.disabled = true
+              const why = await keep(item.path, sound.choice)
+              button.disabled = false
+              refusal.textContent = why ? ` · ${why}` : ''
+            }
+            buttons.append(button)
+          }
+          line.append(html('strong', `${letter} · ${sound.voice}`), ` · ${ms(sound.duration)}`, ...(sound.doubt ? [' · ', html('span', `À écouter de près\u00a0: ${sound.doubt}`, { className: 'doubt' })] : []), ...(sound.sure ? [' · ', html('span', 'bonne', { className: 'sure' })] : []), reading, refusal)
+          // Au survol : l'instant et la force du son.
+          root.onpointermove = (event) => {
+            const box = root.getBoundingClientRect()
+            const at = ((event.clientX - box.left) / box.width) * span
+            const point = sound.envelope[Math.round(at / STEP)]
+            move(point ? at : -1)
+            reading.textContent = point ? ` · ${ms(at)} : ${Math.round(Math.max(-point[0], point[1]) * 100)} % de la force maximale` : ''
+          }
+          root.onpointerleave = () => {
+            move(-1)
+            reading.textContent = ''
+          }
+          const plot = document.createElement('div')
+          plot.append(root, ticks)
+          row.append(buttons, plot, line)
+          node.append(row)
+          return mine
+        })
+        if (Object.keys(item.requests).length) {
+          const details = document.createElement('details')
+          details.append(html('summary', 'Requêtes exactes', { className: 'muted' }))
+          for (const [label, value] of Object.entries(item.requests)) details.append(html('strong', label), html('pre', value))
+          node.append(details)
+        }
+        return node
+      }
+
+      // ---------- Extraits de vidéos : A, la prise, toujours d'abord ; B, l'extrait ----------
+
+      const chain = document.getElementById('chain')
+      const problem = document.getElementById('problem')
+      const [take, extract] = ['takes', 'extracts'].map((id) => {
+        const [select, sound, empty] = ['select', 'audio', 'p'].map((name) => document.querySelector(`#${id} ${name}`))
+        const side = { clips: [], select, sound, empty, from: 0, src: '' }
+        // Le départ choisi sur la barre ; y revenir soi-même ne le change pas.
+        sound.onseeked = () => Math.abs(sound.currentTime - side.from) > 0.05 && (side.from = sound.currentTime)
+        sound.onerror = () => (problem.textContent = 'Ce fichier est vide ou illisible.')
+        return side
+      })
+      const chosen = ({ clips, select }) => clips.find(({ id }) => id === select.value)
+
+      let chained = false
+      function start({ sound, from }) {
+        sound.currentTime = from
+        sound.play().catch((error) => error.name === 'NotAllowedError' && (problem.textContent = 'Le navigateur bloque le son : lancer B à la main.'))
+      }
+      chain.onclick = () => {
+        extract.sound.pause()
+        extract.sound.currentTime = extract.from
+        chained = true
+        start(take)
+      }
+      take.sound.onplay = () => extract.sound.pause()
+      extract.sound.onplay = () => take.sound.pause()
+      // Arrêter A en route annule la suite ; A finie, B prend le relais.
+      take.sound.onpause = () => (chained &&= take.sound.ended)
+      take.sound.onended = async () => {
+        await wait(400)
+        if (!chained || !take.sound.ended) return
+        chained = false
+        start(extract)
+      }
+
+      /** Charge le fichier choisi ; s'il n'a pas changé, il continue de jouer. */
+      function open(side) {
+        const clip = chosen(side)
+        const src = clip ? `/test/audio/${encodeURIComponent(clip.id)}?${clip.stamp}` : ''
+        if (src === side.src) return
+        Object.assign(side, { src, from: 0 })
+        chained = false
+        problem.textContent = ''
+        if (src) side.sound.src = src
+        else {
+          side.sound.removeAttribute('src')
+          side.sound.load()
+        }
+      }
+      function openBoth() {
+        for (const side of [take, extract]) open(side)
+        chain.disabled = !chosen(take) || !chosen(extract)
+      }
+      /** L'extrait d'un son du site appelle la prise du même son ; pour un autre extrait, la prise choisie reste. */
+      function pair() {
+        const path = chosen(extract)?.path
+        const match = path ? take.clips.find((clip) => clip.path === path) : (chosen(take) ?? take.clips[0])
+        take.select.value = match?.id ?? ''
+      }
+      take.select.onchange = openBoth
+      extract.select.onchange = () => {
+        pair()
+        openBoth()
+      }
+
+      function fill(side, clips) {
+        const { value } = side.select
+        side.clips = clips
+        side.select.replaceChildren(
+          ...[...Map.groupBy(clips, ({ group }) => group)].map(([label, group]) => {
+            const node = Object.assign(document.createElement('optgroup'), { label })
+            node.append(...group.map(({ id, label }) => new Option(label, id)))
+            return node
+          }),
+        )
+        side.select.hidden = side.sound.hidden = !clips.length
+        side.empty.hidden = clips.length > 0
+        if (clips.some(({ id }) => id === value)) side.select.value = value
+      }
+      function renderClips({ takes, extracts }) {
+        const kept = take.select.value
+        problem.textContent = ''
+        fill(take, takes)
+        take.select.prepend(new Option('Aucune prise pour ce son', ''))
+        take.select.value = takes.some(({ id }) => id === kept) ? kept : ''
+        fill(extract, extracts)
+        if (!chosen(take)) pair()
+        openBoth()
+      }
+
+      // ---------- Mise à jour : un fichier déposé apparaît tout seul ----------
+
+      const cards = new Map()
+      function render({ items, unknown }) {
+        for (const item of items) {
+          const now = JSON.stringify(item)
+          const known = cards.get(item.path)
+          if (known?.now === now) continue
+          const node = card(item)
+          if (known) known.node.replaceWith(node)
+          else document.querySelector(`[data-group="${item.group}"]`).append(node)
+          cards.set(item.path, { now, node })
+        }
+        // Un son hors de la liste s'en va avec sa dernière prise.
+        for (const [path, { node }] of cards) {
+          if (items.some((item) => item.path === path)) continue
+          node.remove()
+          cards.delete(path)
+        }
+        const all = items.flatMap(({ sounds }) => sounds)
+        const count = (kind) => all.filter((sound) => sound.kind === kind).length
+        const takes = count('humain')
+        const state = document.getElementById('state')
+        state.replaceChildren(
+          html('p', takes ? `${takes} prise${takes > 1 ? 's' : ''} reçue${takes > 1 ? 's' : ''}.` : 'Aucune prise pour l’instant : glisse tes fichiers dans essai/humain/, ils apparaissent ici tout seuls.'),
+          ...(count('mac') ? [html('p', 'La voix du Mac est celle du site sur cet ordinateur tant qu’il manque un enregistrement. Elle sert de repère : elle n’est ni jugée ni publiée.', { className: 'muted' })] : []),
+        )
+        if (unknown.length) {
+          const list = document.createElement('ul')
+          list.append(...unknown.map(({ file, why }) => html('li', `${file} : ${why}`)))
+          state.append(html('p', 'Mis de côté :', { className: 'doubt' }), list)
+        }
+      }
+      // ---------- « Pour enfin parler et comprendre l'arabe », un chapitre à la fois ----------
+
+      const [chapter, which, course, sounds] = ['chapter', 'which', 'course', 'sounds'].map((id) => document.getElementById(id))
+      const shown = new Map()
+      /** Sons dont le choix vient de changer : ils restent sous les yeux jusqu'au prochain filtre ou chapitre, pour pouvoir changer d'avis. */
+      const stay = new Set()
+      const wanted = () => Number(location.hash.split('/')[1]) || 1
+      const total = (count) => Object.values(count).reduce((sum, n) => sum + n, 0)
+      const PLURALS = { garde: 'extraits gardés', site: 'voix libres', bonne: 'bonnes', manquante: 'manquantes' }
+      function sift() {
+        const states = which.value.split(',').filter(Boolean)
+        for (const [path, { node, state }] of shown) node.hidden = states.length > 0 && !states.includes(state) && !stay.has(path)
+      }
+      /** Garde un extrait, ou y renonce. La fiche se redessine et le clavier reste sur le même extrait. Rend la raison d'un refus. */
+      async function keep(path, { file, kept }) {
+        hush()
+        try {
+          const response = await fetch('/test/keep', { method: 'POST', body: JSON.stringify({ file, keep: !kept }) })
+          if (!response.ok) return (await response.text()) || 'Le serveur a rencontré une erreur, rien n’est changé.'
+        } catch {
+          // La fiche sera redessinée au retour du serveur : ce message s'en ira avec la panne.
+          const drawn = shown.get(path)
+          if (drawn) drawn.now = ''
+          return 'Le serveur d’écoute est arrêté, rien n’est changé. Relance npm run listen.'
+        }
+        stay.add(path)
+        await refresh()
+        const buttons = shown.get(path)?.node.querySelectorAll('button') ?? []
+        for (const button of buttons) if (button.value === file) button.focus()
+      }
+      function renderChapter({ chapter: n, chapters, states, items, unknown }) {
+        if (n !== wanted()) return
+        const label = ({ n, title, episode, lost, count }) => `${n}${title ? ` · ${title}` : ''} (${total(count) - count.manquante}/${total(count)}${episode === 'manquant' ? ', épisode à télécharger' : lost ? `, il manque ${lost} s à l’épisode` : ''})`
+        if (chapter.options.length !== chapters.length) chapter.replaceChildren(...chapters.map(({ n }) => new Option('', n)))
+        for (const [i, each] of chapters.entries()) if (chapter.options[i].text !== label(each)) chapter.options[i].text = label(each)
+        chapter.value = n
+        const { count, lost, lostAt } = chapters.find((each) => each.n === n)
+        const all = chapters.reduce((sum, { count }) => sum + total(count) - count.manquante, 0)
+        course.replaceChildren(
+          html('strong', `Chapitre ${n}\u00a0: `),
+          Object.entries(states)
+            .filter(([key]) => count[key])
+            .map(([key, name]) => `${count[key]} ${(count[key] > 1 && PLURALS[key]) || name}`)
+            .join(', '),
+          ...(lost ? [html('span', `. Il manque ${lost} s à cet épisode depuis le téléchargement${lostAt?.length ? `, 4 s à chaque fois\u00a0: à ${lostAt.join(', ')} de la vidéo complète` : ''}`, { className: 'doubt' })] : []),
+          html('span', `. Dans tout le cours, ${chapters.reduce((sum, { count }) => sum + total(count), 0)} sons, dont ${all} avec une prise ou un extrait.`, { className: 'muted' }),
+          ...unknown.map(({ file, why }) => html('span', ` ${file} : ${why}.`, { className: 'doubt' })),
+        )
+        for (const [path, { node }] of shown) {
+          if (items.some((item) => item.path === path)) continue
+          node.remove()
+          shown.delete(path)
+        }
+        for (const item of items) {
+          const now = JSON.stringify(item)
+          const known = shown.get(item.path)
+          if (known?.now === now) continue
+          const node = card(item)
+          node.querySelector('h3').after(html('p', item.state, { className: ['bonne', 'extrait gardé'].includes(item.state) ? 'sure' : 'muted', style: 'margin: 0' }))
+          if (known) known.node.replaceWith(node)
+          else sounds.append(node)
+          shown.set(item.path, { now, node, state: item.state })
+        }
+        sift()
+      }
+      which.onchange = () => {
+        stay.clear()
+        sift()
+      }
+      chapter.onchange = () => {
+        history.replaceState(null, '', `#parler/${chapter.value}`)
+        course.textContent = 'Lecture des sons…'
+        show()
+      }
+
+      const views = {
+        sons: { url: '/test/sounds', render, status: document.getElementById('state') },
+        extraits: { url: '/test/clips', render: renderClips, status: problem },
+        parler: {
+          get url() {
+            return `/test/parler?chapitre=${wanted()}`
+          },
+          render: renderChapter,
+          status: course,
+        },
+      }
+      let view
+      let asked = 0
+      async function refresh() {
+        const mine = view
+        const rank = ++asked
+        let response
+        let text
+        try {
+          response = await fetch(mine.url)
+          if (!response.ok) throw new Error(`réponse ${response.status}`)
+          text = await response.text()
+        } catch {
+          mine.last = ''
+          // Une réponse, même en erreur : le serveur tourne. Aucune réponse : il est arrêté. La page réessaie dans les deux cas.
+          mine.status.textContent = response
+            ? response.status === 404
+              ? 'Ce mode est nouveau : arrête npm run listen (Ctrl+C) et relance-le.'
+              : 'Le serveur a rencontré une erreur. La page réessaie toute seule.'
+            : 'Le serveur d’écoute est arrêté. Relance npm run listen : la page reprendra toute seule.'
+          return
+        }
+        // Doublée en route par une réponse plus récente, celle-ci montrerait l'état d'avant.
+        if (mine !== view || rank < (mine.rank ?? 0)) return
+        mine.rank = rank
+        if (text !== mine.last) mine.render(JSON.parse((mine.last = text)))
+      }
+      /** `/test` ouvre les voix du site, `/test#extraits` les extraits, `/test#parler/4` le chapitre 4 du second cours. Changer de mode coupe le son. */
+      function show() {
+        const [name] = location.hash.slice(1).split('/')
+        const mode = Object.hasOwn(views, name) ? name : 'sons'
+        view = views[mode]
+        hush()
+        stay.clear()
+        chained = false
+        for (const { sound } of [take, extract]) sound.pause()
+        for (const node of document.querySelectorAll('[data-mode]')) node.hidden = node.dataset.mode !== mode
+        for (const link of document.querySelectorAll('.modes a')) link.setAttribute('aria-current', link.hash === `#${mode}`)
+        return refresh()
+      }
+      addEventListener('hashchange', show)
+      await show()
+      for (;;) {
+        await wait(2000)
+        if (!document.hidden) await refresh()
+      }
+    </script>
+  </body>
+</html>

@@ -1,7 +1,8 @@
 /**
  * Accès aux cours générés par `npm run lessons` dans src/data/courses/.
- * Les index sont chargés avec le site, les chapitres à la demande.
+ * Les index sont chargés avec le site, les chapitres à la demande. Le site public n'a que les cours ouverts (vite.config.ts).
  */
+import { chapterFiles, courses } from 'virtual:courses'
 import { books, type Book } from './catalog'
 
 export type Block =
@@ -50,12 +51,10 @@ export interface Course {
   chapters: { n: number; title: string; cards: number; quiz: number }[]
 }
 
-export const courses = Object.values(import.meta.glob<Course>('./courses/*/index.json', { eager: true, import: 'default' }))
-
-const chapterFiles = import.meta.glob<Chapter>('./courses/*/[0-9]*.json', { import: 'default' })
+export { courses }
 
 export const loadChapter = (course: string, n: number): Promise<Chapter> => {
-  const load = chapterFiles[`./courses/${course}/${String(n).padStart(2, '0')}.json`]
+  const load = chapterFiles[`/src/data/courses/${course}/${String(n).padStart(2, '0')}.json`]
   return load ? load() : Promise.reject(new Error(`Chapitre introuvable : ${course}/${n}`))
 }
 

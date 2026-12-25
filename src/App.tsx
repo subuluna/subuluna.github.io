@@ -1,15 +1,22 @@
 import { MotionConfig } from 'motion/react'
 import { useEffect, useState } from 'react'
 import { About } from './components/About'
+import { AudioStatus } from './components/AudioStatus'
+import { Axes } from './components/Axes'
+import { CourseIndex } from './components/CourseIndex'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Hub } from './components/Hub'
 import { Library } from './components/Library'
 import { Preview } from './components/Preview'
-import { Reader } from './components/Reader'
+import { Message, Reader } from './components/Reader'
+import { Hurdles, Ribbon, Unlocks } from './components/Story'
+import { ghostButton, primaryButton } from './components/ui'
 import type { Book } from './data/catalog'
+import { bookOf, courses } from './data/courses'
+import { resolveBook, resolveCourse } from './data/paths'
 import { useProgress } from './lib/progress'
-import { useRoute } from './lib/route'
+import { courseHref, useRoute, type Route } from './lib/route'
 
 export function App() {
   const route = useRoute()
@@ -29,14 +36,37 @@ export function App() {
       </button>
       <Header />
       <main id="contenu" tabIndex={-1} className="outline-none">
-        {route.page === 'chapter' ? (
-          <Reader slug={route.course} n={route.chapter} section={route.section} />
-        ) : (
-          <Home anchor={route.anchor} />
-        )}
+        <Page route={route} />
       </main>
       <Footer />
+      <AudioStatus />
     </MotionConfig>
+  )
+}
+
+function Page({ route }: { route: Route }) {
+  if (route.page === 'home') return <Home anchor={route.anchor} />
+  const course = route.page === 'unknown' ? undefined : resolveCourse(route.course)
+  if (!course || route.page === 'unknown') return <NotFound soon={route.page === 'unknown' ? undefined : resolveBook(route.course)} />
+  return route.page === 'course' ? <CourseIndex key={course.slug} course={course} filter={route.filter} /> : <Reader slug={course.slug} n={route.chapter} section={route.section} />
+}
+
+/** Adresse inconnue, ou cours pas encore ouvert (`soon`) : on le dit, et on propose les cours. */
+function NotFound({ soon }: { soon?: Book }) {
+  return (
+    <Message title={soon ? `« ${soon.title} » arrive bientôt.` : 'Cette page n’existe pas.'}>
+      <p className="max-w-lg text-muted">{soon ? 'Ce cours n’est pas encore ouvert.' : 'L’adresse a peut-être changé.'} En attendant, tu peux aller ici :</p>
+      <div className="flex flex-wrap justify-center gap-3">
+        {courses.map((course) => (
+          <a key={course.slug} href={courseHref(course.slug)} className={primaryButton}>
+            {bookOf(course)?.title ?? course.slug}
+          </a>
+        ))}
+        <a href="#bibliotheque" className={ghostButton}>
+          Toute la bibliothèque
+        </a>
+      </div>
+    </Message>
   )
 }
 
@@ -51,6 +81,14 @@ function Home({ anchor }: { anchor: string }) {
   return (
     <>
       <Hub onPreview={setPreview} />
+      <div className="shell">
+        <Ribbon scope="accueil" />
+        <Hurdles scope="accueil" />
+      </div>
+      <Axes />
+      <div className="shell -mt-14 pb-16 md:pb-24">
+        <Unlocks />
+      </div>
       <Library onPreview={setPreview} />
       <About />
       <Preview book={preview} onClose={() => setPreview(null)} />

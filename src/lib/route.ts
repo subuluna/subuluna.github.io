@@ -2,17 +2,52 @@ import { useSyncExternalStore } from 'react'
 
 /**
  * Routes par fragment, car GitHub Pages ne sert que des fichiers :
- * `#/cours/<cours>/<chapitre>[/atelier|/jeu]` ouvre le lecteur (et, si précisé, l'atelier ou le mini-jeu),
- * tout autre fragment est une ancre de l'accueil.
+ * - `#/cours/<cours>/` : page du cours (sommaire, objectifs, progression) ;
+ * - `#/cours/<cours>/<chapitre>[/lecon|/atelier|/recap|/jeu]` : lecteur, avec une section facultative ;
+ * - `#bibliotheque`, `#parents`… : ancres de l'accueil.
+ * Une adresse de cours inconnue mène à une page qui le dit : jamais à la Porte 1 ni à l'accueil sans explication.
  */
-export type Section = 'atelier' | 'jeu'
-export type Route = { page: 'home'; anchor: string } | { page: 'chapter'; course: string; chapter: number; section?: Section }
+export type Section = 'lecon' | 'atelier' | 'recap' | 'jeu'
+export type Route =
+  | { page: 'home'; anchor: string }
+  | { page: 'course'; course: string; filter?: string }
+  | { page: 'chapter'; course: string; chapter: number; section?: Section }
+  | { page: 'unknown'; hash: string }
 
+export const courseHref = (course: string): string => `#/cours/${course}/`
 export const chapterHref = (course: string, chapter: number, section?: Section): string => `#/cours/${course}/${chapter}${section ? `/${section}` : ''}`
 
+const SECTIONS: Record<string, Section> = {
+  lecon: 'lecon',
+  lecture: 'lecon',
+  atelier: 'atelier',
+  recap: 'recap',
+  jeu: 'jeu',
+  'mini-jeu': 'jeu',
+  revision: 'lecon',
+}
+
+const THEMES = /^0\d-(?:coran-et-tajwid|aqida|fiqh|sira-et-histoire|langue-arabe|enfants|autres)$/
+
 export function parseRoute(hash: string): Route {
-  const match = hash.match(/^#\/cours\/([\w-]+)\/(\d+)(?:\/(atelier|jeu))?$/)
-  return match ? { page: 'chapter', course: match[1]!, chapter: Number(match[2]), section: match[3] as Section | undefined } : { page: 'home', anchor: hash.slice(1) }
+  let path = hash.replace(/^#/, '')
+  try {
+    path = decodeURIComponent(path)
+  } catch {
+    // Séquence mal encodée : on garde l'adresse telle quelle.
+  }
+  if (!/^\/|^cours(?:\/|$)/.test(path)) return { page: 'home', anchor: path }
+  // Le dossier du thème (`cours/05-langue-arabe/lire-l-arabe`) est facultatif.
+  const parts = path.split(/[?&]/)[0]!.toLowerCase().split('/').filter((part) => part && !THEMES.test(part))
+  const [root, course, chapter, section, ...rest] = parts
+  if (!root) return { page: 'home', anchor: '' }
+  if (root !== 'cours') return ['accueil', 'chemins', 'bibliotheque', 'parents'].includes(root) && !course ? { page: 'home', anchor: root } : { page: 'unknown', hash }
+  if (!course) return { page: 'home', anchor: 'bibliotheque' }
+  if (!chapter || chapter === 'index' || chapter === 'sommaire') return { page: 'course', course, filter: hash.match(/[?&]type=([\w-]+)/)?.[1] }
+  // `3`, `03`, `porte-3`, `chapitre-3` ou l'ancien nom de fichier `03-lettres-kaf…`.
+  const number = chapter.match(/^(?:porte-|chapitre-)?0*(\d+)(?:-.*)?$/)
+  if (!number || rest.length) return { page: 'unknown', hash }
+  return { page: 'chapter', course, chapter: Number(number[1]), section: section ? SECTIONS[section] : undefined }
 }
 
 const subscribe = (notify: () => void) => {

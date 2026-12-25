@@ -1,211 +1,107 @@
-import type { ReactNode } from 'react'
+import { memo, useEffect, useId, useRef, type ReactNode } from 'react'
 import { imageOf, slots, type SlotId } from '../assets/media/manifest'
 import type { WordIcon } from '../data/adventures'
+import { themeOf, type Theme } from './scenes/themes'
+import { Door, Kid } from './scenes/parts'
 
-/**
- * La ruelle du conte, dessinée en SVG : ciel, palmiers, lanternes, la grande porte et les enfants.
- * Si une image validée a été déposée dans src/assets/media/, elle remplace le dessin.
- */
+/** Cadrage de la caméra : tous, les sœurs, la porte ou le garçon. */
 export type Plan = 'groupe' | 'grande_soeur' | 'porte' | 'garcon'
 
 const MEDIA: Record<Plan, SlotId> = { groupe: 'conteur', grande_soeur: 'soeurs', porte: 'porte', garcon: 'garcon' }
 
-export function Scene({ plan = 'groupe', open = false, accent = '#0ea5a4', className = '', children }: { plan?: Plan | string; open?: boolean; accent?: string; className?: string; children?: ReactNode }) {
+/**
+ * Scène animée d'un chapitre : trois décors superposés qui glissent à des vitesses différentes (parallaxe),
+ * une porte et des personnages. Le décor dépend de `theme`, le cadrage de `plan`.
+ * Tout est dessiné en SVG : aucun fichier à télécharger. Hors de l'écran, les animations s'arrêtent.
+ */
+export function Scene({ theme = 1, plan = 'groupe', open = false, accent, className = '', children }: { theme?: number; plan?: Plan | string; open?: boolean; accent?: string; className?: string; children?: ReactNode }) {
   const shot: Plan = plan === 'grande_soeur' || plan === 'porte' || plan === 'garcon' ? plan : 'groupe'
-  const photo = imageOf(MEDIA[shot])
+  const decor = themeOf(theme)
+  // Les photos validées montrent la ruelle : elles ne remplacent que ce décor-là.
+  const photo = decor.id === 'ruelle' ? imageOf(MEDIA[shot]) : undefined
+  const box = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    const node = box.current
+    if (!node) return
+    const watcher = new IntersectionObserver(([entry]) => node.toggleAttribute('data-paused', !entry!.isIntersecting))
+    watcher.observe(node)
+    let frame = 0
+    const move = (event: PointerEvent) => {
+      cancelAnimationFrame(frame)
+      frame = requestAnimationFrame(() => {
+        const { left, top, width, height } = node.getBoundingClientRect()
+        node.style.setProperty('--px', String(((event.clientX - left) / width - 0.5) * 2))
+        node.style.setProperty('--py', String(((event.clientY - top) / height - 0.5) * 2))
+      })
+    }
+    const leave = () => {
+      cancelAnimationFrame(frame)
+      node.style.setProperty('--px', '0')
+      node.style.setProperty('--py', '0')
+    }
+    node.addEventListener('pointermove', move)
+    node.addEventListener('pointerleave', leave)
+    return () => {
+      watcher.disconnect()
+      cancelAnimationFrame(frame)
+      node.removeEventListener('pointermove', move)
+      node.removeEventListener('pointerleave', leave)
+    }
+  }, [])
+
   return (
-    <div className={`relative isolate overflow-hidden ${className}`}>
+    <div ref={box} data-theme-scene={decor.id} className={`scene relative isolate overflow-hidden ${className}`}>
       {photo ? (
-        <img src={photo} alt={slots[MEDIA[shot]].alt} className="absolute inset-0 -z-10 size-full object-cover" />
+        <img src={photo} alt={slots[MEDIA[shot]].alt} loading="lazy" className="absolute inset-0 -z-10 size-full object-cover" />
       ) : (
-        <Alley plan={shot} open={open} accent={accent} />
+        <Stage theme={decor} plan={shot} open={open} accent={accent ?? decor.accent} />
       )}
       {children}
     </div>
   )
 }
 
-function Alley({ plan, open, accent }: { plan: Plan; open: boolean; accent: string }) {
-  const doorX = plan === 'porte' || plan === 'garcon' ? 470 : 560
+const Layer = ({ depth, children }: { depth: number; children: ReactNode }) => (
+  <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMax slice" className="scene-layer" style={{ '--depth': depth } as React.CSSProperties}>
+    {children}
+  </svg>
+)
+
+/** Mémorisé : toucher une carte de l'atelier ne redessine pas tout le décor. */
+const Stage = memo(function Stage({ theme, plan, open, accent }: { theme: Theme; plan: Plan; open: boolean; accent: string }) {
+  const sky = useId()
+  const { Far, Mid, Near } = theme
   return (
-    <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" className="absolute inset-0 -z-10 size-full" aria-hidden>
-      <defs>
-        <linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#ffd9a8" />
-          <stop offset="0.55" stopColor="#ffeed6" />
-          <stop offset="1" stopColor="#fff8ee" />
-        </linearGradient>
-        <radialGradient id="soleil">
-          <stop offset="0" stopColor="#fff3c4" />
-          <stop offset="0.5" stopColor="#ffd27a" stopOpacity="0.9" />
-          <stop offset="1" stopColor="#ffb347" stopOpacity="0" />
-        </radialGradient>
-        <radialGradient id="lumiere">
-          <stop offset="0" stopColor="#fff7d1" />
-          <stop offset="1" stopColor="#ffc35c" />
-        </radialGradient>
-      </defs>
-      <rect width="800" height="450" fill="url(#ciel)" />
-      <circle cx="640" cy="95" r="110" fill="url(#soleil)" className="float" />
-      <g fill="#fff" opacity="0.8" className="float" style={{ animationDuration: '7s' }}>
-        <ellipse cx="160" cy="70" rx="56" ry="16" />
-        <ellipse cx="195" cy="58" rx="34" ry="16" />
-        <ellipse cx="470" cy="48" rx="40" ry="11" />
-      </g>
-      <g stroke="#7a4a2a" strokeWidth="2.5" fill="none" strokeLinecap="round" opacity="0.55">
-        <path d="M90 110 q7 -7 14 0 q7 -7 14 0" />
-        <path d="M128 95 q5 -5 10 0 q5 -5 10 0" />
-      </g>
-
-      {/* Maisons du fond */}
-      <g fill="#f1d9b5">
-        <rect x="-10" y="150" width="200" height="220" rx="8" />
-        <rect x="200" y="120" width="170" height="250" rx="8" />
-        <rect x="660" y="140" width="160" height="230" rx="8" />
-      </g>
-      <g fill="#e7c69a">
-        <path d="M40 200 v-20 a22 22 0 0 1 44 0 v20 z" />
-        <path d="M110 200 v-20 a22 22 0 0 1 44 0 v20 z" />
-        <path d="M240 175 v-22 a24 24 0 0 1 48 0 v22 z" />
-        <path d="M300 175 v-22 a24 24 0 0 1 48 0 v22 z" />
-        <path d="M700 190 v-20 a22 22 0 0 1 44 0 v20 z" />
-      </g>
-      <g fill="#ffcf7a" opacity="0.75" className="twinkle" style={{ animationDuration: '3.5s' }}>
-        <path d="M46 200 v-18 a16 16 0 0 1 32 0 v18 z" />
-        <path d="M306 175 v-20 a18 18 0 0 1 36 0 v20 z" />
-      </g>
-
-      {/* Mur de la porte */}
-      <rect x={doorX - 130} y="130" width="260" height="250" rx="10" fill="#f6e2c2" />
-      <path d={`M${doorX - 130} 150 h260`} stroke="#e3c08f" strokeWidth="6" />
-      <Palm x={doorX - 175} />
-      <Palm x={doorX + 175} flip />
-      <Lantern x={doorX - 90} />
-      <Lantern x={doorX + 90} />
-
-      {/* La porte */}
-      <g className="door" data-open={open}>
-        <path d={`M${doorX - 62} 380 v-150 a62 62 0 0 1 124 0 v150 z`} fill="#8a4b22" />
-        <path d={`M${doorX - 52} 380 v-146 a52 52 0 0 1 104 0 v146 z`} fill="url(#lumiere)" className="door-light" />
-        <g className="door-leaf left">
-          <path d={`M${doorX - 52} 380 v-146 a52 52 0 0 1 52 -52 v198 z`} fill="#b8652d" />
-          <path d={`M${doorX - 42} 370 v-60 h32 v60 z M${doorX - 42} 300 v-60 a34 40 0 0 1 32 -38 v98 z`} fill="none" stroke="#e8a04f" strokeWidth="3" />
-          <circle cx={doorX - 10} cy="300" r="5" fill="#ffd166" />
-        </g>
-        <g className="door-leaf right">
-          <path d={`M${doorX} 182 a52 52 0 0 1 52 52 v146 h-52 z`} fill="#a85a26" />
-          <path d={`M${doorX + 10} 370 v-60 h32 v60 z M${doorX + 10} 202 a34 40 0 0 1 32 38 v60 h-32 z`} fill="none" stroke="#e8a04f" strokeWidth="3" />
-          <circle cx={doorX + 10} cy="300" r="5" fill="#ffd166" />
-        </g>
-        <path d={`M${doorX - 70} 384 v-154 a70 70 0 0 1 140 0 v154`} fill="none" stroke={accent} strokeWidth="7" strokeLinecap="round" />
-      </g>
-
-      {/* Sol */}
-      <path d="M0 370 H800 V450 H0 Z" fill="#ecd3ad" />
-      <g stroke="#dcbb8c" strokeWidth="2">
-        <path d="M0 395 H800 M0 422 H800" />
-        <path d="M60 370 v25 M180 370 v25 M300 370 v25 M420 370 v25 M540 370 v25 M660 370 v25 M780 370 v25 M120 395 v27 M240 395 v27 M360 395 v27 M480 395 v27 M600 395 v27 M720 395 v27" />
-      </g>
-      <Flowers x={doorX - 120} />
-      <Flowers x={doorX + 100} />
-
-      {plan === 'groupe' && (
-        <>
-          <Kid x={150} robe="#e98aa6" scarf height={1.15} wave />
-          <Kid x={250} robe="#4caf72" scarf height={0.85} />
-          <Kid x={340} robe="#efe2cc" belt height={1} />
-        </>
-      )}
-      {plan === 'grande_soeur' && (
-        <>
-          <Kid x={200} robe="#e98aa6" scarf height={1.25} wave />
-          <Kid x={300} robe="#4caf72" scarf height={0.92} />
-        </>
-      )}
-      {(plan === 'porte' || plan === 'garcon') && <Kid x={doorX + 140} robe="#efe2cc" belt height={1.1} wave={open} />}
-    </svg>
+    <div className="scene-camera absolute inset-0 -z-10" data-plan={plan} data-open={open} aria-hidden>
+      <Layer depth={0}>
+        <defs>
+          <linearGradient id={sky} x1="0" y1="0" x2="0" y2="1">
+            {theme.sky.map((stop, i) => (
+              <stop key={i} offset={i / (theme.sky.length - 1)} stopColor={stop} />
+            ))}
+          </linearGradient>
+        </defs>
+        <rect x="-60" y="-60" width="920" height="570" fill={`url(#${sky})`} />
+        <Far />
+      </Layer>
+      <Layer depth={1}>
+        <Mid />
+      </Layer>
+      <Layer depth={2}>
+        <rect x="-60" y="372" width="920" height="140" fill={theme.ground[0]} />
+        <path d="M-60 372 H860 M-60 400 H860 M-60 430 H860" stroke={theme.ground[1]} strokeWidth="3" opacity="0.6" />
+        <Door x={560} style={theme.door} open={open} accent={accent} />
+        {theme.cast.map((kid, i) => (
+          <Kid key={i} {...kid} cheer={open} delay={i * 0.35} />
+        ))}
+      </Layer>
+      <Layer depth={3.4}>
+        <Near />
+      </Layer>
+    </div>
   )
-}
-
-function Palm({ x, flip = false }: { x: number; flip?: boolean }) {
-  return (
-    <g transform={`translate(${x} 0) scale(${flip ? -1 : 1} 1)`}>
-      <path d="M0 380 C 6 300, -6 230, 8 150" stroke="#9b6a3c" strokeWidth="14" fill="none" strokeLinecap="round" />
-      <g className="sway" fill="#3f9d5a">
-        <path d="M8 150 C -30 130, -70 140, -90 165 C -60 150, -30 150, 8 158 Z" />
-        <path d="M8 150 C 40 125, 85 130, 100 160 C 70 145, 40 148, 8 158 Z" />
-        <path d="M8 150 C -10 110, -50 95, -75 100 C -40 112, -15 128, 6 156 Z" fill="#4fb36a" />
-        <path d="M8 150 C 25 108, 60 92, 85 98 C 55 112, 30 128, 10 156 Z" fill="#4fb36a" />
-        <path d="M8 150 C 4 120, 10 95, 22 80 C 18 105, 16 125, 12 154 Z" fill="#2f8a4b" />
-      </g>
-    </g>
-  )
-}
-
-function Lantern({ x }: { x: number }) {
-  return (
-    <g transform={`translate(${x} 205)`}>
-      <path d="M0 -25 v12" stroke="#5b3a1e" strokeWidth="3" />
-      <circle r="22" fill="#ffd166" opacity="0.35" className="twinkle" />
-      <path d="M-9 -13 h18 l5 10 v16 l-5 8 h-18 l-5 -8 v-16 z" fill="#ffcf5a" stroke="#5b3a1e" strokeWidth="3" />
-    </g>
-  )
-}
-
-function Flowers({ x }: { x: number }) {
-  return (
-    <g transform={`translate(${x} 372)`}>
-      <ellipse cx="10" cy="2" rx="34" ry="12" fill="#4fb36a" />
-      {[
-        [-12, -6, '#f472b6'],
-        [4, -10, '#fb923c'],
-        [20, -5, '#fff'],
-        [32, -8, '#f472b6'],
-        [-2, 0, '#fff'],
-      ].map(([cx, cy, fill], i) => (
-        <circle key={i} cx={cx} cy={cy} r="5" fill={fill as string} />
-      ))}
-    </g>
-  )
-}
-
-/** Un enfant de la ruelle, en formes simples. */
-function Kid({ x, robe, height = 1, scarf = false, belt = false, wave = false }: { x: number; robe: string; height?: number; scarf?: boolean; belt?: boolean; wave?: boolean }) {
-  return (
-    // L'animation CSS remplacerait l'attribut transform : elle va sur un groupe intérieur.
-    <g transform={`translate(${x} 380) scale(${height})`}>
-      <g className="float" style={{ animationDuration: `${3 + height}s` }}>
-      <ellipse cx="0" cy="2" rx="32" ry="6" fill="#000" opacity="0.1" />
-      <rect x="-15" y={belt ? -52 : -24} width="12" height={belt ? 50 : 22} rx="5" fill={belt ? '#6b3f22' : '#f2c29b'} />
-      <rect x="3" y={belt ? -52 : -24} width="12" height={belt ? 50 : 22} rx="5" fill={belt ? '#6b3f22' : '#f2c29b'} />
-      <path d="M-18 -2 h16 M2 -2 h16" stroke="#7a4a2a" strokeWidth="5" strokeLinecap="round" />
-      <path d={`M-22 ${belt ? -48 : -20} L-28 ${belt ? -48 : -20} Q-30 -110 -2 -118 h4 Q30 -110 28 ${belt ? -48 : -20} Z`} fill={robe} />
-      {belt && <rect x="-28" y="-62" width="56" height="7" rx="3" fill="#8b5a2b" />}
-      <path d="M-24 -100 Q-38 -78 -32 -60" stroke={robe} strokeWidth="11" fill="none" strokeLinecap="round" />
-      <path
-        d={wave ? 'M24 -100 Q42 -120 40 -140' : 'M24 -100 Q38 -78 32 -60'}
-        stroke={robe}
-        strokeWidth="11"
-        fill="none"
-        strokeLinecap="round"
-      />
-      <circle cx={wave ? 40 : 32} cy={wave ? -144 : -56} r="6" fill="#f2c29b" />
-      {scarf ? (
-        <path d="M-27 -132 a27 30 0 0 1 54 0 v14 q-27 22 -54 0 z" fill="#f4ead8" />
-      ) : (
-        <path d="M-23 -142 a23 24 0 0 1 46 0 q-6 -8 -23 -8 q-17 0 -23 8 z" fill="#2b2118" />
-      )}
-      <circle cx="0" cy="-136" r="20" fill="#f2c29b" />
-      {scarf ? <path d="M-21 -142 a21 22 0 0 1 42 0 q-21 -14 -42 0 z" fill="#f4ead8" /> : <path d="M-21 -140 q4 -18 21 -18 q17 0 21 18 q-10 -10 -21 -8 q-11 -2 -21 8 z" fill="#2b2118" />}
-      <circle cx="-7" cy="-135" r="2.6" fill="#2b2118" />
-      <circle cx="7" cy="-135" r="2.6" fill="#2b2118" />
-      <circle cx="-12" cy="-128" r="3.5" fill="#f59e9e" opacity="0.6" />
-      <circle cx="12" cy="-128" r="3.5" fill="#f59e9e" opacity="0.6" />
-      <path d="M-6 -127 q6 6 12 0" stroke="#2b2118" strokeWidth="2.2" fill="none" strokeLinecap="round" />
-      </g>
-    </g>
-  )
-}
+})
 
 /** Images des mots-repères, pour le jeu d'association. */
 export function WordPicture({ icon, className = 'size-16' }: { icon: WordIcon; className?: string }) {

@@ -1,6 +1,8 @@
 import { Check, RotateCcw, X } from 'lucide-react'
-import { useState } from 'react'
-import type { Flashcard, Question } from '../data/courses'
+import { useEffect, useMemo, useState } from 'react'
+import { moveOn, play, prepare } from '../audio/soundEngine'
+import { answerTrack, quizTrack } from '../data/audioManifest'
+import type { Chapter, Flashcard, Question } from '../data/courses'
 import { saveScore, useProgress } from '../lib/progress'
 import { plural } from '../lib/text'
 import { Arabic, Rich } from './Arabic'
@@ -9,7 +11,8 @@ import { Chip, ghostButton, primaryButton } from './ui'
 const panel = 'flex min-h-80 flex-col rounded-3xl border-2 border-line bg-card p-6 md:p-8'
 
 /** À monter avec une `key` par chapitre : tout l'état repart alors de zéro. */
-export function Review({ course, chapter, cards, quiz }: { course: string; chapter: number; cards: Flashcard[]; quiz: Question[] }) {
+export function Review({ course, chapter, content }: { course: string; chapter: number; content: Chapter }) {
+  const { cards, quiz } = content
   const [tab, setTab] = useState<'quiz' | 'cards'>(quiz.length ? 'quiz' : 'cards')
   const [round, setRound] = useState(0)
   const best = useProgress().best[`${course}/${chapter}`]
@@ -34,7 +37,7 @@ export function Review({ course, chapter, cards, quiz }: { course: string; chapt
         {best !== undefined && <span className="ml-1 text-sm text-muted">Meilleur score : {best} %</span>}
       </div>
       {tab === 'quiz' ? (
-        <Quiz key={round} questions={quiz} onDone={(percent) => saveScore(course, chapter, percent)} onRestart={restart} />
+        <Quiz key={round} content={content} onDone={(percent) => saveScore(course, chapter, percent)} onRestart={restart} />
       ) : (
         <Cards key={round} cards={cards} onRestart={restart} />
       )}
@@ -48,11 +51,17 @@ const instructions: Record<Question['kind'], string> = {
   lecture: 'Quel texte arabe se lit ainsi ?',
 }
 
-function Quiz({ questions, onDone, onRestart }: { questions: Question[]; onDone: (percent: number) => void; onRestart: () => void }) {
+function Quiz({ content, onDone, onRestart }: { content: Chapter; onDone: (percent: number) => void; onRestart: () => void }) {
+  const questions = content.quiz
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<number | null>(null)
   const [score, setScore] = useState(0)
   const question = questions[index]
+  const sounds = useMemo(() => {
+    const tracks = question?.choices.map((_, i) => answerTrack(content, question, i)) ?? []
+    return tracks.map((track) => track && quizTrack(track))
+  }, [content, question])
+  useEffect(() => prepare(sounds), [sounds])
 
   if (!question) {
     return (
@@ -70,10 +79,15 @@ function Quiz({ questions, onDone, onRestart }: { questions: Question[]; onDone:
   }
 
   const pick = (choice: number) => {
+    // Choisir une case, c'est l'entendre aussitôt ; la réponse donnée, on peut toucher chaque case pour comparer.
+    const sound = sounds[choice]
+    if (sound) void play(sound, { quiet: picked === null })
+    if (picked !== null) return
     setPicked(choice)
     if (choice === question.answer) setScore(score + 1)
   }
   const advance = () => {
+    moveOn()
     if (index + 1 === questions.length) onDone(Math.round((score / questions.length) * 100))
     setIndex(index + 1)
     setPicked(null)
@@ -99,7 +113,7 @@ function Quiz({ questions, onDone, onRestart }: { questions: Question[]; onDone:
                   ? 'border-rose bg-rose/10'
                   : 'border-line opacity-55'
           return (
-            <button key={`${index}-${i}`} type="button" aria-disabled={picked !== null} onClick={() => picked === null && pick(i)} className={`flex min-h-14 items-center justify-center gap-2 rounded-2xl border px-4 py-2 transition-colors ${state}`}>
+            <button key={`${index}-${i}`} type="button" aria-disabled={picked !== null && !sounds[i]} onClick={() => pick(i)} className={`flex min-h-14 items-center justify-center gap-2 rounded-2xl border px-4 py-2 transition-colors ${state}`}>
               <span>
                 <Rich alwaysVowelled>{choice}</Rich>
               </span>

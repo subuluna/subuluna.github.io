@@ -1,13 +1,15 @@
-import { BookHeart, ChevronLeft, ChevronRight, DoorOpen, Gamepad2, Languages, Lock, Play, Sparkles, type LucideIcon } from 'lucide-react'
+import { BookHeart, ChevronLeft, ChevronRight, Compass, DoorOpen, Gamepad2, Languages, Lock, Play, Sparkles, type LucideIcon } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
-import { ADVENTURE_COURSE, allAdventures, doorName } from '../data/adventures'
+import { ADVENTURE_COURSE, allAdventures, doorName, workshopKind } from '../data/adventures'
 import { books, type Book, type ThemeId } from '../data/catalog'
+import { syllablesOf } from '../data/letters'
 import { courseOf } from '../data/courses'
 import { progressOf, useProgress } from '../lib/progress'
-import { chapterHref } from '../lib/route'
+import { chapterHref, courseHref } from '../lib/route'
+import { Orientation } from './Orientation'
 import { Scene, type Plan } from './Scene'
-import { funButton, ProgressBar, Stars } from './ui'
+import { funButton, ghostButton, ProgressBar, Stars } from './ui'
 
 type TabId = 'aventures' | 'langue' | 'coran' | 'jeux'
 
@@ -19,6 +21,8 @@ interface HubItem {
   glyph: string
   color: string
   plan: Plan
+  /** Décor de la scène (1 à 10). */
+  theme: number
   cta: string
   href?: string
   book?: Book
@@ -47,8 +51,9 @@ function bookItem(book: Book, i: number, plan: Plan, store: ReturnType<typeof us
     glyph: book.arabicTitle ?? (book.theme === '01-coran-et-tajwid' ? 'ق' : 'ع'),
     color: color(i),
     plan,
-    cta: !course ? 'Voir le livre' : resume?.started ? 'Continuer' : 'Commencer',
-    href: course && resume ? chapterHref(course.slug, resume.resume) : undefined,
+    theme: (i % 10) + 1,
+    cta: !course ? 'Voir le livre' : resume?.started ? 'Reprendre le cours' : 'Découvrir le cours',
+    href: course ? courseHref(course.slug) : undefined,
     book,
     soon: !course,
   }
@@ -71,6 +76,7 @@ function useItems(tab: TabId): HubItem[] {
             glyph: door.letters.length ? door.letters.map((letter) => letter.ar).join(' ') : door.word.ar,
             color: color(i),
             plan: 'porte' as Plan,
+            theme: door.n,
             cta: starsOf(door.n) ? 'Rejouer la porte' : 'Ouvrir la porte',
             href: chapterHref(ADVENTURE_COURSE, door.n),
             stars: starsOf(door.n),
@@ -83,21 +89,23 @@ function useItems(tab: TabId): HubItem[] {
         return byTheme('01-coran-et-tajwid').map((book, i) => bookItem(book, i + 1, 'groupe', store))
       case 'jeux':
         return allAdventures.flatMap((door, i) => [
-          ...(door.workshop
-            ? [
-                {
-                  id: `atelier-${door.n}`,
-                  kicker: door.workshop.kind === 'voyelles' ? 'Atelier des voyelles' : 'Atelier de lecture',
-                  title: doorName(door),
-                  subtitle: door.workshop.kind === 'voyelles' ? 'Touche chaque voyelle et ouvre la porte !' : 'Touche chaque mot et lis-le à voix haute !',
-                  glyph: door.workshop.items.slice(0, 3).map((item) => item.ar).join(' '),
-                  color: color(i + 1),
-                  plan: 'grande_soeur' as Plan,
-                  cta: 'Jouer à l’atelier',
-                  href: chapterHref(ADVENTURE_COURSE, door.n, 'atelier'),
-                },
-              ]
-            : []),
+          {
+            id: `atelier-${door.n}`,
+            kicker: workshopKind(door) === 'lettres' ? 'Atelier des lettres' : 'Atelier de lecture',
+            title: doorName(door),
+            subtitle: workshopKind(door) === 'lettres' ? 'Voyelles, formes et mots de chaque lettre.' : 'Touche chaque mot et lis-le à voix haute !',
+            glyph: door.letters[0]
+              ? syllablesOf(door.letters[0])
+                  .slice(0, 3)
+                  .map((item) => item.ar)
+                  .join(' ')
+              : door.word.ar,
+            color: color(i + 1),
+            plan: 'grande_soeur' as Plan,
+            theme: door.n,
+            cta: 'Jouer à l’atelier',
+            href: chapterHref(ADVENTURE_COURSE, door.n, 'atelier'),
+          },
           {
             id: `jeu-${door.n}`,
             kicker: `Défi de la porte ${door.n}`,
@@ -106,6 +114,7 @@ function useItems(tab: TabId): HubItem[] {
             glyph: door.word.ar,
             color: color(i),
             plan: 'porte' as Plan,
+            theme: door.n,
             cta: 'Lancer le défi',
             href: chapterHref(ADVENTURE_COURSE, door.n, 'jeu'),
             stars: starsOf(door.n),
@@ -117,6 +126,7 @@ function useItems(tab: TabId): HubItem[] {
 
 export function Hub({ onPreview }: { onPreview: (book: Book) => void }) {
   const [tab, setTab] = useState<TabId>('aventures')
+  const [guide, setGuide] = useState(false)
   const items = useItems(tab)
   const store = useProgress()
   // On arrive sur la première porte à ouvrir.
@@ -175,8 +185,12 @@ export function Hub({ onPreview }: { onPreview: (book: Book) => void }) {
             · Bienvenue !
           </p>
           <h1 id="accueil-titre" className="mt-1 text-4xl leading-tight font-semibold md:text-5xl">
-            Quelle porte ouvres-tu aujourd’hui ?
+            Quelle porte <span className="text-teal-deep night:text-teal"><span className="whitespace-nowrap">ouvres-tu</span> aujourd’hui ?</span>
           </h1>
+          <button type="button" onClick={() => setGuide(true)} className={`${ghostButton} mt-4`}>
+            <Compass size={19} aria-hidden /> Par où commencer ?
+          </button>
+          <Orientation open={guide} onClose={() => setGuide(false)} />
         </div>
         <LevelCard store={store} />
       </div>
@@ -207,7 +221,7 @@ export function Hub({ onPreview }: { onPreview: (book: Book) => void }) {
 
       {/* Scène de la carte active, en grand derrière le bandeau. */}
       <div id="scene-hub" role="tabpanel" aria-labelledby={`onglet-${tab}`} className="relative mt-4">
-        <Scene plan={current.plan} open={(current.stars ?? 0) >= 2} accent={current.color} className="h-[22rem] rounded-[2rem] ring-4 ring-card soft-shadow md:h-[26rem]">
+        <Scene theme={current.theme} plan={current.plan} open={(current.stars ?? 0) >= 2} accent={current.color} className="h-[22rem] rounded-[2rem] ring-4 ring-card soft-shadow md:h-[26rem]">
           <div className="absolute inset-0 bg-gradient-to-r from-page/95 via-page/70 to-transparent md:via-page/40" />
           <AnimatePresence mode="wait">
             <motion.div

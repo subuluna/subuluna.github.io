@@ -6,7 +6,7 @@ import { chapterHref } from '../lib/route'
 import { formatDate } from '../lib/text'
 import { BookCover } from './BookCover'
 import { Dialog } from './Dialog'
-import { StartButton, StatusBadge } from './ui'
+import { CourseLink, StartButton, StatusBadge } from './ui'
 
 export function Preview({ book, onClose }: { book: Book | null; onClose: () => void }) {
   // Garde le dernier manuel affiché pendant le fondu de fermeture.
@@ -71,8 +71,9 @@ function Content({ book, onClose }: { book: Book; onClose: () => void }) {
             Validation éditoriale par le responsable du projet. Elle ne remplace pas la relecture d’un spécialiste.
           </p>
         )}
-        <div onClick={onClose} className="mt-6">
+        <div onClick={onClose} className="mt-6 flex flex-wrap gap-3">
           <StartButton book={book} />
+          <CourseLink book={book} />
         </div>
       </div>
     </div>

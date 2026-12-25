@@ -1,15 +1,19 @@
 import { useSyncExternalStore } from 'react'
 import type { Course } from '../data/courses'
 
+/** `tout` : tout est vocalisé ; `allege` : shadda et tanwîn seulement ; `sans` : aucune voyelle, comme dans un livre. */
+export type Density = 'tout' | 'allege' | 'sans'
+
 /** Progression et réglages de lecture, gardés dans ce navigateur seulement. */
-interface Store {
+export interface Store {
   /** Chapitres terminés, par cours. */
   done: Record<string, number[]>
   /** Dernier chapitre ouvert, par cours. */
   last: Record<string, number>
   /** Meilleur score au QCM en pourcentage, par « cours/chapitre ». */
   best: Record<string, number>
-  vowels: boolean
+  /** Densité des voyelles dans les leçons. */
+  density: Density
   translit: boolean
   /** Taille de l'arabe, de 0 à ARABIC_SIZES.length - 1. */
   size: number
@@ -22,7 +26,7 @@ interface Store {
 export const ARABIC_SIZES = [1.15, 1.35, 1.6, 1.9, 2.3]
 
 const KEY = 'subuluna:v1'
-const empty: Store = { done: {}, last: {}, best: {}, vowels: true, translit: true, size: 1, stars: {}, night: false }
+const empty: Store = { done: {}, last: {}, best: {}, density: 'tout', translit: true, size: 1, stars: {}, night: false }
 
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value)
 const entries = <T>(value: unknown, valid: (item: unknown) => item is T): Record<string, T> =>
@@ -38,7 +42,8 @@ function load(): Store {
       done: entries(saved.done, isNumbers),
       last: entries(saved.last, isNumber),
       best: entries(saved.best, isNumber),
-      vowels: saved.vowels !== false,
+      // Ancien réglage « Voyelles » coupé : on retrouve le même affichage.
+      density: saved.density === 'allege' || saved.density === 'sans' ? saved.density : saved.density === undefined && saved.vowels === false ? 'sans' : 'tout',
       translit: saved.translit !== false,
       size: isNumber(saved.size) && saved.size >= 0 && saved.size < ARABIC_SIZES.length ? saved.size : empty.size,
       stars: entries(saved.stars, isNumber),
@@ -75,7 +80,7 @@ const subscribe = (listener: () => void) => {
   listeners.add(listener)
   return () => listeners.delete(listener)
 }
-export const useProgress = (): Store => useSyncExternalStore(subscribe, () => store)
+export const useProgress = (): Store => useSyncExternalStore(subscribe, () => store, () => store)
 
 export const setDone = (course: string, chapter: number, done: boolean) =>
   update(({ done: all }) => {
