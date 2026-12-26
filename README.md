@@ -123,6 +123,8 @@ Le build échoue si un PDF se trouve dans `public/` ou `dist/`, ou si un média 
 
 Chaque push sur `main` lance [`deploy.yml`](.github/workflows/deploy.yml). Une seule fois, sur GitHub : **Settings → Pages → Source → GitHub Actions**. Le workflow ne régénère pas les cours : il publie ceux qui sont commités et ouverts.
 
+Le site est servi sur <https://subuluna.fr/> ; `www.subuluna.fr`, `subuluna.com` et `subuluna.github.io` y renvoient. Le domaine se règle à deux endroits : sur GitHub, **Settings → Pages → Custom domain** avec **Enforce HTTPS** ; chez l'hébergeur du domaine, des enregistrements `A` vers GitHub Pages, `www` en `CNAME` vers `subuluna.github.io`, et la redirection du `.com`. GitHub crée et renouvelle lui-même le certificat : aucune clé n'a sa place dans le dépôt.
+
 ### Ouvrir un cours en ligne
 
 Le site public ne contient que les cours de la liste `EN_LIGNE`, dans [`vite.config.ts`](vite.config.ts) : ceux dont tous les sons sont enregistrés et écoutés.

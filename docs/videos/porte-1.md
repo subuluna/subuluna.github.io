@@ -1,7 +1,7 @@
 # Vidéo de la Porte 1 : la lettre Bāʾ (ب)
 
 Pack de production pour une animation 3D jeunesse sur YouTube : environ 2 min 45 s, 1080p, 16:9.
-Atelier relié : <https://subuluna.github.io/#/cours/lire-l-arabe/1>.
+Atelier relié : <https://subuluna.fr/#/cours/lire-l-arabe/1>.
 
 Le texte de la voix off est celui du pack d'origine, avec deux corrections, à 1:50 et à 2:15 (voir la fin de la page).
 
@@ -59,7 +59,7 @@ Prendre seulement des pistes **validées** à l'écoute (`npm run listen`).
 | P3 | 0:45 – 1:15 | Bibliothèque, gros plan | `بَ` `بِ` `بُ` |
 | P4 | 1:15 – 1:50 | Ruelle, travelling latéral | `بَا` `بِي` `بُو` et chrono 2 temps |
 | P5 | 1:50 – 2:15 | Bibliothèque, plan américain | `بًا` `بٍ` `بٌ` |
-| P6 | 2:15 – 2:45 | Ruelle, plan final | `بَابٌ` et `subuluna.github.io` |
+| P6 | 2:15 – 2:45 | Ruelle, plan final | `بَابٌ` et `subuluna.fr` |
 
 **P1**
 
@@ -112,7 +112,7 @@ Warm 3D animated storytelling room, grandfather smiles and gestures toward a glo
 02:15 Le mot bāboun et l'ouverture de la porte
 ```
 
-**Lien de fin** : <https://subuluna.github.io/#/cours/lire-l-arabe/1>
+**Lien de fin** : <https://subuluna.fr/#/cours/lire-l-arabe/1>
 
 **Mention à ajouter tant que la voix arabe est de synthèse** : « Voix arabe : synthèse vocale Microsoft Azure ». Azure l'exige ; la retirer quand toutes les pistes utilisées sont humaines.
 

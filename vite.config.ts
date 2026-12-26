@@ -86,7 +86,7 @@ export const chapterFiles = import.meta.glob(${motifs('[0-9]*.json')}, { import:
 }
 
 export default defineConfig({
-  // Site d'organisation servi à la racine : https://subuluna.github.io/
+  // Site servi à la racine de son domaine : https://subuluna.fr/
   base: '/',
   plugins: [react(), tailwindcss(), coursOuverts(), voixAudio(), interdirePdf(), limiterMedias()],
 })
