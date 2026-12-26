@@ -1,9 +1,9 @@
 import { Moon } from 'lucide-react'
-import { Fragment, type ReactNode } from 'react'
+import { Fragment } from 'react'
 import voices from 'virtual:audio-voices'
 import { NightToggle } from './Header'
 import { Timeline } from './Story'
-import { Reveal, SectionHeading } from './ui'
+import { Linked, Reveal, SectionHeading } from './ui'
 
 /** Les voix de synthèse se présentent comme telles ; les voix humaines sont créditées. */
 const credits = voices.filter((voice) => voice.name)
@@ -12,16 +12,6 @@ const credits = voices.filter((voice) => voice.name)
 const TERMS: Record<string, string | undefined> = {
   'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/deed.fr',
   'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/deed.fr',
-}
-
-/** Un lien vers l'extérieur quand l'adresse est connue, sinon le texte seul. */
-function Linked({ href, children }: { href?: string; children: ReactNode }) {
-  if (!href) return children
-  return (
-    <a href={href} target="_blank" rel="noreferrer" className="underline underline-offset-2">
-      {children}
-    </a>
-  )
 }
 
 export function About() {

@@ -1,0 +1,83 @@
+import { House } from 'lucide-react'
+import { useEffect, useRef, type ReactNode } from 'react'
+import { CONTACT, ghostButton, Linked } from './ui'
+
+const contact = (
+  <a href={`mailto:${CONTACT}`} className="underline underline-offset-2">
+    {CONTACT}
+  </a>
+)
+
+function Part({ title, className = '', children }: { title: string; className?: string; children: ReactNode }) {
+  return (
+    <section className={`card space-y-3 p-6 leading-relaxed ${className}`}>
+      <h2 className="text-2xl font-semibold">{title}</h2>
+      {children}
+    </section>
+  )
+}
+
+/**
+ * Mentions légales d'un site non professionnel : l'hébergeur doit y être nommé, la personne qui publie peut ne pas l'être si
+ * l'hébergeur connaît son identité (article 1-1 de la loi n° 2004-575 du 21 juin 2004). À revoir si le site garde ou envoie autre chose.
+ */
+export function Legal() {
+  const heading = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    document.title = 'Mentions légales — Subuluna'
+    scrollTo({ top: 0, behavior: 'instant' })
+    heading.current?.focus({ preventScroll: true })
+    return () => {
+      document.title = 'Subuluna — Chemins de savoir'
+    }
+  }, [])
+
+  return (
+    <div className="shell pb-16">
+      <nav aria-label="Fil d’Ariane" className="pt-5">
+        <a href="#accueil" className={ghostButton}>
+          <House size={18} aria-hidden /> Accueil
+        </a>
+      </nav>
+      <h1 ref={heading} tabIndex={-1} className="mt-8 text-4xl leading-tight font-semibold outline-none md:text-5xl">
+        Mentions légales
+      </h1>
+      <div className="mt-8 grid gap-5 md:grid-cols-2">
+        <Part title="Qui publie ce site">
+          <p>Subuluna est un site gratuit et sans publicité, publié à titre non professionnel.</p>
+          <p>
+            Le nom de la personne qui le publie n’est pas affiché, comme le permet l’
+            <Linked href="https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049568614">article 1-1 de la loi du 21 juin 2004</Linked>. L’hébergeur connaît son identité.
+          </p>
+          <p>Pour écrire à Subuluna : {contact}</p>
+        </Part>
+        <Part title="Hébergeur">
+          <address className="not-italic">
+            GitHub, Inc.
+            <br />
+            88 Colin P. Kelly Jr. Street
+            <br />
+            San Francisco, CA 94107
+            <br />
+            États-Unis
+          </address>
+          <p>
+            <Linked href="https://support.github.com/contact">Contacter GitHub</Linked>
+          </p>
+        </Part>
+        <Part title="Données personnelles" className="md:col-span-2">
+          <p>Subuluna ne collecte rien sur ses visiteurs : ni compte, ni cookie, ni mesure d’audience.</p>
+          <p>La progression, les étoiles et les réglages restent dans le navigateur de cet appareil. Pour les supprimer, il suffit d’effacer les données du site dans le navigateur.</p>
+          <p>
+            L’hébergeur enregistre l’adresse IP des visiteurs, pour la sécurité :{' '}
+            <Linked href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</Linked>.
+          </p>
+          <p>
+            Un message envoyé à {contact} sert seulement à y répondre. Il est possible à tout moment de demander à le consulter ou à le faire effacer et, en cas de désaccord, de s’adresser à la{' '}
+            <Linked href="https://www.cnil.fr/fr/plaintes">CNIL</Linked>.
+          </p>
+        </Part>
+      </div>
+    </div>
+  )
+}

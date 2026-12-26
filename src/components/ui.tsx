@@ -12,6 +12,18 @@ export const primaryButton = `${button} bg-teal-deep text-white shadow-[0_6px_0_
 export const funButton = `${button} bg-mango text-white shadow-[0_6px_0_rgb(154_52_18/0.45)] hover:-translate-y-0.5`
 export const ghostButton = `${button} border-2 border-line bg-card text-ink hover:border-teal hover:text-teal-deep night:hover:text-teal`
 
+export const CONTACT = 'contact@subuluna.fr'
+
+/** Un lien vers l'extérieur quand l'adresse est connue, sinon le texte seul. */
+export function Linked({ href, children }: { href?: string; children: ReactNode }) {
+  if (!href) return children
+  return (
+    <a href={href} target="_blank" rel="noreferrer" className="underline underline-offset-2">
+      {children}
+    </a>
+  )
+}
+
 export function Reveal({ children, className, delay = 0 }: { children: ReactNode; className?: string; delay?: number }) {
   return (
     <motion.div
