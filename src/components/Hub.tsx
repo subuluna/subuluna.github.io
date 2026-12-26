@@ -1,4 +1,4 @@
-import { BookHeart, ChevronLeft, ChevronRight, Compass, DoorOpen, Gamepad2, Languages, Lock, Play, Sparkles, type LucideIcon } from 'lucide-react'
+import { BookHeart, ChevronLeft, ChevronRight, Compass, createLucideIcon, DoorOpen, Gamepad2, Lock, Play, Sparkles, type LucideIcon } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { ADVENTURE_COURSE, allAdventures, doorName, workshopKind } from '../data/adventures'
@@ -30,9 +30,16 @@ interface HubItem {
   soon?: boolean
 }
 
+/** « ع » et « A » : l'arabe et le français, au trait des autres icônes. */
+const ArabicFrench = createLucideIcon('arabic-french', [
+  ['path', { d: 'M9.4 3C8.7 2.3 7.8 2 6.8 2 5 2 3.7 3.2 3.7 4.9 3.7 6.9 5.3 8 7.3 8c1.2 0 2.5-.3 3.7-.9C5.6 8.6 2 11 2 14.2 2 16.9 4.2 18.2 7 18.2c1.2 0 2.3-.2 3.3-.6', key: 'ayn' }],
+  ['path', { d: 'm22 22-4.5-9-4.5 9', key: 'a' }],
+  ['path', { d: 'M14.5 19h6', key: 'barre' }],
+])
+
 const tabs: { id: TabId; label: string; icon: LucideIcon }[] = [
   { id: 'aventures', label: 'Aventures (Enfants)', icon: DoorOpen },
-  { id: 'langue', label: 'Parcours Langue arabe', icon: Languages },
+  { id: 'langue', label: 'Parcours Langue arabe', icon: ArabicFrench },
   { id: 'coran', label: 'Coran & Tajwid', icon: BookHeart },
   { id: 'jeux', label: 'Mini-jeux', icon: Gamepad2 },
 ]
