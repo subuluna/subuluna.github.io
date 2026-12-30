@@ -1,15 +1,19 @@
 import { ArrowLeft, ArrowRight, BookOpen, Check, Gamepad2, House, ListTree, type LucideIcon } from 'lucide-react'
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { loadBook, loadDoor } from 'virtual:courses'
 import { stop } from '../audio/soundEngine'
 import { listenItems, textTrack } from '../data/audioManifest'
-import { adventureOf, doorName, type Adventure } from '../data/adventures'
+import { adventureOf, type Adventure } from '../data/adventures'
 import { syllablesOf } from '../data/letters'
 import { bookOf, courses, loadChapter, type Chapter, type Course } from '../data/courses'
+import { loadStory, storyOf } from '../data/livres'
+import { doorOf, doorStoryOf, loadDoorStory } from '../data/portes'
 import { ARABIC_SIZES, progressOf, resetCourse, setDone, setLast, update, useProgress, type Density } from '../lib/progress'
 import { chapterHref, courseHref, goToSection, type Section } from '../lib/route'
 import { cleanLesson } from '../lib/text'
 import { Arabic, Rich } from './Arabic'
 import { Lesson } from './Lesson'
+import type { LivreProps } from './livre/Livre'
 import { ListenButton } from './ListenButton'
 import { MiniGame } from './MiniGame'
 import { RepeatBar } from './RepeatBar'
@@ -43,8 +47,26 @@ export function Message({ title, children }: { title: string; children: ReactNod
   )
 }
 
+type Tale = (page: Omit<LivreProps, 'story'>) => ReactNode
+
+/** Le livre d'un chapitre ou d'une porte, prêt à s'ouvrir ; rien si le site public ne l'a pas encore. */
+async function loadTale(course: string, n: number, door: boolean): Promise<Tale | null> {
+  if (door) {
+    if (!loadDoor) return null
+    const [{ default: Porte }, story] = await Promise.all([loadDoor(), loadDoorStory(n)])
+    return (page) => <Porte {...page} story={story} />
+  }
+  if (!loadBook) return null
+  const [{ default: Livre }, story] = await Promise.all([loadBook(), loadStory(course, n)])
+  return (page) => <Livre {...page} story={story} />
+}
+
 function ChapterPage({ course, n, title, section }: { course: Course; n: number; title: string; section?: Section }) {
   const [chapter, setChapter] = useState<Chapter | 'error' | null>(null)
+  /** Le chapitre ou la porte écrits comme un livre, s'ils le sont déjà. */
+  const [tale, setTale] = useState<Tale | null>(null)
+  const doorTitle = doorStoryOf(course.slug, n)?.title
+  const storyTitle = doorTitle ?? storyOf(course.slug, n)?.title
   const heading = useRef<HTMLHeadingElement>(null)
   const store = useProgress()
   const { done } = progressOf(store, course)
@@ -52,14 +74,19 @@ function ChapterPage({ course, n, title, section }: { course: Course; n: number;
   const previous = course.chapters[index - 1]
   const next = course.chapters[index + 1]
   const bookTitle = bookOf(course)?.title ?? ''
+  const door = doorOf(course.slug, n)
   const adventure = adventureOf(course.slug, n)
-  const heroTitle = adventure ? doorName(adventure) : title
+  const heroTitle = door?.name ?? storyTitle ?? title
   const stars = store.stars[`${course.slug}/${n}`] ?? 0
 
   useEffect(() => {
     let current = true
-    loadChapter(course.slug, n).then(
-      (loaded) => current && setChapter(loaded),
+    Promise.all([loadChapter(course.slug, n), storyTitle ? loadTale(course.slug, n, doorTitle !== undefined) : null]).then(
+      ([loaded, written]) => {
+        if (!current) return
+        setTale(() => written)
+        setChapter(loaded)
+      },
       () => current && setChapter('error'),
     )
     setLast(course.slug, n)
@@ -70,13 +97,15 @@ function ChapterPage({ course, n, title, section }: { course: Course; n: number;
       current = false
       document.title = 'Subuluna — Chemins de savoir'
     }
-  }, [course.slug, n, heroTitle, bookTitle])
+  }, [course.slug, n, storyTitle, doorTitle, heroTitle, bookTitle])
 
   // Lien direct vers une étape, une fois le chapitre chargé.
   useEffect(() => {
     if (!section || !chapter || chapter === 'error') return
+    // Dans un livre, c'est lui qui s'ouvre à la bonne page.
+    if (storyTitle && section !== 'lecon') return
     goToSection(section === 'lecon' ? 'chapitre-onglets' : section)
-  }, [section, chapter])
+  }, [section, chapter, storyTitle])
 
   // Changer de porte ou d'onglet coupe la voix en cours.
   const lesson = section === 'lecon'
@@ -97,12 +126,12 @@ function ChapterPage({ course, n, title, section }: { course: Course; n: number;
         <Settings />
       </nav>
 
-      <DoorStrip course={course} n={n} adventure={adventure !== undefined} />
+      {!storyTitle && <DoorStrip course={course} n={n} doors={door !== undefined} />}
 
-      <header className="mt-6 flex flex-wrap items-end justify-between gap-4">
+      <header className={storyTitle ? 'sr-only' : 'mt-6 flex flex-wrap items-end justify-between gap-4'}>
         <div>
           <p className="font-display font-semibold text-mango">
-            {adventure ? `Porte ${n}` : `Chapitre ${n}`} · {bookTitle}
+            {door ? `Porte ${n}` : `Chapitre ${n}`} · {bookTitle}
           </p>
           <h1 ref={heading} tabIndex={-1} className="mt-1 text-4xl leading-tight font-semibold outline-none md:text-5xl">
             <Rich>{heroTitle}</Rich>
@@ -135,36 +164,46 @@ function ChapterPage({ course, n, title, section }: { course: Course; n: number;
         <>
           <div id="chapitre-onglets" className="mt-6 flex scroll-mt-28 flex-wrap items-center gap-2">
             <Tab href={chapterHref(course.slug, n)} active={!lesson} icon={Gamepad2}>
-              Je pratique
+              {storyTitle ? 'Le livre' : 'Je pratique'}
             </Tab>
             <Tab href={chapterHref(course.slug, n, 'lecon')} active={lesson} icon={BookOpen}>
-              Leçon détaillée
+              {doorTitle ? 'La leçon' : storyTitle ? 'La grammaire' : 'Leçon détaillée'}
             </Tab>
+            {storyTitle && <Stars count={stars} size={26} className="ml-auto" />}
           </div>
-          {/* Les deux vues restent montées : passer à la leçon ne fait pas perdre la partie en cours. */}
-          <div hidden={lesson}>
-            <Steps recap={chapter.keyPoints.length > 0} />
-            <div className="mt-8 space-y-14">
-              {adventure ? <AdventureIntro course={course.slug} adventure={adventure} /> : <ChapterIntro n={n} chapter={chapter} />}
-              {adventure ? <Workshop adventure={adventure} /> : <ListenWorkshop chapter={chapter} />}
-              <Recap chapter={chapter} adventure={adventure} lessonHref={chapterHref(course.slug, n, 'lecon')} />
-              <MiniGame course={course.slug} chapter={n} adventure={adventure} content={chapter} next={next?.n} />
-            </div>
-          </div>
-          <div hidden={!lesson}>
-            <DetailedLesson chapter={chapter}>
-              <Review course={course.slug} chapter={n} content={chapter} />
-              <div className="mt-8 flex flex-wrap justify-center gap-3">
-                <button type="button" aria-pressed={done.has(n)} onClick={() => setDone(course.slug, n, !done.has(n))} className={done.has(n) ? ghostButton : primaryButton}>
-                  {done.has(n) && <Check size={17} aria-hidden />}
-                  {done.has(n) ? 'Chapitre terminé' : 'Marquer comme terminé'}
-                </button>
-                <a href={chapterHref(course.slug, n, 'jeu')} className={ghostButton}>
-                  <Gamepad2 size={18} aria-hidden /> Aller au mini-exercice
-                </a>
+          {tale ? (
+            <>
+              {tale({ course, chapter, section, next: next?.n })}
+              <DoorStrip course={course} n={n} doors={door !== undefined} />
+            </>
+          ) : (
+            <>
+              {/* Les deux vues restent montées : passer à la leçon ne fait pas perdre la partie en cours. */}
+              <div hidden={lesson}>
+                <Steps recap={chapter.keyPoints.length > 0} />
+                <div className="mt-8 space-y-14">
+                  {adventure ? <AdventureIntro course={course.slug} adventure={adventure} /> : <ChapterIntro n={n} chapter={chapter} />}
+                  {adventure ? <Workshop adventure={adventure} /> : <ListenWorkshop chapter={chapter} />}
+                  <Recap chapter={chapter} adventure={adventure} lessonHref={chapterHref(course.slug, n, 'lecon')} />
+                  <MiniGame course={course.slug} chapter={n} adventure={adventure} content={chapter} next={next?.n} />
+                </div>
               </div>
-            </DetailedLesson>
-          </div>
+              <div hidden={!lesson}>
+                <DetailedLesson chapter={chapter}>
+                  <Review course={course.slug} chapter={n} content={chapter} door={adventure !== undefined} />
+                  <div className="mt-8 flex flex-wrap justify-center gap-3">
+                    <button type="button" aria-pressed={done.has(n)} onClick={() => setDone(course.slug, n, !done.has(n))} className={done.has(n) ? ghostButton : primaryButton}>
+                      {done.has(n) && <Check size={17} aria-hidden />}
+                      {done.has(n) ? 'Chapitre terminé' : 'Marquer comme terminé'}
+                    </button>
+                    <a href={chapterHref(course.slug, n, 'jeu')} className={ghostButton}>
+                      <Gamepad2 size={18} aria-hidden /> Aller au mini-exercice
+                    </a>
+                  </div>
+                </DetailedLesson>
+              </div>
+            </>
+          )}
         </>
       )}
 
@@ -173,7 +212,7 @@ function ChapterPage({ course, n, title, section }: { course: Course; n: number;
           <a href={chapterHref(course.slug, previous.n)} rel="prev" className={step}>
             <span className="flex items-center gap-2 text-sm font-semibold text-muted">
               <ArrowLeft size={16} aria-hidden />
-              {adventure ? 'Porte précédente' : 'Précédent'}
+              {door ? 'Porte précédente' : 'Précédent'}
             </span>
             <Rich>{titleOf(course, previous.n, previous.title)}</Rich>
           </a>
@@ -183,7 +222,7 @@ function ChapterPage({ course, n, title, section }: { course: Course; n: number;
         {next && (
           <a href={chapterHref(course.slug, next.n)} rel="next" className={`${step} sm:items-end sm:text-right`}>
             <span className="flex items-center gap-2 text-sm font-semibold text-muted">
-              {adventure ? 'Porte suivante' : 'Suivant'}
+              {door ? 'Porte suivante' : 'Suivant'}
               <ArrowRight size={16} aria-hidden />
             </span>
             <Rich>{titleOf(course, next.n, next.title)}</Rich>
@@ -197,8 +236,8 @@ function ChapterPage({ course, n, title, section }: { course: Course; n: number;
 const step = 'card flex flex-col gap-1.5 p-5 font-display text-lg font-semibold transition-transform hover:-translate-y-1'
 
 const titleOf = (course: Course, n: number, fallback: string) => {
-  const door = adventureOf(course.slug, n)
-  return door ? `Porte ${n} : ${doorName(door)}` : `${n}. ${fallback}`
+  const door = doorOf(course.slug, n)
+  return door ? `Porte ${n} : ${door.name}` : `${n}. ${storyOf(course.slug, n)?.title ?? fallback}`
 }
 
 function Tab({ href, active, icon: Icon, children }: { href: string; active: boolean; icon: LucideIcon; children: ReactNode }) {
@@ -473,16 +512,18 @@ export function Settings() {
 }
 
 /** Le chemin des portes (ou des chapitres), en bandeau horizontal. */
-function DoorStrip({ course, n, adventure }: { course: Course; n: number; adventure: boolean }) {
+function DoorStrip({ course, n, doors }: { course: Course; n: number; doors: boolean }) {
   const store = useProgress()
   const { done, percent } = progressOf(store, course)
   const list = useRef<HTMLOListElement>(null)
   useEffect(() => {
-    list.current?.querySelector<HTMLElement>('[aria-current]')?.scrollIntoView({ inline: 'center', block: 'nearest' })
+    // Le bandeau seul défile : sous un livre, il ne doit pas entraîner la page.
+    const [rail, item] = [list.current, list.current?.querySelector('[aria-current]')?.parentElement]
+    if (rail && item) rail.scrollLeft += item.getBoundingClientRect().left + item.clientWidth / 2 - rail.getBoundingClientRect().left - rail.clientWidth / 2
   }, [n])
   return (
     <div className="mt-5">
-      <ol ref={list} className="rail -mx-4 flex gap-2 overflow-x-auto px-4 py-2" aria-label={adventure ? 'Les portes' : 'Chapitres du cours'}>
+      <ol ref={list} className="rail -mx-4 flex gap-2 overflow-x-auto px-4 py-2" aria-label={doors ? 'Les portes' : 'Chapitres du cours'}>
         {course.chapters.map((chapter) => {
           const current = chapter.n === n
           const stars = store.stars[`${course.slug}/${chapter.n}`] ?? 0
@@ -508,7 +549,7 @@ function DoorStrip({ course, n, adventure }: { course: Course; n: number; advent
         })}
       </ol>
       <div className="mt-1 flex flex-wrap items-center gap-4">
-        <ProgressBar percent={percent} label={`${done.size} sur ${course.chapters.length} ${adventure ? 'portes ouvertes' : 'chapitres terminés'}`} className="min-w-60 flex-1" />
+        <ProgressBar percent={percent} label={`${done.size} sur ${course.chapters.length} ${doors ? 'portes ouvertes' : 'chapitres terminés'}`} className="min-w-60 flex-1" />
         {done.size > 0 && (
           <button type="button" onClick={() => confirm('Effacer ta progression dans ce cours ?') && resetCourse(course.slug)} className="min-h-11 text-sm font-semibold text-muted underline underline-offset-4 hover:text-ink">
             Effacer ma progression

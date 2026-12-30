@@ -13,6 +13,10 @@ Les enregistrements de la voix « Subuluna » (`ma-voix` au registre, et les nar
 | `lettres/<lettre>/aa.mp3`, `ii.mp3`, `uu.mp3` | voyelles longues, 2 temps : la voyelle est vraiment tenue |
 | `lettres/<lettre>/an.mp3`, `in.mp3`, `un.mp3` | tanwîn |
 | `mots/<mot>.mp3`, `phrases/<phrase>.mp3` | mots et phrases des deux cours |
+| `mots/<mot>-texte.mp3` | un mot déjà dit par « Lire l’arabe », dans la voix de l’autre cours : chaque cours garde une seule voix |
+| `porte-N/<mot ou phrase>.mp3` | mots et phrases d’une porte de « Lire l’arabe » écrite comme un livre (`src/data/portes/`), même voix que le reste du cours |
+| `coran/<sourate>-<verset>.mp3` | un passage du Coran, lu par un récitateur dont le nom s’affiche sous le verset : `026-107` est la sourate 26, verset 107. Ces fichiers restent sur l’ordinateur : le site public joue le même verset depuis Al Quran Cloud (`src/data/recitations.json`) |
+| `klai/<l’un de ces chemins>` | le même son d’une porte, dans la voix de l’autre cours : le site le prend d’abord, et une seule voix s’entend partout. L’enregistrement d’origine reste à sa place. Voix de synthèse ElevenLabs : ces sons ne sont pas sous licence libre |
 | `chapitres/lire-l-arabe-NN.mp3` | narration de la scène (facultative) ; les images suivent les instants notés dans `src/data/adventures/narrations.json`, puis `npm run adventures` |
 | `manifest.json` | le registre : une ligne par piste |
 

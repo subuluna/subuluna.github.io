@@ -1,8 +1,11 @@
 import { Fragment } from 'react'
 import { useProgress, type Density } from '../lib/progress'
 
-/** Une suite arabe, ponctuation intérieure comprise. La barre oblique sépare deux suites. */
-const ARABIC = /(\p{Script=Arabic}(?:[\p{Script=Arabic}\p{M}\s،؛؟۝…]*[\p{Script=Arabic}\p{M}؟…])?)/gu
+/**
+ * Une suite arabe, ponctuation intérieure comprise. La barre oblique sépare deux suites.
+ * Le trait de liaison (U+0640) en fait partie : sans lui, « يَـ » montrerait la lettre isolée et un tiret.
+ */
+const ARABIC = /((?:\u0640\p{M}*)*\p{Script=Arabic}(?:[\p{Script=Arabic}\p{M}\u0640\s،؛؟۝…]*[\p{Script=Arabic}\p{M}\u0640؟…])?)/gu
 /** Signes retirés selon la densité ; l'allégé garde la shadda, le tanwîn et l'alif suscrit, qui changent la lecture. */
 const HIDDEN: Record<Density, RegExp | null> = { tout: null, allege: /[\u064E-\u0650\u0652]/g, sans: /[\u064B-\u0652\u0670]/g }
 

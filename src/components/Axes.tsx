@@ -11,7 +11,7 @@ const aside = axes.filter((axis) => !axis.step)
 const rank = (axis: Axis) => (axis.step === 'plus' ? 'Perfectionnement' : axis.step ? `Marche ${String(axis.step).padStart(2, '0')}` : 'À part')
 const tint = (color: string) => ({ '--tint': color }) as CSSProperties
 
-/** Le parcours : six marches dans l'ordre, puis le perfectionnement ; l'espace enfants à part. */
+/** Le parcours : six marches dans l'ordre, puis le perfectionnement. */
 export function Axes() {
   return (
     <section id="chemins" aria-label="Le parcours" className="shell scroll-mt-20 py-16 md:py-24">

@@ -19,14 +19,16 @@ export interface Store {
   size: number
   /** Étoiles gagnées au mini-jeu (0 à 3), par « cours/chapitre ». */
   stars: Record<string, number>
-  /** Mode Nuit / Parents. */
+  /** Mode Nuit. */
   night: boolean
+  /** Marque-page des chapitres écrits comme un livre, par « cours/chapitre » ; et par « cours/chapitre/page », les cases qu'on y a cochées. */
+  marks: Record<string, number>
 }
 
 export const ARABIC_SIZES = [1.15, 1.35, 1.6, 1.9, 2.3]
 
 const KEY = 'subuluna:v1'
-const empty: Store = { done: {}, last: {}, best: {}, density: 'tout', translit: true, size: 1, stars: {}, night: false }
+const empty: Store = { done: {}, last: {}, best: {}, density: 'tout', translit: true, size: 1, stars: {}, night: false, marks: {} }
 
 const isRecord = (value: unknown): value is Record<string, unknown> => typeof value === 'object' && value !== null && !Array.isArray(value)
 const entries = <T>(value: unknown, valid: (item: unknown) => item is T): Record<string, T> =>
@@ -48,6 +50,7 @@ function load(): Store {
       size: isNumber(saved.size) && saved.size >= 0 && saved.size < ARABIC_SIZES.length ? saved.size : empty.size,
       stars: entries(saved.stars, isNumber),
       night: saved.night === true,
+      marks: entries(saved.marks, isNumber),
     }
   } catch {
     return empty // stockage bloqué ou illisible
@@ -90,6 +93,18 @@ export const setDone = (course: string, chapter: number, done: boolean) =>
 
 export const setLast = (course: string, chapter: number) => update(({ last }) => ({ last: { ...last, [course]: chapter } }))
 
+export const setMark = (course: string, chapter: number, page: number) => update(({ marks }) => ({ marks: { ...marks, [`${course}/${chapter}`]: page } }))
+
+/** Des cases qu'on coche soi-même, dans la page d'une porte : un seul nombre, une case par chiffre en base deux, rangé avec les marque-pages. */
+export function useTicks(course: string, chapter: number, page: string) {
+  const key = `${course}/${chapter}/${page}`
+  const ticks = useProgress().marks[key] ?? 0
+  return {
+    has: (i: number) => Boolean(ticks & (1 << i)),
+    tick: (i: number, on: boolean) => update(({ marks }) => ({ marks: { ...marks, [key]: on ? (marks[key] ?? 0) | (1 << i) : (marks[key] ?? 0) & ~(1 << i) } })),
+  }
+}
+
 export const saveScore = (course: string, chapter: number, percent: number) =>
   update(({ best }) => {
     const key = `${course}/${chapter}`
@@ -109,9 +124,9 @@ export const saveStars = (course: string, chapter: number, count: number) =>
   })
 
 export const resetCourse = (course: string) =>
-  update(({ done, last, best, stars }) => {
+  update(({ done, last, best, stars, marks }) => {
     const without = <T>(all: Record<string, T>) => Object.fromEntries(Object.entries(all).filter(([key]) => key !== course && !key.startsWith(`${course}/`)))
-    return { done: without(done), last: without(last), best: without(best), stars: without(stars) }
+    return { done: without(done), last: without(last), best: without(best), stars: without(stars), marks: without(marks) }
   })
 
 /** Étoiles d'un cours : total gagné et maximum possible. */

@@ -2,7 +2,8 @@
  * Accès aux cours générés par `npm run lessons` dans src/data/courses/.
  * Les index sont chargés avec le site, les chapitres à la demande. Le site public n'a que les cours ouverts (vite.config.ts).
  */
-import { chapterFiles, courses } from 'virtual:courses'
+import { chapterFiles, courses as written, doorBook } from 'virtual:courses'
+import { ADVENTURE_COURSE } from './adventures'
 import { books, type Book } from './catalog'
 
 export type Block =
@@ -51,11 +52,22 @@ export interface Course {
   chapters: { n: number; title: string; cards: number; quiz: number }[]
 }
 
-export { courses }
+/**
+ * Depuis la onzième, une porte de « Lire l'arabe » n'existe que comme livre (`src/data/portes/`) : aucune fiche leçon ne la précède.
+ * Elle prend sa place à la suite des autres, partout où le site compte les chapitres. Le site public n'a pas son livre : il garde ses dix portes.
+ */
+const doorsAlone = doorBook.filter(({ n }) => !written.some(({ slug, chapters }) => slug === ADVENTURE_COURSE && chapters.some((chapter) => chapter.n === n)))
+export const courses: Course[] = written.map((course) =>
+  course.slug === ADVENTURE_COURSE && doorsAlone.length ? { ...course, chapters: [...course.chapters, ...doorsAlone.map(({ n, title }) => ({ n, title, cards: 0, quiz: 0 }))] } : course,
+)
 
 export const loadChapter = (course: string, n: number): Promise<Chapter> => {
   const load = chapterFiles[`/src/data/courses/${course}/${String(n).padStart(2, '0')}.json`]
-  return load ? load() : Promise.reject(new Error(`Chapitre introuvable : ${course}/${n}`))
+  if (load) return load()
+  const door = course === ADVENTURE_COURSE ? doorsAlone.find((item) => item.n === n) : undefined
+  // Tout ce qu'une fiche apporterait, son livre le dit lui-même.
+  if (door) return Promise.resolve({ n, slug: `porte-${n}`, title: door.title, summary: door.summary, sections: [], examples: [], vocabulary: [], keyPoints: [], cards: [], quiz: [] })
+  return Promise.reject(new Error(`Chapitre introuvable : ${course}/${n}`))
 }
 
 const byBook = new Map(courses.map((course) => [course.bookId, course]))

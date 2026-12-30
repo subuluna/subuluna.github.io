@@ -98,7 +98,7 @@ const TIMELINE = [
   ['Relecture', 'On trie, on corrige', 'Les passages douteux et les paroles citées sans source sont écartés.'],
   [formatDate(latest), 'Validation éditoriale', `${courses.length === 1 ? 'Un premier manuel est ouvert' : `${courses.length} manuels sont ouverts`} à ce jour. Les autres attendent leur relecture ou leurs sons.`],
   ['Aujourd’hui', 'Le web interactif', 'Chaque chapitre validé devient un atelier, une fiche récap et un exercice corrigé.'],
-  ['Ensuite', 'D’autres cours', 'Chaque cours s’ouvre quand ses sons sont enregistrés par une vraie voix.'],
+  ['Ensuite', 'D’autres cours', 'Chaque cours s’ouvre quand tous ses sons sont prêts et validés à l’oreille.'],
 ] as const
 
 /** « La démarche Subuluna », en frise courte. */

@@ -67,6 +67,9 @@ export function Legal() {
         </Part>
         <Part title="Données personnelles" className="md:col-span-2">
           <p>Subuluna ne collecte rien sur ses visiteurs : ni compte, ni cookie, ni mesure d’audience.</p>
+          <p>
+            Quand on touche un verset, sa récitation est lue depuis les serveurs d’<Linked href="https://alquran.cloud/terms-and-conditions">Al Quran Cloud</Linked>, qui reçoivent alors l’adresse IP de l’appareil. Ce service dit garder ses journaux 29 jours au plus.
+          </p>
           <p>La progression, les étoiles et les réglages restent dans le navigateur de cet appareil. Pour les supprimer, il suffit d’effacer les données du site dans le navigateur.</p>
           <p>
             L’hébergeur enregistre l’adresse IP des visiteurs, pour la sécurité :{' '}
@@ -75,6 +78,20 @@ export function Legal() {
           <p>
             Un message envoyé à {contact} sert seulement à y répondre. Il est possible à tout moment de demander à le consulter ou à le faire effacer et, en cas de désaccord, de s’adresser à la{' '}
             <Linked href="https://www.cnil.fr/fr/plaintes">CNIL</Linked>.
+          </p>
+        </Part>
+        <Part title="Public et relecture">
+          <p>« Lire l’arabe » est un cours pour adultes.</p>
+          <p>Les traductions des versets et les explications qui les accompagnent sont une aide à la lecture. Elles n’ont pas encore été relues par une personne qualifiée et ne remplacent pas une traduction reconnue.</p>
+          <p>Pour signaler une erreur : {contact}</p>
+        </Part>
+        <Part title="Voix, textes et polices">
+          <p>La voix arabe et française des leçons est une voix de synthèse : Wajdi Klai, par <Linked href="https://elevenlabs.io/">ElevenLabs</Linked>. Ces sons ne sont pas libres de droits.</p>
+          <p>
+            Récitation : Ali Al-Hudhayfi, par <Linked href="https://alquran.cloud/">Al Quran Cloud</Linked>. Texte du Coran : Al Quran Cloud et <Linked href="https://tanzil.net/">Tanzil</Linked> (<Linked href="https://creativecommons.org/licenses/by/3.0/deed.fr">CC BY 3.0</Linked>), sans changement du texte.
+          </p>
+          <p>
+            Polices Amiri, Noto Kufi Arabic, Fredoka et Nunito, sous licence libre <Linked href="https://openfontlicense.org/">SIL OFL 1.1</Linked>.
           </p>
         </Part>
       </div>

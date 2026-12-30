@@ -1,0 +1,95 @@
+[
+  {
+    "n": 1,
+    "title": "La petite porte",
+    "summary": "Au grenier, une porte bleue, un panneau : « Défense d’entrer sans savoir lire », et une étiquette en arabe. Tu n’as jamais lu une lettre ? Parfait, Yûsuf et Laylâ non plus. Une seule lettre, trois voyelles, et tu lis tes trois premiers mots."
+  },
+  {
+    "n": 2,
+    "title": "La maison en carton",
+    "summary": "Dans la boîte du grenier, il y a une maison miniature : un frigo, des mûres en pâte à modeler, et six étiquettes en arabe. Trois lettres à apprendre, et tu peux faire la visite."
+  },
+  {
+    "n": 3,
+    "title": "Le livre de Bilâl",
+    "summary": "Un paquet arrive de Médine : six photos, et au dos de chacune, une phrase en arabe que personne ne traduira. Seize mots, quatre lettres à apprendre, et tu les lis toutes."
+  },
+  {
+    "n": 4,
+    "title": "L’âne de Karîm",
+    "summary": "Karîm n’a pas rendu sa leçon. À la place, il a donné six dessins, et leurs phrases se sont décollées en route. Trois lettres, deux petits signes, et tu les remets toutes à leur place."
+  },
+  {
+    "n": 5,
+    "title": "La maison de Karîm",
+    "summary": "L’âne a mangé la leçon. Karîm en rend une autre, trop grande pour lui : sa maison, six pièces, et quelqu’un dans chacune. Trois lettres, dont deux que tu crois déjà connaître, et tu fais la visite."
+  },
+  {
+    "n": 6,
+    "title": "La cabane de Yûnus",
+    "summary": "Au dos de la maison de Karîm, une cabane était restée éclairée. Derrière sa fenêtre, six dessins de nuit, et des phrases collées au hasard. Quatre lettres, un signe déguisé, et tu racontes toute la nuit, jusqu’au bout."
+  },
+  {
+    "n": 7,
+    "title": "La journée de Yûsuf",
+    "summary": "Karîm a envoyé une nuit, Laylâ lui répond par une journée. Elle a suivi Yûsuf partout avec son crayon, et il veut tout lire avant que l’enveloppe parte. Deux lettres, un lâm qui se tait, et une chose que tout le monde a vue, sauf lui."
+  },
+  {
+    "n": 8,
+    "title": "Le jardin en papier",
+    "summary": "La réponse de Médine se déplie sur la table : un jardin en papier, très joli, et complètement vide. Pourtant, quatre enfants y jouent à cache-cache, chacun derrière une lettre que tu ne connais pas encore. Quatre lettres à apprendre, et quatre cachettes à ouvrir."
+  },
+  {
+    "n": 9,
+    "title": "La cachette de Ghâlib",
+    "summary": "Au dos du jardin en papier, un chemin de pas et six volets fermés. On lit la phrase, puis on ouvre : c’est la règle de Karîm. Quatre lettres, les quatre dernières de l’alphabet, et tu sais où est passé Ghâlib."
+  },
+  {
+    "n": 10,
+    "title": "La grande lecture",
+    "subject": "Les liaisons entre les mots",
+    "summary": "Samedi, à six heures, une classe entière écoutera Yûsuf lire au téléphone, et il lit encore un mot à la fois. Aucune lettre nouvelle : cette porte montre ce qui se passe entre les mots. Trois sortes de ponts, six phrases, un chat qui n’est jamais où l’on croit, et tu lis d’un seul souffle."
+  },
+  {
+    "n": 11,
+    "title": "Ma première page",
+    "subject": "Les phrases qui se tiennent",
+    "word": { "ar": "صَفْحَتِي", "tr": "ṣafḥatî", "fr": "ma page" },
+    "summary": "Une feuille blanche, deux mots tout en haut, et Yûsuf qui n’a rien à raconter. Puis le chat des voisins entre par la fenêtre, avec un fil rouge. Aucune lettre nouvelle : trois petits mots qui attachent les phrases, une seule grande image, et tu lis ta première page, du début à la fin."
+  },
+  {
+    "n": 12,
+    "title": "La dictée",
+    "subject": "Les pièges de l’écriture",
+    "word": { "ar": "اكْتُبْ", "tr": "uktub", "fr": "écris" },
+    "summary": "Bilâl a une histoire à écrire, et plus rien pour l’écrire. Il téléphone vendredi à six heures : il dicte, tu écris. Aucune lettre nouvelle, mais quatre endroits où l’oreille se trompe, le clavier arabe du téléphone, et cinq phrases écrites sans modèle."
+  },
+  {
+    "n": 13,
+    "title": "Lire une histoire",
+    "subject": "Comprendre sans tout traduire",
+    "word": { "ar": "مِفْتَاحٌ", "tr": "miftâḥun", "fr": "une clé" },
+    "summary": "Les pages du carnet sont sèches : sept feuilles, et la journée d’un garçon, du matin jusqu’au soir. Il y a des mots que personne ne t’a montrés, et le chat dort sur le dictionnaire. Aucune lettre nouvelle, mais quatre clés pour ouvrir un mot inconnu, et ta première vraie histoire."
+  },
+  {
+    "n": 14,
+    "title": "Sans béquille",
+    "subject": "Lire sans les lettres françaises",
+    "word": { "ar": "دَرَّاجَةٌ", "tr": "darrâjatun", "fr": "un vélo" },
+    "summary": "Le chat a laissé le dictionnaire libre, et un coin de papier en dépasse. Fâṭima y cachait ses leçons pour son frère : il faut trouver le bon mot pour avoir la feuille suivante. Aucune lettre nouvelle, mais quatre pages que personne ne t’a montrées, une autre écriture, et les lettres françaises qui s’effacent en chemin."
+  },
+  {
+    "n": 15,
+    "title": "Ouvrir le Coran",
+    "subject": "Les signes du muṣḥaf et al-Fâtiḥa",
+    "word": { "ar": "مُصْحَف", "tr": "muṣḥaf", "fr": "un Coran imprimé" },
+    "summary": "Jaddî a perdu ses lunettes, et c’est l’heure de sa page. « Ce soir, tu seras mes yeux. » Aucune lettre nouvelle, mais quatre signes à reconnaître, les endroits où l’on respire, et la première page du Coran, verset par verset. Au fond du sac, un vieux livre d’école attendait."
+  },
+  {
+    "n": 16,
+    "title": "Les petites sourates",
+    "subject": "Cinq sourates, deux derniers textes et l’épreuve de fin",
+    "word": { "ar": "قَارِئٌ", "tr": "qâriʾun", "fr": "un lecteur" },
+    "summary": "Une lune qui grossit, un fauteuil, et chaque soir une chaise de plus : Yûsuf lit une sourate entière pour Jaddî, du mercredi au dimanche. Aucune lettre nouvelle. Dans l’enveloppe de Médine, il reste deux feuilles à lire, puis une page que tu n’as jamais vue, cinq phrases à écrire, et tout ce que tu sais faire maintenant."
+  }
+]

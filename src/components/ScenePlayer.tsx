@@ -1,9 +1,9 @@
 import { Pause, Play, RotateCcw, Subtitles, Volume2, VolumeX } from 'lucide-react'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { clipOf } from '../assets/media/manifest'
 import { claim, getState, play, positionOf, release, setEnabled, stop } from '../audio/soundEngine'
 import { useSoundState } from '../audio/useAudio'
-import { chapterTrack, trackForArabic, type AudioTrack } from '../data/audioManifest'
+import { chapterTrack, cuesOf, trackForArabic, type AudioTrack } from '../data/audioManifest'
 import type { Adventure, Cue } from '../data/adventures'
 import { Arabic } from './Arabic'
 import { Scene } from './Scene'
@@ -14,6 +14,7 @@ import { Scene } from './Scene'
  */
 export function ScenePlayer({ course, adventure }: { course: string; adventure: Adventure }) {
   const clip = clipOf(course, adventure.n)
+  const cues = useMemo(() => cuesOf(course, adventure), [course, adventure])
   const [fr, setFr] = useState(true)
   const [ar, setAr] = useState(true)
   return (
@@ -21,7 +22,7 @@ export function ScenePlayer({ course, adventure }: { course: string; adventure: 
       {clip ? (
         <ClipVideo id={`video:${course}/${adventure.n}`} clip={clip} fr={fr} ar={ar} />
       ) : (
-        <Storyboard course={course} n={adventure.n} cues={adventure.cues} fr={fr} ar={ar} />
+        <Storyboard course={course} n={adventure.n} cues={cues} fr={fr} ar={ar} />
       )}
       <figcaption className="flex flex-wrap items-center gap-2 px-4 py-3 text-sm font-semibold text-muted">
         <Subtitles size={18} aria-hidden />

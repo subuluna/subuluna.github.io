@@ -1,12 +1,13 @@
 import { Moon } from 'lucide-react'
 import { Fragment } from 'react'
 import voices from 'virtual:audio-voices'
+import { RECITER } from '../data/audioManifest'
 import { NightToggle } from './Header'
 import { Timeline } from './Story'
 import { Linked, Reveal, SectionHeading } from './ui'
 
 /** Les voix de synthèse se présentent comme telles ; les voix humaines sont créditées. */
-const credits = voices.filter((voice) => voice.name)
+const credits = voices.filter((voice) => voice.name && voice.name !== RECITER.name)
 
 /** Ce que permet chaque licence libre, expliqué en français. */
 const TERMS: Record<string, string | undefined> = {
@@ -16,8 +17,8 @@ const TERMS: Record<string, string | undefined> = {
 
 export function About() {
   return (
-    <section id="parents" className="shell py-16 md:py-24">
-      <SectionHeading kicker="Espace parents · À propos" title="La démarche" accent="Subuluna">
+    <section id="a-propos" className="shell py-16 md:py-24">
+      <SectionHeading kicker="À propos" title="La démarche" accent="Subuluna">
         « Subuluna » veut dire « nos chemins ». Des cours gratuits, sans compte ni publicité : la progression reste dans ce navigateur.
       </SectionHeading>
       <Reveal>
@@ -26,7 +27,7 @@ export function About() {
       <Reveal className="card mt-12 flex flex-wrap items-center justify-between gap-4 p-6">
         <p className="flex items-center gap-3 font-semibold">
           <Moon aria-hidden className="text-teal-deep night:text-teal" />
-          Le Mode Nuit / Parents adoucit les couleurs pour une lecture plus calme.
+          Le Mode Nuit adoucit les couleurs pour une lecture plus calme.
         </p>
         <NightToggle />
       </Reveal>
@@ -49,6 +50,7 @@ export function About() {
           </Fragment>
         ))}
         {credits.length > 0 && '. '}
+        Les versets sont récités par {RECITER.name}, depuis <Linked href={RECITER.link}>Al Quran Cloud</Linked>.{' '}
         Un son arabe sans enregistrement est lu par la voix du navigateur, signalée « Voix de secours ».
       </p>
     </section>

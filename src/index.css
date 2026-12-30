@@ -7,6 +7,21 @@
   font-display: swap;
   unicode-range: U+2BE-2BF;
 }
+/* Fredoka n'a pas non plus ḥ, ṣ, ḍ, ṭ, ẓ ; ceux de Nunito, plus maigres à graisse égale, sont pris plus gras dans les titres. */
+@font-face {
+  font-family: 'Signes gras';
+  src: url('../node_modules/@fontsource-variable/nunito/files/nunito-latin-ext-wght-normal.woff2') format('woff2-variations');
+  font-weight: 200 500;
+  font-display: swap;
+  unicode-range: U+1E0C-1E0D, U+1E24-1E25, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93;
+}
+@font-face {
+  font-family: 'Signes gras';
+  src: url('../node_modules/@fontsource-variable/nunito/files/nunito-latin-ext-wght-normal.woff2') format('woff2-variations');
+  font-weight: 850 1000;
+  font-display: swap;
+  unicode-range: U+1E0C-1E0D, U+1E24-1E25, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93;
+}
 
 @custom-variant night (&:where([data-theme='night'], [data-theme='night'] *));
 
@@ -30,7 +45,7 @@
   --color-sky: var(--sky);
 
   --font-sans: 'Signes', 'Nunito Variable', ui-rounded, system-ui, sans-serif;
-  --font-display: 'Signes', 'Fredoka Variable', 'Nunito Variable', ui-rounded, sans-serif;
+  --font-display: 'Signes', 'Signes gras', 'Fredoka Variable', 'Nunito Variable', ui-rounded, sans-serif;
   --font-arabic: 'Amiri', serif;
 }
 
@@ -573,4 +588,201 @@ dialog::backdrop {
     width: auto;
     height: 2px;
   }
+}
+
+/* ---------- Le livre : chapitres écrits comme une histoire ---------- */
+/* `--vignette` reste claire la nuit : les dessins y gardent leurs contours. */
+.livre {
+  --vignette: #f5e8d3;
+  --papier: #fffbf2;
+  --encre: #3a2b1d;
+  --pli: rgb(120 72 20 / 0.17);
+}
+[data-theme='night'] .livre {
+  --papier: #232838;
+  --encre: var(--ink);
+  --pli: rgb(0 0 0 / 0.4);
+}
+/* Deux ou trois feuilles dépassent dessous, comme une tranche de livre. */
+.livre-ouvert {
+  position: relative;
+  overflow: clip;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem 0.6rem 1.1rem 1.1rem;
+  background: var(--papier);
+  box-shadow:
+    0 3px 0 -1px var(--papier),
+    0 4px 0 -1px var(--line),
+    0 7px 0 -2px var(--papier),
+    0 8px 0 -2px var(--line),
+    var(--shadow);
+}
+/* Grand écran : deux pages face à face, avec leur pli. */
+@media (width >= 64rem) {
+  .livre-ouvert::before {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    inset: 0 auto 0 50%;
+    width: 5rem;
+    background: linear-gradient(90deg, transparent, var(--pli) 49%, var(--pli) 51%, transparent);
+    pointer-events: none;
+    transform: translateX(-50%);
+  }
+  /* Ce qui se pose en travers des deux pages passe par-dessus le pli. */
+  .livre-ouvert #jeu {
+    position: relative;
+    z-index: 2;
+  }
+}
+.livre-signet {
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 0.9rem 0.9rem 0 0;
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.livre-signet .ar {
+  display: block;
+  font-size: 1.55rem;
+  line-height: 1.1;
+}
+.livre-titre {
+  margin-top: 0.15rem;
+  font-size: 1.95rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+/* Le récit se lit dans une police de livre ; Amiri dessine aussi le latin. */
+.livre-recit {
+  color: var(--encre);
+  font-family: 'Amiri', Georgia, serif;
+  font-size: 1.35rem;
+  line-height: 1.55;
+}
+.livre-recit > * + * {
+  margin-top: 0.85rem;
+}
+.livre-recit .ar {
+  font-size: 1.15em;
+  line-height: 1.6;
+}
+.livre-recit .livre-replique {
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  margin-block: 1.1rem;
+}
+.livre-recit .livre-replique .ar {
+  font-size: calc(var(--ar-size, 1.35) * 1em);
+  line-height: 1.95;
+}
+.livre-debut > p:first-child::first-letter {
+  float: left;
+  margin: 0.06em 0.1em 0 0;
+  color: var(--mango);
+  font-size: 3.6em;
+  font-weight: 700;
+  line-height: 0.72;
+}
+/* Papier quadrillé du carnet. */
+.livre-quadrille {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px);
+  background-size: 1.6rem 1.6rem;
+}
+/* Le dos d'une photo, et le papier de la dictée : clairs la nuit aussi, comme les dessins. */
+.livre-verso,
+.livre-lignes {
+  background: repeating-linear-gradient(transparent 0 1.9rem, #f0e2c6 1.9rem calc(1.9rem + 1px)) #fffdf8;
+  color: #2b2118;
+}
+.livre-verso {
+  border-width: 2px;
+  border-radius: 1rem;
+  transition: border-color 0.15s;
+}
+/* Écrit, mais pas encore lisible. */
+.encre-pale {
+  opacity: 0.24;
+}
+/* Porte 10 : les mots sont des pierres dans une rivière. Entre deux mots, une planche s'ils se relient, une vague sinon. */
+.livre-riviere {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 26'%3E%3Cpath d='M4 8q6-6 12 0t12 0M34 20q6-6 12 0t12 0' fill='none' stroke='%23fff' stroke-opacity='.55' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") 0 0 / 60px 26px #8fcdea;
+}
+[data-theme='night'] .livre-riviere {
+  background-color: #2f6f93;
+}
+.livre-planche,
+.livre-vague {
+  display: inline-block;
+  position: relative;
+  top: 0.3em;
+}
+.livre-planche {
+  width: 0.95em;
+  height: 0.2em;
+  margin-inline: -0.42em;
+  border-radius: 0.1em;
+  background: #b5743a;
+}
+.livre-vague {
+  width: 1em;
+  height: 0.34em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 14'%3E%3Cpath d='M0 7q5-9 10 0t10 0' fill='none' stroke='%233d9bd0' stroke-width='3.2'/%3E%3C/svg%3E") repeat-x center / 0.5em 100%;
+}
+/* Écrite, mais pas dite : elle est dans l'eau. */
+.livre-muette {
+  color: #2a8ac6;
+}
+/* Porte 11 : la feuille de Yûsuf, claire la nuit aussi, une ligne réglée par phrase. */
+.livre-page {
+  padding: 0.6rem 0.75rem 1rem;
+  border: 2px solid #e8d6b4;
+  border-radius: 0.5rem;
+  background: #fffdf8;
+  box-shadow: 0 6px 16px rgb(120 72 20 / 0.14);
+  color: #2b2118;
+}
+.livre-reglure {
+  min-height: 3.1rem;
+  border-bottom: 2px solid #eedfc2;
+}
+/* Deux bouts de papier, et le brin de laine qui passe derrière. */
+.livre-laine {
+  background:
+    repeating-linear-gradient(115deg, #d42a45 0 7px, #b3203a 7px 10px) center / 100% 6px no-repeat,
+    #f3dfc6;
+}
+[data-theme='night'] .livre-laine {
+  background-color: #4a3d3f;
+}
+/* La carte glissée dans le paquet. */
+.livre-recit .livre-carte {
+  margin-block: 1.2rem;
+  padding: 1.1rem 1.4rem 0.9rem;
+  border: 2px solid #e8d6b4;
+  border-radius: 0.5rem;
+  background: #fffdf8;
+  box-shadow: 0 6px 16px rgb(120 72 20 / 0.14);
+  color: #2b2118;
+  font-style: italic;
+  rotate: -0.8deg;
+}
+.livre-carte footer {
+  margin-top: 0.4rem;
+  color: #0b7a79;
+  text-align: right;
+}
+/* Un modèle à recopier, posé sur sa ligne. */
+.livre-ligne {
+  border-bottom: 2px solid color-mix(in srgb, var(--teal) 45%, transparent);
+  font-size: 2.1rem;
+  text-align: center;
+}
+.livre-ligne .ar {
+  line-height: 1.75;
 }

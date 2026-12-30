@@ -1,11 +1,12 @@
 import { ArrowRight, BookOpen, Check, ChevronDown, Gamepad2, House, Search, Target } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
-import { adventureOf, doorName } from '../data/adventures'
 import { bookOf, loadChapter, type Chapter, type Course } from '../data/courses'
+import { storyOf } from '../data/livres'
+import { doorOf, doorStoryOf, type Door } from '../data/portes'
 import { CHAPTER_KINDS, COURSE_GOALS, kindOf, scopeOf, type ChapterKind } from '../data/paths'
 import { ARABIC_SIZES, progressOf, resetCourse, starsOf, useProgress } from '../lib/progress'
 import { chapterHref } from '../lib/route'
-import { cleanLesson, formatDate, normalize, plural } from '../lib/text'
+import { cleanLesson, formatDate, inWords, normalize, plural } from '../lib/text'
 import { Rich } from './Arabic'
 import { StepStrip } from './Axes'
 import { BlockView } from './Lesson'
@@ -30,7 +31,7 @@ export function CourseIndex({ course, filter }: { course: Course; filter?: strin
   const { done, started, resume, percent } = progressOf(store, course)
   const stars = starsOf(store, course)
   const heading = useRef<HTMLHeadingElement>(null)
-  const doors = adventureOf(course.slug, 1) !== undefined
+  const doors = doorOf(course.slug, 1) !== undefined
   const noun = doors ? 'porte' : 'chapitre'
   const title = book?.title ?? course.slug
 
@@ -52,9 +53,12 @@ export function CourseIndex({ course, filter }: { course: Course; filter?: strin
   const entries = useMemo(
     () =>
       course.chapters.map((chapter) => {
-        const door = adventureOf(course.slug, chapter.n)
-        const name = door ? doorName(door) : chapter.title
-        return { ...chapter, door, name, kind: kindOf(chapter.title), index: normalize([chapter.n, name, chapter.title, door?.word.tr, door?.word.fr].join(' ')) }
+        const door = doorOf(course.slug, chapter.n)
+        const told = doorStoryOf(course.slug, chapter.n)
+        const story = storyOf(course.slug, chapter.n) ?? told
+        const subject = told?.subject ?? door?.name ?? chapter.title
+        const name = story?.title ?? subject
+        return { ...chapter, door, story, title: subject, name, kind: kindOf(chapter.title), index: normalize([chapter.n, name, subject, chapter.title, door?.word.tr, door?.word.fr].join(' ')) }
       }),
     [course],
   )
@@ -133,7 +137,7 @@ export function CourseIndex({ course, filter }: { course: Course; filter?: strin
 
       <section aria-labelledby="sommaire" className="mt-12">
         <h2 id="sommaire" className="text-3xl font-semibold md:text-4xl">
-          {doors ? 'Les dix portes' : `Les ${course.chapters.length} chapitres`}
+          {doors ? `Les ${inWords(course.chapters.length)} portes` : `Les ${course.chapters.length} chapitres`}
         </h2>
         <div className="mt-5 flex flex-col gap-4 lg:flex-row lg:items-center">
           <label className="relative block w-full lg:max-w-sm">
@@ -197,11 +201,13 @@ interface EntryData {
   title: string
   name: string
   kind: ChapterKind
-  door?: ReturnType<typeof adventureOf>
+  door?: Door
+  /** Chapitre ou porte écrits comme un livre : son titre et son histoire en une phrase. */
+  story?: { title: string; summary: string }
 }
 
 function Entry({ course, entry, done, last, stars }: { course: Course; entry: EntryData; done: boolean; last: boolean; stars: number }) {
-  const { n, name, door, kind } = entry
+  const { n, name, title, door, kind, story } = entry
   const label = done ? 'Terminé' : last ? 'En cours' : 'À faire'
   return (
     <article className="card relative p-5">
@@ -218,6 +224,7 @@ function Entry({ course, entry, done, last, stars }: { course: Course; entry: En
               {name}
             </a>
           </h3>
+          {story && <p className="mt-1 text-sm text-muted">{title}</p>}
           {door && (
             <p className="mt-1 text-sm text-muted">
               Mot magique : <span lang="ar" dir="rtl" className="text-xl leading-[1.6]! text-ink">{door.word.ar}</span> <i>{door.word.tr}</i>, « {door.word.fr} »
@@ -226,20 +233,20 @@ function Entry({ course, entry, done, last, stars }: { course: Course; entry: En
         </div>
         <Stars count={stars} size={17} className="mt-1 shrink-0" />
       </div>
-      {door && door.letters.length > 0 && (
+      {door?.adventure && door.adventure.letters.length > 0 && (
         <p lang="ar" dir="rtl" className="mt-2 text-center text-4xl leading-[1.7]! text-teal-deep night:text-teal">
-          {door.letters.map((letter) => letter.ar).join('  ')}
+          {door.adventure.letters.map((letter) => letter.ar).join('  ')}
         </p>
       )}
       <div className="mt-4 flex flex-wrap gap-2">
         <a href={chapterHref(course.slug, n)} aria-label={`Pratiquer : ${name}`} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-teal-deep px-4 font-display text-sm font-semibold text-white hover:bg-teal">
-          <Gamepad2 size={17} aria-hidden /> {door ? 'Atelier et jeu' : 'Je pratique'}
+          {story ? <BookOpen size={17} aria-hidden /> : <Gamepad2 size={17} aria-hidden />} {story ? 'Ouvrir le livre' : door ? 'Atelier et jeu' : 'Je pratique'}
         </a>
         <a href={chapterHref(course.slug, n, 'lecon')} aria-label={`Leçon détaillée : ${name}`} className="inline-flex min-h-11 items-center gap-2 rounded-full border-2 border-line px-4 font-display text-sm font-semibold hover:border-teal">
-          <BookOpen size={17} aria-hidden /> Leçon détaillée
+          <BookOpen size={17} aria-hidden /> {story ? (door ? 'La leçon' : 'La grammaire') : 'Leçon détaillée'}
         </a>
       </div>
-      <Details course={course.slug} n={n} />
+      {story ? <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">{story.summary}</p> : <Details course={course.slug} n={n} />}
     </article>
   )
 }

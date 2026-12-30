@@ -1,10 +1,11 @@
 import { BookHeart, ChevronLeft, ChevronRight, Compass, createLucideIcon, DoorOpen, Gamepad2, Lock, Play, Sparkles, type LucideIcon } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
-import { ADVENTURE_COURSE, allAdventures, doorName, workshopKind } from '../data/adventures'
+import { ADVENTURE_COURSE, workshopKind } from '../data/adventures'
 import { books, type Book, type ThemeId } from '../data/catalog'
 import { syllablesOf } from '../data/letters'
 import { courseOf } from '../data/courses'
+import { allDoors } from '../data/portes'
 import { progressOf, useProgress } from '../lib/progress'
 import { chapterHref, courseHref } from '../lib/route'
 import { Orientation } from './Orientation'
@@ -38,7 +39,7 @@ const ArabicFrench = createLucideIcon('arabic-french', [
 ])
 
 const tabs: { id: TabId; label: string; icon: LucideIcon }[] = [
-  { id: 'aventures', label: 'Aventures (Enfants)', icon: DoorOpen },
+  { id: 'aventures', label: 'Les seize portes', icon: DoorOpen },
   { id: 'langue', label: 'Parcours Langue arabe', icon: ArabicFrench },
   { id: 'coran', label: 'Coran & Tajwid', icon: BookHeart },
   { id: 'jeux', label: 'Mini-jeux', icon: Gamepad2 },
@@ -75,12 +76,12 @@ function useItems(tab: TabId): HubItem[] {
     switch (tab) {
       case 'aventures':
         return [
-          ...allAdventures.map((door, i) => ({
+          ...allDoors.map((door, i) => ({
             id: `porte-${door.n}`,
             kicker: `Porte ${door.n}`,
-            title: doorName(door),
+            title: door.name,
             subtitle: `Le mot magique : ${door.word.tr}, « ${door.word.fr} »`,
-            glyph: door.letters.length ? door.letters.map((letter) => letter.ar).join(' ') : door.word.ar,
+            glyph: door.adventure?.letters.length ? door.adventure.letters.map((letter) => letter.ar).join(' ') : door.word.ar,
             color: color(i),
             plan: 'porte' as Plan,
             theme: door.n,
@@ -88,21 +89,20 @@ function useItems(tab: TabId): HubItem[] {
             href: chapterHref(ADVENTURE_COURSE, door.n),
             stars: starsOf(door.n),
           })),
-          ...byTheme('06-enfants').map((book, i) => bookItem(book, i + 2, 'groupe', store)),
         ]
       case 'langue':
         return byTheme('05-langue-arabe').map((book, i) => bookItem(book, i, 'grande_soeur', store))
       case 'coran':
         return byTheme('01-coran-et-tajwid').map((book, i) => bookItem(book, i + 1, 'groupe', store))
       case 'jeux':
-        return allAdventures.flatMap((door, i) => [
+        return allDoors.flatMap((door, i) => [
           {
             id: `atelier-${door.n}`,
-            kicker: workshopKind(door) === 'lettres' ? 'Atelier des lettres' : 'Atelier de lecture',
-            title: doorName(door),
-            subtitle: workshopKind(door) === 'lettres' ? 'Voyelles, formes et mots de chaque lettre.' : 'Touche chaque mot et lis-le à voix haute !',
-            glyph: door.letters[0]
-              ? syllablesOf(door.letters[0])
+            kicker: door.adventure && workshopKind(door.adventure) === 'lettres' ? 'Atelier des lettres' : 'Atelier de lecture',
+            title: door.name,
+            subtitle: door.adventure && workshopKind(door.adventure) === 'lettres' ? 'Voyelles, formes et mots de chaque lettre.' : 'Touche chaque mot et lis-le à voix haute !',
+            glyph: door.adventure?.letters[0]
+              ? syllablesOf(door.adventure.letters[0])
                   .slice(0, 3)
                   .map((item) => item.ar)
                   .join(' ')
@@ -117,7 +117,7 @@ function useItems(tab: TabId): HubItem[] {
             id: `jeu-${door.n}`,
             kicker: `Défi de la porte ${door.n}`,
             title: 'Gagne 3 étoiles',
-            subtitle: 'Reconnais les voyelles et retrouve l’image du mot magique.',
+            subtitle: door.adventure ? 'Reconnais les voyelles et retrouve l’image du mot magique.' : 'Dix questions sur ce que tu viens de lire.',
             glyph: door.word.ar,
             color: color(i),
             plan: 'porte' as Plan,
@@ -347,10 +347,10 @@ function ArrowButton({ side, disabled, onClick }: { side: 'left' | 'right'; disa
 /** Niveau et étoiles, gardés dans ce navigateur. */
 function LevelCard({ store }: { store: ReturnType<typeof useProgress> }) {
   const starsOf = (n: number) => store.stars[`${ADVENTURE_COURSE}/${n}`] ?? 0
-  const earned = allAdventures.reduce((sum, door) => sum + starsOf(door.n), 0)
-  const max = allAdventures.length * 3
-  const opened = allAdventures.filter((door) => starsOf(door.n) >= 2).length
-  const next = allAdventures.find((door) => starsOf(door.n) < 2)
+  const earned = allDoors.reduce((sum, door) => sum + starsOf(door.n), 0)
+  const max = allDoors.length * 3
+  const opened = allDoors.filter((door) => starsOf(door.n) >= 2).length
+  const next = allDoors.find((door) => starsOf(door.n) < 2)
   return (
     <div className="card flex w-full items-center gap-4 p-4 lg:max-w-md">
       <div className="grid size-16 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-sun to-mango font-display text-white shadow-inner">
@@ -368,7 +368,7 @@ function LevelCard({ store }: { store: ReturnType<typeof useProgress> }) {
         </p>
         <ProgressBar
           percent={(earned / max) * 100}
-          label={next ? `Prochaine : Porte ${next.n} : ${doorName(next)}` : 'Toutes les portes sont ouvertes, bravo !'}
+          label={next ? `Prochaine : Porte ${next.n} : ${next.name}` : 'Toutes les portes sont ouvertes, bravo !'}
           className="mt-1.5"
         />
       </div>

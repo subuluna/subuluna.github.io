@@ -9,7 +9,7 @@
  *   qui démarre donc pendant le geste, comme l'exigent Safari et iOS ;
  * - chaque attente a une limite : un navigateur qui ne répond pas donne une erreur « Réessayer », jamais un silence.
  */
-import { hasFile, type AudioTrack } from '../data/audioManifest'
+import { addressOf, hasFile, type AudioTrack } from '../data/audioManifest'
 
 export type AudioStatus = 'idle' | 'loading' | 'playing' | 'error' | 'muted'
 /** D'où vient la voix : enregistrement dédié ou synthèse du navigateur. */
@@ -61,7 +61,7 @@ const START_TIMEOUT = 2500
 const GAP = 350
 
 const MESSAGES = {
-  noVoice: 'Pas de voix arabe sur cet appareil. Lis avec un adulte, ou ajoute une voix arabe dans les réglages.',
+  noVoice: 'Pas de voix arabe sur cet appareil. Ajoute une voix arabe dans les réglages.',
   noSpeech: 'Ce navigateur ne sait pas lire à voix haute.',
   blocked: 'Le navigateur bloque le son.',
   failed: 'Le son n’a pas pu être lu.',
@@ -117,7 +117,7 @@ function halt() {
   abort = null
   cancel?.()
   if (current) {
-    current.onended = current.onerror = current.onplaying = null
+    current.onended = current.onerror = current.onplaying = current.onwaiting = null
     current.pause()
     current = null
   }
@@ -161,7 +161,7 @@ type Outcome = { end: 'done' | 'stopped' } | { end: 'failed'; message: string }
 
 // ---------- Enregistrements ----------
 
-const urlOf = (track: AudioTrack) => new URL(track.src, document.baseURI).href
+const urlOf = (track: AudioTrack) => new URL(addressOf(track), document.baseURI).href
 
 /**
  * Charge d'avance les enregistrements que le prochain clic peut demander (les cases d'une question) :
@@ -182,31 +182,47 @@ export function prepare(tracks: (AudioTrack | undefined)[]): () => void {
 }
 
 function playFile(track: AudioTrack, mine: number, startAt: number, onStart: () => void): Promise<Outcome> {
+  const [from, to] = track.clip ?? [startAt]
   const prepared = ready.get(track.id)
   const loaded = prepared && !prepared.error
   const audio = loaded ? prepared : player()
   current = audio
   return new Promise((resolve) => {
     let settled = false
+    let ending: ReturnType<typeof setTimeout> | undefined
     const finish = (outcome: Outcome) => {
       if (settled) return
       settled = true
       clearTimeout(timer)
+      clearTimeout(ending)
       if (mine === token) abort = null
       resolve(outcome)
     }
     abort = () => finish({ end: 'stopped' })
     const timer = setTimeout(() => finish({ end: 'failed', message: MESSAGES.failed }), LOAD_TIMEOUT)
+    // Un extrait s'arrête dans le silence qui le suit. Le son part parfois en retard sur la minuterie : on relit sa position, sinon la voyelle finale serait coupée.
+    const stopAt = (end: number) => {
+      const rest = (end - audio.currentTime) * 1000
+      if (rest > 10) return void (ending = setTimeout(stopAt, rest, end))
+      audio.pause()
+      finish({ end: 'done' })
+    }
     audio.onplaying = () => {
+      // Annoncé parfois après la fin de l'extrait : la minuterie, relancée, couperait le son suivant.
+      if (settled) return
       clearTimeout(timer)
+      clearTimeout(ending)
+      if (to !== undefined) stopAt(to)
       if (mine === token) onStart()
     }
+    audio.onwaiting = () => clearTimeout(ending)
     audio.onended = () => finish({ end: 'done' })
     audio.onerror = () => finish({ end: 'failed', message: MESSAGES.failed })
     audio.muted = false
     if (!loaded) audio.src = urlOf(track)
-    else if (audio.currentTime > 0) audio.currentTime = 0
-    if (startAt > 0) audio.addEventListener('loadedmetadata', () => mine === token && (audio.currentTime = startAt), { once: true })
+    if (audio.readyState > 0) {
+      if (audio.currentTime !== from) audio.currentTime = from
+    } else if (from > 0) audio.addEventListener('loadedmetadata', () => mine === token && (audio.currentTime = from), { once: true })
     audio.play().catch((error: unknown) => {
       const name = error instanceof DOMException ? error.name : ''
       if (name === 'AbortError' && mine !== token) return finish({ end: 'stopped' })
@@ -249,14 +265,19 @@ function pickVoice(lang: string): SpeechSynthesisVoice | undefined {
   return [...same].sort((a, b) => score(b) - score(a))[0]
 }
 
-/** La voix arabe des appareils Apple lit de travers deux syllabes isolées ; ces graphies du même son passent bien. */
+/** La voix arabe des appareils Apple lit de travers quelques textes ; ces graphies du même son passent bien. */
 const APPLE_ARABIC = /majed|maged/i
 const APPLE_SPELLING: Record<string, string> = {
   // Elle dit le nom du signe, « alif madda ».
   آ: 'أَا',
   // Elle dit plusieurs mots, pendant 1,6 s.
   شَ: 'شَأْ',
+  // Elle dit « sakûn » et « nawîn », quelles que soient les voyelles écrites ; en deux morceaux, sans pause entre eux, elle les lit.
+  سُكُون: 'سُ كُون',
+  تَنْوِين: 'تَنْ وِين',
 }
+/** Une consonne finale sans signe : elle y ajoute parfois une terminaison, « rijsoun » pour « rijs ». Un sukûn écrit l'en empêche. */
+const BARE_END = /([بتثجحخدذرزسشصضطظعغفقكلمنه])$/
 
 /**
  * Texte envoyé à la voix du navigateur. `بٍ` devient `بِنْ` : la voix du Mac perd le « n » du premier, pas celui du second.
@@ -264,8 +285,9 @@ const APPLE_SPELLING: Record<string, string> = {
  * que l'oreille prend pour un « r » (`npm run voices:test`).
  */
 export function forBrowser(track: AudioTrack, voice = ''): string {
-  const text = track.say ?? track.text
-  return (APPLE_ARABIC.test(voice) && APPLE_SPELLING[text]) || text.replace(/\u064D(\u0651?)/g, '\u0650$1نْ')
+  const written = track.say ?? track.text
+  const text = written.replace(/\u064D(\u0651?)/g, '\u0650$1نْ')
+  return APPLE_ARABIC.test(voice) ? (APPLE_SPELLING[written] ?? text.replace(BARE_END, '$1\u0652')) : text
 }
 
 /** Gardée ici : Chrome perd l'événement de fin d'une phrase que plus rien ne référence. */

@@ -1,5 +1,5 @@
 import { ArrowRight, Check, RotateCcw, Star, X } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { moveOn, play, prepare, sfx } from '../audio/soundEngine'
 import { answerTrack, letterTrack, quizTrack, syllableTrack, wordTrack, type AudioTrack } from '../data/audioManifest'
 import { allAdventures, iconOf, type Adventure, type Letter, type WordIcon } from '../data/adventures'
@@ -18,9 +18,11 @@ interface Choice {
   sound?: AudioTrack
 }
 
-interface Round {
+export interface Round {
+  /** Une image à regarder avant de répondre. */
+  picture?: ReactNode
   instruction: string
-  /** Ce qu'il faut reconnaître : arabe ou texte riche. */
+  /** Ce qu'il faut reconnaître : arabe ou texte riche ; vide si l'image suffit. */
   prompt: string
   choices: Choice[]
   answer: number
@@ -108,7 +110,7 @@ function adventureRounds(adventure: Adventure, content: Chapter): Round[] {
   }
   // 6. Une question du QCM validé du chapitre.
   const extra = content.quiz.find((question) => question.kind === 'lecture') ?? content.quiz[0]
-  if (extra) rounds.push(fromQuiz(extra, seed + 11, content))
+  if (extra) rounds.push(fromQuiz(extra, seed + 11, content, true))
   return rounds
 }
 
@@ -118,8 +120,8 @@ const QUIZ_INSTRUCTIONS: Record<Question['kind'], string> = {
   lecture: 'Quel mot arabe se lit ainsi ?',
 }
 
-function fromQuiz(question: Question, seed: number, content: Chapter): Round {
-  const choices = question.choices.map((label, i): Choice => ({ label, sound: answerTrack(content, question, i) }))
+function fromQuiz(question: Question, seed: number, content: Chapter, door: boolean): Round {
+  const choices = question.choices.map((label, i): Choice => ({ label, sound: answerTrack(content, question, i, door) }))
   const right = choices[question.answer]!
   const wrong = choices.filter((choice) => choice !== right)
   return ask(QUIZ_INSTRUCTIONS[question.kind], question.prompt, right, shuffle(wrong, seed), seed + 1, `${question.prompt} : ${right.label}`)
@@ -127,9 +129,18 @@ function fromQuiz(question: Question, seed: number, content: Chapter): Round {
 
 const starsFor = (score: number, total: number) => (score >= total ? 3 : score >= total - 1 ? 2 : score >= Math.ceil(total / 2) ? 1 : 0)
 
+/** Le mini-jeu d'un chapitre écrit comme un livre : ses questions, son titre et l'image de fin. */
+export interface StoryGame {
+  title: string
+  kicker: string
+  rounds: Round[]
+  /** Sans image, la porte s'ouvre. */
+  picture?: ReactNode
+}
+
 /** Mini-jeu de fin de chapitre : 3 à 6 questions rapides pour gagner des étoiles. */
-export function MiniGame({ course, chapter, adventure, content, next }: { course: string; chapter: number; adventure?: Adventure; content: Chapter; next?: number }) {
-  const [all] = useState(() => (adventure ? adventureRounds(adventure, content) : shuffle(content.quiz, chapter).slice(0, 4).map((question, i) => fromQuiz(question, chapter + i, content))))
+export function MiniGame({ course, chapter, adventure, content, next, story }: { course: string; chapter: number; adventure?: Adventure; content: Chapter; next?: number; story?: StoryGame }) {
+  const [all] = useState(() => story?.rounds ?? (adventure ? adventureRounds(adventure, content) : shuffle(content.quiz, chapter).slice(0, 4).map((question, i) => fromQuiz(question, chapter + i, content, false))))
   /** Questions de la partie : toutes, ou seulement celles à refaire. */
   const [rounds, setRounds] = useState(all)
   const [missed, setMissed] = useState<Round[]>([])
@@ -155,9 +166,9 @@ export function MiniGame({ course, chapter, adventure, content, next }: { course
     <section id="jeu" tabIndex={-1} aria-labelledby="jeu-titre" className="scroll-mt-28 outline-none">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <p className="kicker">Étape 4 · Mini-exercice</p>
+          <p className="kicker">{story?.kicker ?? 'Étape 4 · Mini-exercice'}</p>
           <h2 id="jeu-titre" className="text-3xl font-semibold md:text-4xl">
-            Gagne tes étoiles !
+            {story?.title ?? 'Gagne tes étoiles !'}
           </h2>
         </div>
         <span className="flex items-center gap-2 font-display font-semibold text-muted">
@@ -167,17 +178,22 @@ export function MiniGame({ course, chapter, adventure, content, next }: { course
 
       {round ? (
         <div key={`${game}-${index}`} className="card mt-6 p-6 md:p-8">
-          <div className="flex items-center justify-between gap-3">
+          <div className={`flex items-center justify-between gap-3 ${story ? 'flex-wrap' : ''}`}>
             <p className="font-display text-lg font-semibold">{round.instruction}</p>
-            <ol className="flex gap-1.5" aria-label={`Question ${index + 1} sur ${rounds.length}`}>
+            <ol className={`flex gap-1.5 ${story ? 'min-w-0' : ''}`} aria-label={`Question ${index + 1} sur ${rounds.length}`}>
               {rounds.map((_, i) => (
                 <li key={i} className={`h-3 w-6 rounded-full ${i < index ? 'bg-garden' : i === index ? 'bg-mango' : 'bg-sand'}`} />
               ))}
             </ol>
           </div>
-          <p className="pop my-6 text-center text-5xl md:text-6xl">
-            <Rich alwaysVowelled>{round.prompt}</Rich>
-          </p>
+          {round.picture && <div className="pop mt-5 flex justify-center">{round.picture}</div>}
+          {round.prompt ? (
+            <p className={`pop my-6 text-center ${story && (story.picture || round.prompt.includes(' ')) ? 'text-3xl' : 'text-5xl md:text-6xl'}`}>
+              <Rich alwaysVowelled>{round.prompt}</Rich>
+            </p>
+          ) : (
+            <div className="h-5" />
+          )}
           <div className="grid gap-3 sm:grid-cols-3">
             {round.choices.map((choice, i) => {
               const state =
@@ -241,13 +257,13 @@ export function MiniGame({ course, chapter, adventure, content, next }: { course
           </div>
         </div>
       ) : (
-        <Result score={score} total={rounds.length} missed={missed.length} full={rounds === all} onRestart={() => restart()} onRedo={() => restart(missed)} course={course} next={next} adventure={adventure !== undefined} theme={chapter} />
+        <Result score={score} total={rounds.length} missed={missed.length} full={rounds === all} onRestart={() => restart()} onRedo={() => restart(missed)} course={course} next={next} door={story ? !story.picture : adventure !== undefined} theme={chapter} picture={story?.picture} />
       )}
     </section>
   )
 }
 
-function Result({ score, total, missed, full, onRestart, onRedo, course, next, adventure, theme }: { score: number; total: number; missed: number; full: boolean; onRestart: () => void; onRedo: () => void; course: string; next?: number; adventure: boolean; theme: number }) {
+function Result({ score, total, missed, full, onRestart, onRedo, course, next, door, theme, picture }: { score: number; total: number; missed: number; full: boolean; onRestart: () => void; onRedo: () => void; course: string; next?: number; door: boolean; theme: number; picture?: ReactNode }) {
   const stars = full ? starsFor(score, total) : 0
   const open = stars >= 2
   // Étoiles gagnées : petit arpège, une fois à l'affichage du résultat.
@@ -256,7 +272,7 @@ function Result({ score, total, missed, full, onRestart, onRedo, course, next, a
   }, [stars])
   return (
     <div className="card mt-6 grid overflow-hidden p-0 md:grid-cols-2" role="status">
-      <Scene theme={theme} plan="porte" open={open} className="aspect-[16/10] md:aspect-auto md:min-h-72" />
+      {picture ?? <Scene theme={theme} plan="porte" open={open} className="aspect-[16/10] md:aspect-auto md:min-h-72" />}
       <div className="flex flex-col items-center justify-center p-8 text-center">
         <div className={`flex gap-2 ${full ? '' : 'hidden'}`}>
           {[0, 1, 2].map((i) => (
@@ -267,7 +283,7 @@ function Result({ score, total, missed, full, onRestart, onRedo, course, next, a
           {score} / {total}
         </p>
         <p className="mt-1 text-lg font-semibold text-muted">
-          {!full ? (missed ? 'Encore un essai sur celles qui restent.' : 'Tes erreurs sont corrigées. Rejoue pour gagner tes étoiles !') : stars === 3 ? 'Parfait ! La porte est grande ouverte.' : open ? (adventure ? 'Bravo, la porte s’ouvre !' : 'Bravo, chapitre réussi !') : 'Encore un petit effort : rejoue pour ouvrir la porte.'}
+          {!full ? (missed ? 'Encore un essai sur celles qui restent.' : 'Tes erreurs sont corrigées. Rejoue pour gagner tes étoiles !') : stars === 3 ? (picture ? 'Parfait ! Chapitre réussi.' : 'Parfait ! La porte est grande ouverte.') : open ? (door ? 'Bravo, la porte s’ouvre !' : 'Bravo, chapitre réussi !') : picture ? 'Encore un petit effort : rejoue pour gagner tes étoiles.' : 'Encore un petit effort : rejoue pour ouvrir la porte.'}
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           {missed > 0 && (
@@ -281,7 +297,7 @@ function Result({ score, total, missed, full, onRestart, onRedo, course, next, a
           </button>
           {open && next !== undefined && (
             <a href={chapterHref(course, next)} className={funButton}>
-              {adventure ? 'Porte suivante' : 'Chapitre suivant'}
+              {door ? 'Porte suivante' : 'Chapitre suivant'}
               <ArrowRight size={18} aria-hidden />
             </a>
           )}

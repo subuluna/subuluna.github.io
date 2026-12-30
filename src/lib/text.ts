@@ -8,6 +8,10 @@ export const normalize = (text: string): string =>
 
 export const plural = (count: number, word: string): string => `${count} ${word}${count > 1 ? 's' : ''}`
 
+/** Un petit nombre en toutes lettres, au féminin : « les onze portes ». */
+export const inWords = (count: number): string =>
+  ['zéro', 'une', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'dix-sept', 'dix-huit', 'dix-neuf', 'vingt'][count] ?? String(count)
+
 export const formatDate = (iso: string): string =>
   new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(iso))
 

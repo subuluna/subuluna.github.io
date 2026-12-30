@@ -6,6 +6,7 @@ import { books, type Book } from './catalog'
 import { courseOf, courses, type Course } from './courses'
 import { progressOf, type Store } from '../lib/progress'
 import { chapterHref, courseHref } from '../lib/route'
+import { inWords } from '../lib/text'
 
 const LIRE = 'lire-l-arabe'
 const PARLER = 'pour-enfin-parler-comprendre-l-arabe'
@@ -42,7 +43,7 @@ export interface Axis {
   color: string
   /** Lettre ou mot court, dans la pastille du chemin. */
   glyph: string
-  /** Marche du parcours, de 1 à 6 ; « plus » : perfectionnement ; absent pour l'espace enfants. */
+  /** Marche du parcours, de 1 à 6 ; « plus » : perfectionnement . */
   step?: number | 'plus'
   /** Chapitres comptés dans l'avancement de l'axe. */
   chapters: { course: string; numbers: number[] }
@@ -69,8 +70,8 @@ const AXES: Axis[] = [
     ar: 'القِرَاءَة',
     text: 'Les lettres, leurs sons, leurs formes, et l’écriture guidée au doigt.',
     color: 'var(--teal)',
-    links: [{ label: 'Lire l’arabe, les 10 portes', href: courseHref(LIRE) }],
-    books: ['06-enfants/l-alphabet-arabe-pour-les-petits'],
+    links: [{ label: `Lire l’arabe, les ${titles(LIRE).length} portes`, href: courseHref(LIRE) }],
+    books: [],
   },
   {
     id: 'vocabulaire',
@@ -159,20 +160,6 @@ const AXES: Axis[] = [
     links: [parler(17, 'Dialogue : la prière')],
     books: ['01-coran-et-tajwid/explication-du-coran-juzz-amma', '07-autres/les-invocations-pour-petits-et-grands', '07-autres/les-invocations-dans-toutes-circonstances'],
   },
-  {
-    id: 'enfants',
-    chapters: all(LIRE),
-    glyph: 'ن',
-    label: 'Enfants',
-    ar: 'الأَطْفَال',
-    text: 'Des portes à ouvrir, des lettres à toucher et des étoiles à gagner.',
-    color: 'var(--mango)',
-    links: [
-      { label: 'Jouer à l’atelier du bâʾ', href: chapterHref(LIRE, 1, 'atelier') },
-      { label: 'Lancer le premier défi', href: chapterHref(LIRE, 1, 'jeu') },
-    ],
-    books: ['06-enfants/l-alphabet-arabe-pour-les-petits', '06-enfants/special-kids', '06-enfants/raconte-moi-une-histoire'],
-  },
 ]
 
 /** Un axe dont le cours est fermé perd ses liens et son avancement ; il annonce le manuel avec ceux qui viendront. */
@@ -210,8 +197,8 @@ type Scope = 'accueil' | typeof LIRE | typeof PARLER
 export const scopeOf = (course: string): Scope => (course === PARLER ? PARLER : LIRE)
 
 export const RIBBON: Record<Scope, string[]> = {
-  accueil: ['Accès libre et gratuit', 'Aucun prérequis pour lire', 'Vocalisation progressive', 'Écoute et ateliers', 'Progression sans compte'],
-  [LIRE]: ['Accès libre et gratuit', 'Aucun prérequis', '28 lettres, 10 portes', 'Écoute et écriture guidée', 'Progression sans compte'],
+  accueil: ['Pour adultes', 'Accès libre et gratuit', 'Aucun prérequis pour lire', 'Vocalisation progressive', 'Écoute et ateliers', 'Progression sans compte'],
+  [LIRE]: ['Cours pour adultes', 'Accès libre et gratuit', 'Aucun prérequis', `28 lettres, ${titles(LIRE).length} portes`, 'Écoute et écriture guidée', 'Progression sans compte'],
   [PARLER]: ['Accès libre et gratuit', 'Prérequis : lire avec les voyelles', '12 dialogues', 'Vocalisation progressive', 'Écoute et mini-exercices'],
 }
 
@@ -267,7 +254,6 @@ const SKILLS: SkillFamily[] = [
     skills: [
       { text: 'Lire avec moins de voyelles, puis sans', label: 'Réglage « Voyelles »', href: chapterHref(PARLER, 1, 'lecon') },
       { text: 'Écrire chaque lettre en suivant le modèle', label: 'Porte 2', href: chapterHref(LIRE, 2, 'atelier') },
-      { text: 'Jouer et répéter avec un enfant', label: 'Porte 1', href: chapterHref(LIRE, 1, 'jeu') },
     ],
   },
 ]
@@ -277,11 +263,9 @@ export const skills = SKILLS.map((family): SkillFamily => ({ ...family, skills: 
 
 // ---------- Par où commencer ? ----------
 
-export type Who = 'moi' | 'enfant'
 export type Level = 'debutant' | 'lettres' | 'voyelles' | 'courant'
 export type Goal = 'lire' | 'parler' | 'coran' | 'jouer'
 export interface Answers {
-  who: Who
   level: Level
   goal: Goal
 }
@@ -305,16 +289,16 @@ export function recommend(answers: Answers): Stop[] {
   return open[0]?.href ? open : [porte(10, 'Porte 10 : la grande lecture', 'En attendant la suite : des mots entiers à lire à voix haute.'), ...open]
 }
 
-function plan({ who, level, goal }: Answers): Stop[] {
+function plan({ level, goal }: Answers): Stop[] {
   if (level === 'debutant') {
     const start =
-      who === 'enfant' || goal === 'jouer'
+      goal === 'jouer'
         ? [porte(1, 'Le mini-jeu du bâʾ', 'Toucher une lettre, entendre son nom et ses voyelles : on apprend en jouant.', 'atelier'), porte(1, 'Le premier défi', 'Trois étoiles à gagner, avec la correction tout de suite.', 'jeu')]
         : [porte(1, 'Porte 1 : la lettre bâʾ', 'Les voyelles courtes, longues et le tanwîn : trois règles qui servent pour toutes les lettres.')]
     return [
       ...start,
       porte(2, 'Porte 2 : tâʾ, dâl et râʾ', 'Les mêmes règles sur trois nouvelles lettres.'),
-      ...(goal === 'parler' ? [chapitre(10, 'Dialogue 1 : salutations', 'Une fois les dix portes ouvertes, tes premières phrases.')] : goal === 'coran' ? [TAJWID] : []),
+      ...(goal === 'parler' ? [chapitre(10, 'Dialogue 1 : salutations', `Une fois les ${inWords(titles(LIRE).length)} portes ouvertes, tes premières phrases.`)] : goal === 'coran' ? [TAJWID] : []),
     ]
   }
   if (level === 'lettres') {

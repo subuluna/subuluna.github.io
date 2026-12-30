@@ -52,7 +52,9 @@ function voixAudio(): Plugin {
       if (module !== id) return
       const { voices = {}, tracks = {} } = existsSync(registre) ? JSON.parse(readFileSync(registre, 'utf8')) : {}
       this.addWatchFile(registre)
-      const fichiers = existsSync(dossier) ? readdirSync(dossier, { recursive: true, encoding: 'utf8' }).filter((f) => /\.mp3$/i.test(f) && statSync(join(dossier, f)).size > 0) : []
+      // Une récitation qu'on n'a pas encore l'accord de publier reste sur l'ordinateur : le site public ne l'annonce pas.
+      const gardee = (f: string) => process.env.CI && f.startsWith('coran/') && voices[tracks[f]?.voice]?.provisoire
+      const fichiers = existsSync(dossier) ? readdirSync(dossier, { recursive: true, encoding: 'utf8' }).filter((f) => /\.mp3$/i.test(f) && statSync(join(dossier, f)).size > 0 && !gardee(f)) : []
       const parVoix = new Map<string, string[]>()
       for (const fichier of fichiers.sort()) {
         const voix = tracks[fichier]?.voice ?? ''
@@ -65,22 +67,35 @@ function voixAudio(): Plugin {
 
 /** Cours ouverts en ligne : ceux dont tous les sons sont enregistrés et écoutés. Y ajouter un cours le publie à la mise en ligne suivante. */
 const EN_LIGNE = ['lire-l-arabe']
+/** Portes de « Lire l'arabe » réécrites en livre et ouvertes en ligne. Une porte absente de la liste garde en ligne son ancienne version. */
+const PORTES_EN_LIGNE: number[] = Array.from({ length: 16 }, (_, i) => i + 1)
 
 /**
  * Les cours que contient cette version du site : tous sur un ordinateur, seulement ceux d'`EN_LIGNE` sur le site public, que GitHub
- * construit (il définit `CI`). Un cours fermé n'a aucun fichier dans `dist/` ; le site annonce son manuel « Bientôt ».
+ * construit (il définit `CI`). Un cours fermé n'a aucun fichier dans `dist/`, ni chapitre, ni histoire, ni dessin ; le site annonce son
+ * manuel « Bientôt ». Même règle, porte par porte, pour celles qui sont réécrites en livre (`PORTES_EN_LIGNE`).
  */
 function coursOuverts(): Plugin {
   const id = '\0virtual:courses'
   const dossiers = process.env.CI ? EN_LIGNE : ['*']
-  const motifs = (fichier: string) => JSON.stringify(dossiers.map((dossier) => `/src/data/courses/${dossier}/${fichier}`))
+  const motifs = (fichier: string, racine = 'courses') => JSON.stringify(dossiers.map((dossier) => `/src/data/${racine}/${dossier}/${fichier}`))
+  const livre = dossiers.some((dossier) => existsSync(fileURLToPath(new URL(`./src/data/livres/${dossier === '*' ? '' : dossier}`, import.meta.url))))
+  const sommaire = fileURLToPath(new URL('./src/data/portes/index.json', import.meta.url))
+  const portes = () => (JSON.parse(readFileSync(sommaire, 'utf8')) as { n: number; title: string }[]).filter(({ n }) => !process.env.CI || PORTES_EN_LIGNE.includes(n))
   return {
     name: 'cours-ouverts',
     resolveId: (source) => (source === 'virtual:courses' ? id : undefined),
     load: (module) =>
       module === id
         ? `export const courses = Object.values(import.meta.glob(${motifs('index.json')}, { eager: true, import: 'default' }))
-export const chapterFiles = import.meta.glob(${motifs('[0-9]*.json')}, { import: 'default' })`
+export const chapterFiles = import.meta.glob(${motifs('[0-9]*.json')}, { import: 'default' })
+const cuts = import.meta.glob(${motifs('coupes.json', 'livres')}, { eager: true, import: 'default' })
+export const storyBooks = Object.entries(import.meta.glob(${motifs('index.json', 'livres')}, { eager: true, import: 'default' })).map(([path, book]) => ({ ...book, cuts: cuts[path.replace('index', 'coupes')] ?? {} }))
+export const storyFiles = import.meta.glob(${motifs('[0-9]*.ts', 'livres')}, { import: 'default' })
+export const loadBook = ${livre ? "() => import('/src/components/livre/Livre.tsx')" : 'undefined'}
+export const doorBook = ${JSON.stringify(portes())}
+export const doorFiles = ${portes().length ? `import.meta.glob(${JSON.stringify(portes().map(({ n }) => `/src/data/portes/${String(n).padStart(2, '0')}.ts`))}, { import: 'default' })` : '{}'}
+export const loadDoor = ${portes().length ? "() => import('/src/components/porte/Porte.tsx')" : 'undefined'}`
         : undefined,
   }
 }

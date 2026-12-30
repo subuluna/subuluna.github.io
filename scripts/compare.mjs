@@ -8,7 +8,7 @@
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { basename, dirname, extname, join, relative } from 'node:path'
-import { CONTROL, fileOf, ROOT } from './audio-book.mjs'
+import { CONTROL, fileOf, HOUSE, ROOT } from './audio-book.mjs'
 import { inTurn } from './azure.mjs'
 import { doubtOf, envelope, flawOf, HUMAN_DIP_LIMIT, isCut, isSilent, measure, readWav, toWav } from './waveform.mjs'
 
@@ -30,9 +30,9 @@ const shortOf = (path) => path.replace(/(a|i|u)\1\.mp3$/, '$1.mp3')
 const nameOf = (path) => path.replace(/^(lettres|mots|phrases)\//, '').replace('/', '-').replace('.mp3', '')
 const groupOf = (book, path) => (CONTROL.includes(path) ? 'voyelles-longues' : book.tracks[path].priority === 1 ? 'porte-1' : 'autres')
 
-/** Tous les sons du site : les cinq alifs longs, puis la Porte 1, puis les autres. */
+/** Tous les sons du site : les cinq alifs longs, puis la Porte 1, puis les autres. Une prise vaut pour le son d'origine, jamais pour le même son dans l'autre voix. */
 const everyItem = (book) =>
-  [...new Set([...CONTROL, ...Object.keys(book.tracks)])].map((path) => {
+  [...new Set([...CONTROL, ...Object.keys(book.tracks).filter((path) => !path.startsWith(HOUSE))])].map((path) => {
     const { text, say = text, tr } = book.tracks[path]
     return { path, text, say, tr, name: nameOf(path), group: groupOf(book, path), long: /^lettres\/.*(aa|ii|uu)\.mp3$/.test(path) }
   })

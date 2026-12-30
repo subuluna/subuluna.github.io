@@ -5,7 +5,8 @@
  *
  * Rend l'atelier de chaque porte et de chaque lettre comme le site le ferait, puis vérifie qu'il ne manque rien :
  * 3 voyelles courtes, 3 longues, 3 tanwîn, 4 formes, écriture guidée et mots. Compare aussi nos syllabes à celles
- * de la source validée. Le build s'arrête (code 1) si une porte est incomplète.
+ * de la source validée. Une porte qui n'existe que comme livre (depuis la onzième) n'a pas d'atelier : on rend son livre et sa leçon.
+ * Le build s'arrête (code 1) si une porte est incomplète.
  */
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -26,7 +27,8 @@ try {
   const { Workshop, LetterLab } = await load('/src/components/Workshop.tsx')
   const { allAdventures, workshopKind, doorName } = await load('/src/data/adventures.ts')
   const { syllablesOf, PHONETICS } = await load('/src/data/letters.ts')
-  const { courses } = await load('/src/data/courses.ts')
+  const { courses, loadChapter } = await load('/src/data/courses.ts')
+  const { allDoors, loadDoorStory, wordsOf } = await load('/src/data/portes.ts')
   const { kindOf, axes, recommend, hurdlesOf, skills } = await load('/src/data/paths.ts')
   const { parseRoute, courseHref, chapterHref } = await load('/src/lib/route.ts')
   const { resolveCourse } = await load('/src/data/paths.ts')
@@ -34,8 +36,8 @@ try {
   const MARK = /[\u064B-\u0652\u0670]/
   const expected = { courte: ['a', 'i', 'u'], longue: ['aa', 'ii', 'uu'], tanwin: ['an', 'in', 'un'], formes: ['isolee', 'debut', 'milieu', 'fin'] }
 
-  const chapters = courses.find((course) => course.slug === 'lire-l-arabe').chapters
-  for (const { n } of chapters) if (!allAdventures.some((door) => door.n === n)) problems.push(`porte ${n} : absente du site`)
+  const lire = courses.find((course) => course.slug === 'lire-l-arabe')
+  for (const { n } of lire.chapters) if (!allDoors.some((door) => door.n === n)) problems.push(`porte ${n} : absente du site`)
 
   for (const door of allAdventures) {
     const missing = []
@@ -74,6 +76,43 @@ try {
     problems.push(...missing.map((text) => `porte ${door.n} : ${text}`))
   }
 
+  // Sans ancienne leçon, tout ce que la porte montre vient de son livre : l'onglet « La leçon » aussi.
+  for (const { n, name, word } of allDoors.filter((door) => !door.adventure)) {
+    const missing = []
+    const [{ default: Porte }, story, chapter] = await Promise.all([load('/src/components/porte/Porte.tsx'), loadDoorStory(n), loadChapter(lire.slug, n)])
+    const plain = (html) => html.replace(/<[^>]+>/g, '').replace(/[\u00A0\u200D]/g, (space) => (space === '\u200D' ? '' : ' '))
+    const [book, lesson] = [undefined, 'lecon'].map((section) => plain(renderToStaticMarkup(createElement(Porte, { course: lire, chapter, story, section }))))
+    if (!name || !word?.ar || !word.tr || !word.fr) missing.push('nom ou mot magique, dans index.json')
+    if (!lire.chapters.some((other) => other.n === n && other.title === name)) missing.push('absente du sommaire')
+    if (!book.includes(name)) missing.push('couverture')
+    const words = new Set(wordsOf(story).map(({ ar }) => ar))
+    for (const page of [story.before, ...story.letters].filter(Boolean)) {
+      if (!page.text.length || !page.words.length || !page.practice.rounds?.length) missing.push(`${page.title} : récit, mots ou exercice`)
+    }
+    // Une dictée tient en cinq phrases : on les écrit toutes.
+    const least = story.dictation ? 5 : 6
+    if (story.photos.items.length < least) missing.push(`${story.photos.items.length} phrases (${least} attendues)`)
+    if (story.challenge.length !== 10) missing.push(`${story.challenge.length} questions au défi (10 attendues)`)
+    // La page du Coran : un verset, une sourate, ou plusieurs.
+    const surahs = story.letters.filter((page) => 'surah' in page)
+    const verses = surahs.length ? surahs.flatMap((page) => [page.basmala, ...page.verses]) : (story.surah?.verses ?? [story.quran.verse])
+    if (verses.some(({ recited }) => !recited)) missing.push('verset sans récitation')
+    if (!story.lesson.length) missing.push('leçon vide')
+    for (const part of story.lesson) {
+      if (!part.blocks.length || part.blocks.some((block) => !(block.text ?? block.items?.join(''))?.trim())) missing.push(`leçon, ${part.title} : bloc vide`)
+      if (!lesson.includes(part.title.replace(/\*/g, ''))) missing.push(`leçon, ${part.title} : non affichée`)
+    }
+    // Une phrase s'affiche avec ses signes, deux-points compris.
+    const sheets = story.school ? [story.school] : story.kept ? story.kept.pages : story.tale || story.hunt ? story.letters.filter((page) => 'moment' in page) : []
+    const read = sheets.length ? sheets.flatMap(({ lines }) => lines.map(({ words, tr }) => ({ ar: words.map(({ text, mark = '' }) => text + mark).join(' '), tr }))) : story.page ? story.photos.items : []
+    for (const { ar, tr } of read) {
+      if (!lesson.includes(ar)) missing.push(`leçon : phrase non affichée, ${tr}`)
+      if ((story.hunt || story.aide) && lesson.includes(tr)) missing.push(`leçon : lettres françaises encore là, ${tr}`)
+    }
+    rows.push({ Porte: n, Nom: name, Atelier: 'livre', Lettres: story.letters.filter((page) => 'letter' in page).length, Mots: words.size, État: missing.length ? 'INCOMPLET' : 'complet' })
+    problems.push(...missing.map((text) => `porte ${n} : ${text}`))
+  }
+
   // Liens : toute adresse proposée par les axes, l'orientation et les index mène à un chapitre qui existe.
   const reaches = (href) => {
     const route = parseRoute(href)
@@ -86,11 +125,10 @@ try {
   const shown = Object.entries(hurdlesOf).flatMap(([scope, list]) => (scope === 'accueil' || courses.some((course) => course.slug === scope) ? list : []))
   for (const hurdle of shown) if (hurdle.link.href.startsWith('#/')) hrefs.add(hurdle.link.href)
   skills.forEach((family) => family.skills.forEach((skill) => hrefs.add(skill.href)))
-  for (const who of ['moi', 'enfant'])
-    for (const level of ['debutant', 'lettres', 'voyelles', 'courant'])
+  for (const level of ['debutant', 'lettres', 'voyelles', 'courant'])
       for (const goal of ['lire', 'parler', 'coran', 'jouer']) {
-        const stops = recommend({ who, level, goal })
-        if (!stops[0]?.href) problems.push(`orientation ${who}/${level}/${goal} : pas de point d’entrée`)
+        const stops = recommend({ level, goal })
+        if (!stops[0]?.href) problems.push(`orientation ${level}/${goal} : pas de point d’entrée`)
         stops.forEach((stop) => stop.href && hrefs.add(stop.href))
       }
   for (const course of courses) {

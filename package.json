@@ -6,11 +6,12 @@
   "scripts": {
     "dev": "vite",
     "lessons": "node scripts/build-lessons.mjs",
-    "build": "tsc -b && npm run doors && npm run audio && vite build",
+    "build": "tsc -b && npm run doors && npm run audio && npm run livres && vite build",
     "preview": "vite preview",
     "adventures": "node scripts/build-adventures.mjs",
     "doors": "node scripts/check-doors.mjs",
     "audio": "node scripts/audio-check.mjs",
+    "livres": "node scripts/livres.mjs",
     "voices": "node scripts/voices.mjs",
     "voices:test": "node scripts/voices-test.mjs",
     "listen": "node scripts/listen.mjs"
@@ -19,6 +20,7 @@
     "@fontsource-variable/fredoka": "^5.3.1",
     "@fontsource-variable/nunito": "^5.3.1",
     "@fontsource/amiri": "^5.3.1",
+    "@fontsource/noto-kufi-arabic": "^6.0.0",
     "lucide-react": "^1.94.0",
     "motion": "^15.0.3",
     "react": "^19.3.1",

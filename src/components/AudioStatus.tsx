@@ -13,10 +13,10 @@ const origin = 'rounded-full bg-sun/15 px-2.5 py-0.5 text-xs text-sun'
 export function AudioStatus() {
   const { id, status, source, track, message, series, turn } = useSoundState()
   const voice = source === 'file' && track ? voiceOf(track) : undefined
-  // La scène a ses sous-titres et une case de quiz montre ce qu'elle dit : on ne signale ici que leurs erreurs,
-  // et pour le quiz le son coupé ou la voix de secours.
-  const place = id?.match(/^(scene|chapitre|quiz):/)?.[1]
-  const quiz = place === 'quiz'
+  // La scène a ses sous-titres ; une case de quiz et une réplique du livre montrent ce qu'elles disent : on ne signale ici
+  // que leurs erreurs, et pour ces deux dernières le son coupé ou la voix de secours.
+  const place = id?.match(/^(scene|chapitre|quiz|livre):/)?.[1]
+  const quiz = place === 'quiz' || place === 'livre'
   const shown = status !== 'idle' && track !== null && (!place || status === 'error' || (quiz && (status === 'muted' || source === 'speech')))
   // Sans rien à toucher, le bandeau d'un quiz laisse passer le doigt : « Question suivante » est souvent dessous.
   const through = quiz && status === 'playing'

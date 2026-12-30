@@ -1,0 +1,13 @@
+/*
+ * L'Amiri du site, et le même fichier. Dans un verset, un signe d'arrêt est posé sur une espace, et la feuille d'Amiri confie l'espace à un autre fichier,
+ * qui n'a pas ces signes : le navigateur irait les chercher dans une police de l'appareil. Ici, le fichier arabe garde aussi l'espace.
+ */
+@font-face {
+  font-family: 'Amiri Mushaf';
+  src: url('../../../node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+20, U+600-6FF, U+8D3-8FF, U+200C-200E, U+FD3E-FD3F;
+}
+.mushaf {
+  --font-arabic: 'Amiri Mushaf', 'Amiri', serif;
+}

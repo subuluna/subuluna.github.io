@@ -13,7 +13,7 @@
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join } from 'node:path'
-import { fileOf, hashOf, loadPlan, readBook, ROOT, STATUS, unicodeFlaws } from './audio-book.mjs'
+import { fileOf, hashOf, HOUSE, loadPlan, readBook, ROOT, STATUS, unicodeFlaws } from './audio-book.mjs'
 import { mp3Duration } from './mp3-duration.mjs'
 import { canDecode, flawOf, HUMAN_DIP_LIMIT, isCut, isSilent, LONG_RATIO, measure, readWav, toWav } from './waveform.mjs'
 
@@ -33,7 +33,8 @@ function readCache() {
 }
 
 const plan = await loadPlan()
-const NARRATIONS = JSON.parse(readFileSync(join(ROOT, 'src/data/adventures/narrations.json'), 'utf8'))
+const timesIn = (file) => JSON.parse(readFileSync(join(ROOT, 'src/data/adventures', file), 'utf8'))
+const [NARRATIONS, HOUSE_NARRATIONS] = [timesIn('narrations.json'), timesIn('narrations-klai.json')]
 const book = readBook()
 const items = [...plan.values()]
 const problems = []
@@ -63,8 +64,9 @@ for (const { path, kind, door, tracks } of items) {
   if (hint && (duration < hint * 0.4 || duration > hint * 3 + 0.5)) problems.push(`${path} : ${seconds(duration)}, environ ${seconds(hint)} attendues`)
   if (kind === 'chapitre') {
     // La scène suit sa narration : sans les instants de chaque réplique, les images et les sous-titres partiraient de leur côté.
-    const end = NARRATIONS[door]?.at(-1)[2]
-    if (!end || end > duration) problems.push(`${path} : ${end ? `${seconds(duration)}, mais sa dernière réplique finit à ${seconds(end)}` : 'narration pas encore calée sur les images'} (src/data/adventures/narrations.json)`)
+    const ours = path.startsWith(HOUSE)
+    const end = (ours ? HOUSE_NARRATIONS : NARRATIONS)[door]?.at(-1)[2]
+    if (!end || end > duration) problems.push(`${path} : ${end ? `${seconds(duration)}, mais sa dernière réplique finit à ${seconds(end)}` : 'narration pas encore calée sur les images'} (src/data/adventures/narrations${ours ? '-klai' : ''}.json)`)
     continue
   }
   const entry = book.tracks[path]
@@ -127,7 +129,8 @@ const sameWord = (a, b) => {
 }
 const voiced = items.filter((item) => item.kind !== 'chapitre')
 unique('même nom, à la casse près', items.map(({ path }) => [path.toLowerCase(), path]))
-unique('même syllabe', voiced.filter((item) => item.kind === 'syllabe').map(({ path, say }) => [say, path]))
+// Chaque voix a la sienne : la même syllabe existe une fois par voix.
+for (const ours of [true, false]) unique('même syllabe', voiced.filter(({ path, kind }) => kind === 'syllabe' && path.startsWith(HOUSE) === ours).map(({ path, say }) => [say, path]))
 unique('même enregistrement pour deux lectures', [...new Map(voiced.filter(({ path }) => durations.has(path)).map(({ path, say }) => [say, path])).values()].map((path) => [hashOf(readFileSync(fileOf(path))), path]))
 for (const { path, say, tracks } of voiced) {
   const others = tracks.map((track) => track.say ?? track.text).filter((reading) => !sameWord(reading, say))
@@ -143,13 +146,15 @@ if (pending.length && process.env.CI) problems.push(toConfirm)
 
 // 6. Rapport.
 const labels = { lettre: 'Noms des lettres', syllabe: 'Syllabes', mot: 'Mots', phrase: 'Phrases', chapitre: 'Narrations (facultatives)' }
+/** Un son de porte compte une fois : dans l'autre voix s'il y est, sinon dans la première. */
+const replaced = new Set(items.flatMap(({ path }) => (path.startsWith(HOUSE) && durations.has(path) ? [path.slice(HOUSE.length)] : [])))
 console.table(
   Object.fromEntries(
     Object.entries(labels).map(([kind, label]) => {
-      const group = items.filter((item) => item.kind === kind)
+      const group = items.filter((item) => item.kind === kind && !replaced.has(item.path))
       const present = group.filter((item) => durations.has(item.path))
-      // Les narrations sont hors du registre ; toutes sont enregistrées par une personne.
-      const human = kind === 'chapitre' ? present.length : present.filter((item) => book.voices[book.tracks[item.path]?.voice]?.kind === 'humaine').length
+      // Les narrations sont hors du registre ; celles du dossier d'origine sont enregistrées par une personne.
+      const human = kind === 'chapitre' ? present.filter(({ path }) => !path.startsWith(HOUSE)).length : present.filter((item) => book.voices[book.tracks[item.path]?.voice]?.kind === 'humaine').length
       return [label, { Attendues: group.length, 'Voix humaine': human, Synthèse: present.length - human, 'Voix de secours': kind === 'chapitre' ? 0 : group.length - present.length }]
     }),
   ),
@@ -162,7 +167,7 @@ console.log(`Écoute : ${heard(STATUS.ok)} validées, ${heard(STATUS.todo)} à �
 if (process.argv.includes('--detail')) {
   console.log('\nSans voix humaine, dans l’ordre où les enregistrer (consignes : public/audio/README.md) :')
   const human = ({ path }) => durations.has(path) && book.voices[book.tracks[path]?.voice]?.kind === 'humaine'
-  for (const item of items.filter((item) => item.kind !== 'chapitre' && !human(item)).sort((a, b) => a.priority - b.priority))
+  for (const item of items.filter((item) => item.kind !== 'chapitre' && !replaced.has(item.path) && !human(item)).sort((a, b) => a.priority - b.priority))
     console.log(`  ${item.priority}  ${item.path.padEnd(44)} ${item.say}  ${item.tr}, environ ${seconds(item.tracks[0].durationHint)}`)
 }
 if (problems.length) {

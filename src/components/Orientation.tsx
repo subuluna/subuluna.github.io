@@ -6,14 +6,6 @@ import { funButton, ghostButton } from './ui'
 
 const QUESTIONS: { key: keyof Answers; title: string; choices: [string, string, string][] }[] = [
   {
-    key: 'who',
-    title: 'C’est pour qui ?',
-    choices: [
-      ['moi', 'Pour moi', 'Ado ou adulte'],
-      ['enfant', 'Pour un enfant', 'On joue et on répète ensemble'],
-    ],
-  },
-  {
     key: 'level',
     title: 'Où en est la lecture de l’arabe ?',
     choices: [
@@ -35,7 +27,7 @@ const QUESTIONS: { key: keyof Answers; title: string; choices: [string, string, 
   },
 ]
 
-/** « Par où commencer ? » : trois questions, calcul dans le navigateur, rien n'est envoyé. */
+/** « Par où commencer ? » : deux questions, calcul dans le navigateur, rien n'est envoyé. */
 export function Orientation({ open, onClose }: { open: boolean; onClose: () => void }) {
   return (
     <Dialog open={open} onClose={onClose} label="Par où commencer ?" className="m-auto max-h-[92dvh] w-[min(94vw,40rem)] max-w-none overflow-y-auto rounded-3xl border border-line bg-page">

@@ -3,12 +3,12 @@ import { useSyncExternalStore } from 'react'
 /**
  * Routes par fragment, car GitHub Pages ne sert que des fichiers :
  * - `#/cours/<cours>/` : page du cours (sommaire, objectifs, progression) ;
- * - `#/cours/<cours>/<chapitre>[/lecon|/atelier|/recap|/jeu]` : lecteur, avec une section facultative ;
+ * - `#/cours/<cours>/<chapitre>[/lecon|/atelier|/recap|/jeu|/coran]` : lecteur, avec une section facultative ;
  * - `#/mentions-legales` : mentions légales ;
- * - `#bibliotheque`, `#parents`… : ancres de l'accueil.
+ * - `#bibliotheque`, `#a-propos`… : ancres de l'accueil.
  * Une adresse de cours inconnue mène à une page qui le dit : jamais à la Porte 1 ni à l'accueil sans explication.
  */
-export type Section = 'lecon' | 'atelier' | 'recap' | 'jeu'
+export type Section = 'lecon' | 'atelier' | 'recap' | 'jeu' | 'coran'
 export type Route =
   | { page: 'home'; anchor: string }
   | { page: 'legal' }
@@ -27,6 +27,7 @@ const SECTIONS: Record<string, Section> = {
   recap: 'recap',
   jeu: 'jeu',
   'mini-jeu': 'jeu',
+  coran: 'coran',
   revision: 'lecon',
 }
 
@@ -45,7 +46,7 @@ export function parseRoute(hash: string): Route {
   const [root, course, chapter, section, ...rest] = parts
   if (!root) return { page: 'home', anchor: '' }
   if (root === 'mentions-legales' && !course) return { page: 'legal' }
-  if (root !== 'cours') return ['accueil', 'chemins', 'bibliotheque', 'parents'].includes(root) && !course ? { page: 'home', anchor: root } : { page: 'unknown', hash }
+  if (root !== 'cours') return ['accueil', 'chemins', 'bibliotheque', 'a-propos'].includes(root) && !course ? { page: 'home', anchor: root } : { page: 'unknown', hash }
   if (!course) return { page: 'home', anchor: 'bibliotheque' }
   if (!chapter || chapter === 'index' || chapter === 'sommaire') return { page: 'course', course, filter: hash.match(/[?&]type=([\w-]+)/)?.[1] }
   // `3`, `03`, `porte-3`, `chapitre-3` ou l'ancien nom de fichier `03-lettres-kaf…`.

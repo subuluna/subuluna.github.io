@@ -1,7 +1,8 @@
 import { Check, RotateCcw, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { moveOn, play, prepare } from '../audio/soundEngine'
-import { answerTrack, quizTrack } from '../data/audioManifest'
+import type { Glyph } from '../data/adventures'
+import { answerTrack, quizTrack, type AudioTrack } from '../data/audioManifest'
 import type { Chapter, Flashcard, Question } from '../data/courses'
 import { saveScore, useProgress } from '../lib/progress'
 import { plural } from '../lib/text'
@@ -10,8 +11,12 @@ import { Chip, ghostButton, primaryButton } from './ui'
 
 const panel = 'flex min-h-80 flex-col rounded-3xl border-2 border-line bg-card p-6 md:p-8'
 
+type Content = Pick<Chapter, 'cards' | 'quiz' | 'examples' | 'vocabulary'>
+/** Le chapitre a une porte ; si elle est écrite comme un livre, voici le son de chacun de ses mots. */
+type Door = boolean | ((item: Glyph) => AudioTrack)
+
 /** À monter avec une `key` par chapitre : tout l'état repart alors de zéro. */
-export function Review({ course, chapter, content }: { course: string; chapter: number; content: Chapter }) {
+export function Review({ course, chapter, content, door }: { course: string; chapter: number; content: Content; door: Door }) {
   const { cards, quiz } = content
   const [tab, setTab] = useState<'quiz' | 'cards'>(quiz.length ? 'quiz' : 'cards')
   const [round, setRound] = useState(0)
@@ -37,9 +42,9 @@ export function Review({ course, chapter, content }: { course: string; chapter: 
         {best !== undefined && <span className="ml-1 text-sm text-muted">Meilleur score : {best} %</span>}
       </div>
       {tab === 'quiz' ? (
-        <Quiz key={round} content={content} onDone={(percent) => saveScore(course, chapter, percent)} onRestart={restart} />
+        <Quiz key={round} content={content} door={door} onDone={(percent) => saveScore(course, chapter, percent)} onRestart={restart} />
       ) : (
-        <Cards key={round} cards={cards} onRestart={restart} />
+        <Cards key={round} cards={cards} sound={typeof door === 'function' ? door : undefined} onRestart={restart} />
       )}
     </section>
   )
@@ -51,16 +56,16 @@ const instructions: Record<Question['kind'], string> = {
   lecture: 'Quel texte arabe se lit ainsi ?',
 }
 
-function Quiz({ content, onDone, onRestart }: { content: Chapter; onDone: (percent: number) => void; onRestart: () => void }) {
+function Quiz({ content, door, onDone, onRestart }: { content: Content; door: Door; onDone: (percent: number) => void; onRestart: () => void }) {
   const questions = content.quiz
   const [index, setIndex] = useState(0)
   const [picked, setPicked] = useState<number | null>(null)
   const [score, setScore] = useState(0)
   const question = questions[index]
   const sounds = useMemo(() => {
-    const tracks = question?.choices.map((_, i) => answerTrack(content, question, i)) ?? []
+    const tracks = question?.choices.map((_, i) => answerTrack(content, question, i, door)) ?? []
     return tracks.map((track) => track && quizTrack(track))
-  }, [content, question])
+  }, [content, question, door])
   useEffect(() => prepare(sounds), [sounds])
 
   if (!question) {
@@ -69,7 +74,7 @@ function Quiz({ content, onDone, onRestart }: { content: Chapter; onDone: (perce
         <p className="text-5xl font-semibold text-teal-deep ">
           {score} / {questions.length}
         </p>
-        <p className="mt-3 text-muted">{score === questions.length ? 'Sans faute.' : 'Relisez les points manqués, puis recommencez.'}</p>
+        <p className="mt-3 text-muted">{score === questions.length ? 'Sans faute.' : 'Relire les points manqués, puis recommencer.'}</p>
         <button type="button" onClick={onRestart} className={`${ghostButton} mt-6`}>
           <RotateCcw size={16} aria-hidden />
           Recommencer
@@ -118,7 +123,7 @@ function Quiz({ content, onDone, onRestart }: { content: Chapter; onDone: (perce
                 <Rich alwaysVowelled>{choice}</Rich>
               </span>
               {picked !== null && i === question.answer && <Check size={18} className="shrink-0 text-garden" aria-label="bonne réponse" />}
-              {picked === i && !right && <X size={18} className="shrink-0 text-rose" aria-label="votre réponse" />}
+              {picked === i && !right && <X size={18} className="shrink-0 text-rose" aria-label="réponse choisie" />}
             </button>
           )
         })}
@@ -137,7 +142,7 @@ function Quiz({ content, onDone, onRestart }: { content: Chapter; onDone: (perce
   )
 }
 
-function Cards({ cards, onRestart }: { cards: Flashcard[]; onRestart: () => void }) {
+function Cards({ cards, sound, onRestart }: { cards: Flashcard[]; sound?: (item: Glyph) => AudioTrack; onRestart: () => void }) {
   // Une carte « à revoir » repart en fin de pile, une carte sue en sort.
   const [queue, setQueue] = useState(cards)
   const [flipped, setFlipped] = useState(false)
@@ -154,14 +159,19 @@ function Cards({ cards, onRestart }: { cards: Flashcard[]; onRestart: () => void
       </div>
     )
   }
+  const flip = () => {
+    setFlipped(!flipped)
+    if (sound && !flipped) void play(quizTrack(sound({ ar: card.ar, tr: card.term })), { quiet: true })
+  }
   const next = (known: boolean) => {
+    moveOn()
     setQueue(known ? queue.slice(1) : [...queue.slice(1), card])
     setFlipped(false)
   }
   return (
     <div className={panel}>
       <p className="text-sm text-muted">{plural(queue.length, 'carte')} à voir</p>
-      <button type="button" onClick={() => setFlipped(!flipped)} aria-label={flipped ? undefined : `${card.ar}. Retourner la carte`} className="my-4 flex flex-1 flex-col items-center justify-center rounded-2xl py-4 text-center">
+      <button type="button" onClick={flip} aria-label={flipped ? undefined : `${card.ar}. Retourner la carte`} className="my-4 flex flex-1 flex-col items-center justify-center rounded-2xl py-4 text-center">
         <span className="text-3xl">
           <Arabic>{card.ar}</Arabic>
         </span>
@@ -187,7 +197,7 @@ function Cards({ cards, onRestart }: { cards: Flashcard[]; onRestart: () => void
             </button>
           </>
         ) : (
-          <button type="button" onClick={() => setFlipped(true)} className={ghostButton}>
+          <button type="button" onClick={flip} className={ghostButton}>
             Voir la réponse
           </button>
         )}

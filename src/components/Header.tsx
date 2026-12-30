@@ -2,15 +2,16 @@ import { Menu, Moon, Star, Sun, Volume2, VolumeX, X } from 'lucide-react'
 import { useState } from 'react'
 import { setEnabled, sfx } from '../audio/soundEngine'
 import { useSoundState } from '../audio/useAudio'
-import { allAdventures, ADVENTURE_COURSE } from '../data/adventures'
+import { ADVENTURE_COURSE } from '../data/adventures'
+import { allDoors } from '../data/portes'
 import { update, useProgress } from '../lib/progress'
 import { Dialog } from './Dialog'
 
 const links = [
-  ['#accueil', 'Jouer'],
+  ['#accueil', 'Accueil'],
   ['#chemins', 'Chemins'],
   ['#bibliotheque', 'Bibliothèque'],
-  ['#parents', 'Parents'],
+  ['#a-propos', 'À propos'],
 ] as const
 
 export function Logo() {
@@ -28,7 +29,7 @@ export function Logo() {
 /** Total d'étoiles gagnées dans les portes. */
 function StarCount() {
   const { stars } = useProgress()
-  const earned = allAdventures.reduce((sum, door) => sum + (stars[`${ADVENTURE_COURSE}/${door.n}`] ?? 0), 0)
+  const earned = allDoors.reduce((sum, door) => sum + (stars[`${ADVENTURE_COURSE}/${door.n}`] ?? 0), 0)
   return (
     <span className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-sun/15 px-3.5 font-display font-semibold text-sun" aria-label={`${earned} étoiles gagnées`}>
       <Star size={18} aria-hidden className="fill-sun" />
@@ -45,11 +46,11 @@ export function NightToggle() {
       aria-pressed={night}
       onClick={() => update(({ night }) => ({ night: !night }))}
       className="inline-flex min-h-11 items-center gap-2 rounded-full border-2 border-line bg-card px-3.5 font-display text-sm font-semibold text-ink transition-colors hover:border-teal"
-      title="Mode Nuit / Parents : couleurs plus calmes pour lire"
+      title="Mode Nuit : couleurs plus calmes pour lire"
     >
       {night ? <Sun size={18} aria-hidden className="text-sun" /> : <Moon size={18} aria-hidden className="text-teal-deep" />}
       <span className="hidden sm:inline">{night ? 'Mode Soleil' : 'Mode Nuit'}</span>
-      <span className="sr-only sm:hidden">Mode Nuit / Parents</span>
+      <span className="sr-only sm:hidden">Mode Nuit</span>
     </button>
   )
 }
