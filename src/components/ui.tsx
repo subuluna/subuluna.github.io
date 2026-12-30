@@ -2,7 +2,7 @@ import { ArrowRight, Check, Clock, Star } from 'lucide-react'
 import { motion } from 'motion/react'
 import type { ReactNode } from 'react'
 import type { Book } from '../data/catalog'
-import { courseOf } from '../data/courses'
+import { courseOf, nounOf } from '../data/courses'
 import { progressOf, useProgress } from '../lib/progress'
 import { chapterHref, courseHref } from '../lib/route'
 
@@ -141,5 +141,5 @@ export function CourseProgress({ book, className }: { book: Book; className?: st
   const store = useProgress()
   if (!course) return null
   const { done, percent, started } = progressOf(store, course)
-  return started ? <ProgressBar percent={percent} label={`${done.size} sur ${course.chapters.length} chapitres terminés`} className={className} /> : null
+  return started ? <ProgressBar percent={percent} label={`${done.size} sur ${course.chapters.length} ${nounOf(course.slug) === 'porte' ? 'portes ouvertes' : 'chapitres terminés'}`} className={className} /> : null
 }

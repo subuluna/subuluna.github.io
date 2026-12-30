@@ -1,3 +1,4 @@
+import { nounOf } from '../data/courses'
 import { ArrowRight, Clock, Flag } from 'lucide-react'
 import type { CSSProperties, ReactNode } from 'react'
 import { axes, axisBooks, axisProgress, type Axis } from '../data/paths'
@@ -85,7 +86,7 @@ function AxisCard({ axis }: { axis: Axis }) {
           ))}
         </ul>
       )}
-      {total > 0 && <ProgressBar percent={percent} label={count ? `${count} sur ${total} terminés` : `${total} chapitres, pas encore commencé`} className="mt-4" />}
+      {total > 0 && <ProgressBar percent={percent} label={count ? `${count} sur ${total} ${nounOf(axis.chapters.course) === 'porte' ? 'terminées' : 'terminés'}` : `${total} ${nounOf(axis.chapters.course)}s, pas encore commencé`} className="mt-4" />}
       {soon.length > 0 && (
         <p className="mt-4 flex items-start gap-2 text-sm font-semibold text-muted">
           <Clock size={15} aria-hidden className="mt-0.5 shrink-0" />

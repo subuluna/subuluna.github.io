@@ -94,9 +94,9 @@ export const books: Book[] = [
     title: 'Lire l’arabe',
     subtitle: 'Lecture',
     audience: 'adultes',
-    chapters: 10,
+    chapters: 16,
     pages: 112,
-    description: 'Apprendre à lire l’arabe à partir de zéro. Le premier chapitre pose les voyelles courtes, les voyelles longues et le tanwîn. Les suivants ajoutent les lettres par petits groupes, avec leurs formes et leur prononciation, jusqu’à la lecture de premiers textes.',
+    description: 'Apprendre à lire l’arabe à partir de zéro, en seize portes. La première pose les voyelles courtes, les voyelles longues et le tanwîn. Les suivantes ajoutent les lettres par petits groupes, puis des mots, des histoires entières et les petites sourates du Coran.',
     arabicTitle: 'تَعَلَّمْ قِرَاءَةَ الْعَرَبِيَّةِ',
   },
   {

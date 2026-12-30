@@ -2,7 +2,7 @@ import { Search } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useMemo, useState } from 'react'
 import { books, themeOf, themes, type Book, type ThemeId } from '../data/catalog'
-import { courseOf, stats } from '../data/courses'
+import { courseOf, stats, lengthOf, nounOf } from '../data/courses'
 import { normalize, plural } from '../lib/text'
 import { BookCover } from './BookCover'
 import { Chip, CourseLink, CourseProgress, ghostButton, SectionHeading, StartButton, StatusBadge } from './ui'
@@ -151,7 +151,7 @@ function BookCard({ book, onPreview }: { book: Book; onPreview: (book: Book) => 
       </h3>
       <p className="mt-1.5 text-sm text-teal-deep/90">{book.subtitle}</p>
       <p className="mt-1.5 mb-5 text-sm text-muted">
-        {plural(book.chapters, 'chapitre')}
+        {plural(lengthOf(book), nounOf(courseOf(book)?.slug))}
       </p>
       <CourseProgress book={book} className="mb-5" />
       <StartButton book={book} className="relative z-10 mt-auto w-full" />

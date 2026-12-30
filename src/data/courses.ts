@@ -54,7 +54,7 @@ export interface Course {
 
 /**
  * Depuis la onzième, une porte de « Lire l'arabe » n'existe que comme livre (`src/data/portes/`) : aucune fiche leçon ne la précède.
- * Elle prend sa place à la suite des autres, partout où le site compte les chapitres. Le site public n'a pas son livre : il garde ses dix portes.
+ * Elle prend sa place à la suite des autres, partout où le site compte les chapitres.
  */
 const doorsAlone = doorBook.filter(({ n }) => !written.some(({ slug, chapters }) => slug === ADVENTURE_COURSE && chapters.some((chapter) => chapter.n === n)))
 export const courses: Course[] = written.map((course) =>
@@ -73,6 +73,11 @@ export const loadChapter = (course: string, n: number): Promise<Chapter> => {
 const byBook = new Map(courses.map((course) => [course.bookId, course]))
 export const courseOf = (book: Book): Course | undefined => byBook.get(book.id)
 export const bookOf = (course: Course): Book | undefined => books.find((book) => book.id === course.bookId)
+
+/** « Lire l'arabe » s'ouvre porte par porte ; les autres cours ont des chapitres. */
+export const nounOf = (slug?: string) => (slug === ADVENTURE_COURSE ? 'porte' : 'chapitre')
+/** Un cours ouvert compte ce qu'il montre vraiment ; un livre à venir, ce qu'annonce le catalogue. */
+export const lengthOf = (book: Book): number => courseOf(book)?.chapters.length ?? book.chapters
 
 export const availableBooks = books.filter(courseOf)
 

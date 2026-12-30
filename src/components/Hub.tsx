@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { ADVENTURE_COURSE, workshopKind } from '../data/adventures'
 import { books, type Book, type ThemeId } from '../data/catalog'
 import { syllablesOf } from '../data/letters'
-import { courseOf } from '../data/courses'
+import { courseOf, nounOf } from '../data/courses'
 import { allDoors } from '../data/portes'
 import { progressOf, useProgress } from '../lib/progress'
 import { chapterHref, courseHref } from '../lib/route'
@@ -53,7 +53,7 @@ function bookItem(book: Book, i: number, plan: Plan, store: ReturnType<typeof us
   const resume = course ? progressOf(store, course) : undefined
   return {
     id: book.id,
-    kicker: course ? `${course.chapters.length} chapitres` : 'Bientôt',
+    kicker: course ? `${course.chapters.length} ${nounOf(course.slug)}s` : 'Bientôt',
     title: book.title,
     subtitle: book.subtitle,
     glyph: book.arabicTitle ?? (book.theme === '01-coran-et-tajwid' ? 'ق' : 'ع'),

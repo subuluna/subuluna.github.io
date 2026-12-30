@@ -1,7 +1,7 @@
 import { X } from 'lucide-react'
 import { useState } from 'react'
 import { themeOf, type Book } from '../data/catalog'
-import { courseOf } from '../data/courses'
+import { courseOf, lengthOf, nounOf } from '../data/courses'
 import { chapterHref } from '../lib/route'
 import { formatDate } from '../lib/text'
 import { BookCover } from './BookCover'
@@ -27,10 +27,11 @@ export function Preview({ book, onClose }: { book: Book | null; onClose: () => v
 
 function Content({ book, onClose }: { book: Book; onClose: () => void }) {
   const course = courseOf(book)
+  const doors = nounOf(course?.slug) === 'porte'
   const facts = [
     ['Thème', themeOf(book).label],
     ['Public', book.audience],
-    ['Chapitres', book.chapters],
+    [doors ? 'Portes' : 'Chapitres', lengthOf(book)],
     ...(course ? [['Validé le', formatDate(course.validatedOn)]] : []),
   ]
   return (
@@ -46,7 +47,7 @@ function Content({ book, onClose }: { book: Book; onClose: () => void }) {
         <p className="mt-5 leading-relaxed text-muted">{book.description}</p>
         {course && (
           <>
-            <h3 className="mt-7 text-2xl font-semibold">Chapitres</h3>
+            <h3 className="mt-7 text-2xl font-semibold">{doors ? 'Portes' : 'Chapitres'}</h3>
             <ol className="mt-3 max-h-64 overflow-y-auto rounded-2xl border border-line text-sm">
               {course.chapters.map((chapter) => (
                 <li key={chapter.n} className="border-b border-line last:border-0">
