@@ -1,3 +1,4 @@
+import { illustration } from '../Illustration'
 /** Les dessins de la porte 2 : la cuisine, la maison en carton et ses meubles minuscules, la tasse, le dos rond et la rampe. */
 import type { ReactNode } from 'react'
 import { FIGURES, Personnage } from '../livre/personnages'
@@ -207,38 +208,11 @@ export const Sonnette = () => (
 /** La cuisine : la maison en carton sur la table, et tout le monde penché dessus. */
 export const Cuisine = () => (
   <>
-    <path d="M0 0 H800 V450 H0 Z" fill="#fbe6c8" />
-    <path d="M0 0 H800 V92 H0 Z" fill="#0b7a79" />
-    <path d="M0 84 H800 V96 H0 Z" fill="#075655" />
-    <path d="M130 0 V84 M266 0 V84 M534 0 V84 M670 0 V84" stroke="#075655" strokeWidth="5" />
-    <path d="M112 44 h8 M248 44 h8 M552 44 h8 M688 44 h8" stroke="#ffd98a" strokeWidth="7" strokeLinecap="round" />
-    <path d="M320 112 H480 V214 H320 Z" fill="#bfe3f5" stroke="#fff" strokeWidth="10" />
-    <path d="M400 112 V214 M320 163 H480" stroke="#fff" strokeWidth="7" />
-    <path d="M336 148 q14 -16 30 -4 q16 -6 20 10 h-54 q-4 -4 4 -6 Z" fill="#fff" />
-    {/* Le vrai frigo, avec un vrai aimant. */}
-    <path d="M662 124 H786 V420 H662 Z" fill="#eef4f7" stroke="#b9cad6" strokeWidth="4" />
-    <path d="M662 214 H786" stroke="#b9cad6" strokeWidth="5" />
-    <path d="M678 166 V196 M678 234 V296" stroke="#9fb4c2" strokeWidth="8" strokeLinecap="round" />
-    <path d="M728 150 l6 12 13 2 -9 9 2 13 -12 -6 -12 6 2 -13 -9 -9 13 -2 Z" fill="#ffd166" />
-    <path d="M14 150 H112 V158 H14 Z" fill="#b8652d" />
-    <path d="M24 122 h22 v28 h-22 z" fill="#e2674a" />
-    <path d="M52 130 h20 v20 h-20 z" fill="#4f9fd0" />
-    <path d="M80 116 h18 v34 h-18 z" fill="#6cbb5c" />
-    <path d="M0 418 H800 V450 H0 Z" fill="#d9a066" />
-    <Personnage look={FIGURES.papa} x={196} y={436} s={1.72} left="coeur" face="surpris" />
-    <Personnage look={FIGURES.yusuf} x={336} y={420} s={1.3} left="leve" face="rire" />
-    <Personnage look={FIGURES.layla} x={654} y={424} s={1.36} left="tendu" face="rire" />
-    <path d="M150 340 H700 V366 H150 Z" fill="#b8652d" />
-    <path d="M150 366 H700 V374 H150 Z" fill="#8a4b22" />
-    <path d="M172 374 h20 v66 h-20 z M658 374 h20 v66 h-20 z" fill="#8a4b22" />
-    <g transform="translate(352 172) scale(0.66)">
-      <ellipse cx="204" cy="262" rx="138" ry="10" fill="#000" opacity="0.2" />
-      <MaisonCarton />
-      <Etiquette x={206} y={90} tilt={-4} s={1.1}>
-        دَارٌ
-      </Etiquette>
-    </g>
-    <g transform="translate(250 334) scale(1)">
+    <image href={illustration('couverture-cuisine')} width="800" height="450" />
+    <Etiquette x={494} y={304} tilt={-4} s={0.88}>
+      دَارٌ
+    </Etiquette>
+    <g transform="translate(285 421) scale(1)">
       <path d="M-26 0 h20 v-14 h-20 z" fill="#e2674a" />
       <circle cx="-21" cy="-17" r="5" fill="#6d2a5e" />
       <circle cx="-11" cy="-17" r="5" fill="#6d2a5e" />

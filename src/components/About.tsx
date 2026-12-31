@@ -6,8 +6,8 @@ import { NightToggle } from './Header'
 import { Timeline } from './Story'
 import { Linked, Reveal, SectionHeading } from './ui'
 
-/** Les voix de synthèse se présentent comme telles ; les voix humaines sont créditées. */
-const credits = voices.filter((voice) => voice.name && voice.name !== RECITER.name)
+/** Les enregistrements sous licence libre, crédités un par un. */
+const credits = voices.filter((voice) => voice.name && voice.name !== RECITER.name && voice.kind !== 'cours')
 
 /** Ce que permet chaque licence libre, expliqué en français. */
 const TERMS: Record<string, string | undefined> = {
@@ -35,18 +35,12 @@ export function About() {
         « Validé » désigne une validation éditoriale par le responsable du projet. Elle ne remplace ni la relecture d’un spécialiste, ni l’accompagnement d’un enseignant.
       </p>
       <p className="mt-3 text-sm leading-relaxed text-muted">
-        {credits.length > 0 && 'Voix arabes : '}
+        La voix des leçons est celle de Subuluna.{' '}
+        {credits.length > 0 && 'Enregistrements libres : '}
         {credits.map((voice, i) => (
           <Fragment key={voice.name}>
             {i > 0 && ' ; '}
-            <Linked href={voice.link}>{voice.name}</Linked>
-            {voice.kind === 'synthèse' ? (
-              ' (voix de synthèse)'
-            ) : (
-              <>
-                , <Linked href={TERMS[voice.licence ?? '']}>{voice.licence}</Linked>
-              </>
-            )}
+            <Linked href={voice.link}>{voice.name}</Linked>, <Linked href={TERMS[voice.licence ?? '']}>{voice.licence}</Linked>
           </Fragment>
         ))}
         {credits.length > 0 && '. '}

@@ -2,11 +2,12 @@
  * Les personnages d'« Un an à Médine », mêmes proportions que les enfants des portes (`scenes/parts.tsx`) :
  * les pieds sur y = 0, la tête vers y = -136.
  */
+import { illustration } from '../Illustration'
 import type { ReactNode } from 'react'
 
-/** Ceux qui parlent dans l'histoire ; « ensemble » : Yûsuf et Laylâ. */
-export type Who = 'ibrahim' | 'yusuf' | 'layla' | 'ensemble'
-export type Figure = Who | 'hamid' | 'abbas' | 'ahmad' | 'bilal' | 'homme' | 'karim' | 'yunus' | 'papa'
+/** Ceux qui parlent dans l'histoire, Saʿîd étant le professeur et Fayṣal son petit garçon ; « ensemble » : Yûsuf et Laylâ. */
+export type Who = 'ibrahim' | 'yusuf' | 'layla' | 'jaddi' | 'abbas' | 'said' | 'faysal' | 'ali' | 'ensemble' | 'papa' | 'maman' | 'karim' | 'voisin' | 'marwan' | 'hamid' | 'hasan' | 'serveur' | 'zaynab' | 'dame'
+export type Figure = Who | 'ahmad' | 'bilal' | 'homme' | 'yunus'
 /** `coeur` : la main sur le cœur ; `bouche` : en porte-voix ; `offre` et `travers` : les deux mains du même côté, pour donner quelque chose. */
 type Arm = 'bas' | 'tendu' | 'leve' | 'coeur' | 'bouche' | 'offre' | 'travers'
 /** `calme` : les yeux fermés, il écoute. */
@@ -35,13 +36,24 @@ export interface Look {
 
 export const FIGURES: Record<Exclude<Figure, 'ensemble'>, Look> = {
   papa: { robe: '#6aa37c', pants: '#3a4a66', hair: '#3a2a1c', beard: '#3a2a1c', skin: '#eab48c' },
+  jaddi: { robe: '#6f7d3f', long: true, cap: '#ffffff', beard: '#f1efe9', glasses: true, skin: '#eab48c' },
   ibrahim: { robe: '#f59e42', pants: '#6b4a2f', hair: '#2b2118', messy: true, skin: '#e8b088' },
   yusuf: { robe: '#4f9fd0', pants: '#3a4a66', hair: '#4a2f1c', messy: true, skin: '#f2c29b' },
   layla: { robe: '#a8527a', long: true, scarf: '#f7e3c4', skin: '#f2c29b' },
   hamid: { robe: '#8cc3e8', pants: '#46556e', coat: '#ffffff', coatLong: true, hair: '#2b2118', beard: '#3a2a20', stethoscope: true, skin: '#e0a77c' },
   abbas: { robe: '#fff6e6', long: true, coat: '#9c3b4a', cap: '#9c3b4a', beard: '#7a6a5c', skin: '#d79c72' },
+  said: { robe: '#7fb0a4', long: true, hair: '#2b2118', beard: '#2b2118', skin: '#e0a77c' },
+  ali: { robe: '#7c93b8', hair: '#2b2118', beard: '#2b2118', skin: '#d9a066' },
+  faysal: { robe: '#e2b13f', pants: '#6b4a2f', hair: '#2b2118', curly: true, skin: '#bd7f55' },
   ahmad: { robe: '#4caf72', pants: '#3a4a66', hair: '#2b2118', backpack: '#e2674a', skin: '#e8b088' },
   bilal: { robe: '#f3ead9', long: true, cap: '#ffffff', beard: '#f1efe9', glasses: true, skin: '#a8724a' },
+  maman: { robe: '#2f8f8c', long: true, scarf: '#fff4e0', skin: '#e0a77c' },
+  dame: { robe: '#3c62a8', long: true, scarf: '#f7d5e3', skin: '#d79c72' },
+  zaynab: { robe: '#5d4186', long: true, scarf: '#fff4e0', skin: '#c98d62' },
+  voisin: { robe: '#a5683a', long: true, hair: '#2b2118', skin: '#d79c72' },
+  hasan: { robe: '#4a7f8f', long: true, hair: '#2b2118', skin: '#d79c72' },
+  marwan: { robe: '#e9e2f5', long: true, beard: '#ffffff', cap: '#ffffff', skin: '#c98d62' },
+  serveur: { robe: '#fffaf0', hair: '#2b2118', skin: '#d79c72' },
   homme: { robe: '#ffffff', long: true, hair: '#2b2118', beard: '#3a2a20', skin: '#d79c72' },
   karim: { robe: '#d9483b', pants: '#46597a', hair: '#2b2118', curly: true, skin: '#bd7f55' },
   yunus: { robe: '#2f6d94', pants: '#6b4a2f', hair: '#2b2118', skin: '#bd7f55' },
@@ -240,14 +252,30 @@ export const Rouleau = () => (
 
 /* ---------- Portraits ---------- */
 
-const FOND: Record<Who | 'karim' | 'yunus' | 'papa', string> = { papa: '#dcefd9', ibrahim: '#ffe0bd', yusuf: '#cfe8f7', layla: '#f7d5e3', ensemble: '#d8f0df', karim: '#ffe7a3', yunus: '#c9d3ee' }
+const FOND: Record<Who | 'yunus', string> = { maman: '#d3eceb', dame: '#dbe4f7', zaynab: '#e6dcf3', voisin: '#f0dcc6', hasan: '#d6e8ed', marwan: '#ece6f6', serveur: '#fdebd0', hamid: '#dcecf7', papa: '#dcefd9', jaddi: '#e8e6c8', abbas: '#f3dcc4', said: '#d9ebe4', faysal: '#fdebb8', ali: '#dbe4f2', ibrahim: '#ffe0bd', yusuf: '#cfe8f7', layla: '#f7d5e3', ensemble: '#d8f0df', karim: '#ffe7a3', yunus: '#c9d3ee' }
+
+/** L'illustration de ceux dont le nom n'est pas celui du fichier. */
+const TETES: Partial<Record<Figure, string>> = { jaddi: 'grandpere', abbas: 'portrait-marchand', said: 'portrait-pere', faysal: 'portrait-boucle', maman: 'portrait-mere', dame: 'portrait-maman', zaynab: 'portrait-fille', voisin: 'portrait-commercant', hasan: 'portrait-hasan', marwan: 'portrait-marwan', serveur: 'portrait-patron', ali: 'portrait-ali' }
 
 /** La tête d'un personnage, dans un rond, devant sa réplique. */
-export function Portrait({ who, face, className = 'size-14' }: { who: Who | 'karim' | 'yunus' | 'papa'; face?: Face; className?: string }) {
+export function Portrait({ who, face, className = 'size-14' }: { who: Who | 'yunus'; face?: Face; className?: string }) {
+  const portraits = who === 'ensemble' ? ['yusuf', 'layla'] : [(TETES[who] ?? who)]
+  const photos = portraits.map(illustration)
   return (
     <svg viewBox="-36 -170 72 72" aria-hidden className={`shrink-0 rounded-full ${className}`}>
       <rect x="-36" y="-170" width="72" height="72" fill={FOND[who]} />
-      {who === 'ensemble' ? (
+      {!face && photos.every(Boolean) ? (
+        photos.map((src, i) => {
+          const duo = who === 'ensemble'
+          const size = duo ? 73 : TETES[who]?.startsWith('portrait-') ? 66 : who === 'papa' ? 170 : who === 'jaddi' ? 147 : who === 'ibrahim' || who === 'yunus' ? 142 : 116
+          const center = duo ? (i ? 18 : -18) : who === 'papa' ? 31 : who === 'jaddi' ? 16 : 0
+          return <image key={portraits[i]} href={src} x={center - size / 2} y={duo ? -155 : -168} width={size} height={size} />
+        })
+      ) : who === 'ali' && illustration('famille') ? (
+        <svg x="-36" y="-170" width="72" height="72" viewBox="188 0 194 194">
+          <image href={illustration('famille')} width="720" height="720" />
+        </svg>
+      ) : who === 'ensemble' ? (
         <>
           <Personnage look={FIGURES.yusuf} x={-14} y={-28} s={0.8} face={face} still />
           <Personnage look={FIGURES.layla} x={15} y={-22} s={0.8} face={face} still />

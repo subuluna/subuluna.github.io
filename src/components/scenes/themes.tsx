@@ -1,3 +1,4 @@
+import { illustration } from '../Illustration'
 /**
  * Un décor par porte, inspiré de son mot magique. `Far` est le plus loin (ciel), `Mid` le fond, `Near` le premier plan.
  * Dessin sur 800 × 450, sol à y = 372, porte centrée sur x = 560, enfants à gauche.
@@ -14,6 +15,7 @@ export interface Theme {
   accent: string
   door: DoorStyle
   cast: KidLook[]
+  Motion?: () => ReactNode
   Far: () => ReactNode
   Mid: () => ReactNode
   Near: () => ReactNode
@@ -124,7 +126,7 @@ const village: Theme = {
   ),
   Near: () => (
     <>
-      <Tree x={20} y={450} s={1.5} />
+      <image href={illustration('arbre')} x="-70" y="230" width="180" height="236" />
       <Bush x={760} tone="#5fb84f" flowers={['#fff', '#ffd166', '#fff']} />
       <g className="wander" style={time(16)}>
         <Butterfly x={330} y={300} tone="#f472b6" />
@@ -145,6 +147,21 @@ const Butterfly = ({ x, y, tone }: { x: number; y: number; tone: string }) => (
 const BOOKS = ['#e2674a', '#0ea5a4', '#ffd166', '#8b6fd6', '#4caf72', '#f59e42', '#3b82b8']
 const bibliotheque: Theme = {
   id: 'bibliotheque',
+  Motion: () => (
+    <>
+      {[
+        [330, 130, 0],
+        [420, 215, 1.5],
+        [300, 235, 3],
+      ].map(([x, y, delay], i) => (
+        <g key={i} transform={`translate(${x} ${y})`}>
+          <g className="float" style={{ animationDelay: `${-delay!}s`, animationDuration: '5s' }}>
+            <path className="flap" style={{ animationDuration: '1.6s', animationDelay: `${-delay!}s` }} d="M0 0 Q-16 -14 -32 -6 V12 Q-16 4 0 16 Q16 4 32 12 V-6 Q16 -14 0 0 Z" fill="#fffaf0" stroke={BOOKS[i]} strokeWidth="4" strokeLinejoin="round" />
+          </g>
+        </g>
+      ))}
+    </>
+  ),
   name: 'La bibliothèque des livres volants',
   sky: ['#5a3a6e', '#8a5a78', '#d99a72'],
   ground: ['#a8683f', '#8a5230'],
@@ -176,26 +193,13 @@ const bibliotheque: Theme = {
           ))}
         </g>
       ))}
-      {[
-        [330, 130, 0],
-        [420, 215, 1.5],
-        [300, 235, 3],
-      ].map(([x, y, delay], i) => (
-        <g key={i} transform={`translate(${x} ${y})`}>
-          <g className="float" style={{ animationDelay: `${-delay!}s`, animationDuration: '5s' }}>
-            <path className="flap" style={{ animationDuration: '1.6s', animationDelay: `${-delay!}s` }} d="M0 0 Q-16 -14 -32 -6 V12 Q-16 4 0 16 Q16 4 32 12 V-6 Q16 -14 0 0 Z" fill="#fffaf0" stroke={BOOKS[i]} strokeWidth="4" strokeLinejoin="round" />
-          </g>
-        </g>
-      ))}
     </>
   ),
   Near: () => (
     <>
       <Specks count={22} move="rise" colors={['#ffe7a3', '#fff6d9']} size={2.6} />
       <g transform="translate(40 450)">
-        {['#e2674a', '#0ea5a4', '#ffd166'].map((fill, i) => (
-          <rect key={fill} x={-60 + i * 8} y={-34 - i * 26} width="130" height="24" rx="5" fill={fill} />
-        ))}
+        <image href={illustration('livre')} x="-60" y="-91" width="106" height="106" />
       </g>
     </>
   ),
@@ -203,6 +207,12 @@ const bibliotheque: Theme = {
 
 const medina: Theme = {
   id: 'medina',
+  Motion: () => (
+    <>
+      <Specks count={46} move="twinkle" colors={['#fff', '#ffeeb0']} size={2} area={[-20, 0, 840, 210]} />
+      <path className="shoot" d="M0 0 L46 -16" stroke="#fff" strokeWidth="3" strokeLinecap="round" />
+    </>
+  ),
   name: 'La mosquée sous les étoiles',
   sky: ['#16224d', '#34408a', '#c07aa0'],
   ground: ['#4a4f86', '#6b70a8'],
@@ -215,14 +225,12 @@ const medina: Theme = {
   ],
   Far: () => (
     <>
-      <Specks count={46} move="twinkle" colors={['#fff', '#ffeeb0']} size={2} area={[-20, 0, 840, 210]} />
       <g transform="translate(130 85)">
         <g className="float" style={{ animationDuration: '8s' }}>
           <circle r="52" fill="#ffeeb0" opacity="0.18" />
           <path d="M12 -32 a34 34 0 1 0 20 46 a27 27 0 1 1 -20 -46 Z" fill="#ffeeb0" />
         </g>
       </g>
-      <path className="shoot" d="M0 0 L46 -16" stroke="#fff" strokeWidth="3" strokeLinecap="round" />
     </>
   ),
   Mid: () => (
@@ -323,6 +331,13 @@ const jardin: Theme = {
 
 const oasis: Theme = {
   id: 'oasis',
+  Motion: () => (
+    <>
+      <g className="walk" style={time(40)}>
+        <Camel />
+      </g>
+    </>
+  ),
   name: 'L’oasis aux palmiers',
   sky: ['#ff9e7a', '#ffc98f', '#ffeec2'],
   ground: ['#f0c67f', '#d9a659'],
@@ -349,14 +364,11 @@ const oasis: Theme = {
       <Palm x={730} y={360} s={0.85} />
       <ellipse cx="250" cy="372" rx="150" ry="20" fill="#54bcc4" />
       <path className="ripple" d="M150 368 h50 M230 376 h60 M320 368 h36" stroke="#d8fbfb" strokeWidth="4" strokeLinecap="round" />
-      <g className="walk" style={time(40)}>
-        <Camel />
-      </g>
     </>
   ),
   Near: () => (
     <>
-      <Palm x={790} y={470} s={1.35} tone="#2f8a4b" />
+      <image href={illustration('palmier')} x="680" y="180" width="270" height="290" />
       <g transform="translate(20 452)">
         <g className="sway" stroke="#5fae5a" strokeWidth="7" strokeLinecap="round" fill="none">
           <path d="M0 0 Q-10 -60 -30 -86 M10 0 Q14 -70 4 -104 M22 0 Q34 -50 56 -78" />
@@ -428,6 +440,34 @@ const desert: Theme = {
 
 const ciel: Theme = {
   id: 'ciel',
+  Motion: () => (
+    <>
+      <g className="fly" style={time(18)}>
+        <g transform="translate(0 110) scale(1.1)">
+          <path d="M-150 14 H-50" stroke="#fff" strokeWidth="5" strokeDasharray="16 10" strokeLinecap="round" opacity="0.8" />
+          <path d="M-46 4 L-60 -26 H-44 L-26 -4 Z" fill="#e11d74" />
+          <path d="M-50 6 Q-46 -8 -20 -8 H34 Q58 -6 64 8 Q52 20 30 20 H-30 Q-50 20 -50 6 Z" fill="#fff" />
+          <path d="M-6 12 L-34 40 H-16 L22 12 Z" fill="#38bdf8" />
+          {[-18, -2, 14, 30].map((x) => (
+            <circle key={x} cx={x} cy="2" r="4.5" fill="#4b78c9" />
+          ))}
+        </g>
+      </g>
+      {[
+        [90, 270, '#ff8f7a'],
+        [400, 235, '#ffd166'],
+      ].map(([x, y, fill], i) => (
+        <g key={i} transform={`translate(${x} ${y})`}>
+          <g className="float" style={{ animationDuration: `${6 + i * 2}s` }}>
+            <path d="M-30 -30 a30 34 0 1 1 60 0 q0 20 -20 38 h-20 q-20 -18 -20 -38 Z" fill={fill as string} />
+            <path d="M-10 -62 q-14 32 0 70 M10 -62 q14 32 0 70" stroke="#fff" strokeWidth="4" fill="none" opacity="0.7" />
+            <path d="M-9 10 L-7 24 M9 10 L7 24" stroke="#8a5a33" strokeWidth="2" />
+            <rect x="-10" y="24" width="20" height="14" rx="3" fill="#a8683f" />
+          </g>
+        </g>
+      ))}
+    </>
+  ),
   name: 'La ville dans les nuages',
   sky: ['#2f6fd6', '#6db4f2', '#d9f0ff'],
   ground: ['#ffffff', '#cfe6f7'],
@@ -444,34 +484,10 @@ const ciel: Theme = {
         <Cloud x={480} y={90} s={0.6} fill="#e6f4ff" />
         <Cloud x={690} y={190} s={0.9} fill="#e6f4ff" />
       </Drift>
-      <g className="fly" style={time(18)}>
-        <g transform="translate(0 110) scale(1.1)">
-          <path d="M-150 14 H-50" stroke="#fff" strokeWidth="5" strokeDasharray="16 10" strokeLinecap="round" opacity="0.8" />
-          <path d="M-46 4 L-60 -26 H-44 L-26 -4 Z" fill="#e11d74" />
-          <path d="M-50 6 Q-46 -8 -20 -8 H34 Q58 -6 64 8 Q52 20 30 20 H-30 Q-50 20 -50 6 Z" fill="#fff" />
-          <path d="M-6 12 L-34 40 H-16 L22 12 Z" fill="#38bdf8" />
-          {[-18, -2, 14, 30].map((x) => (
-            <circle key={x} cx={x} cy="2" r="4.5" fill="#4b78c9" />
-          ))}
-        </g>
-      </g>
     </>
   ),
   Mid: () => (
     <>
-      {[
-        [90, 270, '#ff8f7a'],
-        [400, 235, '#ffd166'],
-      ].map(([x, y, fill], i) => (
-        <g key={i} transform={`translate(${x} ${y})`}>
-          <g className="float" style={{ animationDuration: `${6 + i * 2}s` }}>
-            <path d="M-30 -30 a30 34 0 1 1 60 0 q0 20 -20 38 h-20 q-20 -18 -20 -38 Z" fill={fill as string} />
-            <path d="M-10 -62 q-14 32 0 70 M10 -62 q14 32 0 70" stroke="#fff" strokeWidth="4" fill="none" opacity="0.7" />
-            <path d="M-9 10 L-7 24 M9 10 L7 24" stroke="#8a5a33" strokeWidth="2" />
-            <rect x="-10" y="24" width="20" height="14" rx="3" fill="#a8683f" />
-          </g>
-        </g>
-      ))}
       <Drift width={400} seconds={45}>
         <Cloud x={40} y={375} s={1.7} />
         <Cloud x={230} y={385} s={1.9} />
@@ -480,14 +496,28 @@ const ciel: Theme = {
   ),
   Near: () => (
     <Drift width={520} seconds={30}>
-      <Cloud x={60} y={456} s={1.5} />
-      <Cloud x={330} y={462} s={1.8} />
+      <image href={illustration('nuage')} x="-30" y="370" width="180" height="120" />
+      <image href={illustration('nuage')} x="220" y="380" width="220" height="150" />
     </Drift>
   ),
 }
 
 const port: Theme = {
   id: 'port',
+  Motion: () => (
+    <>
+      <g className="walk" style={time(55)}>
+        <g transform="translate(0 292)">
+          <g className="bob">
+            <path d="M-60 0 H64 L46 30 H-44 Z" fill="#a8523a" />
+            <path d="M0 0 V-108" stroke="#6b4028" strokeWidth="6" />
+            <path d="M6 -104 Q66 -50 58 -10 H6 Z" fill="#fff8ea" />
+            <path d="M-6 -90 Q-44 -46 -42 -10 H-6 Z" fill="#ffd9a8" />
+          </g>
+        </g>
+      </g>
+    </>
+  ),
   name: 'Le port aux caisses',
   sky: ['#4fc3c7', '#a8e6df', '#fff4d6'],
   ground: ['#c08a55', '#9c6a3b'],
@@ -511,16 +541,6 @@ const port: Theme = {
   ),
   Mid: () => (
     <>
-      <g className="walk" style={time(55)}>
-        <g transform="translate(0 292)">
-          <g className="bob">
-            <path d="M-60 0 H64 L46 30 H-44 Z" fill="#a8523a" />
-            <path d="M0 0 V-108" stroke="#6b4028" strokeWidth="6" />
-            <path d="M6 -104 Q66 -50 58 -10 H6 Z" fill="#fff8ea" />
-            <path d="M-6 -90 Q-44 -46 -42 -10 H-6 Z" fill="#ffd9a8" />
-          </g>
-        </g>
-      </g>
       {[300, 326, 352].map((y, i) => (
         <Drift key={y} width={80} seconds={9 + i * 3}>
           <path d={`M-80 ${y} q20 -12 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 V400 H-80 Z`} fill={['#4fb8c9', '#46adc0', '#3a9fb4'][i]} />
@@ -536,8 +556,7 @@ const port: Theme = {
         [246, 326, 0.85],
       ].map(([x, y, s], i) => (
         <g key={i} transform={`translate(${x} ${y}) scale(${s})`}>
-          <rect x="-32" y="-60" width="64" height="60" rx="4" fill={['#d98f45', '#e3a05a', '#cf8238'][i]} />
-          <path d="M-32 -42 H32 M-32 -18 H32 M-26 -56 L26 -4" stroke="#8a5226" strokeWidth="4" />
+          <image href={illustration('caisse')} x="-33" y="-64" width="66" height="66" />
         </g>
       ))}
       <path d="M-60 432 Q200 400 420 432 T860 424" stroke="#f3e2b8" strokeWidth="7" fill="none" />

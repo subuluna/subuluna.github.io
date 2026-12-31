@@ -1,4 +1,4 @@
-import { Mail, Scale } from 'lucide-react'
+import { BookOpen, Mail, Scale } from 'lucide-react'
 import { legalHref } from '../lib/route'
 import { CONTACT } from './ui'
 
@@ -14,6 +14,10 @@ export function Footer() {
           <p className="mt-2 text-sm text-muted">Tous les cours sont gratuits.</p>
         </div>
         <div className="flex flex-col items-start">
+          <a href="/lire-l-arabe/" className={link}>
+            <BookOpen aria-hidden className="size-5" />
+            Le programme de « Lire l’arabe »
+          </a>
           <a href={`mailto:${CONTACT}`} className={link}>
             <Mail aria-hidden className="size-5" />
             {CONTACT}

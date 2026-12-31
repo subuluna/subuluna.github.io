@@ -10,7 +10,7 @@ import { Verset } from '../livre/Verset'
 import { ghostButton } from '../ui'
 import { Encre } from './Encre'
 import { Pont } from './Ponts'
-import { Pupitre } from './tableaux'
+import { PageDuCoran } from './tableaux'
 
 /** La page du Coran : un mot que la porte rend lisible, le verset où il se trouve, et d'autres mots déjà connus. */
 export function Coran({ quran: { title, text, word, syllables, crossing, spellings, meaning, previous, verse, around, othersText, others, below = false, note }, known }: { quran: NonNullable<DoorStory['quran']>; known: ReadonlySet<string> }) {
@@ -73,7 +73,7 @@ export function Coran({ quran: { title, text, word, syllables, crossing, spellin
     <div className="grid lg:grid-cols-2">
       <section aria-labelledby="coran-titre" className="min-w-0 p-5 sm:p-8 lg:pr-12">
         <svg viewBox="0 0 800 450" aria-hidden className="block h-auto w-full rounded-2xl ring-2 ring-line">
-          <Pupitre />
+          <PageDuCoran />
         </svg>
         <p className="kicker mt-6">Un mot du Coran</p>
         <h2 id="coran-titre" className="livre-titre">

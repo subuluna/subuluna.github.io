@@ -1,3 +1,4 @@
+import { illustration } from '../Illustration'
 /** Les images des mots de la porte 6. Même format que les autres : 100 × 100, posé sur y = 96. */
 import type { ReactNode } from 'react'
 import { Etoile, Stylo } from '../livre/objets'
@@ -77,21 +78,9 @@ const Dormir = () => (
   </>
 )
 
-/** Deux tresses et un ruban. */
 const Fille = () => (
   <>
-    <path d="M22 100 Q22 74 50 74 Q78 74 78 100 Z" fill="#e58a4b" />
-    <path d="M42 74 Q50 82 58 74" stroke="#fff3cf" strokeWidth="4" fill="none" strokeLinecap="round" />
-    <path d="M27 40 Q14 52 20 66 Q14 74 21 84 M73 40 Q86 52 80 66 Q86 74 79 84" stroke="#2b2118" strokeWidth="9" fill="none" strokeLinecap="round" />
-    <path d="M15 76 l12 4 M85 76 l-12 4" stroke="#e11d74" strokeWidth="5" strokeLinecap="round" />
-    <path d="M44 66 H56 V76 Q50 80 44 76 Z" fill="#d79c72" />
-    <circle cx="50" cy="46" r="24" fill="#e8b088" />
-    <path d="M25 46 Q22 18 50 18 Q78 18 75 46 Q68 30 52 28 Q50 36 40 36 Q30 38 25 46 Z" fill="#2b2118" />
-    <circle cx="41" cy="48" r="3.2" fill={ENCRE} />
-    <circle cx="59" cy="48" r="3.2" fill={ENCRE} />
-    <circle cx="34" cy="56" r="4" fill="#f2777a" opacity="0.45" />
-    <circle cx="66" cy="56" r="4" fill="#f2777a" opacity="0.45" />
-    <path d="M41 56 Q50 66 59 56 Z" fill="#fff" stroke="#7a2a2a" strokeWidth="2" strokeLinejoin="round" />
+    <image href={illustration('portrait-fille')} x="14" y="6" width="72" height="84" />
   </>
 )
 

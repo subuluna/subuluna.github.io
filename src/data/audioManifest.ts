@@ -8,16 +8,16 @@
  *   porte-3/<mot ou phrase>.mp3         textes ajoutés par une porte écrite comme un livre
  *   coran/026-107.mp3                   passage du Coran, sourate et verset, lu par un récitateur
  *   chapitres/lire-l-arabe-01.mp3       narration de la scène
- *   klai/<l'un de ces chemins>          le même son d'une porte, dans la voix de l'autre cours : il passe devant
+ *   subuluna/<l'un de ces chemins>      le même son d'une porte, dans la voix de Subuluna : il passe devant
  *
  * Le fichier passe toujours en premier. S'il n'est pas publié (`hasFile` le sait dès le build, sans requête),
  * le moteur prend la synthèse vocale du navigateur en secours et l'interface l'affiche.
- * D'où vient chaque fichier (Azure, voix humaine), et s'il a été écouté : `public/audio/manifest.json`, tenu par `npm run voices`.
+ * D'où vient chaque fichier (voix, licence), et s'il a été écouté : `public/audio/manifest.json`, tenu par `npm run voices`.
  * `npm run audio` audite les fichiers. Mode d'emploi : `public/audio/README.md`.
  */
 import voices, { type Voice } from 'virtual:audio-voices'
 import { allAdventures, ADVENTURE_COURSE, type Adventure, type Cue, type Glyph, type Letter } from './adventures'
-import houseTimes from './adventures/narrations-klai.json'
+import houseTimes from './adventures/narrations-subuluna.json'
 import type { Chapter, Question } from './courses'
 import recitations from './recitations.json'
 import { PHONETICS, syllablesOf, type Syllable, type VowelKind } from './letters'
@@ -63,12 +63,12 @@ export const addressOf = ({ src }: AudioTrack): string => (isRemote(src) ? `http
 export const hasFile = (track: AudioTrack): boolean => voiceOf(track) !== undefined
 
 /**
- * Une seule voix sur tout le site : les sons des portes existent aussi dans celle de l'autre cours, sous `klai/`. Quand ce fichier est là,
+ * Une seule voix sur tout le site : les sons des portes existent aussi dans celle de l'autre cours, sous `subuluna/`. Quand ce fichier est là,
  * il passe devant l'enregistrement d'origine, qui reste en place. Une version du site sans ces fichiers n'y voit aucune différence.
  */
-const HOUSE = './audio/klai/'
+const HOUSE = './audio/subuluna/'
 const inHouse = (track: AudioTrack): AudioTrack => {
-  const ours = { ...track, src: track.src.replace(/^\.\/audio\/(?!klai\/)/, HOUSE) }
+  const ours = { ...track, src: track.src.replace(/^\.\/audio\/(?!subuluna\/)/, HOUSE) }
   return hasFile(ours) ? ours : track
 }
 /** L'enregistrement d'origine d'un son de porte. */
@@ -203,10 +203,10 @@ export function textTrack(item: Heard): AudioTrack {
   return doorFiles.has(track.src) ? { ...track, src: track.src.replace(/\.mp3$/, '-texte.mp3') } : track
 }
 
-/** Dans une porte, un mot que seul l'autre cours a enregistré, en voix de synthèse, reste sans fichier, sauf s'il est rangé pour les portes : la voix de secours le lit. */
+/** Dans une porte, un mot que seul l'autre cours a enregistré reste sans fichier, sauf s'il est rangé pour les portes : la voix de secours le lit. */
 const doorTrack = (track: AudioTrack): AudioTrack => {
   const ours = inHouse(track)
-  return voiceOf(ours)?.kind === 'synthèse' && !ours.src.startsWith(HOUSE) ? { ...ours, src: '' } : ours
+  return voiceOf(ours)?.kind === 'cours' && !ours.src.startsWith(HOUSE) ? { ...ours, src: '' } : ours
 }
 
 /**

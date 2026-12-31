@@ -1,7 +1,7 @@
+import { illustration } from '../Illustration'
 /** Les grands dessins de la porte 5 : ce que rappellent ء و ي, les six pièces de la maison de Karîm, la grande feuille, la fenêtre éclairée. */
 import type { ReactNode } from 'react'
-import { FIGURES, Personnage } from '../livre/personnages'
-import { Chambre, Eclat, Trait } from './pieces'
+import { Eclat, Trait } from './pieces'
 import { AneCrayon, Crayon, Echo, Feuille, KarimCrayon, PAPIER, Palmier, Soleil, Sol, TONS, type Ton } from './tableaux-04'
 
 /* ---------- La lettre et ce qu'elle rappelle (320 × 240) : le vrai tracé, posé sur le dessin ---------- */
@@ -309,28 +309,20 @@ export const PHOTOS_05 = { dessine: Dessine, ecritlettre: EcritLettre, mangedatt
 /** Un matin, le rouleau est ouvert entre eux deux : un toit rouge, et six pièces sans leur mur ; la cour est en bas, de chaque côté de la porte. */
 export const GrandeFeuille = () => (
   <>
-    <Chambre />
-    <Personnage look={FIGURES.yusuf} x={92} y={462} s={1.62} right="tendu" face="rire" />
-    <Personnage look={FIGURES.layla} x={710} y={462} s={1.56} left="tendu" face="surpris" />
-    <path d="M182 34 H618 V424 H182 Z" fill="#000" opacity="0.14" transform="translate(6 7)" />
-    <path d="M182 34 H618 V424 H182 Z" fill={PAPIER} stroke="#d8c49c" strokeWidth="2.4" />
-    <Crayon d="M492 114 V74 H518 V130" ton="brun" w={4.6} plein />
-    <Crayon d="M505 66 q-10 -6 0 -11" ton="gris" w={3.4} />
-    <Crayon d="M194 172 L400 66 L606 172 Z" ton="rouge" w={5} plein />
-    <Crayon d="M400 104 a17 17 0 1 1 -0.1 0 Z M400 104 V138 M383 121 H417" ton="brun" w={3.6} plein="bleu" />
-    {[Dessine, EcritLettre, MangeDattes, CroqueRose, RoseOffrir, PorteEau].map((Dessin, i) => (
-      <svg key={i} x={199 + (i % 3) * 134} y={175 + Math.floor(i / 3) * 102} width="134" height="100.5" viewBox="0 0 400 300">
-        <Dessin />
-      </svg>
-    ))}
-    <Crayon d="M199 174 H601 V379 H199 Z M333 174 V379 M467 174 V379 M199 276 H601" ton="brun" w={5} />
-    <Crayon d="M188 385 H612" ton="vert" w={8} />
-    <path d="M170 22 H630 V44 H170 Z" fill="#efe0c0" stroke="#d8c49c" strokeWidth="2.4" />
-    <path d="M170 408 H630 V432 H170 Z" fill="#efe0c0" stroke="#d8c49c" strokeWidth="2.4" />
-    <path d="M174 29 H626 M174 415 H626" stroke="#fffaf0" strokeWidth="4" />
-    {/* Leurs mains passent par-dessus le bord. */}
-    <circle cx="192" cy="297" r="11" fill={FIGURES.yusuf.skin} />
-    <circle cx="610" cy="302" r="11" fill={FIGURES.layla.skin} />
+    <image href={illustration('couverture-maison')} width="800" height="450" />
+    <g transform="translate(28 17) scale(0.92)">
+      <Crayon d="M492 114 V74 H518 V130" ton="brun" w={4.6} plein />
+      <Crayon d="M505 66 q-10 -6 0 -11" ton="gris" w={3.4} />
+      <Crayon d="M194 172 L400 66 L606 172 Z" ton="rouge" w={5} plein />
+      <Crayon d="M400 104 a17 17 0 1 1 -0.1 0 Z M400 104 V138 M383 121 H417" ton="brun" w={3.6} plein="bleu" />
+      {[Dessine, EcritLettre, MangeDattes, CroqueRose, RoseOffrir, PorteEau].map((Dessin, i) => (
+        <svg key={i} x={199 + (i % 3) * 134} y={175 + Math.floor(i / 3) * 102} width="134" height="100.5" viewBox="0 0 400 300">
+          <Dessin />
+        </svg>
+      ))}
+      <Crayon d="M199 174 H601 V379 H199 Z M333 174 V379 M467 174 V379 M199 276 H601" ton="brun" w={5} />
+      <Crayon d="M188 385 H612" ton="vert" w={8} />
+    </g>
   </>
 )
 

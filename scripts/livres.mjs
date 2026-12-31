@@ -42,6 +42,14 @@ async function silencesOf(path, folder) {
   return gaps
 }
 
+/** La voix reprend parfois son souffle dans un morceau : la vraie coupure est alors nettement plus longue. Dans le doute, rien n'est écarté, et le contrôle échoue. */
+function between(silences, wanted) {
+  if (silences.length <= wanted) return silences
+  const size = ([from, to]) => to - from
+  const long = [...silences].sort((a, b) => size(b) - size(a))
+  return size(long[wanted - 1]) >= 1.5 * size(long[wanted]) ? long.slice(0, wanted).sort((a, b) => a[0] - b[0]) : silences
+}
+
 /** Tout ce qui se touche ou s'entend dans une histoire, avec l'endroit où c'est écrit. */
 function* saysOf(value, place = '') {
   if (!value || typeof value !== 'object') return
@@ -303,7 +311,7 @@ function checkVerses(story, flaw) {
   return verses
 }
 
-/** Un verset ne s'exerce pas, ne se dicte pas, ne s'écrit pas sur l'ardoise, et Klai n'en dit aucun mot. */
+/** Un verset ne s'exerce pas, ne se dicte pas, ne s'écrit pas sur l'ardoise, et la voix des cours n'en dit aucun mot. */
 async function checkApart(server, n, story, flaw) {
   const { soundsOf, practicesOf } = await server.ssrLoadModule('/src/data/portes.ts')
   const whole = new Set(Object.values(versesBook()).flatMap(({ mushaf, courant, fahd }) => [mushaf, courant, courant.normalize('NFC'), fahd]))
@@ -469,12 +477,17 @@ try {
           const hash = hashOf(readFileSync(fileOf(part.path)))
           const known = book.cuts[part.path]
           if (known?.hash !== hash && !canDecode) flaw(where, `${part.path} a changé : relancer npm run livres sur un Mac`)
-          else cuts[part.path] = known?.hash === hash ? known : { hash, silences: await silencesOf(part.path, folder) }
+          else cuts[part.path] = known?.hash === hash ? known : { hash, silences: between(await silencesOf(part.path, folder), part.count - 1) }
           const { silences = [] } = cuts[part.path] ?? {}
-          if (cuts[part.path] && silences.length !== part.count - 1) flaw(where, `${silences.length} silence(s) mesuré(s) dans ${part.path}, ${part.count - 1} attendu(s)`)
+          const entier = part.first === 0 && part.last === part.count - 1 // une phrase jouée en entier n'est coupée nulle part
+          if (!entier && cuts[part.path] && silences.length !== part.count - 1) flaw(where, `${silences.length} silence(s) mesuré(s) dans ${part.path}, ${part.count - 1} attendu(s)`)
         }
       }
-      for (const { ask, choices, answer } of [...story.challenge, ...story.scenes.flatMap(({ practice }) => practice.rounds ?? [])]) if (!choices[answer]) flaw(ask, `la bonne réponse (${answer}) n'est pas une case`)
+      const lexique = new Set(story.words.flatMap(({ items }) => items.map(({ image }) => image)))
+      for (const { ask, choices, answer } of [...story.challenge, ...story.scenes.flatMap(({ practice }) => practice.rounds ?? [])]) {
+        if (!choices[answer]) flaw(ask, `la bonne réponse (${answer}) n'est pas une case`)
+        for (const { image, say } of choices) if (image && !lexique.has(image)) flaw(ask, `l'image « ${image} » n'a pas de mot au lexique${say ? '' : ' ni de son'}`)
+      }
       const unused = chapter.examples.flatMap((example, i) => (used.has(i) ? [] : [example.tr]))
       console.log(`${book.title}, chapitre ${n} : ${count} sons à toucher, ${used.size} exemples sur ${chapter.examples.length} dans l'histoire${unused.length ? ` ; sans place : ${unused.join(' ; ')}` : ''}`)
     }

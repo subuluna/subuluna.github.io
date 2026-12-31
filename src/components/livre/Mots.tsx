@@ -35,7 +35,7 @@ export function Mots({ story }: { story: Story }) {
         <p className="kicker">Les mots du chapitre</p>
         <h2 className="livre-titre">Ta valise se remplit</h2>
         <p className="mt-3 text-lg leading-relaxed">
-          <Texte>{`${total} noms et ${story.small.length} petits mots : tu les as tous croisés dans l’histoire. Touche un mot pour l’entendre dans sa phrase.`}</Texte>
+          <Texte>{`${total} noms et ${story.small.length} petits mots : tu les as tous croisés dans l’histoire. Touche un mot pour l’entendre.`}</Texte>
         </p>
         <button
           type="button"

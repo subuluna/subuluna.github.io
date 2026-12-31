@@ -850,7 +850,7 @@ export default {
       { ...VINGT_QUATRE, image: 'baton1', gloss: ['le jour', 'quatre', 'et vingt', 'heures'], caption: 'Vingt-quatre petits traits. On les a comptés.' },
       { ...SOIXANTE, image: 'baton2', gloss: ['l’heure', 'soixante', 'minutes'], caption: 'Un petit وَ est resté dans les ciseaux.' },
       { ...VACANCES_UTILES, image: 'baton3', gloss: ['les vacances', 'utiles', 'pour renouveler', 'l’énergie', 'et pour le repos'], caption: 'À droite, il se repose. À gauche, ça va mieux.' },
-      { ...BEAUCOUP_JOUER, image: 'baton4', gloss: ['aiment', 'les enfants', 'le jeu', 'beaucoup'], caption: 'Rashîd dessine moins bien que sa sœur. Il le sait.' },
+      { ...BEAUCOUP_JOUER, image: 'baton4', gloss: ['aiment', 'les enfants', 'le jeu', 'beaucoup'], caption: 'Encore cinq minutes, disent-ils. Tous les jours.' },
       { ...CONDITION, image: 'jeu5', gloss: ['mais', 'il y a une condition', 'à cela', 'ne pas', 'oublier', 'l’être humain'], caption: 'Cette écriture-là, tu la connais.' },
       { ...LE_RESTE, image: 'cahierferme', gloss: ['ce que', 'est un devoir', 'pour lui', 'parmi', 'des choses à faire', 'autres'], caption: 'Elle a souligné la phrase. Deux fois.' },
     ],

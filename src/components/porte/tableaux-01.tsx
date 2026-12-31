@@ -1,7 +1,6 @@
+import { illustration } from '../Illustration'
 /** Les dessins de la porte 1 : le grenier et sa petite porte bleue, le bateau du bâʾ et tout ce qui l'entoure, les étiquettes. */
 import type { ReactNode } from 'react'
-import { FIGURES, Personnage } from '../livre/personnages'
-import { Carnet } from '../livre/personnages'
 import { ENCRE, Trait } from './pieces'
 
 const BLEU = '#4f9fd0'
@@ -260,31 +259,8 @@ export const Carton = () => (
 /** Dimanche au grenier : le toit en pente, la pluie à la lucarne, la petite porte, son panneau et ses étiquettes. */
 export const Grenier = () => (
   <>
-    <path d="M0 0 H800 V450 H0 Z" fill="#7a5638" />
-    <path d="M0 210 L250 0 H560 L800 200 V380 H0 Z" fill="#d9b27c" />
-    <path d="M70 380 V151 M150 380 V84 M230 380 V17 M310 380 V0 M390 380 V0 M470 380 V0 M550 380 V0 M630 380 V58 M710 380 V125" stroke="#c49a62" strokeWidth="5" />
-    <path d="M-10 222 L254 0 M556 -4 L810 208" stroke="#5e3f26" strokeWidth="22" />
-    <path d="M0 372 H800 V450 H0 Z" fill="#a8703a" />
-    <path d="M0 398 H800 M0 426 H800 M180 372 V398 M460 398 V426 M640 372 V398 M300 426 V450" stroke="#8a5a2e" strokeWidth="4" />
-    <path d="M98 128 L176 62 L212 104 L134 170 Z" fill="#fff" />
-    <path d="M110 130 L174 76 L200 106 L136 158 Z" fill="#8fa9bd" />
-    <path d="M132 124 l-5 14 M152 106 l-5 14 M172 92 l-5 14 M160 124 l-5 14 M182 106 l-5 14 M142 142 l-3 8" stroke="#dcebf5" strokeWidth="3.4" strokeLinecap="round" />
-    {/* Le vieux vélo, sans ses roues. */}
-    <g fill="none" stroke="#4a8a6a" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M46 344 L92 270 H146 L108 344 Z M92 270 L84 250 M146 270 L166 344 M146 270 L140 240" />
-      <path d="M72 250 H96 M126 238 q18 -8 28 8" stroke="#46556e" />
-    </g>
-    <path d="M34 344 H180 V372 H34 Z" fill="#8a5a2e" />
-    <path d="M34 344 H180 V352 H34 Z" fill="#a8703a" />
-    {/* La lampe sans ampoule, et les valises. */}
-    <path d="M730 372 V262" stroke="#46556e" strokeWidth="7" />
-    <path d="M702 262 L716 214 H746 L760 262 Z" fill="#ffd98a" />
-    <path d="M702 368 H760 V376 H702 Z" fill="#46556e" />
-    <path d="M590 316 H702 V376 H590 Z" fill="#b34a32" />
-    <path d="M600 274 H694 V316 H600 Z" fill="#0b7a79" />
-    <path d="M614 316 V376 M678 316 V376 M620 274 V316 M674 274 V316" stroke="#ffd98a" strokeWidth="6" />
-    <path d="M632 274 q0 -14 15 -14 q15 0 15 14" stroke="#075655" strokeWidth="6" fill="none" />
-    <PetitePorte x={398} y={378} s={1.12}>
+    <image href={illustration('couverture-grenier')} width="800" height="450" />
+    <g transform="translate(387 362) scale(1.12)">
       <path d="M-34 -206 L0 -232 L34 -206" stroke="#5e3f26" strokeWidth="4" fill="none" />
       <g transform="translate(0 -176) rotate(-5)">
         <path d="M-66 -30 H66 V24 H-66 Z" fill="#f1d5a2" stroke="#b98a58" strokeWidth="3" />
@@ -301,19 +277,17 @@ export const Grenier = () => (
       <Etiquette x={0} y={-90} tilt={3} s={0.96}>
         بَابٌ
       </Etiquette>
-    </PetitePorte>
+    </g>
     {/* Le dessin d'enfant, et son étiquette. */}
-    <g transform="translate(518 118) rotate(4)">
+    <g transform="translate(503 118) rotate(4)">
       <path d="M0 0 H92 V69 H0 Z" fill="#000" opacity="0.15" transform="translate(4 5)" />
       <g transform="scale(0.23)">
         <Bonhomme />
       </g>
       <circle cx="46" cy="3" r="4" fill="#e11d74" />
     </g>
-    <Etiquette x={562} y={216} tilt={-3} s={0.8}>
+    <Etiquette x={546} y={216} tilt={-3} s={0.8}>
       بَابَا
     </Etiquette>
-    <Personnage look={FIGURES.yusuf} x={254} y={440} s={1.42} left="tendu" face="surpris" />
-    <Personnage look={FIGURES.layla} x={654} y={442} s={1.42} right="offre" face="rire" hold={<Carnet />} />
   </>
 )

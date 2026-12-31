@@ -16,6 +16,7 @@ import { Exercice } from '../livre/Exercice'
 import { Texte } from '../livre/Texte'
 import { Mots } from './CarteMot'
 import { VITRINES } from './tableaux-14'
+import { illustration } from '../Illustration'
 
 export function Enseignes({ street: { kicker, title, text, shops, compare, pairs, words, notes, practice } }: { street: DoorStreet }) {
   return (
@@ -94,6 +95,7 @@ function Vitrine({ shop: { image, caption, fr, ...say }, id }: { shop: DoorStree
   const sound = track(say, id)
   const playing = useSoundState().id === sound.id
   const { Dessin, enseigne } = VITRINES[image]
+  const src = illustration(`vitrine-${image}`)
   return (
     <li className="flex flex-col">
       <button
@@ -111,7 +113,7 @@ function Vitrine({ shop: { image, caption, fr, ...say }, id }: { shop: DoorStree
           </Arabic>
         </span>
         <svg viewBox="0 0 400 240" aria-hidden className="block h-auto w-full">
-          <Dessin />
+          {src ? <image href={src} width="400" height="240" preserveAspectRatio="xMidYMid slice" /> : <Dessin />}
         </svg>
       </button>
       <p className="mt-2 text-center font-display font-semibold text-muted">

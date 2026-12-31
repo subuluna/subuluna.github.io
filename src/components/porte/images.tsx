@@ -1,3 +1,4 @@
+import { illustration } from '../Illustration'
 /** Une image par mot, pour les portes écrites comme un livre. Même format que celles des histoires : 100 × 100, posé sur y = 96. */
 import type { ReactNode } from 'react'
 import { Chien, Coq, Lit, Livre, Maison, Porte, Qamis } from '../livre/objets'
@@ -319,10 +320,11 @@ export type ImageName = keyof typeof IMAGES
 
 /** `detail` : seulement un coin de l'image, [x, y, largeur, hauteur] sur 100 × 100. */
 export function Image({ name, detail, className = 'size-20' }: { name: string; detail?: [number, number, number, number]; className?: string }) {
+  const src = illustration(name)
   const Dessin = IMAGES[name as ImageName]
   return (
     <svg viewBox={detail?.join(' ') ?? '0 0 100 100'} aria-hidden className={`shrink-0 overflow-hidden ${className}`}>
-      <Dessin />
+      {src ? <image href={src} x="3" y="3" width="94" height="94" /> : <Dessin />}
     </svg>
   )
 }

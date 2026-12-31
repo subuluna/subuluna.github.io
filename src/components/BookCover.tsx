@@ -1,8 +1,11 @@
 import type { CSSProperties } from 'react'
 import { themeOf, type Book } from '../data/catalog'
+import { illustration } from './Illustration'
 
-/** Couverture décorative, ronde et colorée : le titre est toujours répété en texte à côté. */
+/** Couverture décorative, l'illustration `manuel-<id>` ou un fond coloré : le titre est toujours répété en texte à côté. */
 export function BookCover({ book, className = '', style }: { book: Book; className?: string; style?: CSSProperties }) {
+  const image = illustration(`manuel-${book.id.replace('/', '-')}`)
+  if (image) return <img src={image} alt="" loading="lazy" className={`block aspect-[2/3] rounded-3xl object-cover shadow-lg ${className}`} style={style} />
   const theme = themeOf(book)
   const arabic = book.arabicTitle ?? theme.arabic
   return (

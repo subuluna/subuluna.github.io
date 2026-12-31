@@ -21,7 +21,7 @@ Le texte de la voix off est celui du pack d'origine, avec deux corrections, à 1
 | Ruelle dorée | pavés clairs, palmiers, lanternes suspendues, lumière de fin d'après-midi, grande porte en bois sculpté fermée au centre |
 | Coin bibliothèque du conteur | étagères chaleureuses, coussins, lampe dorée, ambiance intime |
 
-**Règle d'or : ne jamais demander à l'IA vidéo de dessiner des lettres ou des voyelles arabes.** Les formes
+**Règle d'or : ne jamais dessiner à la main des lettres ou des voyelles arabes.** Les formes
 `بَ` `بِ` `بُ` `بَا` `بِي` `بُو` `بًا` `بٍ` `بٌ` `بَابٌ` s'ajoutent au montage, en calque vectoriel (police Amiri).
 
 ## 2. Voix off
@@ -114,7 +114,6 @@ Warm 3D animated storytelling room, grandfather smiles and gestures toward a glo
 
 **Lien de fin** : <https://subuluna.fr/#/cours/lire-l-arabe/1>
 
-**Mention à ajouter tant que la voix arabe est de synthèse** : « Voix arabe : synthèse vocale Microsoft Azure ». Azure l'exige ; la retirer quand toutes les pistes utilisées sont humaines.
 
 La vignette et tout média ajouté à ce dépôt pèsent moins de 1 Mo.
 

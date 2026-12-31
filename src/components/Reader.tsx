@@ -9,7 +9,7 @@ import { bookOf, courses, loadChapter, type Chapter, type Course } from '../data
 import { loadStory, storyOf } from '../data/livres'
 import { doorOf, doorStoryOf, loadDoorStory } from '../data/portes'
 import { ARABIC_SIZES, progressOf, resetCourse, setDone, setLast, update, useProgress, type Density } from '../lib/progress'
-import { chapterHref, courseHref, goToSection, type Section } from '../lib/route'
+import { HOME_TITLE, chapterHref, courseHref, goToSection, type Section } from '../lib/route'
 import { cleanLesson } from '../lib/text'
 import { Arabic, Rich } from './Arabic'
 import { Lesson } from './Lesson'
@@ -95,7 +95,7 @@ function ChapterPage({ course, n, title, section }: { course: Course; n: number;
     heading.current?.focus({ preventScroll: true })
     return () => {
       current = false
-      document.title = 'Subuluna — Chemins de savoir'
+      document.title = HOME_TITLE
     }
   }, [course.slug, n, storyTitle, doorTitle, heroTitle, bookTitle])
 

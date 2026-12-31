@@ -77,7 +77,6 @@ sons coupés à la fin, voyelles longues qui faiblissent, pistes mélangées, si
 | Commande | Effet |
 |---|---|
 | `npm run listen` | pages locales : écouter et valider les pistes ; sur `/test`, comparer en A/B les prises glissées dans `essai/humain/` à la voix d'aujourd'hui, ou à des extraits de vidéos |
-| `npm run voices:test` | enregistre la voix de secours du Mac comme repère (cinq alifs longs, Porte 1) et mesure les prises |
 | `npm run voices` | ce qui manque ; avec `--human "Nom" --licence "…"`, déclare les voix humaines déposées |
 
 Le registre [`public/audio/manifest.json`](public/audio/manifest.json) dit qui parle dans chaque fichier et s'il a été écouté.
@@ -114,8 +113,8 @@ Script de la vidéo de la Porte 1 : [`docs/videos/porte-1.md`](docs/videos/porte
 | `src/data/paths.ts` | marches du parcours, freins, compétences et « Par où commencer ? » |
 | `src/data/audioManifest.ts` | piste attendue pour chaque lettre, syllabe, mot et phrase, et son de chaque case de quiz |
 | `src/audio/soundEngine.ts` | seul endroit où un son démarre ou s'arrête |
+| `scripts/pages.mjs` | pages pour les moteurs de recherche (une par porte), `sitemap.xml` et `robots.txt`, écrits dans `dist/` à chaque build |
 | `scripts/audio-book.mjs` | liste des pistes du site et registre des voix |
-| `scripts/azure.mjs` | phonétique arabe, requête et prix Azure |
 
 Le build échoue si un PDF se trouve dans `public/` ou `dist/`, ou si un média de `public/` ou `src/assets/media/` dépasse 1 Mo.
 

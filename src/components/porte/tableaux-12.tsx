@@ -1,14 +1,14 @@
+import { illustration } from '../Illustration'
 /**
  * Les grands dessins de la porte 12 : les quatre pièges, l'histoire de Bilâl dans le carnet de Laylâ, l'appel, et les pages qui sèchent.
  * Laylâ dessine pendant que Yûsuf écrit : elle n'a que la voix de Bilâl, alors on ne le voit que de dos, comme toujours.
  */
 import type { ReactNode } from 'react'
 import { Pose } from '../livre/objets'
-import { DeDos, FIGURES, Personnage } from '../livre/personnages'
+import { FIGURES } from '../livre/personnages'
 import { Cloud, Palm } from '../scenes/parts'
 import { IMAGES_04 } from './images-04'
-import { IMAGES_12 } from './images-12'
-import { Chambre, Eclat, ENCRE, Trait } from './pieces'
+import { Eclat, ENCRE, Trait } from './pieces'
 import { AneCrayon, BilalCrayon, Crayon, Echo, Palmier, Sol, Soleil, TONS } from './tableaux-04'
 import { Goutte, RoseCrayon } from './tableaux-05'
 import { Carnet } from './tableaux-07'
@@ -389,68 +389,17 @@ export const PHOTOS_12 = { dictee1: Dictee1, dictee2: Dictee2, dictee3: Dictee3,
 /* ---------- La couverture (800 × 450) et les pages qui sèchent (400 × 300) ---------- */
 
 /** Un téléphone, debout, autour de (0, 0). */
-const Mobile = ({ x, y, s = 1, tilt = 0 }: { x: number; y: number; s?: number; tilt?: number }) => (
-  <g transform={`translate(${x} ${y}) rotate(${tilt}) scale(${s})`}>
-    <rect x="-13" y="-24" width="26" height="48" rx="5" fill="#2f3646" />
-    <rect x="-10" y="-19" width="20" height="36" rx="2" fill="#bfe6f5" />
-    <path d="M-5 -4 v6 M0 -9 v16 M5 -6 v10" stroke="#0b7a79" strokeWidth="2.6" strokeLinecap="round" />
-  </g>
-)
-
-/** D'un côté, la chambre et le bureau ; de l'autre, Médine, et un âne qui trouve ce téléphone très haut. Entre les deux, une voix. */
 export const Appel = () => (
   <>
-    <clipPath id="porte-ici">
-      <path d="M0 0 H452 L372 450 H0 Z" />
-    </clipPath>
-    <path d="M0 0 H800 V450 H0 Z" fill="#f7c98b" />
-    <path d="M380 0 H800 V200 H380 Z" fill="#f2a65e" />
-    <circle cx="700" cy="196" r="44" fill="#fff0bd" />
-    <path d="M420 262 Q520 214 600 246 Q690 214 800 250 V340 H400 Z" fill="#d98f52" />
-    <path d="M380 318 Q600 296 800 318 V450 H360 Z" fill="#ecc98c" />
-    <Palm x={762} y={344} s={1.1} />
-    <Pose x={466} y={346} s={1.1}>
-      <IMAGES_12.puits />
-    </Pose>
-    <DeDos look={FIGURES.bilal} x={544} y={422} s={1.34} />
-    <Personnage look={FIGURES.karim} x={632} y={426} s={1.16} right="leve" face="rire" flip hold={<Mobile x={0} y={-22} s={1.1} tilt={-8} />} />
-    <Pose x={744} y={436} s={1.3}>
-      <IMAGES_04.ane />
-    </Pose>
-    <path d="M690 370 q-8 -4 -10 -13" stroke="#3f8a3a" strokeWidth="3.4" fill="none" strokeLinecap="round" />
-    <path d="M682 358 q-11 3 -13 -7 q-1 -9 9 -8 q9 -4 11 4 q2 8 -7 11 Z" fill="#e11d5a" />
-    <path d="M678 347 q6 -1 6 5" stroke="#a3124a" strokeWidth="2.2" fill="none" strokeLinecap="round" />
-    <g clipPath="url(#porte-ici)">
-      <Chambre />
-      <path d="M0 0 H452 V450 H0 Z" fill="#23315c" opacity="0.18" />
-      <path d="M52 46 H224 V226 H52 Z" fill="#2b3f74" />
-      <path d="M190 72 a18 18 0 1 0 14 30 a21 21 0 0 1 -14 -30 Z" fill="#ffe08a" />
-      <circle cx="86" cy="84" r="2.6" fill="#fff" />
-      <circle cx="120" cy="66" r="2" fill="#fff" />
-      <circle cx="104" cy="126" r="2" fill="#fff" />
-      <path d="M52 176 L104 136 L150 172 V226 H52 Z" fill="#8fa0c9" />
-      <path d="M94 170 h20 v22 h-20 z" fill="#ffd98a" />
-      <path d="M44 184 L104 132 L160 178 L152 184 L104 146 L52 190 Z" fill="#7a4a58" />
-      <path d="M138 46 V226 M52 136 H224" stroke="#fff" strokeWidth="8" />
-      <path d="M52 46 H224 V226 H52 Z" fill="none" stroke="#fff" strokeWidth="8" />
-      <Personnage look={FIGURES.layla} x={86} y={478} s={1.42} face="sourire" />
-      <Personnage look={FIGURES.yusuf} x={322} y={480} s={1.42} face="surpris" />
-      <path d="M0 372 H440 V460 H0 Z" fill="#c98d52" />
-      <path d="M0 372 H440 V384 H0 Z" fill="#dda66c" />
-      <path d="M0 420 H440" stroke="#b0733b" strokeWidth="4" />
-      <path d="M0 0 H452 V450 H0 Z" fill="#ffd98a" opacity="0.08" />
-      <g transform="translate(198 372)">
-        <path d="M-34 6 H34 L28 14 H-28 Z" fill="#8a4b22" />
-        <Mobile x={0} y={-26} s={1.34} />
-      </g>
+    <image href={illustration('couverture-appel')} width="800" height="450" />
+    <g transform="translate(-35 0)">
       <path d="M244 391 H354 L362 446 H234 Z" fill="#000" opacity="0.14" transform="translate(5 5)" />
       <path d="M244 391 H354 L362 446 H234 Z" fill="#fffdf4" />
       <Trait x={298} y={428} size={30}>
         اكْتُبْ
       </Trait>
     </g>
-    <path d="M452 0 L372 450" stroke="#fffaf0" strokeWidth="9" />
-    <path d="M182 300 q16 -13 32 0 M168 286 q30 -25 60 0 M154 272 q44 -37 88 0" stroke="#f97316" strokeWidth="6" fill="none" strokeLinecap="round" />
+    <path d="M192 296 q16 -13 32 0 M178 282 q30 -25 60 0 M164 268 q44 -37 88 0" stroke="#f97316" strokeWidth="6" fill="none" strokeLinecap="round" />
     <path d="M574 186 q16 -13 32 0 M560 172 q30 -25 60 0 M546 158 q44 -37 88 0" stroke="#f97316" strokeWidth="6" fill="none" strokeLinecap="round" />
   </>
 )

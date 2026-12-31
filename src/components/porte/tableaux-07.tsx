@@ -1,10 +1,10 @@
+import { illustration } from '../Illustration'
 /**
  * Les grands dessins de la porte 7 : ce que rappellent ش, ف et le lâm qui se tait, les six dessins de la journée de Yûsuf, le septième, la couverture.
  * Laylâ dessine sur son carnet à carreaux. Depuis le petit déjeuner, Yûsuf porte une moustache de lait : elle est dans tous les dessins, sauf le premier.
  */
 import type { ReactNode } from 'react'
-import { FIGURES, Personnage } from '../livre/personnages'
-import { Chambre, Eclat, ENCRE, Trait } from './pieces'
+import { Eclat, ENCRE, Trait } from './pieces'
 import { AneCrayon, Crayon, Crayons, Echo, PAPIER, Sol, TONS } from './tableaux-04'
 
 const MAUVE = '#a8527a'
@@ -469,11 +469,7 @@ const Bande = ({ x, y, tilt, w = 150, children }: { x: number; y: number; tilt: 
 /** Le soir : six dessins à la ficelle, six bandes sur la table. Yûsuf lit la sienne d'un peu trop près pour qu'on voie sa bouche. */
 export const Journee = () => (
   <>
-    <Chambre />
-    {/* La ficelle a pris la place de l'étagère. */}
-    <path d="M580 40 H790 V124 H580 Z" fill="#f3e6cf" />
-    <path d="M628 40 V124 M704 40 V124 M780 40 V124" stroke="#ead7b6" strokeWidth="12" />
-    <path d="M0 0 H800 V450 H0 Z" fill="#f59e42" opacity="0.1" />
+    <image href={illustration('couverture-journee')} width="800" height="450" />
     <path d="M-10 26 Q400 66 810 26" stroke="#8a6a4a" strokeWidth="3" fill="none" />
     <Pendu x={76} y={34} tilt={-3}>
       <SoleilHaut />
@@ -493,39 +489,10 @@ export const Journee = () => (
     <Pendu x={726} y={34} tilt={3}>
       <BoiteAuxLettres />
     </Pendu>
-    <Personnage look={FIGURES.yusuf} x={270} y={456} s={1.6} left="leve" right="leve" still />
-    <g transform="translate(270 456) scale(1.6)">
-      <path d="M-46 -146 Q0 -117 46 -146 V-121 Q0 -92 -46 -121 Z" fill="#fffdf4" stroke="#e3cfa6" strokeWidth="1.2" />
-      <g transform="translate(25 -119) rotate(-17)">
-        <Trait x={0} y={0} size={16}>
-          شُكْرًا
-        </Trait>
-      </g>
-      <Trait x={1} y={-113} size={16}>
-        يَا
-      </Trait>
-      <g transform="translate(-23 -119) rotate(17)">
-        <Trait x={0} y={0} size={16}>
-          كَرِيمُ
-        </Trait>
-      </g>
-      <circle cx="-43" cy="-141" r="4" fill={FIGURES.yusuf.skin} />
-      <circle cx="43" cy="-141" r="4" fill={FIGURES.yusuf.skin} />
-    </g>
-    <Personnage look={FIGURES.layla} x={560} y={452} s={1.54} left="tendu" face="rire" />
-    <path d="M0 344 H800 V462 H0 Z" fill="#c98d52" />
-    <path d="M0 344 H800 V356 H0 Z" fill="#dda66c" />
-    <path d="M0 408 H800" stroke="#b0733b" strokeWidth="4" />
-    {/* Le grand verre du matin, devenu pot à crayons. */}
-    <g transform="translate(94 382)">
-      <path d="M-20 -58 L-30 -116 L-20 -120 L-8 -60 Z" fill="#d63f33" />
-      <path d="M-8 -58 L-10 -126 L1 -127 L4 -58 Z" fill="#2f86bd" />
-      <path d="M6 -58 L18 -120 L28 -116 L18 -56 Z" fill="#3f9a4d" />
-      <path d="M-30 -116 L-29 -130 L-20 -120 Z M-10 -126 L-5 -140 L1 -127 Z M18 -120 L27 -131 L28 -116 Z" fill="#f2d7a8" />
-      <ellipse cx="0" cy="4" rx="40" ry="6" fill="#000" opacity="0.15" />
-      <path d="M-34 -72 H34 L26 4 H-26 Z" fill="#e4f3fa" opacity="0.82" />
-      <path d="M-34 -72 H34 L26 4 H-26 Z" fill="none" stroke="#9cc3d8" strokeWidth="4" strokeLinejoin="round" />
-      <path d="M-24 -60 L-19 -8" stroke="#fff" strokeWidth="6" strokeLinecap="round" />
+    <g transform="translate(296 307) rotate(-3)">
+      <Trait x={34} y={5} size={18}>شُكْرًا</Trait>
+      <Trait x={0} y={5} size={18}>يَا</Trait>
+      <Trait x={-34} y={5} size={18}>كَرِيمُ</Trait>
     </g>
     {/* L'enveloppe, et le mot que Laylâ y glisse. */}
     <g transform="translate(690 392) rotate(4)">

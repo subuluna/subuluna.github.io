@@ -1,7 +1,8 @@
+import { illustration } from '../Illustration'
 /** Les grands dessins de la porte 4 : ce que rappellent م, la shadda, ح, خ et ة, les six dessins de Karîm, l'enveloppe mordue. */
 import type { ReactNode } from 'react'
 import { FIGURES, Personnage } from '../livre/personnages'
-import { Chambre, CorpsDeJarre, Olive, Timbre, Trait } from './pieces'
+import { CorpsDeJarre, Olive, Trait } from './pieces'
 
 /* ---------- La lettre et ce qu'elle rappelle (320 × 240) : le vrai tracé, posé sur le dessin ---------- */
 
@@ -500,21 +501,15 @@ const Accordeon = () =>
 /** Un autre matin : la bande de Karîm est dépliée sur la table. */
 export const Enveloppe = () => (
   <>
-    <Chambre />
-    <Personnage look={FIGURES.yusuf} x={262} y={434} s={1.6} left="leve" face="rire" holdLeft={<Papier />} />
-    <Personnage look={FIGURES.layla} x={540} y={434} s={1.52} right="leve" face="surpris" hold={<Trouvee />} />
-    <path d="M0 338 H800 V462 H0 Z" fill="#c98d52" />
-    <path d="M0 338 H800 V350 H0 Z" fill="#dda66c" />
-    <path d="M0 402 H800" stroke="#b0733b" strokeWidth="4" />
-    <path d="M118 384 L212 394 L306 384 L400 394 L494 384 L588 394 L682 384 L690 392 H126 Z" fill="#000" opacity="0.16" />
-    <Accordeon />
-    <g transform="translate(70 398) rotate(-9)">
-      <path d="M-62 -36 H24 q-2 8 6 10 q0 9 9 9 q0 9 10 9 q2 7 13 6 V38 H-62 Z" fill="#000" opacity="0.15" transform="translate(4 5)" />
-      <path d="M-62 -36 H24 q-2 8 6 10 q0 9 9 9 q0 9 10 9 q2 7 13 6 V38 H-62 Z" fill="#fffaf0" stroke="#d8c49c" strokeWidth="2.4" strokeLinejoin="round" />
-      <path d="M-62 38 L-6 -2 L62 38" fill="none" stroke="#e2d2b2" strokeWidth="2.4" />
-      <g transform="translate(-40 -12) scale(0.56)">
-        <Timbre />
-      </g>
+    <image href={illustration('couverture-enveloppe')} width="800" height="450" />
+    <g transform="translate(634 143) rotate(-7)">
+      <Trait x={0} y={7} size={20}>
+        كُلْ تَمْرًا
+      </Trait>
+    </g>
+    <g transform="translate(38 18) scale(0.94)">
+      <path d="M118 384 L212 394 L306 384 L400 394 L494 384 L588 394 L682 384 L690 392 H126 Z" fill="#000" opacity="0.28" />
+      <Accordeon />
     </g>
     <Bande x={218} y={407} tilt={-5} w={56}>
       تَبَسَّمَ بِلَالٌ
@@ -532,24 +527,6 @@ export const Enveloppe = () => (
       حَمَلَ حِمَارُ كَرِيمٍ تَمْرًا
     </Bande>
   </>
-)
-
-/** La phrase que Laylâ vient de ramasser. */
-const Trouvee = () => (
-  <g transform="rotate(-6)">
-    <path d="M-30 -22 H30 V-2 H-30 Z" fill="#fffaf0" stroke="#e8d6b4" strokeWidth="1.6" />
-    <Trait x={0} y={-7} size={14}>
-      كُلْ تَمْرًا
-    </Trait>
-  </g>
-)
-
-/** La lettre de Bilâl, tenue en l'air. */
-const Papier = () => (
-  <g transform="rotate(7)">
-    <path d="M-17 -34 H17 V4 H-17 Z" fill="#fffaf0" stroke="#e8d6b4" strokeWidth="1.6" />
-    <path d="M-11 -26 H11 M-11 -19 H11 M-11 -12 H11 M-1 -5 H11" stroke="#b9a47e" strokeWidth="2" strokeLinecap="round" />
-  </g>
 )
 
 /** Un coin de page, mâché : deux mots y sont encore. */

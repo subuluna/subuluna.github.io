@@ -6,14 +6,14 @@
   "scripts": {
     "dev": "vite",
     "lessons": "node scripts/build-lessons.mjs",
-    "build": "tsc -b && npm run doors && npm run audio && npm run livres && vite build",
+    "build": "tsc -b && npm run doors && npm run audio && npm run livres && vite build && npm run pages",
     "preview": "vite preview",
     "adventures": "node scripts/build-adventures.mjs",
     "doors": "node scripts/check-doors.mjs",
     "audio": "node scripts/audio-check.mjs",
     "livres": "node scripts/livres.mjs",
     "voices": "node scripts/voices.mjs",
-    "voices:test": "node scripts/voices-test.mjs",
+    "pages": "node scripts/pages.mjs",
     "listen": "node scripts/listen.mjs"
   },
   "dependencies": {

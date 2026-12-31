@@ -1,9 +1,11 @@
+import { illustration } from '../Illustration'
+import { Etiquettes } from './etiquettes'
 /** Les grands dessins de « Lire l'arabe » en livre : la lettre et ce qu'elle rappelle, les photos du paquet, la couverture, la page du Coran. */
 import type { ReactNode } from 'react'
 import { Chameau, Pose } from '../livre/objets'
-import { FIGURES, Personnage, TeteDeDos } from '../livre/personnages'
+import { FIGURES, TeteDeDos } from '../livre/personnages'
 import { Cloud, Palm } from '../scenes/parts'
-import { Chambre, CorpsDeJarre, Eclat, ENCRE, Olive, Timbre, Trait } from './pieces'
+import { CorpsDeJarre, Eclat, ENCRE, Olive, Timbre, Trait } from './pieces'
 import { Carton, Grenier, MEMOS_01, PHOTOS_01 } from './tableaux-01'
 import { Cuisine, MEMOS_02, PHOTOS_02, Sonnette } from './tableaux-02'
 import { Coin, Enveloppe, MEMOS_04, PHOTOS_04 } from './tableaux-04'
@@ -327,12 +329,15 @@ export const PhotoOreilles = () => (
 const TROUVAILLES = { carton: Carton, sonnette: Sonnette, oreilles: PhotoOreilles, coin: Coin, fenetre: Fenetre, verre: Verre, septieme: Septieme, pas: Pas, signature: Signature, page: PageBlanche, pull: Pull, sechoir: Sechoir, deuxenfants: DeuxEnfants, roule: Roule, mouchoir: Mouchoir, valises: Valises } satisfies Record<string, () => ReactNode>
 export type TrouvailleName = keyof typeof TROUVAILLES
 
-/** Une photo dans son cadre ; les palmiers d'une photo ne bougent pas. */
+export { TROUVAILLES }
+
+/** Une photo dans son cadre ; les palmiers d'une photo ne bougent pas. L'illustration `photo-<nom>` passe avant le dessin. */
 export function Photo({ name, className = '' }: { name: PhotoName | TrouvailleName; className?: string }) {
+  const src = illustration(`photo-${name}`)
   const Dessin = { ...PHOTOS, ...TROUVAILLES }[name]
   return (
     <svg viewBox="0 0 400 300" aria-hidden className={`[&_*]:animate-none! ${className}`}>
-      <Dessin />
+      {src ? <><image href={src} width="400" height="300" preserveAspectRatio="xMidYMid slice" /><Etiquettes name={name} /></> : <Dessin />}
     </svg>
   )
 }
@@ -352,20 +357,14 @@ const Verso = ({ x, y, tilt, children }: { x: number; y: number; tilt: number; c
 /** Un matin, le paquet de Médine est ouvert sur la table. */
 const Paquet = () => (
   <>
-    <Chambre />
-    <Personnage look={FIGURES.yusuf} x={296} y={444} s={1.6} left="leve" face="surpris" holdLeft={<Carte />} />
-    <Personnage look={FIGURES.layla} x={538} y={444} s={1.52} right="leve" face="rire" hold={<Carte />} />
-    <path d="M0 338 H800 V462 H0 Z" fill="#c98d52" />
-    <path d="M0 338 H800 V350 H0 Z" fill="#dda66c" />
-    <path d="M0 402 H800" stroke="#b0733b" strokeWidth="4" />
-    <ellipse cx="416" cy="418" rx="98" ry="10" fill="#000" opacity="0.15" />
-    <path d="M336 300 L322 270 L392 278 L406 300 Z M496 300 L514 268 L438 278 L424 300 Z" fill="#c99a63" />
-    <path d="M336 300 H496 V324 H336 Z" fill="#7a5230" />
-    <path d="M330 312 H502 L496 418 H336 Z" fill="#d9ab72" />
-    <path d="M330 312 H502 L501 326 H331 Z" fill="#e9c08c" />
-    <path d="M410 312 H424 L423 418 H411 Z" fill="#efd3a8" />
-    <path d="M346 344 H396 M346 358 H388 M346 372 H392" stroke="#8a5a2e" strokeWidth="4" strokeLinecap="round" />
-    <g transform="translate(464 362)">
+    <image href={illustration('couverture-paquet')} width="800" height="450" />
+    <g transform="translate(187 118) rotate(9)">
+      <Trait x={0} y={0} size={19}>بِلَالٌ</Trait>
+    </g>
+    <g transform="translate(656 122) rotate(-11)">
+      <Trait x={0} y={0} size={19}>بِلَالٌ</Trait>
+    </g>
+    <g transform="translate(464 402) scale(0.65)">
       <Timbre />
     </g>
     <g transform="translate(118 384) rotate(9) scale(0.72)">
@@ -384,16 +383,6 @@ const Paquet = () => (
       جَلَسَ بِلَالٌ
     </Verso>
   </>
-)
-
-/** Une photo tenue en l'air, vue de dos : on devine l'écriture. */
-const Carte = () => (
-  <g transform="rotate(-8)">
-    <path d="M-20 -30 H22 V0 H-20 Z" fill="#fffaf0" stroke="#e8d6b4" strokeWidth="1.6" />
-    <Trait x={1} y={-10} size={15}>
-      بِلَالٌ
-    </Trait>
-  </g>
 )
 
 /** Treillis en losanges de la fenêtre, comme un moucharabieh. */
@@ -438,3 +427,18 @@ export const Pupitre = () => (
 /** Le grand dessin de la première page d'une porte. */
 export const COUVERTURES = { grenier: Grenier, cuisine: Cuisine, paquet: Paquet, enveloppe: Enveloppe, maison: GrandeFeuille, cabane: Cabane, journee: Journee, papier: Papier, chemin: Chemin, coussins: Coussins, brouillon: Brouillon, appel: Appel, corde: Corde, dictionnaire: VieuxDictionnaire, fauteuil: Fauteuil, ...COUVERTURES_16 } satisfies Record<string, () => ReactNode>
 export type CouvertureName = keyof typeof COUVERTURES
+
+const Large = ({ src }: { src: string }) => <image href={src} width="800" height="450" preserveAspectRatio="xMidYMid slice" />
+
+/** Le grand dessin d'une page. `page-<nom>`, l'image entière avec ses mots arabes, passe avant le dessin composé ; la porte 16 prend `couverture-<nom>`. */
+export function Couverture({ name }: { name: CouvertureName }) {
+  const src = illustration(name in COUVERTURES_16 ? `couverture-${name}` : `page-${name}`)
+  const Dessin = COUVERTURES[name]
+  return src ? <Large src={src} /> : <Dessin />
+}
+
+/** La page du Coran : `decor-pupitre`, ou son dessin. */
+export function PageDuCoran() {
+  const src = illustration('decor-pupitre')
+  return src ? <Large src={src} /> : <Pupitre />
+}

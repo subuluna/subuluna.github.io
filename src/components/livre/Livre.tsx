@@ -58,7 +58,7 @@ export default function Livre({ course, chapter, story, section, next }: LivrePr
   return (
     <Livret.Provider value={livret}>
       <Reliure course={course.slug} chapter={chapter.n} pages={pages} open={section && OUVRIR[section]} hidden={lesson}>
-        <p className="mt-3 px-4 text-center text-sm text-muted">Une seule voix lit tous les personnages, comme dans un livre lu. C’est une voix de synthèse.</p>
+        <p className="mt-3 px-4 text-center text-sm text-muted">Une seule voix lit tous les personnages, comme dans un livre lu.</p>
       </Reliure>
       <div hidden={!lesson}>
         <Grammaire story={story} href={chapterHref(course.slug, chapter.n)} />

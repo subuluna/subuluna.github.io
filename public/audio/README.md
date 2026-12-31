@@ -3,7 +3,7 @@
 Déposer un MP3 au bon endroit suffit : le site le prend au prochain build. Tant qu'un fichier manque, le navigateur
 lit le texte avec sa propre voix et le site affiche « Voix de secours ».
 
-Les enregistrements de la voix « Subuluna » (`ma-voix` au registre, et les narrations de `chapitres/`) sont libres, sous licence
+Les enregistrements de `ma-voix` au registre, et les narrations de `chapitres/`, sont libres, sous licence
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) : on peut les réutiliser en citant « Subuluna ».
 
 | Fichier | Contenu |
@@ -16,14 +16,13 @@ Les enregistrements de la voix « Subuluna » (`ma-voix` au registre, et les nar
 | `mots/<mot>-texte.mp3` | un mot déjà dit par « Lire l’arabe », dans la voix de l’autre cours : chaque cours garde une seule voix |
 | `porte-N/<mot ou phrase>.mp3` | mots et phrases d’une porte de « Lire l’arabe » écrite comme un livre (`src/data/portes/`), même voix que le reste du cours |
 | `coran/<sourate>-<verset>.mp3` | un passage du Coran, lu par un récitateur dont le nom s’affiche sous le verset : `026-107` est la sourate 26, verset 107. Ces fichiers restent sur l’ordinateur : le site public joue le même verset depuis Al Quran Cloud (`src/data/recitations.json`) |
-| `klai/<l’un de ces chemins>` | le même son d’une porte, dans la voix de l’autre cours : le site le prend d’abord, et une seule voix s’entend partout. L’enregistrement d’origine reste à sa place. Voix de synthèse ElevenLabs : ces sons ne sont pas sous licence libre |
+| `subuluna/<l’un de ces chemins>` | le même son d’une porte, dans la voix des cours : le site le prend d’abord, et une seule voix s’entend partout. L’enregistrement d’origine reste à sa place. Ces sons ne sont pas sous licence libre |
 | `chapitres/lire-l-arabe-NN.mp3` | narration de la scène (facultative) ; les images suivent les instants notés dans `src/data/adventures/narrations.json`, puis `npm run adventures` |
 | `manifest.json` | le registre : une ligne par piste |
 
 ## Le registre
 
-`manifest.json` est tenu par `npm run voices` et par la page d'écoute. Une ligne par piste, dans l'ordre où les remplacer
-par une voix humaine :
+`manifest.json` est tenu par `npm run voices` et par la page d'écoute. Une ligne par piste :
 
 | Champ | Sens |
 |---|---|
@@ -31,10 +30,9 @@ par une voix humaine :
 | `where`, `priority` | où on l'entend ; 1 Porte 1, 2 noms des lettres, 3 voyelles longues, 4 mots fréquents, 5 le reste |
 | `voice`, `page` | qui parle (licence et lien sous `voices`), page d'origine du fichier |
 | `status`, `note` | `à écouter`, `validé` ou `à refaire`, et pourquoi |
-| `mode`, `hash` | phonétique (`ipa`) ou texte ; empreinte du fichier |
-| `fix` | à écrire à la main pour corriger une piste Azure : `{"say": "…"}`, `{"ipa": "…"}`, `{"rate": "-40%"}` ou `{"mode": "texte"}` |
+| `hash` | empreinte du fichier |
 
-## Ajouter une voix humaine
+## Ajouter des enregistrements
 
 1. Glisser les prises dans `essai/humain/`, que Git ignore : un fichier par son, nommé `بَا.wav` ou `ba-aa.wav`. Le dossier
    contient la liste des noms ; WAV, M4A, MP3, AIFF, CAF, AAC et FLAC sont lus.
@@ -63,7 +61,7 @@ par une voix humaine :
 
 La mesure signale un son coupé à la fin, ou une voyelle longue qui faiblit ; elle ne valide rien, seule l'oreille le fait.
 Sur un Mac, `npm run audio` et le build refusent un son muet ou coupé tant qu'il n'est ni refait ni validé.
-Une voix humaine n'est jamais remplacée par une voix de synthèse. La liste de ce qui reste à enregistrer :
+La liste de ce qui reste à enregistrer :
 
 ```bash
 npm run audio -- --detail
@@ -77,42 +75,3 @@ npm run audio -- --detail
 - Garder la bouche pleine pour خ ص ض غ ط ق ظ, et pour ر avec a ou u.
 - Faire relire par un arabisant avant de publier.
 - **Licence** : la voix doit pouvoir être redistribuée (CC0, CC BY, ou accord écrit de la personne). Les voix système d'Apple (`say`, Majed) sont réservées à un usage personnel : ne pas les publier.
-
-## Générer avec Azure (non retenu)
-
-Décision du 23 décembre 2026 : pas d'Azure, des voix humaines. Ces étapes restent valables si le choix change.
-
-1. Dans le portail Azure, créer une ressource **Speech** au niveau **Standard S0**.
-2. Copier `.env.example` sous le nom `.env` (ignoré par Git) et y coller la clé et la région.
-3. Voir ce qui manque et ce que cela coûte, sans rien envoyer :
-
-   ```bash
-   npm run voices
-   ```
-
-4. Tester les cinq alifs longs, بَا لَا نَا سَا شَا, et la Porte 1 (environ 0,06 $). Les MP3 et les WAV vont dans `essai/`, hors du site,
-   et s'écoutent sur <http://127.0.0.1:4180/test> :
-
-   ```bash
-   npm run voices:test
-   ```
-
-5. Créer ces cinq pistes pour le site, puis les valider dans la page d'écoute. Le lot complet reste bloqué jusque-là :
-
-   ```bash
-   npm run voices -- --generate --control
-   ```
-
-6. Lancer le reste. La Porte 1 peut passer seule, avec `--door 1` :
-
-   ```bash
-   npm run voices -- --generate
-   ```
-
-Une piste marquée « à refaire » dans la page d'écoute est régénérée au lancement suivant : la corriger d'abord avec `fix`, sinon elle sortira pareille.
-
-### Prix et droits, vérifiés le 23 décembre 2026
-
-- **Prix** : [15 $ par million de caractères](https://azure.microsoft.com/pricing/details/speech/) pour les voix neuronales en S0. Le [balisage est facturé](https://learn.microsoft.com/azure/ai-services/speech-service/text-to-speech), d'où le total donné par `npm run voices`.
-- **Droit de publier** : réservé au niveau payant (« For Customers of the paid tier TTS Service only », [conditions Azure](https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA)). Le niveau gratuit F0 ne sert qu'aux essais, hors du site : `--out essai`.
-- **Transparence** : une voix de synthèse doit être [présentée comme telle](https://learn.microsoft.com/legal/ai-code-of-conduct). Le site affiche « Voix de synthèse » pendant la lecture et la cite dans « À propos ».

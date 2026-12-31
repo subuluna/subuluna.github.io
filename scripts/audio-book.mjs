@@ -15,7 +15,7 @@ const BOOK = join(AUDIO, 'manifest.json')
 export const STATUS = { todo: 'à écouter', ok: 'validé', redo: 'à refaire' }
 /** Fichier déposé à la main dont on ne sait pas encore qui parle, ni sous quelle licence. */
 const UNDECLARED = 'à déclarer'
-/** Ordre dans lequel remplacer les pistes par une voix humaine. */
+/** Ordre dans lequel enregistrer les pistes. */
 export const PRIORITIES = { 1: 'Porte 1', 2: 'Noms des lettres', 3: 'Voyelles longues', 4: 'Mots fréquents', 5: 'Le reste' }
 /** Pistes témoins, cinq alifs longs : le lot complet attend qu'elles soient validées à l'écoute. */
 export const CONTROL = ['ba', 'lam', 'nun', 'sin', 'shin'].map((dir) => `lettres/${dir}/aa.mp3`)
@@ -26,7 +26,7 @@ const FREQUENT = 5
 
 const pathOf = (track) => track.src.replace(/^\.\/audio\//, '')
 /** Les sons des portes, dans la voix de l'autre cours : le même chemin, dans ce dossier. */
-export const HOUSE = 'klai/'
+export const HOUSE = 'subuluna/'
 /** Mots d'un texte, sans voyelles ni article : `الْبَيْتُ` et `بَيْتٌ` comptent ensemble. */
 const roots = (text) =>
   new Set(
@@ -66,7 +66,7 @@ export async function loadPlan() {
         if (!known.tracks.some((item) => item.id === track.id && item.text === track.text)) known.tracks.push(track)
         return
       }
-      const kind = /^(klai\/)?(phrases|coran)\//.test(path) || (/^(klai\/)?porte-/.test(path) && /\s/.test(track.text)) ? 'phrase' : track.kind
+      const kind = /^(subuluna\/)?(phrases|coran)\//.test(path) || (/^(subuluna\/)?porte-/.test(path) && /\s/.test(track.text)) ? 'phrase' : track.kind
       plan.set(path, { path, kind, where, door, text: track.text, say: track.say ?? track.text, tr: track.tr ?? '', long: track.isLongVowel === true, browser: { text: forBrowser(track, 'Majed'), rate: track.rate ?? 1 }, tracks: [track] })
     }
     // La porte où un son apparaît d'abord, puis le reste du manifeste, puis les chapitres sans porte.
@@ -131,15 +131,6 @@ export const unicodeFlaws = (text) =>
     [/اا/.test(text), 'alif répété'],
   ].flatMap(([wrong, label]) => (wrong ? [label] : []))
 
-/** Réglages Azure, lus dans `.env`. */
-export function azureSettings() {
-  if (existsSync(join(ROOT, '.env'))) process.loadEnvFile(join(ROOT, '.env'))
-  const { AZURE_SPEECH_KEY: key, AZURE_SPEECH_REGION = '', AZURE_SPEECH_TIER: tier = '', AZURE_SPEECH_VOICE: voice = 'ar-SA-ZariyahNeural', AZURE_SPEECH_ENDPOINT: endpoint } = process.env
-  // Le portail affiche « France Central » ; l'adresse veut `francecentral`.
-  const region = AZURE_SPEECH_REGION.replace(/\s+/g, '').toLowerCase()
-  return { key, region, tier, voice, ...(endpoint ? { endpoint } : {}) }
-}
-
 export const hashOf = (data) => createHash('sha256').update(data).digest('hex').slice(0, 16)
 export const fileOf = (path) => join(AUDIO, path)
 
@@ -155,7 +146,7 @@ export function saveBook(book) {
 
 /**
  * Met le registre à jour d'après le site et les fichiers présents. Un fichier que le registre ne connaît pas,
- * ou qui a changé, a été déposé à la main : il est rendu dans `dropped`, à déclarer, et Azure n'y touche plus.
+ * ou qui a changé, a été déposé à la main : il est rendu dans `dropped`, à déclarer.
  */
 export function syncBook(book, plan) {
   const dropped = []

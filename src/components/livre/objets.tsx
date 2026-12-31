@@ -185,17 +185,17 @@ export const Chien = () => (
 export const Chat = () => (
   <>
     <Ombre rx={30} />
-    <path d="M66 90 Q94 92 88 66 Q86 56 80 60" stroke="#e08a35" strokeWidth="7.5" fill="none" strokeLinecap="round" />
-    <path d="M30 95 Q27 62 50 57 Q73 62 70 95 Z" fill="#f0a04b" />
-    <path d="M42 95 Q40 72 50 70 Q60 72 58 95 Z" fill="#fff1dc" />
-    <ellipse cx="41" cy="93" rx="8" ry="4.5" fill="#f0a04b" />
-    <ellipse cx="59" cy="93" rx="8" ry="4.5" fill="#f0a04b" />
-    <path d="M28 10 L38 22 Q50 17 62 22 L72 10 L74 38 Q72 60 50 60 Q28 60 26 38 Z" fill="#f0a04b" strokeLinejoin="round" />
-    <path d="M31 18 L36 25 L31 30 Z M69 18 L64 25 L69 30 Z" fill="#f7b9b0" />
-    <path d="M50 21 V30 M42 23 V29 M58 23 V29 M27 44 L34 45 M73 44 L66 45" stroke="#c9752a" strokeWidth="3" strokeLinecap="round" />
-    <ellipse cx="50" cy="49" rx="11" ry="8" fill="#fff1dc" />
-    <ellipse cx="40" cy="38" rx="4.6" ry="5.4" fill="#cfe89a" />
-    <ellipse cx="60" cy="38" rx="4.6" ry="5.4" fill="#cfe89a" />
+    <path d="M66 90 Q94 92 88 66 Q86 56 80 60" stroke="#291b15" strokeWidth="7.5" fill="none" strokeLinecap="round" />
+    <path d="M30 95 Q27 62 50 57 Q73 62 70 95 Z" fill="#805336" />
+    <path d="M42 95 Q40 72 50 70 Q60 72 58 95 Z" fill="#65452f" />
+    <ellipse cx="41" cy="93" rx="8" ry="4.5" fill="#805336" />
+    <ellipse cx="59" cy="93" rx="8" ry="4.5" fill="#805336" />
+    <path d="M28 10 L38 22 Q50 17 62 22 L72 10 L74 38 Q72 60 50 60 Q28 60 26 38 Z" fill="#37241b" strokeLinejoin="round" />
+    <path d="M31 18 L36 25 L31 30 Z M69 18 L64 25 L69 30 Z" fill="#89655d" />
+    <path d="M50 21 V30 M42 23 V29 M58 23 V29 M27 44 L34 45 M73 44 L66 45" stroke="#37241b" strokeWidth="3" strokeLinecap="round" />
+    <ellipse cx="50" cy="49" rx="11" ry="8" fill="#65452f" />
+    <ellipse cx="40" cy="38" rx="4.6" ry="5.4" fill="#8dcff0" />
+    <ellipse cx="60" cy="38" rx="4.6" ry="5.4" fill="#8dcff0" />
     <ellipse cx="40" cy="38" rx="1.6" ry="4.4" fill="#2b2118" />
     <ellipse cx="60" cy="38" rx="1.6" ry="4.4" fill="#2b2118" />
     <path d="M47 45 H53 L50 48.5 Z" fill="#e8737a" />

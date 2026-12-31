@@ -1,10 +1,10 @@
+import { illustration } from '../Illustration'
 /**
  * Les grands dessins de la porte 6 : ce que rappellent ن ث ق ه et ى, les six dessins de la nuit de Yûnus, la fenêtre qui s'ouvre, le verre de Yûsuf.
  * Dans chacun des six dessins, la maison endormie a une fenêtre où quelqu'un aux cheveux bouclés garde les yeux ouverts : Karîm a tout vu.
  */
 import type { ReactNode } from 'react'
-import { FIGURES, Personnage } from '../livre/personnages'
-import { Chambre, Eclat, Trait } from './pieces'
+import { Eclat, Trait } from './pieces'
 import { AneCrayon, Crayon, Crayons, Echo, PAPIER, TONS } from './tableaux-04'
 import { Fenetre, Frotte } from './tableaux-05'
 
@@ -487,24 +487,20 @@ const Vignette = ({ x, y, tilt, children }: { x: number; y: number; tilt: number
 /** Le soir : la grande feuille est retournée, et Laylâ soulève la fenêtre de la cabane. */
 export const Cabane = () => (
   <>
-    <Chambre />
-    <path d="M0 0 H800 V450 H0 Z" fill="#1b2a4e" opacity="0.42" />
-    <circle cx="690" cy="92" r="150" fill="#ffd98a" opacity="0.2" />
-    <Personnage look={FIGURES.yusuf} x={116} y={452} s={1.62} right="leve" face="surpris" />
-    <path d="M208 26 H628 V346 H208 Z" fill="#000" opacity="0.22" transform="translate(6 7)" />
-    <path d="M208 26 H628 V346 H208 Z" fill="#fffdf4" />
-    <svg x="214" y="32" width="408" height="306" viewBox="0 0 400 300">
-      <Fenetre />
-    </svg>
-    {/* Derrière le volet : la poche, et des dessins qui dépassent. */}
-    <path d="M475 130 H547 V188 H475 Z" fill="#0b1329" />
-    <path d="M482 188 L486 146 L512 150 L508 188 Z" fill="#2b4a7a" stroke="#fffdf8" strokeWidth="3" />
-    <path d="M508 188 L516 138 L542 144 L536 188 Z" fill="#1d443a" stroke="#fffdf8" strokeWidth="3" />
-    <path d="M547 130 V188 L600 206 V112 Z" fill="#ffdf8a" stroke="#4a2f22" strokeWidth="4" strokeLinejoin="round" />
-    <path d="M475 130 H547 V188 H475 Z" fill="none" stroke="#4a2f22" strokeWidth="4" />
-    <Personnage look={FIGURES.layla} x={660} y={424} s={1.56} left="leve" face="rire" />
-    <path d="M0 372 H800 V462 H0 Z" fill="#4f7fae" />
-    <path d="M0 372 Q100 360 200 372 T400 372 T600 372 T800 372 V390 Q700 402 600 390 T400 390 T200 390 T0 390 Z" fill="#cfe0ee" />
+    <image href={illustration('couverture-cabane')} width="800" height="450" />
+    <g transform="translate(46 45) scale(0.86)">
+      <path d="M208 26 H628 V346 H208 Z" fill="#000" opacity="0.22" transform="translate(6 7)" />
+      <path d="M208 26 H628 V346 H208 Z" fill="#fffdf4" />
+      <svg x="214" y="32" width="408" height="306" viewBox="0 0 400 300">
+        <Fenetre />
+      </svg>
+      {/* Derrière le volet : la poche, et des dessins qui dépassent. */}
+      <path d="M475 130 H547 V188 H475 Z" fill="#0b1329" />
+      <path d="M482 188 L486 146 L512 150 L508 188 Z" fill="#2b4a7a" stroke="#fffdf8" strokeWidth="3" />
+      <path d="M508 188 L516 138 L542 144 L536 188 Z" fill="#1d443a" stroke="#fffdf8" strokeWidth="3" />
+      <path d="M547 130 V188 L600 206 V112 Z" fill="#ffdf8a" stroke="#4a2f22" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M475 130 H547 V188 H475 Z" fill="none" stroke="#4a2f22" strokeWidth="4" />
+    </g>
     <Vignette x={236} y={398} tilt={-7}>
       <CourantAir />
     </Vignette>

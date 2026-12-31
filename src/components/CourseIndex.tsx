@@ -5,7 +5,7 @@ import { storyOf } from '../data/livres'
 import { doorOf, doorStoryOf, type Door } from '../data/portes'
 import { CHAPTER_KINDS, COURSE_GOALS, kindOf, scopeOf, type ChapterKind } from '../data/paths'
 import { ARABIC_SIZES, progressOf, resetCourse, starsOf, useProgress } from '../lib/progress'
-import { chapterHref } from '../lib/route'
+import { HOME_TITLE, chapterHref } from '../lib/route'
 import { cleanLesson, formatDate, inWords, normalize, plural } from '../lib/text'
 import { Rich } from './Arabic'
 import { StepStrip } from './Axes'
@@ -46,7 +46,7 @@ export function CourseIndex({ course, filter }: { course: Course; filter?: strin
     scrollTo({ top: 0, behavior: 'instant' })
     heading.current?.focus({ preventScroll: true })
     return () => {
-      document.title = 'Subuluna — Chemins de savoir'
+      document.title = HOME_TITLE
     }
   }, [title])
 

@@ -1,10 +1,11 @@
+import { illustration } from '../Illustration'
 /**
  * Les dessins de la porte 16. Un seul salon, cinq soirs : la lune grossit, et il y a chaque soir un peu plus de monde autour du fauteuil. Puis les feuilles de l'enveloppe, et l'entrée, le dernier soir.
  * Personne de sacré n'y est dessiné, et rien n'illustre un verset : autour des sourates, on ne voit que ceux qui écoutent. Le poème n'a que des paysages, sans personne. Un Coran n'y montre que des traits.
  */
 import { useId, type ReactNode } from 'react'
 import { Mosquee, Pose } from '../livre/objets'
-import { DeDos, FIGURES, Personnage, type Face, type Look } from '../livre/personnages'
+import { DeDos, FIGURES, Personnage } from '../livre/personnages'
 import { Bird, Cloud, Palm } from '../scenes/parts'
 import { ChatRond } from './images-10'
 import { IMAGES_04 } from './images-04'
@@ -12,13 +13,6 @@ import { Datte, Timbre } from './pieces'
 import { LivreFerme } from './tableaux-15'
 
 /** Jaddî, comme à la porte 15. */
-const JADDI: Look = { robe: '#7f9c6a', long: true, cap: '#ffffff', beard: '#f1efe9', skin: '#eab48c' }
-const PAPA: Look = { robe: '#6aa37c', pants: '#3a4a66', hair: '#3a2a1c', beard: '#3a2a1c', skin: '#eab48c' }
-const MAMAN: Look = { robe: '#3f7f8c', long: true, scarf: '#f0c4a4', skin: '#f2c29b' }
-const VOISINE: Look = { robe: '#c4703a', long: true, hair: '#8f8a88', glasses: true, skin: '#f2c9a8' }
-const VOISIN: Look = { robe: '#8a94a8', pants: '#4a4f5c', hair: '#a9a3a0', glasses: true, skin: '#eab48c' }
-/** Dans le téléphone. De Ghâlib, on reconnaît la casquette. */
-const GHALIB: Look = { robe: '#e0a53a', pants: '#46597a', hair: '#2b2118', cap: '#d9483b', skin: '#bd7f55' }
 const OR = '#d9a03c'
 const VERT = '#0b6b57'
 const NUIT = '#26365f'
@@ -59,324 +53,22 @@ export const Ecorce = ({ className = '' }: { className?: string }) => (
 
 /* ---------- Ceux qui écoutent ---------- */
 
-interface Assise {
-  look: Look
-  x: number
-  y: number
-  s?: number
-  flip?: boolean
-  face?: Face
-  left?: 'bas' | 'tendu' | 'leve'
-  right?: 'bas' | 'tendu' | 'leve'
-  hold?: ReactNode
-  holdLeft?: ReactNode
-}
+
 
 /** Assis par terre, en tailleur ; `devant` : ce qu'il tient sur ses genoux. */
-const AuSol = ({ look, x, y, s = 1.15, flip = false, devant, ...pose }: Assise & { devant?: ReactNode }) => {
-  const tissu = look.long ? look.robe : (look.pants ?? '#6b3f22')
-  return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
-      <ellipse cx="0" cy="0" rx="50" ry="7" fill="#000" opacity="0.14" />
-      <svg x="-85" y="-185" width="170" height="160" viewBox="-85 -185 170 160">
-        <Personnage look={look} y={24} still {...pose} />
-      </svg>
-      <path d="M-45 -11 Q-44 -31 -15 -33 H15 Q44 -31 45 -11 Q45 1 30 1 Q12 1 0 -7 Q-12 1 -30 1 Q-45 1 -45 -11 Z" fill={tissu} />
-      <path d="M-31 -13 Q-10 -20 9 -5 M31 -13 Q12 -19 -2 -9" stroke="#000" strokeOpacity="0.18" strokeWidth="3" fill="none" strokeLinecap="round" />
-      {devant}
-    </g>
-  )
-}
-
-const bois = { stroke: '#8a5426', strokeWidth: 7, strokeLinecap: 'round', fill: 'none' } as const
-/** Ce sur quoi on s'assoit, le siège à la hauteur de 42 : on prend ce qu'on trouve. */
-const SIEGES = {
-  tabouret: () => (
-    <>
-      <path d="M-22 -40 L-29 0 M22 -40 L29 0 M-26 -16 H26" {...bois} />
-      <path d="M-35 -48 H35 Q40 -44 35 -39 H-35 Q-40 -44 -35 -48 Z" fill="#c98d52" />
-    </>
-  ),
-  chaise: () => (
-    <>
-      <path d="M-33 0 V-112 M33 0 V-112" {...bois} />
-      <path d="M-33 -108 H33 V-92 H-33 Z M-33 -80 H33 V-70 H-33 Z" fill="#a8672f" />
-      <path d="M-38 -46 H38 V-37 H-38 Z" fill="#c98d52" />
-    </>
-  ),
-  balcon: () => (
-    <>
-      <path d="M-32 0 L30 -40 M32 0 L-30 -40 M-33 -38 V-108 M33 -38 V-108" stroke="#3f8f5c" strokeWidth="6" strokeLinecap="round" fill="none" />
-      <path d="M-33 -106 H33 M-33 -92 H33 M-33 -78 H33 M-36 -42 H36" stroke="#6cbb7c" strokeWidth="7" strokeLinecap="round" />
-    </>
-  ),
-  caisse: () => (
-    <>
-      <path d="M-46 -42 H46 V0 H-46 Z" fill="#d9483b" />
-      <path d="M-49 -46 H49 V-33 H-49 Z" fill="#b8352b" />
-      <path d="M-34 -36 h12 v12 h-12 z M22 -36 h12 v12 h-12 z" fill="#ffd166" />
-    </>
-  ),
-} satisfies Record<string, () => ReactNode>
-
-/** Assis sur un siège, de face. */
-const Assis = ({ look, x, y, s = 1.2, flip = false, siege, ...pose }: Assise & { siege: keyof typeof SIEGES }) => {
-  const Siege = SIEGES[siege]
-  const { robe, long, pants = '#6b3f22' } = look
-  return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
-      <ellipse cx="0" cy="1" rx="42" ry="7" fill="#000" opacity="0.14" />
-      <Siege />
-      <svg x="-85" y="-185" width="170" height="143" viewBox="-85 -185 170 143">
-        <Personnage look={look} y={10} still {...pose} />
-      </svg>
-      {long ? (
-        <path d="M-25 -57 Q0 -62 25 -57 L31 -10 Q0 -3 -31 -10 Z" fill={robe} />
-      ) : (
-        <>
-          <path d="M-25 -38 H-5 V-5 H-25 Z M5 -38 H25 V-5 H5 Z" fill={pants} />
-          <path d="M-26 -56 H26 L29 -36 Q0 -31 -29 -36 Z" fill={pants} />
-          <path d="M-26 -60 H26 V-52 Q0 -46 -26 -52 Z" fill={robe} />
-        </>
-      )}
-      {long && <path d="M-22 -40 Q0 -34 22 -40" stroke="#000" strokeOpacity="0.14" strokeWidth="3" fill="none" strokeLinecap="round" />}
-      <path d="M-24 -3 h18 M6 -3 h18" stroke="#5b3a1e" strokeWidth="7" strokeLinecap="round" />
-    </g>
-  )
-}
-
-/** Un Coran ouvert sur les genoux, vu par-dessus : des traits, et un cadre doré. */
-const SurLesGenoux = () => (
-  <g transform="translate(0 -45)">
-    <path d="M0 17 Q-20 10 -41 14 V-16 Q-20 -20 0 -13 Q20 -20 41 -16 V14 Q20 10 0 17 Z" fill={VERT} />
-    <path d="M0 13 Q-19 7 -38 10 V-15 Q-19 -18 0 -12 Z M0 13 Q19 7 38 10 V-15 Q19 -18 0 -12 Z" fill="#fffdf4" />
-    <path d="M-4 8 Q-19 3 -34 6 V-11 Q-19 -14 -4 -9 Z M4 8 Q19 3 34 6 V-11 Q19 -14 4 -9 Z" fill="none" stroke={OR} strokeWidth="1.8" />
-    <path d="M30 -7 Q19 -9 8 -5 M30 -2 Q19 -4 8 0 M-8 -5 Q-19 -9 -30 -7 M-8 0 Q-19 -4 -30 -2" stroke="#4a3a2a" strokeWidth="1.7" fill="none" strokeLinecap="round" strokeDasharray="6 2.5 4 2.5" />
-    <circle cx="-41" cy="8" r="6" fill="#f2c29b" />
-    <circle cx="41" cy="8" r="6" fill="#f2c29b" />
-  </g>
-)
-
-const The = ({ x = 0, y = 0, cuillere = false }: { x?: number; y?: number; cuillere?: boolean }) => (
-  <g transform={`translate(${x} ${y})`}>
-    <path d="M-7 -10 H7 L5 8 H-5 Z" fill="#d5f0fa" opacity="0.9" />
-    <path d="M-6.4 -5 H6.4 L5 7 H-5 Z" fill="#b5651d" />
-    {cuillere && <path d="M2 -2 L9 -20" stroke="#a9b0b8" strokeWidth="2.6" strokeLinecap="round" />}
-  </g>
-)
-
-/** Le chat des voisins, sur le coussin de Laylâ. */
-const ChatAuCoussin = ({ x, y, s = 1, yeux }: { x: number; y: number; s?: number; yeux?: 'ouverts' | 'fermes' }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <ellipse cx="0" cy="1" rx="54" ry="6" fill="#000" opacity="0.14" />
-    <path d="M-50 -4 Q-56 -22 -38 -24 H38 Q56 -22 50 -4 Q46 3 0 3 Q-46 3 -50 -4 Z" fill="#f59e42" />
-    <path d="M-44 -6 Q0 2 44 -6" stroke="#c9752a" strokeWidth="3" fill="none" strokeLinecap="round" />
-    <ChatRond x={0} y={-17} yeux={yeux} />
-  </g>
-)
-
-/* ---------- Le salon ---------- */
-
-/** L'enveloppe de Médine, un peu trop épaisse, collée partout. */
-const Epaisse = ({ x, y, s = 1, tilt = 0 }: { x: number; y: number; s?: number; tilt?: number }) => (
-  <g transform={`translate(${x} ${y}) rotate(${tilt}) scale(${s})`}>
-    <path d="M-34 -22 H34 Q38 -22 38 -18 V18 Q38 22 34 22 H-34 Q-38 22 -38 18 V-18 Q-38 -22 -34 -22 Z" fill="#e5c48c" stroke="#b98f4e" strokeWidth="2.4" />
-    <path d="M-36 -19 L0 5 L36 -19" stroke="#b98f4e" strokeWidth="2.4" fill="none" strokeLinejoin="round" />
-    <path d="M-10 4 q10 -6 20 0 q3 8 -4 9 q-3 5 -7 0 q-10 2 -9 -9 Z" fill="#fffaf0" opacity="0.92" />
-    <path d="M18 -17 h14 v15 h-14 z" fill="#2f9a5b" stroke="#fff" strokeWidth="2" />
-  </g>
-)
-
-/** Le mur, la fenêtre et sa lune, la lampe, l'étagère. `n` : quel soir. `lettre` : l'enveloppe attend encore là-haut. */
-const Salon = ({ n, lettre = true, children }: { n: number; lettre?: boolean; children: ReactNode }) => (
+const SalonIllustre = ({ n }: { n: number }) => (
   <>
-    <path d="M0 0 H800 V450 H0 Z" fill="#e9d3b0" />
-    {Array.from({ length: 11 }, (_, i) => (
-      <path key={i} d={`M${20 + i * 76} 0 V352`} stroke="#e1c89f" strokeWidth="12" />
-    ))}
-    <circle cx="244" cy="128" r="150" fill="#ffe7a8" opacity="0.32" />
-    <circle cx="244" cy="128" r="90" fill="#fff0c0" opacity="0.4" />
-    <path d="M34 28 H194 V214 H34 Z" fill="#fff" />
-    <path d="M46 40 H182 V202 H46 Z" fill={NUIT} />
-    <path d="M66 62 h.1 M92 98 h.1 M70 140 h.1 M160 142 h.1 M100 56 h.1" stroke="#fff3cf" strokeWidth="5" strokeLinecap="round" />
-    <Lune x={149} y={81} r={18} n={n} />
-    <path d="M46 176 H74 V158 L92 144 L110 158 V176 H136 V164 H164 V176 H182 V202 H46 Z" fill="#18254a" />
-    <path d="M86 162 h11 v11 h-11 z M146 178 h9 v9 h-9 z" fill="#ffd98a" />
-    <path d="M114 40 V202 M46 122 H182" stroke="#fff" strokeWidth="6" />
-    <path d="M22 210 H206 V223 H22 Z" fill="#c99a5c" />
-    {/* L'étagère, le gros dictionnaire, et ce qui est posé contre lui. */}
-    <path d="M598 76 H782 V87 H598 Z M598 146 H782 V157 H598 Z" fill="#a8672f" />
-    <path d="M606 87 v10 h8 v-10 z M766 87 v10 h8 v-10 z M606 157 v10 h8 v-10 z M766 157 v10 h8 v-10 z" fill="#8a5426" />
-    <path d="M714 14 H756 Q760 14 760 18 V76 H714 Z" fill="#7a4a2c" />
-    <path d="M714 14 H722 V76 H714 Z" fill="#5c351d" />
-    <path d="M722 26 H760 M722 64 H760" stroke="#d9a94e" strokeWidth="3.4" />
-    {lettre && <Epaisse x={672} y={56} s={0.86} tilt={-9} />}
-    {['#0ea5a4', '#ffd166', '#e2674a', '#7c5aa6', '#4caf72'].map((fill, i) => (
-      <path key={fill} d={`M${612 + i * 17} ${100 + ((i * 7) % 12)} h14 V146 h-14 z`} fill={fill} />
-    ))}
-    <path d="M734 146 v-20 h26 v20 z" fill="#d9693f" />
-    <path d="M747 126 q-14 -14 -10 -26 q10 5 11 18 q4 -17 13 -18 q2 14 -11 26 z" fill="#4fa85c" />
-    <path d="M0 352 H800 V450 H0 Z" fill="#c4935a" />
-    <path d="M0 352 H800 V360 H0 Z" fill="#a87542" />
-    <path d="M150 380 H700 L760 446 H86 Z" fill="#8f2f45" />
-    <path d="M168 388 H682 L726 438 H120 Z" fill="none" stroke="#ffd98a" strokeWidth="4" strokeDasharray="12 8" />
-    <path d="M244 148 V388" stroke="#7a5230" strokeWidth="9" />
-    <path d="M210 392 q34 -18 68 0 z" fill="#7a5230" />
-    <path d="M215 70 H273 L294 148 H194 Z" fill="#ffd166" />
-    <path d="M215 70 H273 L276 82 H212 Z M196 138 H292 L294 148 H194 Z" fill="#e2674a" />
-    {children}
+    <image href={illustration('couverture-' + (n === 0 ? 'veillee' : 'soir' + n))} width="800" height="450" preserveAspectRatio="xMidYMid slice" />
+    {n > 0 && <Lune x={113} y={67} r={16} n={n} />}
   </>
 )
 
-/** Jaddî dans son fauteuil, au milieu de (392, 0). `donne` : il tend son Coran, à deux mains ; sinon il écoute, les yeux fermés, une main sur l'étui de ses lunettes. */
-const Jaddi = ({ donne = false }: { donne?: boolean }) => (
-  <g transform="translate(-37 0)">
-    <path d="M330 206 Q330 132 402 132 H456 Q528 132 528 206 V366 H330 Z" fill="#2f7f86" />
-    <path d="M350 214 Q350 152 408 152 H450 Q508 152 508 214 V330 H350 Z" fill="#3b959c" />
-    <path d="M330 262 Q304 262 304 288 V392 H348 V288 Q348 262 330 262 Z M528 262 Q554 262 554 288 V392 H510 V288 Q510 262 528 262 Z" fill="#256a70" />
-    <path d="M312 290 Q312 274 328 272 M546 290 Q546 274 530 272" stroke="#5fb3b9" strokeWidth="5" fill="none" strokeLinecap="round" />
-    {/* Ses lunettes, dans leur étui. */}
-    <path d="M517 251 h30 q6 0 6 6 t-6 6 h-30 q-6 0 -6 -6 t6 -6 Z" fill="#7a4a2c" stroke="#5c351d" strokeWidth="1.6" />
-    <Personnage look={JADDI} x={429} y={424} s={1.52} left={donne ? 'offre' : 'tendu'} right={donne ? 'travers' : 'tendu'} face={donne ? 'sourire' : 'calme'} still />
-    <path d="M388 300 Q429 288 470 300 L484 352 H374 Z" fill="#8caa76" />
-    <path d="M376 340 H482 L478 408 H434 L429 366 L424 408 H380 Z" fill="#7f9c6a" />
-    <path d="M388 410 h32 M438 410 h32" stroke="#5b3a1e" strokeWidth="12" strokeLinecap="round" />
-  </g>
-)
-
-/** Yûsuf, le dos contre le fauteuil : c'est lui qui lit. */
-const Lecteur = ({ face = 'sourire' }: { face?: Face }) => <AuSol look={FIGURES.yusuf} x={352} y={438} s={1.22} face={face} devant={<SurLesGenoux />} />
-
-/** Le Coran fermé, qui passe d'une main à l'autre. */
-const Donne = ({ x, y }: { x: number; y: number }) => (
-  <g transform={`translate(${x} ${y}) rotate(-6)`}>
-    <path d="M-26 -20 H28 V22 H-26 Z" fill="#fff3d6" />
-    <path d="M-30 -24 H24 Q28 -24 28 -20 V14 Q28 18 24 18 H-30 Z" fill={VERT} />
-    <path d="M-24 -18 H16 V12 H-24 Z" fill="none" stroke={OR} strokeWidth="2.4" />
-    <circle cx="-4" cy="-3" r="5" fill={OR} />
-  </g>
-)
-
-/** Mercredi, avant de commencer : le livre change de mains, et l'enveloppe monte tout en haut. */
-const Veillee = () => (
-  <Salon n={1} lettre={false}>
-    <path d="M36 314 H142 V327 H36 Z" fill="#a8672f" />
-    <path d="M48 327 L42 412 M130 327 L136 412" stroke="#8a5426" strokeWidth="9" strokeLinecap="round" />
-    <path d="M56 314 V268 Q88 256 120 268 V314 Z" fill="#cdb98f" />
-    <path d="M68 270 Q70 234 88 234 Q106 234 108 270" stroke="#b39c6c" strokeWidth="6" fill="none" />
-    <path d="M88 276 L96 288 L88 300 L80 288 Z" fill={VERT} />
-    <Jaddi donne />
-    <Personnage look={FIGURES.yusuf} x={196} y={432} s={1.36} right="tendu" left="bas" face="rire" still />
-    <Donne x={306} y={282} />
-    <circle cx="283" cy="296" r="8.5" fill={FIGURES.yusuf.skin} />
-    <g transform="translate(650 432)">
-      <SIEGES.tabouret />
-    </g>
-    <Personnage look={FIGURES.layla} x={650} y={386} s={1.26} right="leve" left="bas" still hold={<Epaisse x={4} y={-20} s={0.62} tilt={-6} />} />
-    <ChatRond x={520} y={436} s={0.98} yeux="ouverts" />
-  </Salon>
-)
-
-/** Laylâ passait seulement prendre un crayon. */
-const Soir1 = () => (
-  <Salon n={1}>
-    <Jaddi />
-    <Lecteur />
-    <AuSol look={FIGURES.layla} x={596} y={430} s={1.14} />
-    <g transform="translate(486 440) rotate(8)">
-      <path d="M-24 -4 H16 V4 H-24 Z" fill="#f59e42" />
-      <path d="M16 -4 L27 0 L16 4 Z" fill="#fbe3c0" />
-      <path d="M-24 -4 h-6 v8 h6 z" fill="#e8737a" />
-    </g>
-  </Salon>
-)
-
-/** Le chat a pris le coussin ; il reste le tabouret de la cuisine. */
-const Soir2 = () => (
-  <Salon n={2}>
-    <Jaddi />
-    <Lecteur />
-    <Assis look={FIGURES.layla} x={626} y={424} s={1.14} siege="tabouret" />
-    <ChatAuCoussin x={512} y={442} />
-  </Salon>
-)
-
-/** Papa et Maman, avec le thé. */
-const AvecLeThe = ({ papa = true }: { papa?: boolean }) => (
-  <>
-    {papa && <Assis look={PAPA} x={646} y={404} s={1.12} siege="chaise" right="bas" left="bas" hold={<The y={-6} cuillere />} />}
-    <Assis look={MAMAN} x={744} y={404} s={1.08} siege="chaise" holdLeft={<The y={-6} />} />
-  </>
-)
-const Soir3 = () => (
-  <Salon n={3}>
-    <Jaddi />
-    <AvecLeThe />
-    <Lecteur />
-    <Assis look={FIGURES.layla} x={556} y={438} s={1.06} siege="tabouret" />
-    <ChatAuCoussin x={466} y={444} s={0.86} />
-  </Salon>
-)
-
-/** La voisine ne reste pas : elle vient pour son chat. */
-const Soir4 = () => (
-  <Salon n={4}>
-    <Jaddi />
-    <AvecLeThe />
-    <Assis look={VOISINE} x={120} y={424} s={1.12} siege="balcon" />
-    <Lecteur />
-    <Assis look={FIGURES.layla} x={556} y={438} s={1.06} siege="tabouret" />
-    <ChatAuCoussin x={466} y={444} s={0.86} />
-  </Salon>
-)
-
-/** L'écran du téléphone : trois têtes serrées, et une manche. */
-const Telephone = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => (
-  <g transform={`translate(${x} ${y}) rotate(-4) scale(${s})`}>
-    <rect x="-58" y="-36" width="116" height="72" rx="9" fill="#2f3646" />
-    <svg x="-51" y="-30" width="102" height="60" viewBox="-51 -30 102 60">
-      <path d="M-51 -30 H51 V30 H-51 Z" fill="#fbd6a0" />
-      <path d="M-51 14 H51 V30 H-51 Z" fill="#e8b878" />
-      <Personnage look={FIGURES.yunus} x={-8} y={76} s={0.54} still />
-      <Personnage look={FIGURES.karim} x={-31} y={80} s={0.54} still />
-      <Personnage look={GHALIB} x={15} y={82} s={0.54} still />
-      {/* Une manche, et la main de Bilâl posée au bord de l'écran. */}
-      <path d="M54 26 Q44 18 41 8" stroke="#d8c49c" strokeWidth="17" fill="none" strokeLinecap="round" />
-      <path d="M54 26 Q44 18 41 8" stroke={FIGURES.bilal.robe} strokeWidth="14" fill="none" strokeLinecap="round" />
-      <path d="M40 2 V-7 M36 3 L33 -5 M44 2 L46 -6" stroke={FIGURES.bilal.skin} strokeWidth="4" strokeLinecap="round" />
-      <circle cx="40" cy="3" r="5.4" fill={FIGURES.bilal.skin} />
-    </svg>
-  </g>
-)
-const Theiere = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <path d="M22 -30 Q44 -34 40 -14 Q38 -4 24 -6" stroke="#b9791f" strokeWidth="6" fill="none" strokeLinecap="round" />
-    <path d="M-24 -20 Q-36 -26 -40 -44 L-32 -46 Q-28 -34 -18 -32 Z" fill="#d9a03c" />
-    <path d="M-24 0 Q-34 -34 0 -40 Q34 -34 24 0 Z" fill="#e8b64c" />
-    <path d="M-15 -38 Q0 -48 15 -38 Z" fill="#d9a03c" />
-    <circle cx="0" cy="-47" r="4.5" fill="#b9791f" />
-    <path d="M-20 -14 Q0 -8 20 -14" stroke="#b9791f" strokeWidth="3" fill="none" />
-  </g>
-)
-
-/** Il ne reste plus une chaise, et la lune est toute ronde. */
-const Soir5 = () => (
-  <Salon n={5}>
-    <Jaddi />
-    <Assis look={VOISINE} x={74} y={420} s={1.08} siege="balcon" />
-    <Assis look={VOISIN} x={176} y={416} s={1.08} siege="chaise" />
-    <AvecLeThe papa={false} />
-    <Assis look={PAPA} x={652} y={424} s={1.1} siege="caisse" />
-    <Lecteur />
-    <Assis look={FIGURES.layla} x={560} y={410} s={1.02} siege="tabouret" />
-    <ChatAuCoussin x={228} y={446} s={0.76} yeux="ouverts" />
-    <path d="M430 416 H556 L566 430 H420 Z" fill="#c98d52" />
-    <path d="M420 430 H566 V438 H420 Z" fill="#a8672f" />
-    <path d="M434 438 V450 M552 438 V450" stroke="#8a5426" strokeWidth="8" />
-    <Theiere x={532} y={424} s={0.82} />
-    <Telephone x={474} y={392} s={0.92} />
-  </Salon>
-)
+const Veillee = () => <SalonIllustre n={0} />
+const Soir1 = () => <SalonIllustre n={1} />
+const Soir2 = () => <SalonIllustre n={2} />
+const Soir3 = () => <SalonIllustre n={3} />
+const Soir4 = () => <SalonIllustre n={4} />
+const Soir5 = () => <SalonIllustre n={5} />
 
 export const COUVERTURES_16 = { veillee: Veillee, soir1: Soir1, soir2: Soir2, soir3: Soir3, soir4: Soir4, soir5: Soir5 } satisfies Record<string, () => ReactNode>
 

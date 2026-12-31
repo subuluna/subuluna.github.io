@@ -1,13 +1,12 @@
+import { illustration } from '../Illustration'
 /**
  * Les grands dessins de la porte 10 : ce que rappellent les trois ponts, le retour dessiné par Karîm, les coussins de la couverture, la feuille blanche.
  * Les mots sont des coussins, donc des pierres ; l'alif est la règle en bois de Yûsuf, debout ou couchée. Une lettre qui se tait est bleue, comme dans la page.
  * Le coin en haut à gauche des six dessins reste sans rien d'important : la page y pose son haut-parleur.
  */
 import type { ReactNode } from 'react'
-import { Chat, Pose } from '../livre/objets'
-import { FIGURES, Personnage } from '../livre/personnages'
 import { ChatRond, TeteChat } from './images-10'
-import { Chambre, Eclat, Trait } from './pieces'
+import { Eclat, Trait } from './pieces'
 import { AneCrayon, Crayon, PAPIER, TONS } from './tableaux-04'
 import { Adulte, Goutte } from './tableaux-05'
 import { Dodo, Lampe, Nuit } from './tableaux-06'
@@ -96,8 +95,8 @@ const RegleCouchee = () => (
 /** Couché en boule, sans sa queue : elle se dessine à part. (0, 0) est sous son ventre. */
 const ChatSansQueue = ({ x, y }: { x: number; y: number }) => (
   <g transform={`translate(${x} ${y}) scale(-1 1)`}>
-    <path d="M-34 0 Q-38 -36 0 -38 Q38 -38 39 -12 Q39 0 28 0 Z" fill="#f0a04b" />
-    <path d="M2 -37 q4 8 1 15 M14 -36 q5 9 2 15 M25 -31 q5 8 2 13" stroke="#c9752a" strokeWidth="3.4" fill="none" strokeLinecap="round" />
+    <path d="M-34 0 Q-38 -36 0 -38 Q38 -38 39 -12 Q39 0 28 0 Z" fill="#805336" />
+    <path d="M2 -37 q4 8 1 15 M14 -36 q5 9 2 15 M25 -31 q5 8 2 13" stroke="#37241b" strokeWidth="3.4" fill="none" strokeLinecap="round" />
   </g>
 )
 
@@ -108,8 +107,8 @@ const ChatLong = () => (
     <Eau y={92} bas={119} />
     <Coussin x={252} y={86} s={0.92} {...JAUNE} />
     <Coussin x={48} y={86} s={0.92} {...MAUVE} />
-    <path d="M222 66 Q188 74 160 62 T96 64" stroke="#e08a35" strokeWidth="11" fill="none" strokeLinecap="round" />
-    <path d="M116 63 l4 -6 M140 60 l3 7 M164 63 l5 -7 M190 70 l3 6" stroke="#c9752a" strokeWidth="4" strokeLinecap="round" />
+    <path d="M222 66 Q188 74 160 62 T96 64" stroke="#291b15" strokeWidth="11" fill="none" strokeLinecap="round" />
+    <path d="M116 63 l4 -6 M140 60 l3 7 M164 63 l5 -7 M190 70 l3 6" stroke="#37241b" strokeWidth="4" strokeLinecap="round" />
     <ChatSansQueue x={252} y={74} />
     <TeteChat x={272} y={72} s={0.66} yeux="fermes" />
     {['f', 'î', 'î', 'î'].map((lettre, i) => (
@@ -438,25 +437,15 @@ const MOTS = [
 /** Yûsuf saute d'un mot au suivant ; Laylâ marche sur des ponts qu'elle est la seule à voir. */
 export const Coussins = () => (
   <>
-    <Chambre />
-    <path d="M0 296 H800 V450 H0 Z" fill="#d9a96a" />
-    <path d="M0 290 H800 V302 H0 Z" fill="#f7ead0" />
-    <path d="M66 318 H734 L798 442 H2 Z" fill="#3b8fc6" />
-    <path d="M78 326 H722 L782 434 H18 Z" fill="#5fb2de" />
-    <path d={Array.from({ length: 11 }, (_, i) => `M${92 + i * 62} ${i % 2 ? 340 : 424} q9 -9 18 0 t18 0`).join(' ')} stroke="#d3edf9" strokeWidth="4" fill="none" strokeLinecap="round" />
-    <Pose x={92} y={240} s={0.78}>
-      <Chat />
-    </Pose>
+    <image href={illustration('couverture-coussins')} width="800" height="450" />
     {MOTS.map(([mot, tons], i) => (
       <Coussin key={mot} x={696 - i * 148} y={384 + (i % 2) * 8} s={1.06} {...tons}>
         {mot}
       </Coussin>
     ))}
     <path d="M690 346 Q622 268 556 346" stroke="#f97316" strokeWidth="6" strokeDasharray="12 10" fill="none" strokeLinecap="round" />
-    <Personnage look={FIGURES.yusuf} x={474} y={318} s={1.18} left="leve" right="leve" face="rire" />
     <path d="M452 330 v14 M474 334 v16 M496 330 v14" stroke="#f97316" strokeWidth="5" strokeLinecap="round" />
     {/* Les ponts de Laylâ. */}
     <path d="M106 362 Q178 316 250 368" stroke="#fff" strokeWidth="8" strokeDasharray="13 11" fill="none" strokeLinecap="round" />
-    <Personnage look={FIGURES.layla} x={180} y={338} s={1.14} right="tendu" face="sourire" />
   </>
 )

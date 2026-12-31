@@ -1,7 +1,6 @@
 import { AlertCircle, AudioLines, LoaderCircle, RotateCcw, Square, VolumeX, X } from 'lucide-react'
 import { retry, setEnabled, stop } from '../audio/soundEngine'
 import { useSoundState } from '../audio/useAudio'
-import { voiceOf } from '../data/audioManifest'
 
 const action = 'inline-flex min-h-9 items-center gap-1.5 rounded-full px-3 font-display font-semibold'
 const origin = 'rounded-full bg-sun/15 px-2.5 py-0.5 text-xs text-sun'
@@ -12,7 +11,6 @@ const origin = 'rounded-full bg-sun/15 px-2.5 py-0.5 text-xs text-sun'
  */
 export function AudioStatus() {
   const { id, status, source, track, message, series, turn } = useSoundState()
-  const voice = source === 'file' && track ? voiceOf(track) : undefined
   // La scène a ses sous-titres ; une case de quiz et une réplique du livre montrent ce qu'elles disent : on ne signale ici
   // que leurs erreurs, et pour ces deux dernières le son coupé ou la voix de secours.
   const place = id?.match(/^(scene|chapitre|quiz|livre):/)?.[1]
@@ -37,11 +35,6 @@ export function AudioStatus() {
           {source === 'speech' && (
             <span className={origin} title="L’enregistrement de ce son n’existe pas encore : c’est la voix du navigateur qui lit.">
               Voix de secours
-            </span>
-          )}
-          {voice?.kind === 'synthèse' && (
-            <span className={origin} title={voice.name}>
-              Voix de synthèse
             </span>
           )}
           {series && (

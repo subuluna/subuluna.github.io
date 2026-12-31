@@ -15,7 +15,7 @@ import { Signe } from '../livre/Signe'
 import { Texte } from '../livre/Texte'
 import { primaryButton } from '../ui'
 import { Lignes, PageDuLivre, reciter, Rond, Sens } from './Mushaf'
-import { Pupitre } from './tableaux'
+import { PageDuCoran } from './tableaux'
 
 /** Les versets déjà lus : on ne les referme pas en tournant la page. */
 const lus = new Set<string>()
@@ -32,7 +32,7 @@ export function Sourate({ surah }: { surah: DoorSurah }) {
     <div className="mushaf grid lg:grid-cols-2">
       <section aria-labelledby="sourate-titre" className="min-w-0 p-5 sm:p-8 lg:pr-12">
         <svg viewBox="0 0 800 450" aria-hidden className="block h-auto w-full rounded-2xl ring-2 ring-line">
-          <Pupitre />
+          <PageDuCoran />
         </svg>
         <p className="kicker mt-6">{kicker}</p>
         <h2 id="sourate-titre" className="livre-titre">

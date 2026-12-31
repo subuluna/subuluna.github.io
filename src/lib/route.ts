@@ -16,6 +16,8 @@ export type Route =
   | { page: 'chapter'; course: string; chapter: number; section?: Section }
   | { page: 'unknown'; hash: string }
 
+/** Le titre de l'accueil, le même que dans `index.html`. */
+export const HOME_TITLE = 'Apprendre à lire l’arabe gratuitement | Subuluna'
 export const legalHref = '#/mentions-legales'
 export const courseHref = (course: string): string => `#/cours/${course}/`
 export const chapterHref = (course: string, chapter: number, section?: Section): string => `#/cours/${course}/${chapter}${section ? `/${section}` : ''}`

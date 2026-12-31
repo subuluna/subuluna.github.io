@@ -1,3 +1,4 @@
+import { illustration } from '../Illustration'
 /**
  * Les dessins de la porte 14. Les quatre feuilles sont de la même main que celles de la porte 13, sur un papier resté des années plié dans un dictionnaire.
  * Les bandes de la dernière page sont du petit frère : du crayon de couleur, un trait qui appuie, et des mains qui n'ont jamais cinq doigts.
@@ -5,8 +6,6 @@
  */
 import type { ReactNode } from 'react'
 import { FIGURES, Personnage } from '../livre/personnages'
-import { Cloud } from '../scenes/parts'
-import { TeteChat } from './images-10'
 import { Astre, Balle, Cartable, Croissant, Ecole, Fenetre, Forme, Lampe, LAVIS, Ligne, Membre, Minaret, Ouvert, PAPIER, PARLE, Perso, RIT, Tache, Tete, TRAIT, type Lavis } from './tableaux-13'
 
 /* ---------- Le papier, et ce qui revient d'une feuille à l'autre ---------- */
@@ -591,7 +590,7 @@ const Bonhomme = ({ x, y, s = 1, a = 0, c, mains = [[-28, -78], [28, -78]], jamb
     <Cire d={mains.map(([mx, my], i) => doigts(mx, my, n[i]!)).join(' ')} c={c} w={3.4} />
     <Cire d="M2 -110 q18 1 17 19 q-1 18 -19 18 q-19 0 -18 -19 q1 -18 21 -18" c={c} />
     <Cire d={dort ? 'M-10 -93 q4 4 7 0 M4 -93 q4 4 7 0 M-4 -83 q4 3 8 0' : 'M-7 -95 h0.1 M8 -95 h0.1 M-9 -87 Q0 -75 10 -88'} w={3.4} />
-    {natte && <Cire d="M17 -98 q12 6 7 14 q9 5 4 14 q8 5 3 13 M22 -56 h12" c={c} w={5} />}
+    {natte && <Cire d="M-18 -89 Q-24 -117 1 -117 Q24 -116 20 -90 L28 -66 Q0 -56 -28 -66 Z" c={c} w={5} />}
   </g>
 )
 const SoleilCire = ({ x, y }: { x: number; y: number }) => <Cire d={`M${x} ${y - 20} q20 0 20 20 q0 20 -20 20 q-20 0 -20 -20 q0 -20 21 -20 ${Array.from({ length: 9 }, (_, i) => (i * 40 * Math.PI) / 180).map((a) => `M${(x + Math.cos(a) * 29).toFixed(1)} ${(y + Math.sin(a) * 29).toFixed(1)} L${(x + Math.cos(a) * 41).toFixed(1)} ${(y + Math.sin(a) * 41).toFixed(1)}`).join(' ')}`} c={CIRE.orange} />
@@ -897,48 +896,6 @@ export const Reliure = () => (
 /** Sur l'étagère, dans la poussière : il bâille, un coin de papier dépasse, et quelqu'un boude à la fenêtre (800 × 450). */
 export const VieuxDictionnaire = () => (
   <>
-    <path d="M0 0 H800 V450 H0 Z" fill="#f3e6cf" />
-    {Array.from({ length: 11 }, (_, i) => (
-      <path key={i} d={`M${20 + i * 76} 0 V450`} stroke="#ead7b6" strokeWidth="12" />
-    ))}
-    <path d="M288 -10 H512 V176 H288 Z" fill="#fff" />
-    <path d="M300 -10 H500 V166 H300 Z" fill="#c4e6f5" />
-    <Cloud x={346} y={38} s={0.62} />
-    <path d="M300 132 Q350 104 420 122 T500 116 V166 H300 Z" fill="#8cc874" />
-    <path d="M438 118 L464 92 L492 118 V166 H442 V122 Z" fill="#fdf6e8" />
-    <path d="M430 122 L464 88 L500 122 L494 128 L464 99 L436 128 Z" fill="#c9573f" />
-    <path d="M274 172 H526 V188 H274 Z" fill="#d9b27c" />
-    {/* De dos, la tête tournée : il a tout vu. */}
-    <g transform="translate(386 174)">
-      <path d="M22 -8 Q52 -4 50 20 Q48 42 62 40" stroke="#e08a35" strokeWidth="9" fill="none" strokeLinecap="round" />
-      <path d="M-30 0 Q-36 -48 0 -56 Q36 -48 30 0 Z" fill="#f0a04b" />
-      <path d="M0 -40 V-26 M-14 -34 Q-16 -24 -12 -16 M14 -34 Q16 -24 12 -16 M0 -18 V-6" stroke="#c9752a" strokeWidth="4" fill="none" strokeLinecap="round" />
-      <TeteChat x={0} y={-38} s={1.06} tilt={-5} />
-      <path d="M-18 -66 Q-11 -71 -4 -66 V-60.6 H-18 Z M4 -67 Q11 -72 18 -67.4 V-62 H4 Z" fill="#f0a04b" />
-      <path d="M-17 -60.6 H-4.6 M4.6 -61.6 H17" stroke="#7a4a1e" strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-    <Personnage look={FIGURES.yusuf} x={136} y={506} s={2.02} right="tendu" face="surpris" still />
-    <Personnage look={FIGURES.layla} x={664} y={506} s={1.94} right="leve" face="sourire" still hold={<path d="M-3 -20 L3 -20 L3 10 L0 18 L-3 10 Z" fill="#f59e42" stroke="#b5722a" strokeWidth="1.4" />} />
-    <path d="M0 306 H800 V350 H0 Z" fill="#dda66c" />
-    <path d="M0 350 H800 V376 H0 Z" fill="#b0733b" />
-    <path d="M0 376 H800 V450 H0 Z" fill="#c9a97a" opacity="0.45" />
-    <path d="M70 376 H104 L88 450 H70 Z M730 376 H696 L712 450 H730 Z" fill="#8a5426" />
-    {/* La poussière, et la forme de celui qui dormait là. */}
-    <path d="M150 330 Q170 312 400 310 Q640 311 662 330 Q640 347 400 348 Q168 347 150 330 Z" fill="#cbbfa6" opacity="0.85" />
-    <path d="M536 329 Q540 316 584 316 Q628 317 630 330 Q628 342 590 343 Q572 343 562 339 Q542 342 536 329 Z" fill="#dda66c" />
-    <path d="M160 338 h.1 M182 330 h.1 M206 338 h.1" stroke="#dda66c" strokeWidth="9" strokeLinecap="round" />
-    <ellipse cx="408" cy="334" rx="140" ry="10" fill="#000" opacity="0.16" />
-    {/* Le dos est à droite ; la gueule s'ouvre à gauche. */}
-    <path d="M286 322 H520 Q536 322 536 306 V238 Q536 226 524 224 L286 184 Z" fill="#5c351d" />
-    <path d="M290 318 H516 V236 L280 196 Q292 256 290 318 Z" fill="#fff3d6" />
-    <path d="M516 306 L292 310 M516 296 L293 294 M516 286 L293 276 M516 276 L292 258 M516 266 L290 240 M516 256 L287 222 M516 246 L283 208" stroke="#dcc594" strokeWidth="2.4" fill="none" />
-    <path d="M518 262 L300 236 L292 262 L302 282 L518 272 Z" fill="#6b4a33" opacity="0.32" />
-    {/* Le coin de papier. */}
-    <path d="M340 262 L256 238 L244 270 L268 286 L340 272 Z" fill="#e5bd80" stroke="#b98f4e" strokeWidth="2.4" strokeLinejoin="round" />
-    <path d="M256 238 L268 286 M262 252 L332 266" stroke="#c99f5e" strokeWidth="2" fill="none" />
-    <path d="M276 184 L526 222 Q540 226 538 236 L276 197 Z" fill="#7a4a2c" />
-    <path d="M278 188 L524 226" stroke="#d9a94e" strokeWidth="2.6" />
-    <path d="M280 318 H522 Q538 318 538 306 V312 Q538 328 522 328 H280 Z" fill="#7a4a2c" />
-    <path d="M520 240 H537 M520 250 H537 M520 292 H537 M520 302 H537" stroke="#d9a94e" strokeWidth="3" />
+    <image href={illustration('couverture-dictionnaire')} width="800" height="450" />
   </>
 )

@@ -9,7 +9,6 @@ import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, 
 import { tmpdir } from 'node:os'
 import { basename, dirname, extname, join, relative } from 'node:path'
 import { CONTROL, fileOf, HOUSE, ROOT } from './audio-book.mjs'
-import { inTurn } from './azure.mjs'
 import { doubtOf, envelope, flawOf, HUMAN_DIP_LIMIT, isCut, isSilent, measure, readWav, toWav } from './waveform.mjs'
 
 const TRIALS = join(ROOT, 'essai')
@@ -39,10 +38,16 @@ const everyItem = (book) =>
 /** Ceux qu'on compare d'office : les cinq alifs longs et la Porte 1. */
 export const itemsOf = (book) => everyItem(book).filter(({ group }) => group !== 'autres')
 
-/** Ce qu'une voix de synthèse dit pour la comparaison : ces sons, et la courte de chaque alif long, pour le rapport des durées. */
+/** Passe chaque élément à `make`, quatre à la fois. */
+async function inTurn(items, make) {
+  const pending = [...items]
+  await Promise.all(Array.from({ length: 4 }, async () => { while (pending.length) await make(pending.shift()) }))
+}
+
+/** Ce qu'une voix d'essai dit pour la comparaison : ces sons, et la courte de chaque alif long, pour le rapport des durées. */
 export const spokenPaths = (book) => [...new Set([...itemsOf(book).map(({ path }) => path), ...CONTROL.map(shortOf)])]
 
-/** Essai d'une voix de synthèse : `essai/voyelles-longues/ba-aa.Zariyah.mp3`, `essai/porte-1/baabun.mac.wav`. */
+/** Essai d'une voix : `essai/voyelles-longues/ba-aa.Zariyah.mp3`, `essai/porte-1/baabun.mac.wav`. */
 export function trialFile(book, path, suffix) {
   const folder = join(TRIALS, groupOf(book, path) === 'porte-1' ? 'porte-1' : 'voyelles-longues')
   mkdirSync(folder, { recursive: true })
@@ -260,7 +265,7 @@ const list = (folder) =>
     : []
 
 /**
- * Tout ce qui s'écoute aujourd'hui. `sounds` : par son, l'essai Azure s'il existe, le fichier du site (CC0 par exemple), la voix
+ * Tout ce qui s'écoute aujourd'hui. `sounds` : par son, l'essai s'il existe, le fichier du site (CC0 par exemple), la voix
  * du Mac, puis les prises. `unknown` : fichiers qu'on n'a pas su rattacher ou lire, et pourquoi.
  */
 export async function scan(book) {
@@ -285,7 +290,7 @@ export async function scan(book) {
     const site = existsSync(fileOf(item.path)) ? [fileOf(item.path)] : []
     const backup = cloud.length ? [] : voices
     return [
-      ...cloud.map((file) => ({ file, kind: 'azure', voice: `Azure, ${voiceOf(file, item)}` })),
+      ...cloud.map((file) => ({ file, kind: 'essai', voice: `Essai, ${voiceOf(file, item)}` })),
       ...site.map((file) => ({ file, kind: 'site', voice: `Site, ${book.voices[book.tracks[item.path].voice]?.name ?? 'voix à déclarer'}` })),
       ...backup.map((file) => ({ file, kind: 'mac', voice: 'Voix du Mac, secours' })),
       // Un sous-dossier porte le nom de la voix : `essai/humain/Samira/ba-aa.wav`.
@@ -293,7 +298,7 @@ export async function scan(book) {
     ]
   }
   const sources = items.map(sourcesOf)
-  await inTurn(sources.flat(), 'S0', ({ file }) => load(file))
+  await inTurn(sources.flat(), ({ file }) => load(file))
   const found = []
   for (const [i, item] of items.entries()) {
     const sounds = []
@@ -303,12 +308,12 @@ export async function scan(book) {
         unknown.push({ file: relative(kind === 'humain' ? TAKES : ROOT, file), why: sound.problem })
         continue
       }
-      // Azure doit tenir la longue plus longtemps que la courte de la même voix.
-      const short = item.long && kind === 'azure' && trials.find((other) => basename(other) === `${nameOf(shortOf(item.path))}.${voiceOf(file, item)}.wav`)
+      // Un essai doit tenir la longue plus longtemps que la courte de la même voix.
+      const short = item.long && kind === 'essai' && trials.find((other) => basename(other) === `${nameOf(shortOf(item.path))}.${voiceOf(file, item)}.wav`)
       const reference = short ? await load(short) : undefined
       // La voix du Mac dépanne : on ne la règle plus, donc on ne la juge pas.
-      const synthetic = kind === 'azure' || (kind === 'site' && book.voices[book.tracks[item.path].voice]?.kind === 'synthèse')
-      const doubt = item.long && kind !== 'mac' ? (flawOf(sound, reference?.problem ? undefined : reference, synthetic ? undefined : HUMAN_DIP_LIMIT) ?? doubtOf(sound)) : null
+      const steady = kind === 'essai' || (kind === 'site' && book.voices[book.tracks[item.path].voice]?.kind === 'cours')
+      const doubt = item.long && kind !== 'mac' ? (flawOf(sound, reference?.problem ? undefined : reference, steady ? undefined : HUMAN_DIP_LIMIT) ?? doubtOf(sound)) : null
       const id = relative(ROOT, file)
       heard.set(id, [file, load])
       sounds.push({ ...sound, id, kind, voice, doubt })
@@ -457,7 +462,7 @@ export async function scanChapter(book, wanted) {
     }),
   ]
   const sources = items.map(sourcesOf)
-  await inTurn(sources.flat(), 'S0', ({ file }) => loadPhrase(file))
+  await inTurn(sources.flat(), ({ file }) => loadPhrase(file))
   const unknown = []
   const found = []
   for (const [i, item] of items.entries()) {

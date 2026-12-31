@@ -9,6 +9,7 @@ import { letterOf, nameTrack, type DoorPhrase, type DoorStory, type LetterPage, 
 import { LONERS } from '../../lib/encre'
 import { useProgress } from '../../lib/progress'
 import { Arabic } from '../Arabic'
+import { illustration } from '../Illustration'
 import { Bouche, Carnet } from '../livre/Carnet'
 import { useLivret } from '../livre/contexte'
 import { Exercice } from '../livre/Exercice'
@@ -19,18 +20,23 @@ import { Mots } from './CarteMot'
 import { Dos } from './Encre'
 import { MEMOS } from './tableaux'
 
-/** Le dessin qui aide à se souvenir : on le touche, il dit le nom de la lettre, ou le premier pont de la page. */
+/** Le dessin qui aide à se souvenir (l'illustration `memo-<nom>` passe avant lui) : on le touche, il dit le nom de la lettre, ou le premier pont de la page. */
 export function Repere({ memo: { image, text }, sound, label, arabe = false }: { memo: LetterPage['memo']; sound: AudioTrack; label: string; /** Dans une porte sans lettres françaises, son nom s'écrit en arabe. */ arabe?: boolean }) {
   const Dessin = MEMOS[image]
+  const photo = illustration(`memo-${image}`)
   const { status, toggle } = useAudio(sound)
   const active = status === 'playing' || status === 'loading'
   return (
     <button type="button" onClick={toggle} aria-label={label} className={`mt-6 block w-full overflow-hidden rounded-3xl border-2 bg-(--vignette) text-left transition-colors ${active ? 'border-mango' : 'border-line hover:border-teal'}`}>
       {/* Un repère dont le fond porte `data-plein` va jusqu'aux bords de la carte. */}
       <span className="block overflow-hidden">
-        <svg viewBox="0 0 320 240" aria-hidden className="mx-auto block w-full max-w-sm has-data-plein:overflow-visible">
-          <Dessin />
-        </svg>
+        {photo ? (
+          <img src={photo} alt="" className="block w-full" />
+        ) : (
+          <svg viewBox="0 0 320 240" aria-hidden className="mx-auto block w-full max-w-sm has-data-plein:overflow-visible">
+            <Dessin />
+          </svg>
+        )}
       </span>
       <span className="flex items-center gap-4 bg-card px-5 py-4">
         <span className={`grid size-11 shrink-0 place-items-center rounded-full text-white ${active ? 'bg-mango' : 'bg-teal-deep'}`}>

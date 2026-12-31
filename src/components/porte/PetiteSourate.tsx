@@ -17,7 +17,7 @@ import { primaryButton } from '../ui'
 import { Mots } from './CarteMot'
 import { Lignes, PageDuLivre, Paire, Recite, Sens } from './Mushaf'
 import { Verset } from './Sourate'
-import { COUVERTURES } from './tableaux'
+import { Couverture } from './tableaux'
 import { LuneDuSoir } from './tableaux-16'
 
 /** Une sourate d'un bout à l'autre, sa basmala d'abord ; `suite` : le nom de la lecture, et de la page qui la suit des yeux. */
@@ -51,14 +51,13 @@ export function PetiteSourate({ page, n, band }: { page: SurahPage; /** Sa place
   const { kicker, title, image, text, pairs, words, phrases, basmala, steps, verses, whole, after, cousins, practice } = page
   const id = `lettre-${n}`
   const suite = `${id}/page`
-  const Dessin = COUVERTURES[image]
   const above = track(basmala, `${id}/basmala`)
   const { on, ready, voice, toggle } = useSourate(page, suite)
   return (
     <div className="mushaf grid lg:grid-cols-2">
       <article className="min-w-0 p-5 sm:p-8 lg:pr-12">
         <svg viewBox="0 0 800 450" aria-hidden className="block h-auto w-full rounded-2xl ring-2 ring-line">
-          <Dessin />
+          <Couverture name={image} />
         </svg>
         <p className="kicker mt-6">{kicker}</p>
         <h2 className="livre-titre">

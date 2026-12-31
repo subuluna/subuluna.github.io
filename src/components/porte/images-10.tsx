@@ -5,23 +5,23 @@ import { FIGURES, Personnage } from '../livre/personnages'
 import { Eclat, Ombre } from './pieces'
 
 const ENCRE = '#2b2118'
-const POIL = '#f0a04b'
-const RAYURE = '#c9752a'
-const QUEUE = '#e08a35'
+const POIL = '#805336'
+const RAYURE = '#37241b'
+const QUEUE = '#291b15'
 
 /** La tête du chat, le menton sur (0, 0), haute de 50. */
 export const TeteChat = ({ x, y, s = 1, tilt = 0, yeux = 'ouverts' }: { x: number; y: number; s?: number; tilt?: number; yeux?: 'ouverts' | 'fermes' | 'ronds' }) => (
   <g transform={`translate(${x} ${y}) rotate(${tilt}) scale(${s}) translate(-50 -60)`}>
-    <path d="M28 10 L38 22 Q50 17 62 22 L72 10 L74 38 Q72 60 50 60 Q28 60 26 38 Z" fill={POIL} />
-    <path d="M31 18 L36 25 L31 30 Z M69 18 L64 25 L69 30 Z" fill="#f7b9b0" />
+    <path d="M28 10 L38 22 Q50 17 62 22 L72 10 L74 38 Q72 60 50 60 Q28 60 26 38 Z" fill="#37241b" />
+    <path d="M31 18 L36 25 L31 30 Z M69 18 L64 25 L69 30 Z" fill="#89655d" />
     <path d="M50 21 V30 M42 23 V29 M58 23 V29 M27 44 L34 45 M73 44 L66 45" stroke={RAYURE} strokeWidth="3" strokeLinecap="round" />
-    <ellipse cx="50" cy="49" rx="11" ry="8" fill="#fff1dc" />
+    <ellipse cx="50" cy="49" rx="11" ry="8" fill="#543825" />
     {yeux === 'fermes' ? (
       <path d="M35 38 q5 6 10 0 M55 38 q5 6 10 0" stroke={ENCRE} strokeWidth="2.8" fill="none" strokeLinecap="round" />
     ) : (
       [40, 60].map((cx) => (
         <g key={cx}>
-          <ellipse cx={cx} cy="38" rx={yeux === 'ronds' ? 6.4 : 4.6} ry={yeux === 'ronds' ? 6.8 : 5.4} fill="#cfe89a" />
+          <ellipse cx={cx} cy="38" rx={yeux === 'ronds' ? 6.4 : 4.6} ry={yeux === 'ronds' ? 6.8 : 5.4} fill="#8dcff0" />
           <ellipse cx={cx} cy="38" rx={yeux === 'ronds' ? 3.2 : 1.6} ry={yeux === 'ronds' ? 3.6 : 4.4} fill={ENCRE} />
         </g>
       ))
@@ -48,7 +48,7 @@ export const ChatMarche = ({ x, y, s = 1 }: { x: number; y: number; s?: number }
     <path d="M27 -26 Q44 -30 38 -54" stroke={QUEUE} strokeWidth="7" fill="none" strokeLinecap="round" />
     <path d="M-8 -14 L-6 -3 M26 -14 L31 -3" stroke={RAYURE} strokeWidth="8" strokeLinecap="round" />
     <path d="M-28 -22 Q-26 -38 -4 -38 H16 Q34 -38 32 -21 Q30 -10 18 -10 H-14 Q-28 -10 -28 -22 Z" fill={POIL} />
-    <path d="M-18 -14 L-24 -3 M16 -14 L12 -3" stroke={POIL} strokeWidth="8.4" strokeLinecap="round" />
+    <path d="M-18 -14 L-24 -3 M16 -14 L12 -3" stroke={QUEUE} strokeWidth="8.4" strokeLinecap="round" />
     <path d="M2 -37 q3 7 0 12 M13 -37 q4 8 1 13" stroke={RAYURE} strokeWidth="3.2" fill="none" strokeLinecap="round" />
     <TeteChat x={-28} y={-16} s={0.62} />
   </g>

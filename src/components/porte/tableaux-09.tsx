@@ -1,11 +1,11 @@
+import { illustration } from '../Illustration'
 /**
  * Les grands dessins de la porte 9 : ce que rappellent ذ ص ض ظ, ce que Karîm a caché sous les six volets, le portrait derrière la fenêtre jaune, le dos de la carte.
  * La même mouche se pose sur le poteau et sur le tambour ; la bulle du ḍâd sort du savon du ṣâd. Sous les volets, le jour baisse : grand jour, soleil couchant, nuit.
  * Le coin en haut à gauche reste sans rien d'important : la page y pose le numéro du dessin, et sur un téléphone il couvre 90 × 90.
  */
 import type { ReactNode } from 'react'
-import { FIGURES, Personnage } from '../livre/personnages'
-import { Chambre, Eclat, ENCRE, Trait } from './pieces'
+import { Eclat, ENCRE, Trait } from './pieces'
 import { AneCrayon, Crayon, Crayons, Echo, Feuille, PAPIER, Sol, Soleil, TONS } from './tableaux-04'
 import { ChouetteCrayon, Interieur, Lampe, LivreCrayon, Nuit, YunusCrayon } from './tableaux-06'
 import { Caisse, Enfant, OH, RIT } from './tableaux-08'
@@ -505,111 +505,101 @@ const PasCarte = ({ x, y, s, tilt }: { x: number; y: number; s: number; tilt: nu
 /** Le dos de la carte : le chemin, les six volets, et la nuit qui commence à mi-hauteur. Yûsuf a déjà un ongle sous le premier. */
 export const Chemin = () => (
   <>
-    <Chambre />
-    <Personnage look={FIGURES.yusuf} x={136} y={522} s={1.62} face="surpris" />
-    <Personnage look={FIGURES.layla} x={668} y={468} s={1.56} face="rire" />
-    <path d="M0 352 H800 V462 H0 Z" fill="#c98d52" />
-    <path d="M0 352 H800 V364 H0 Z" fill="#dda66c" />
-    <path d="M0 414 H800" stroke="#b0733b" strokeWidth="4" />
-    {/* Le jardin aplati dépasse encore de tous les côtés. */}
-    <g stroke="#fffdf6" strokeWidth="4" strokeLinejoin="round">
-      <path d="M552 60 Q596 48 600 88 Q618 116 588 134 Q576 152 552 140 Z" fill="#4fb36a" />
-      <path d="M244 96 Q204 82 206 112 Q176 120 196 142 Q188 172 220 168 Q226 188 244 180 Z" fill="#f684b1" />
+    <image href={illustration('couverture-chemin')} width="800" height="450" />
+    <g transform="translate(60 33) scale(0.82)">
+      {/* Le jardin aplati dépasse encore de tous les côtés. */}
+      <g stroke="#fffdf6" strokeWidth="4" strokeLinejoin="round">
+        <path d="M552 60 Q596 48 600 88 Q618 116 588 134 Q576 152 552 140 Z" fill="#4fb36a" />
+        <path d="M244 96 Q204 82 206 112 Q176 120 196 142 Q188 172 220 168 Q226 188 244 180 Z" fill="#f684b1" />
+      </g>
+      <path d="M222 408 l-14 -7 l14 -7 Z M222 384 l-14 -7 l14 -7 Z M578 408 l14 -7 l-14 -7 Z M578 384 l14 -7 l-14 -7 Z M216 401 H240 M216 377 H240 M584 401 H560 M584 377 H560" fill="#1f9361" stroke="#1f9361" strokeWidth="5" strokeLinejoin="round" />
+      <path d="M222 14 H578 V444 H222 Z" fill="#000" opacity="0.17" transform="translate(6 6)" />
+      <path d="M222 14 H578 V444 H222 Z" fill="#fffdf4" />
+      {/* En bas il fait jour, en haut il fait nuit. */}
+      <path d="M230 230 L252 238 L274 228 L300 240 L326 230 L352 241 L380 231 L408 242 L436 232 L464 242 L492 231 L520 241 L546 230 L570 238 V436 H230 Z" fill="#e6f3cf" />
+      <path d="M230 22 H570 V238 L546 230 L520 241 L492 231 L464 242 L436 232 L408 242 L380 231 L352 241 L326 230 L300 240 L274 228 L252 238 L230 230 Z" fill="#243a6b" />
+      <circle cx="258" cy="96" r="15" fill="#ffe7a3" />
+      <circle cx="265" cy="91" r="13" fill="#243a6b" />
+      <Eclat x={340} y={84} r={4.6} />
+      <Eclat x={286} y={128} r={3.6} />
+      <Eclat x={556} y={82} r={4} />
+      {/* Le titre, souligné deux fois. */}
+      <path d="M268 22 H532 V73 H268 Z" fill="#fffdf4" />
+      <Trait x={400} y={48} size={25}>
+        مِنَ الْحَدِيقَةِ إِلَى الْبَيْتِ
+      </Trait>
+      <path d="M286 61 H514 M292 68 Q360 63 420 68 T508 64" stroke="#d63f33" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+      {/* La rivière, le chemin, les pas. */}
+      <path d="M230 306 Q300 282 372 304 T570 296 V312 Q470 334 372 320 Q300 300 230 324 Z" fill="#7cc7e8" />
+      <path d="M394 436 Q400 400 352 384 Q288 364 316 334 Q340 312 400 304 Q460 294 470 262" stroke="#f3dba6" strokeWidth="24" fill="none" />
+      <path d="M394 436 Q400 400 352 384 Q288 364 316 334 Q340 312 400 304 Q460 294 470 262" stroke="#8a7a6a" strokeWidth="1.6" strokeDasharray="6 5" fill="none" />
+      <path d="M364 296 l8 26 M428 284 l10 26 M368 309 L433 297" stroke="#a8622f" strokeWidth="4" strokeLinecap="round" />
+      {(
+        [
+          [324, 366, 1, 6],
+          [312, 352, 1, 8],
+          [322, 336, 1, 40],
+          [340, 324, 1, 62],
+          [386, 302, 1, 74],
+          [408, 298, 1, 74],
+          [446, 286, 1, 46],
+          [456, 272, 1, 24],
+        ] as const
+      ).map(([x, y, s, tilt]) => (
+        <PasCarte key={x} x={x} y={y} s={s} tilt={tilt} />
+      ))}
+      {(
+        [
+          [338, 368, 0.62, 4],
+          [328, 356, 0.62, 10],
+          [336, 344, 0.62, 44],
+          [352, 334, 0.62, 66],
+          [392, 313, 0.62, 74],
+          [414, 308, 0.62, 74],
+          [456, 294, 0.62, 44],
+          [468, 280, 0.62, 20],
+        ] as const
+      ).map(([x, y, s, tilt]) => (
+        <PasCarte key={x} x={x} y={y} s={s} tilt={tilt} />
+      ))}
+      {/* Le poteau du premier tournant, et la mouche. */}
+      <path d="M262 372 V322" stroke="#8a5a33" strokeWidth="6" strokeLinecap="round" />
+      <path d="M262 326 Q282 332 278 346 H296" stroke="#d98a52" strokeWidth="8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M292 341 l9 5 l-9 5 Z" fill="#d98a52" />
+      <circle cx="262" cy="313" r="4.6" fill="#3a2b1d" />
+      <path d="M258 311 l-8 -7 M266 311 l8 -7" stroke="#8fc0da" strokeWidth="3.6" strokeLinecap="round" />
+      {/* L'arbre, la cabane dans les feuilles, l'échelle, la bassine. */}
+      <path d="M462 266 Q472 226 466 184 H500 Q494 226 508 266 Z" fill="#6b4a34" />
+      <path d="M432 206 Q378 206 384 164 Q364 132 398 118 Q408 78 452 90 Q486 62 520 90 Q562 88 560 130 Q576 158 552 180 Q548 208 506 204 Z" fill="#1d443a" />
+      <path d="M400 146 q8 -10 16 -1 M530 116 q8 -10 16 -1 M430 104 q8 -10 16 -1 M536 164 q8 -10 16 -1" stroke="#2f6b57" strokeWidth="3.6" fill="none" strokeLinecap="round" />
+      <path d="M438 180 V138 H522 V180 Z" fill="#4a3328" />
+      <path d="M426 142 L480 104 L534 142 Z" fill="#5a3947" />
+      <circle cx="482" cy="156" r="26" fill="#ffe08a" opacity="0.25" />
+      <path d="M471 145 H493 V167 H471 Z" fill="#ffd94f" stroke="#2a1d1a" strokeWidth="3.4" strokeLinejoin="round" />
+      <path d="M524 182 L538 266 M538 182 L552 266 M527 198 h14 M530 214 h14 M532 230 h14 M535 246 h14" stroke="#c98d52" strokeWidth="4" strokeLinecap="round" />
+      <path d="M512 262 h22 q-1 14 -8 14 h-7 q-6 0 -7 -14 Z" fill="#6fb3dd" />
+      <rect x="528" y="256" width="13" height="7" rx="3" fill="#f7a8c0" />
+      <circle cx="530" cy="240" r="4" fill="#dff3fb" stroke="#7fbfdc" strokeWidth="1.4" />
+      <Volet x={302} y={114} w={104} tilt={-2}>
+        ظَهَرَ غَالِبٌ
+      </Volet>
+      <Volet x={306} y={154} w={132} tilt={1}>
+        ظِلُّ الْحِمَارِ كَبِيرٌ
+      </Volet>
+      <Volet x={300} y={194} w={118} tilt={-1}>
+        فِي الْبَيْتِ ضَوْءٌ
+      </Volet>
+      <Volet x={472} y={212} w={156} tilt={2}>
+        صَعِدَ غَالِبٌ إِلَى الْبَيْتِ
+      </Volet>
+      <Volet x={492} y={272} w={112} tilt={-2}>
+        هَذَا بَيْتُ أَخِي
+      </Volet>
+      {/* Les quelques lignes de Bilâl. */}
+      <path d="M490 334 q4 -4 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 M494 344 q4 -4 8 0 t8 0 t8 0 t8 0 t8 0 M492 354 q4 -4 8 0 t8 0 t8 0" stroke="#6b7488" strokeWidth="2.4" fill="none" strokeLinecap="round" />
+      <Volet x={400} y={386} w={272} h={42} size={29}>
+        ذَهَبَ صَدِيقِي مَعَ أَخِي
+      </Volet>
     </g>
-    <path d="M222 408 l-14 -7 l14 -7 Z M222 384 l-14 -7 l14 -7 Z M578 408 l14 -7 l-14 -7 Z M578 384 l14 -7 l-14 -7 Z M216 401 H240 M216 377 H240 M584 401 H560 M584 377 H560" fill="#1f9361" stroke="#1f9361" strokeWidth="5" strokeLinejoin="round" />
-    <path d="M222 14 H578 V444 H222 Z" fill="#000" opacity="0.17" transform="translate(6 6)" />
-    <path d="M222 14 H578 V444 H222 Z" fill="#fffdf4" />
-    {/* En bas il fait jour, en haut il fait nuit. */}
-    <path d="M230 230 L252 238 L274 228 L300 240 L326 230 L352 241 L380 231 L408 242 L436 232 L464 242 L492 231 L520 241 L546 230 L570 238 V436 H230 Z" fill="#e6f3cf" />
-    <path d="M230 22 H570 V238 L546 230 L520 241 L492 231 L464 242 L436 232 L408 242 L380 231 L352 241 L326 230 L300 240 L274 228 L252 238 L230 230 Z" fill="#243a6b" />
-    <circle cx="258" cy="96" r="15" fill="#ffe7a3" />
-    <circle cx="265" cy="91" r="13" fill="#243a6b" />
-    <Eclat x={340} y={84} r={4.6} />
-    <Eclat x={286} y={128} r={3.6} />
-    <Eclat x={556} y={82} r={4} />
-    {/* Le titre, souligné deux fois. */}
-    <path d="M268 22 H532 V73 H268 Z" fill="#fffdf4" />
-    <Trait x={400} y={48} size={25}>
-      مِنَ الْحَدِيقَةِ إِلَى الْبَيْتِ
-    </Trait>
-    <path d="M286 61 H514 M292 68 Q360 63 420 68 T508 64" stroke="#d63f33" strokeWidth="2.6" fill="none" strokeLinecap="round" />
-    {/* La rivière, le chemin, les pas. */}
-    <path d="M230 306 Q300 282 372 304 T570 296 V312 Q470 334 372 320 Q300 300 230 324 Z" fill="#7cc7e8" />
-    <path d="M394 436 Q400 400 352 384 Q288 364 316 334 Q340 312 400 304 Q460 294 470 262" stroke="#f3dba6" strokeWidth="24" fill="none" />
-    <path d="M394 436 Q400 400 352 384 Q288 364 316 334 Q340 312 400 304 Q460 294 470 262" stroke="#8a7a6a" strokeWidth="1.6" strokeDasharray="6 5" fill="none" />
-    <path d="M364 296 l8 26 M428 284 l10 26 M368 309 L433 297" stroke="#a8622f" strokeWidth="4" strokeLinecap="round" />
-    {(
-      [
-        [324, 366, 1, 6],
-        [312, 352, 1, 8],
-        [322, 336, 1, 40],
-        [340, 324, 1, 62],
-        [386, 302, 1, 74],
-        [408, 298, 1, 74],
-        [446, 286, 1, 46],
-        [456, 272, 1, 24],
-      ] as const
-    ).map(([x, y, s, tilt]) => (
-      <PasCarte key={x} x={x} y={y} s={s} tilt={tilt} />
-    ))}
-    {(
-      [
-        [338, 368, 0.62, 4],
-        [328, 356, 0.62, 10],
-        [336, 344, 0.62, 44],
-        [352, 334, 0.62, 66],
-        [392, 313, 0.62, 74],
-        [414, 308, 0.62, 74],
-        [456, 294, 0.62, 44],
-        [468, 280, 0.62, 20],
-      ] as const
-    ).map(([x, y, s, tilt]) => (
-      <PasCarte key={x} x={x} y={y} s={s} tilt={tilt} />
-    ))}
-    {/* Le poteau du premier tournant, et la mouche. */}
-    <path d="M262 372 V322" stroke="#8a5a33" strokeWidth="6" strokeLinecap="round" />
-    <path d="M262 326 Q282 332 278 346 H296" stroke="#d98a52" strokeWidth="8" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-    <path d="M292 341 l9 5 l-9 5 Z" fill="#d98a52" />
-    <circle cx="262" cy="313" r="4.6" fill="#3a2b1d" />
-    <path d="M258 311 l-8 -7 M266 311 l8 -7" stroke="#8fc0da" strokeWidth="3.6" strokeLinecap="round" />
-    {/* L'arbre, la cabane dans les feuilles, l'échelle, la bassine. */}
-    <path d="M462 266 Q472 226 466 184 H500 Q494 226 508 266 Z" fill="#6b4a34" />
-    <path d="M432 206 Q378 206 384 164 Q364 132 398 118 Q408 78 452 90 Q486 62 520 90 Q562 88 560 130 Q576 158 552 180 Q548 208 506 204 Z" fill="#1d443a" />
-    <path d="M400 146 q8 -10 16 -1 M530 116 q8 -10 16 -1 M430 104 q8 -10 16 -1 M536 164 q8 -10 16 -1" stroke="#2f6b57" strokeWidth="3.6" fill="none" strokeLinecap="round" />
-    <path d="M438 180 V138 H522 V180 Z" fill="#4a3328" />
-    <path d="M426 142 L480 104 L534 142 Z" fill="#5a3947" />
-    <circle cx="482" cy="156" r="26" fill="#ffe08a" opacity="0.25" />
-    <path d="M471 145 H493 V167 H471 Z" fill="#ffd94f" stroke="#2a1d1a" strokeWidth="3.4" strokeLinejoin="round" />
-    <path d="M524 182 L538 266 M538 182 L552 266 M527 198 h14 M530 214 h14 M532 230 h14 M535 246 h14" stroke="#c98d52" strokeWidth="4" strokeLinecap="round" />
-    <path d="M512 262 h22 q-1 14 -8 14 h-7 q-6 0 -7 -14 Z" fill="#6fb3dd" />
-    <rect x="528" y="256" width="13" height="7" rx="3" fill="#f7a8c0" />
-    <circle cx="530" cy="240" r="4" fill="#dff3fb" stroke="#7fbfdc" strokeWidth="1.4" />
-    <Volet x={302} y={114} w={104} tilt={-2}>
-      ظَهَرَ غَالِبٌ
-    </Volet>
-    <Volet x={306} y={154} w={132} tilt={1}>
-      ظِلُّ الْحِمَارِ كَبِيرٌ
-    </Volet>
-    <Volet x={300} y={194} w={118} tilt={-1}>
-      فِي الْبَيْتِ ضَوْءٌ
-    </Volet>
-    <Volet x={472} y={212} w={156} tilt={2}>
-      صَعِدَ غَالِبٌ إِلَى الْبَيْتِ
-    </Volet>
-    <Volet x={492} y={272} w={112} tilt={-2}>
-      هَذَا بَيْتُ أَخِي
-    </Volet>
-    {/* Les quelques lignes de Bilâl. */}
-    <path d="M490 334 q4 -4 8 0 t8 0 t8 0 t8 0 t8 0 t8 0 M494 344 q4 -4 8 0 t8 0 t8 0 t8 0 t8 0 M492 354 q4 -4 8 0 t8 0 t8 0" stroke="#6b7488" strokeWidth="2.4" fill="none" strokeLinecap="round" />
-    <Volet x={400} y={386} w={272} h={42} size={29}>
-      ذَهَبَ صَدِيقِي مَعَ أَخِي
-    </Volet>
-    {/* L'ongle de Yûsuf, et la main de Laylâ. */}
-    <path d="M160 346 Q190 414 238 414" stroke={FIGURES.yusuf.robe} strokeWidth="21" fill="none" strokeLinecap="round" />
-    <circle cx="246" cy="414" r="11" fill={FIGURES.yusuf.skin} />
-    <path d="M250 412 L270 415" stroke={FIGURES.yusuf.skin} strokeWidth="8" strokeLinecap="round" />
-    <path d="M628 330 Q604 392 566 402" stroke={FIGURES.layla.robe} strokeWidth="21" fill="none" strokeLinecap="round" />
-    <path d="M560 403 Q540 400 520 404 M558 409 Q540 409 522 413" stroke={FIGURES.layla.skin} strokeWidth="8.6" fill="none" strokeLinecap="round" />
-    <circle cx="556" cy="405" r="11.4" fill={FIGURES.layla.skin} />
   </>
 )

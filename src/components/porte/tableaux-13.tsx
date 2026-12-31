@@ -1,12 +1,10 @@
+import { illustration } from '../Illustration'
 /**
  * Les dessins de la porte 13 : une encre un peu passée, des lavis pâles posés à côté du trait, comme on dessinait il y a longtemps.
  * Celle qui les a faits s'y est cachée : une longue natte, un crayon sur l'oreille. On la trouve sur les sept feuilles.
  */
 import type { ReactNode } from 'react'
-import { Pose } from '../livre/objets'
-import { DeDos, FIGURES, Personnage, type Look } from '../livre/personnages'
-import { Cloud, Palm } from '../scenes/parts'
-import { IMAGES_04 } from './images-04'
+import { Personnage, type Look } from '../livre/personnages'
 import { Trait } from './pieces'
 
 export const TRAIT = '#3c4460'
@@ -66,9 +64,9 @@ const Crayon = ({ w }: { w: number }) => (
 export const Natte = ({ w, dos }: { w: number; dos?: boolean }) => (
   <g transform={dos ? 'translate(0 15)' : 'translate(-15 9) rotate(6)'}>
     {[0, 8, 16, 24].map((y) => (
-      <Forme key={y} d={`M-5 ${y} Q0 ${y - 4} 5 ${y} Q6 ${y + 7} 0 ${y + 10} Q-6 ${y + 7} -5 ${y} Z`} ton="encre" w={w} />
+      <Forme key={y} d={`M-5 ${y} Q0 ${y - 4} 5 ${y} Q6 ${y + 7} 0 ${y + 10} Q-6 ${y + 7} -5 ${y} Z`} ton="creme" w={w} />
     ))}
-    <Forme d="M-3 34 L3 34 L5 43 Q0 46 -5 43 Z" ton="encre" w={w} />
+    <Forme d="M-3 34 L3 34 L5 43 Q0 46 -5 43 Z" ton="creme" w={w} />
     <Ligne d="M-4 34.5 H4" w={w * 1.7} c={LAVIS.rouge} />
   </g>
 )
@@ -77,35 +75,37 @@ export const Natte = ({ w, dos }: { w: number; dos?: boolean }) => (
 export const Tete = ({ qui, w = 2.6, regard: [rx, ry] = [0, 0], bouche = 'M-6 7 Q0 12 6 7', yeux = 'ouverts', dos = false, coiffe = false }: Visage & { qui: Qui; w?: number }) => {
   const cheveux = {
     rashid: 'M-18 1 Q-23 -19 -6 -20 Q-3 -30 7 -28 Q2 -25 5 -20 Q22 -19 18 1 Q14 -9 3 -10 Q-12 -10 -18 1 Z',
-    fatima: 'M-19 5 Q-24 -21 0 -21 Q24 -21 19 5 Q15 -7 1 -13 Q-14 -8 -19 5 Z',
+    fatima: '',
     salim: 'M-19 0 q-6 -5 0 -10 q-3 -9 7 -10 q3 -7 12 -4 q9 -5 13 4 q9 1 6 10 q6 5 0 10 q-3 -7 -9 -6 q-4 -5 -10 -2 q-7 -4 -11 2 q-6 0 -8 6 Z',
     amin: 'M-19 -4 Q-20 -23 0 -23 Q20 -23 19 -4 Q0 -10 -19 -4 Z',
     mere: '',
     pere: 'M-18 0 Q-21 -20 0 -20 Q21 -20 18 0 Q13 -10 0 -11 Q-13 -10 -18 0 Z',
     maitre: 'M-18 -7 Q-18 -25 0 -25 Q18 -25 18 -7 Q0 -13 -18 -7 Z',
   }[qui]
+  const voile = qui === 'fatima' || qui === 'mere'
   if (dos)
     return (
       <>
         <Forme d="M-17 0 a4 4 0 1 0 0.1 0 Z M17 0 a4 4 0 1 0 0.1 0 Z" ton="peau" w={w} />
-        {coiffe && qui === 'fatima' ? (
+        {voile ? (
           <Forme d="M0 -22 Q23 -20 22 4 Q26 22 34 32 Q0 44 -34 32 Q-26 22 -22 4 Q-23 -20 0 -22 Z" ton="blanc" w={w} />
         ) : (
           <>
             <Forme d={qui === 'rashid' && !coiffe ? 'M-3 -19 Q-2 -29 7 -28 Q2 -25 5 -19 Q19 -16 19 0 Q18 19 0 20 Q-18 19 -19 0 Q-19 -17 -3 -19 Z' : 'M0 -20 Q20 -19 19 1 Q18 19 0 20 Q-18 19 -19 1 Q-20 -19 0 -20 Z'} ton="encre" w={w} />
             {qui === 'salim' && <Forme d="M-19 8 q-7 -6 -1 -12 q-4 -9 6 -12 q3 -9 13 -6 q10 -4 14 5 q9 3 6 12 q6 6 0 12 q-2 10 -12 11 q-8 5 -15 0 q-10 0 -11 -10 Z" ton="encre" w={w} />}
             {(qui === 'amin' || coiffe) && <Forme d="M-20 -3 Q-20 -23 0 -23 Q20 -23 20 -3 Q0 3 -20 -3 Z" ton={coiffe ? 'blanc' : 'rouge'} w={w} />}
-            {qui === 'fatima' && <Natte w={w} dos />}
+
           </>
         )}
+        {qui === 'fatima' && !coiffe && <Natte w={w} dos />}
         {qui === 'fatima' && !coiffe && <g transform="scale(-1 1)"><Crayon w={w} /></g>}
       </>
     )
   return (
     <>
-      {qui === 'mere' && <Forme d="M0 -23 Q24 -21 22 4 Q24 24 0 28 Q-24 24 -22 4 Q-24 -21 0 -23 Z" ton="creme" w={w} />}
-      {qui !== 'mere' && <Forme d="M-18 -2 a4 4 0 1 0 0.1 0 Z M18 -2 a4 4 0 1 0 0.1 0 Z" ton="peau" w={w} />}
-      <Forme d={qui === 'mere' ? 'M0 -15 Q16 -14 16 2 Q15 18 0 19 Q-15 18 -16 2 Q-16 -14 0 -15 Z' : 'M0 -18 a18 18 0 1 1 -0.1 0 Z'} ton="peau" w={w} />
+      {voile && <Forme d="M0 -23 Q24 -21 22 4 Q24 24 0 28 Q-24 24 -22 4 Q-24 -21 0 -23 Z" ton="creme" w={w} />}
+      {!voile && <Forme d="M-18 -2 a4 4 0 1 0 0.1 0 Z M18 -2 a4 4 0 1 0 0.1 0 Z" ton="peau" w={w} />}
+      <Forme d={voile ? 'M0 -15 Q16 -14 16 2 Q15 18 0 19 Q-15 18 -16 2 Q-16 -14 0 -15 Z' : 'M0 -18 a18 18 0 1 1 -0.1 0 Z'} ton="peau" w={w} />
       {(qui === 'pere' || qui === 'maitre') && <Forme d={qui === 'pere' ? 'M-18 1 Q-18 21 0 23 Q18 21 18 1 Q11 9 5 4 Q0 2 -5 4 Q-11 9 -18 1 Z' : 'M-18 1 Q-19 24 -4 34 Q2 38 6 33 Q19 22 18 1 Q11 9 5 4 Q0 2 -5 4 Q-11 9 -18 1 Z'} ton={qui === 'pere' ? 'encre' : 'gris'} w={w} />}
       {cheveux && <Forme d={cheveux} ton={qui === 'amin' ? 'rouge' : qui === 'maitre' ? 'blanc' : 'encre'} w={w} />}
       {qui === 'fatima' && (
@@ -914,46 +914,30 @@ const PENDUES = [Jour11, Jour24, Jour32, Jour44, Jour51, Jour64, Jour71]
 /** Sept feuilles sur une corde, dans la palmeraie, et l'âne qui les garde de très près. */
 export const Corde = () => (
   <>
-    <path d="M0 0 H800 V450 H0 Z" fill="#c4e6f5" />
-    <circle cx="668" cy="70" r="70" fill="#fff3c4" opacity="0.6" />
-    <circle cx="668" cy="70" r="42" fill="#ffe08a" />
-    <Cloud x={180} y={56} s={0.9} />
-    <Cloud x={470} y={40} s={0.7} />
-    <path d="M0 300 Q170 256 360 292 T800 278 V450 H0 Z" fill="#e2b878" />
-    <path d="M0 346 Q240 316 470 344 T800 334 V450 H0 Z" fill="#ecd09a" />
-    <Palm x={40} y={404} s={1.42} />
-    <Palm x={756} y={404} s={1.42} />
-    <path d="M46 126 Q400 214 756 126" stroke="#8a6a3a" strokeWidth="4.6" fill="none" />
-    {PENDUES.map((Dessin, i) => {
-      // La première est à droite ; l'âne est au bout, à gauche.
-      const x = 676 - i * 93
-      const y = 126 + 44 * (1 - ((x - 400) / 350) ** 2)
-      return (
-        <g key={i} transform={`translate(${x} ${y}) rotate(${(x - 400) / 60})`}>
-          <path d="M-43 -3 H43 V62 H-43 Z" fill="#000" opacity="0.12" transform="translate(4 5)" />
-          <svg x="-43" y="-2" width="86" height="64.5" viewBox="0 0 400 300">
-            {i === 6 && (
-              <clipPath id="croquee">
-                <path d="M0 0 H400 V300 H112 Q104 262 74 268 Q66 236 38 242 Q30 214 0 214 Z" />
-              </clipPath>
-            )}
-            <g clipPath={i === 6 ? 'url(#croquee)' : undefined}>
-              <Dessin />
-            </g>
-          </svg>
-          <path d="M-26 -9 h7 v17 h-7 z M19 -9 h7 v17 h-7 z" fill={i % 2 ? '#0ea5a4' : '#e2674a'} />
-        </g>
-      )
-    })}
-    <Pose x={92} y={436} s={2.1} flip>
-      <IMAGES_04.ane />
-    </Pose>
-    <path d="M184 342 l19 -7 l5 15 l-15 8 q-3 -9 -9 -16 Z" fill={PAPIER} stroke="#d8c49c" strokeWidth="2" strokeLinejoin="round" />
-    <Personnage look={FIGURES.karim} x={352} y={430} s={1.12} flip left="leve" right="tendu" face="surpris" still />
-    <DeDos look={FIGURES.bilal} x={560} y={436} s={1.34} />
-    <g transform="translate(616 356) rotate(-14)">
-      <circle cx="-9" cy="0" r="8.6" fill="#e8f6fb" stroke="#46556e" strokeWidth="3" />
-      <circle cx="11" cy="0" r="8.6" fill="#e8f6fb" stroke="#46556e" strokeWidth="3" />
+    <image href={illustration('couverture-corde')} width="800" height="450" />
+    <g transform="translate(0 -20)">
+      <path d="M46 126 Q400 214 756 126" stroke="#8a6a3a" strokeWidth="4.6" fill="none" />
+      {PENDUES.map((Dessin, i) => {
+        // La première est à droite ; l'âne est au bout, à gauche.
+        const x = 676 - i * 93
+        const y = 126 + 44 * (1 - ((x - 400) / 350) ** 2)
+        return (
+          <g key={i} transform={`translate(${x} ${y}) rotate(${(x - 400) / 60})`}>
+            <path d="M-43 -3 H43 V62 H-43 Z" fill="#000" opacity="0.12" transform="translate(4 5)" />
+            <svg x="-43" y="-2" width="86" height="64.5" viewBox="0 0 400 300">
+              {i === 6 && (
+                <clipPath id="croquee">
+                  <path d="M0 0 H400 V300 H112 Q104 262 74 268 Q66 236 38 242 Q30 214 0 214 Z" />
+                </clipPath>
+              )}
+              <g clipPath={i === 6 ? 'url(#croquee)' : undefined}>
+                <Dessin />
+              </g>
+            </svg>
+            <path d="M-26 -9 h7 v17 h-7 z M19 -9 h7 v17 h-7 z" fill={i % 2 ? '#0ea5a4' : '#e2674a'} />
+          </g>
+        )
+      })}
     </g>
   </>
 )
@@ -962,7 +946,7 @@ export const Corde = () => (
 
 const SEPIA: Record<'garcon' | 'fille', Look> = {
   garcon: { robe: '#c49a5e', pants: '#7d5c37', hair: '#4a3520', messy: true, skin: '#e2be8c' },
-  fille: { robe: '#a97f4d', long: true, hair: '#4a3520', skin: '#e2be8c' },
+  fille: { robe: '#a97f4d', long: true, scarf: '#f7e3c4', skin: '#e2be8c' },
 }
 /** Une vieille photo, au bord dentelé : lui et son ballon, elle et son crayon. Les deux mots écrits dessous se lisent sur la page. */
 export const DeuxEnfants = () => (
@@ -989,7 +973,7 @@ export const DeuxEnfants = () => (
       <path d="M170 146 Q196 158 188 188" stroke="#c49a5e" strokeWidth="12" fill="none" strokeLinecap="round" />
       <circle cx="187" cy="190" r="6.4" fill="#e2be8c" />
       <Personnage look={SEPIA.fille} x={258} y={232} s={0.98} still />
-      <path d="M238 112 q-7 10 -4 18 q-6 8 -2 17 q-5 9 0 18" stroke="#4a3520" strokeWidth="9" fill="none" strokeLinecap="round" />
+      <path d="M238 112 q-7 10 -4 18 q-6 8 -2 17 q-5 9 0 18" stroke="#e0b476" strokeWidth="9" fill="none" strokeLinecap="round" />
       <path d="M229 163 h9" stroke="#fdf6e2" strokeWidth="4" strokeLinecap="round" />
       <path d="M274 90 L300 78" stroke="#8a5a2a" strokeWidth="5" strokeLinecap="round" />
       <path d="M298 79 L304 76" stroke="#3a2a18" strokeWidth="3" strokeLinecap="round" />

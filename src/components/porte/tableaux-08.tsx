@@ -1,11 +1,11 @@
+import { illustration } from '../Illustration'
 /**
  * Les grands dessins de la porte 8 : ce que rappellent ز ط ع غ, les six dessins de Karîm au fond des plis, les pas dans l'herbe, le jardin en papier.
  * Les oreilles de l'âne dépassent dans les six dessins, sans exception : c'est la dernière question de la page.
  * Le coin en haut à gauche reste sans rien d'important : la page y pose le numéro du dessin, et sur un téléphone il couvre 90 × 90.
  */
 import type { ReactNode } from 'react'
-import { FIGURES, Personnage } from '../livre/personnages'
-import { Chambre, ENCRE, Trait } from './pieces'
+import { ENCRE, Trait } from './pieces'
 import { Crayon, Echo, Feuille, KarimCrayon, PAPIER, Sol, Soleil, TONS, type Ton } from './tableaux-04'
 
 /* ---------- La lettre et ce qu'elle rappelle (320 × 240) : le vrai tracé, posé sur le dessin ---------- */
@@ -183,7 +183,7 @@ const HABITS: Record<Ami, Ton> = { karim: 'rouge', zaynab: 'jaune', tariq: 'oran
 /** Une natte, de sa racine à son ruban, vers la droite. */
 const Natte = () => (
   <>
-    <Crayon d="M21 -2 a5.6 5.6 0 1 1 -0.1 0 Z M29 3 a5.4 5.4 0 1 1 -0.1 0 Z M36 9 a5 5 0 1 1 -0.1 0 Z" w={2.6} plein />
+    <Crayon d="M21 -2 a5.6 5.6 0 1 1 -0.1 0 Z M29 3 a5.4 5.4 0 1 1 -0.1 0 Z M36 9 a5 5 0 1 1 -0.1 0 Z" ton="jaune" w={2.6} plein />
     <Crayon d="M41 19 l-3 9 M41 19 l7 6 M41 18 h0.1" ton="rouge" w={5} />
   </>
 )
@@ -202,14 +202,9 @@ const Tete = ({ ami, regard = [0, 0], bouche = 'M-7 7 Q0 15 8 6', rit = false }:
         </g>
       </>
     )}
-    {ami === 'aisha' && <Crayon d="M0 -24 Q26 -22 24 4 Q24 26 0 28 Q-24 26 -24 4 Q-26 -22 0 -24 Z" ton="rose" w={3} plein />}
-    {ami === 'aisha' ? <Crayon d="M0 -14 Q16 -13 16 2 Q16 18 0 19 Q-16 18 -16 2 Q-16 -13 0 -14 Z" ton="peau" w={2.6} plein /> : <Crayon d="M0 -18 a18 18 0 1 1 -0.1 0 Z" ton="peau" w={3} plein />}
+    {(ami === 'aisha' || ami === 'zaynab') && <Crayon d="M0 -24 Q26 -22 24 4 Q24 26 0 28 Q-24 26 -24 4 Q-26 -22 0 -24 Z" ton={ami === 'aisha' ? 'rose' : 'jaune'} w={3} plein />}
+    {(ami === 'aisha' || ami === 'zaynab') ? <Crayon d="M0 -14 Q16 -13 16 2 Q16 18 0 19 Q-16 18 -16 2 Q-16 -13 0 -14 Z" ton="peau" w={2.6} plein /> : <Crayon d="M0 -18 a18 18 0 1 1 -0.1 0 Z" ton="peau" w={3} plein />}
     {ami === 'karim' && <Crayon d="M-19 -3 q-7 -6 0 -11 q-3 -9 7 -10 q3 -9 12 -5 q9 -5 13 4 q9 1 6 10 q6 6 0 12 q-3 -8 -9 -7 q-4 -5 -10 -2 q-7 -4 -11 2 q-6 0 -8 7 Z" w={3} plein />}
-    {ami === 'zaynab' && (
-      <>
-        <Crayon d="M-19 1 Q-22 -20 0 -21 Q22 -20 19 1 Q14 -9 0 -13 Q-14 -9 -19 1 Z" w={2.8} plein />
-      </>
-    )}
     {ami === 'tariq' && <Crayon d="M-19 -1 Q-22 -19 -6 -21 L-2 -26 L2 -21 Q22 -20 19 -1 Q15 -4 13 -10 Q0 -7 -13 -10 Q-15 -4 -19 -1 Z" ton="brun" w={2.8} plein />}
     {ami === 'ghalib' && (
       <>
@@ -370,7 +365,7 @@ const DeuxNattes = () => (
     </g>
     {[-1, 1].map((cote) => (
       <g key={cote} transform={`translate(200 128) scale(${cote} 1)`}>
-        <Crayon d="M70 -14 a13 11 0 1 1 -0.1 0 Z M91 -9 a12 10.4 0 1 1 -0.1 0 Z M111 -2 a11 9.6 0 1 1 -0.1 0 Z M129 6 a10 9 0 1 1 -0.1 0 Z" w={3.4} plein />
+        <Crayon d="M70 -14 a13 11 0 1 1 -0.1 0 Z M91 -9 a12 10.4 0 1 1 -0.1 0 Z M111 -2 a11 9.6 0 1 1 -0.1 0 Z M129 6 a10 9 0 1 1 -0.1 0 Z" ton="jaune" w={3.4} plein />
         <Crayon d="M143 20 L157 8 L162 24 Z M143 20 L146 38 L160 34 Z" ton="rouge" w={3.4} plein />
         <Crayon d="M140 21 l14 11" w={5} />
       </g>
@@ -593,27 +588,12 @@ const Bande = ({ x, y, tilt, w, children }: { x: number; y: number; tilt: number
   </g>
 )
 
-/** La lettre de Bilâl, encore pliée. */
-const Lettre = () => (
-  <g transform="rotate(-10)">
-    <path d="M-21 -32 H21 V4 H-21 Z" fill="#fffdf4" stroke="#e3cfa6" strokeWidth="1.4" />
-    <path d="M-21 -14 H21" stroke="#e3cfa6" strokeWidth="1.4" />
-    <path d="M-14 -25 H14 M-14 -20 H8" stroke="#8a7a6a" strokeWidth="1.8" strokeLinecap="round" />
-  </g>
-)
-
 const BARREAUX = Array.from({ length: 13 }, (_, i) => 272 + i * 21.4)
 
 /** Le jardin déplié sur la table, sa grille fermée, et Yûsuf le menton au ras de la table. */
 export const Papier = () => (
   <>
-    <Chambre />
-    <Personnage look={FIGURES.yusuf} x={142} y={536} s={1.62} face="surpris" />
-    <Personnage look={FIGURES.layla} x={664} y={452} s={1.54} left="leve" face="rire" holdLeft={<Lettre />} />
-    <path d="M0 344 H800 V462 H0 Z" fill="#c98d52" />
-    <path d="M0 344 H800 V356 H0 Z" fill="#dda66c" />
-    <path d="M0 408 H800" stroke="#b0733b" strokeWidth="4" />
-    <path d="M100 347 h0.1 M184 347 h0.1" stroke={FIGURES.yusuf.skin} strokeWidth="19" strokeLinecap="round" />
+    <image href={illustration('couverture-papier')} width="800" height="450" />
     {/* La carte : une moitié debout, l'autre à plat. */}
     <path d="M250 412 L276 356 H548 L568 412 Z" fill="#000" opacity="0.15" transform="translate(4 4)" />
     <path d="M264 112 H540 V362 H264 Z" fill="#fffdf6" />

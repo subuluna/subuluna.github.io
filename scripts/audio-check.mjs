@@ -2,7 +2,7 @@
  * Audit de `public/audio/` contre ce que le site peut lire et contre le registre `manifest.json` :
  *
  *   npm run audio                 résumé
- *   npm run audio -- --detail     avec la liste des pistes sans voix humaine, dans l'ordre où les enregistrer
+ *   npm run audio -- --detail     avec la liste des pistes à enregistrer, dans l'ordre où les enregistrer
  *
  * Échoue si un fichier publié est vide, illisible, silencieux, trop lourd (1 Mo), orphelin, sans voix ni licence déclarées,
  * d'une durée incohérente ou coupé en plein son, si une voyelle longue ne dure pas nettement plus que sa courte ou
@@ -34,7 +34,7 @@ function readCache() {
 
 const plan = await loadPlan()
 const timesIn = (file) => JSON.parse(readFileSync(join(ROOT, 'src/data/adventures', file), 'utf8'))
-const [NARRATIONS, HOUSE_NARRATIONS] = [timesIn('narrations.json'), timesIn('narrations-klai.json')]
+const [NARRATIONS, HOUSE_NARRATIONS] = [timesIn('narrations.json'), timesIn('narrations-subuluna.json')]
 const book = readBook()
 const items = [...plan.values()]
 const problems = []
@@ -66,7 +66,7 @@ for (const { path, kind, door, tracks } of items) {
     // La scène suit sa narration : sans les instants de chaque réplique, les images et les sous-titres partiraient de leur côté.
     const ours = path.startsWith(HOUSE)
     const end = (ours ? HOUSE_NARRATIONS : NARRATIONS)[door]?.at(-1)[2]
-    if (!end || end > duration) problems.push(`${path} : ${end ? `${seconds(duration)}, mais sa dernière réplique finit à ${seconds(end)}` : 'narration pas encore calée sur les images'} (src/data/adventures/narrations${ours ? '-klai' : ''}.json)`)
+    if (!end || end > duration) problems.push(`${path} : ${end ? `${seconds(duration)}, mais sa dernière réplique finit à ${seconds(end)}` : 'narration pas encore calée sur les images'} (src/data/adventures/narrations${ours ? '-subuluna' : ''}.json)`)
     continue
   }
   const entry = book.tracks[path]
@@ -155,7 +155,7 @@ console.table(
       const present = group.filter((item) => durations.has(item.path))
       // Les narrations sont hors du registre ; celles du dossier d'origine sont enregistrées par une personne.
       const human = kind === 'chapitre' ? present.filter(({ path }) => !path.startsWith(HOUSE)).length : present.filter((item) => book.voices[book.tracks[item.path]?.voice]?.kind === 'humaine').length
-      return [label, { Attendues: group.length, 'Voix humaine': human, Synthèse: present.length - human, 'Voix de secours': kind === 'chapitre' ? 0 : group.length - present.length }]
+      return [label, { Attendues: group.length, 'Autres voix': human, 'Voix des cours': present.length - human, 'Voix de secours': kind === 'chapitre' ? 0 : group.length - present.length }]
     }),
   ),
 )
@@ -165,7 +165,7 @@ const heard = (status) => Object.values(book.tracks).filter((track) => track.sta
 if (pending.length) console.log(`Voix : ${toConfirm}.`)
 console.log(`Écoute : ${heard(STATUS.ok)} validées, ${heard(STATUS.todo)} à écouter, ${heard(STATUS.redo)} à refaire (npm run listen).`)
 if (process.argv.includes('--detail')) {
-  console.log('\nSans voix humaine, dans l’ordre où les enregistrer (consignes : public/audio/README.md) :')
+  console.log('\nÀ enregistrer, dans l’ordre où les enregistrer (consignes : public/audio/README.md) :')
   const human = ({ path }) => durations.has(path) && book.voices[book.tracks[path]?.voice]?.kind === 'humaine'
   for (const item of items.filter((item) => item.kind !== 'chapitre' && !replaced.has(item.path) && !human(item)).sort((a, b) => a.priority - b.priority))
     console.log(`  ${item.priority}  ${item.path.padEnd(44)} ${item.say}  ${item.tr}, environ ${seconds(item.tracks[0].durationHint)}`)

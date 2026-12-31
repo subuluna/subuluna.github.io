@@ -14,7 +14,7 @@ import type { ImageName } from './images'
 import { Portrait, type Who } from './personnages'
 import { Texte } from './Texte'
 
-export const NOMS: Record<Who, string> = { ibrahim: 'Ibrâhîm', yusuf: 'Yûsuf', layla: 'Laylâ', ensemble: 'Yûsuf et Laylâ' }
+export const NOMS: Record<Who, string> = { ibrahim: 'Ibrâhîm', yusuf: 'Yûsuf', layla: 'Laylâ', jaddi: 'Jaddî', abbas: 'ʿAbbâs', said: 'Saʿîd', faysal: 'Fayṣal', ali: 'ʿAlî', ensemble: 'Yûsuf et Laylâ', papa: 'Papa', maman: 'Maman', karim: 'Karîm', voisin: 'Un voisin', marwan: 'Marwân', hamid: 'Ḥâmid', hasan: 'Ḥasan', serveur: 'Le serveur', zaynab: 'Zaynab', dame: 'Une dame' }
 
 /** Une scène : l'histoire sur la page de gauche, le carnet et l'exercice en face. */
 export function Recit({ scene, n }: { scene: Scene; n: number }) {
@@ -74,7 +74,7 @@ const petit = `${ghostButton} min-h-11! px-4! text-sm!`
 /** Le tour de parole d'un personnage. */
 function Tour({ lines, id, from, bare }: { lines: Line[]; id: string; from: number; bare: boolean }) {
   const { who } = lines[0]!
-  const mine = who === 'ibrahim'
+  const mine = who === 'ibrahim' || who === 'jaddi' || who === 'abbas'
   return (
     <div className={`livre-replique flex items-end gap-2.5 ${mine ? '' : 'flex-row-reverse'}`}>
       <Portrait who={who} className="size-12 sm:size-14" />
@@ -127,7 +127,7 @@ function Replique({ line, id, bare, mine, named }: { line: Line; id: string; bar
 function ImageVivante({ decor }: { decor: Decor }) {
   const { word } = useLivret()
   const [named, setNamed] = useState<ImageName | null>(null)
-  const zones = Object.entries(LIEUX[decor] ?? {}) as [ImageName, [number, number, number, number]][]
+  const zones = (Object.entries(LIEUX[decor] ?? {}) as [ImageName, [number, number, number, number]][]).filter(([name]) => word(name))
   const chosen = named && word(named)
   return (
     <figure className="mt-4">

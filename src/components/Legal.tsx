@@ -1,4 +1,5 @@
 import { House } from 'lucide-react'
+import { HOME_TITLE } from '../lib/route'
 import { useEffect, useRef, type ReactNode } from 'react'
 import { CONTACT, ghostButton, Linked } from './ui'
 
@@ -28,7 +29,7 @@ export function Legal() {
     scrollTo({ top: 0, behavior: 'instant' })
     heading.current?.focus({ preventScroll: true })
     return () => {
-      document.title = 'Subuluna — Chemins de savoir'
+      document.title = HOME_TITLE
     }
   }, [])
 
@@ -86,7 +87,7 @@ export function Legal() {
           <p>Pour signaler une erreur : {contact}</p>
         </Part>
         <Part title="Voix, textes et polices">
-          <p>La voix arabe et française des leçons est une voix de synthèse : Wajdi Klai, par <Linked href="https://elevenlabs.io/">ElevenLabs</Linked>. Ces sons ne sont pas libres de droits.</p>
+          <p>La voix arabe et française des leçons est celle de Subuluna. Ces sons ne sont pas libres de droits.</p>
           <p>
             Récitation : Ali Al-Hudhayfi, par <Linked href="https://alquran.cloud/">Al Quran Cloud</Linked>. Texte du Coran : Al Quran Cloud et <Linked href="https://tanzil.net/">Tanzil</Linked> (<Linked href="https://creativecommons.org/licenses/by/3.0/deed.fr">CC BY 3.0</Linked>), sans changement du texte.
           </p>

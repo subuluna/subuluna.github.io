@@ -1,3 +1,4 @@
+import { illustration } from '../Illustration'
 /** Les images des mots de la porte 8. Même format que les autres : 100 × 100, posé sur y = 96. */
 import type { ReactNode } from 'react'
 import { Chat, Cle } from '../livre/objets'
@@ -329,22 +330,9 @@ const Miel = () => (
   </>
 )
 
-/** Deux nattes et un sourire qui prend toute la place. */
 const Content = () => (
   <>
-    <path d="M22 100 Q24 82 50 82 Q76 82 78 100 Z" fill="#17a3a0" />
-    <path d="M22 46 Q4 48 8 74 Q18 76 20 66 Q26 60 26 50 Z M78 46 Q96 48 92 74 Q82 76 80 66 Q74 60 74 50 Z" fill="#3a2a1c" />
-    <circle cx="19" cy="51" r="4.6" fill="#ffd166" />
-    <circle cx="81" cy="51" r="4.6" fill="#ffd166" />
-    <circle cx="50" cy="52" r="31" fill="#d99b6c" />
-    <path d="M18 52 Q14 16 50 16 Q86 16 82 52 Q76 34 50 30 Q24 34 18 52 Z" fill="#3a2a1c" />
-    <path d="M50 17 V31" stroke="#5a4230" strokeWidth="1.8" />
-    <path d="M30 50 q6 -8 12 0 M58 50 q6 -8 12 0" stroke={ENCRE} strokeWidth="3.6" fill="none" strokeLinecap="round" />
-    <circle cx="28" cy="60" r="5.4" fill="#f2777a" opacity="0.6" />
-    <circle cx="72" cy="60" r="5.4" fill="#f2777a" opacity="0.6" />
-    <path d="M33 60 H67 Q65 79 50 79 Q35 79 33 60 Z" fill="#8e2b34" />
-    <path d="M35.6 60 H64.4 V65 H35.6 Z" fill="#fff" />
-    <path d="M41 74 Q50 67 59 74 Q55 79 50 79 Q45 79 41 74 Z" fill="#f2777a" />
+    <image href={illustration('portrait-fille')} x="12" y="4" width="76" height="89" />
     <path d="M13 26 q-5 -7 -9 -1 q-2 6 9 12 q10 -7 8 -12 q-4 -6 -8 1 Z M88 18 q-4 -6 -8 -1 q-1 5 8 10 q8 -6 7 -10 q-4 -5 -7 1 Z" fill="#e11d74" />
   </>
 )

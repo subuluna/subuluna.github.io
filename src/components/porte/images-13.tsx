@@ -6,21 +6,21 @@ import { Eclat, Ombre } from './pieces'
 const PEAU = '#d79c72'
 const BRUN = '#2b2118'
 export const RASHID: Look = { robe: '#6fa05a', pants: '#5a4632', hair: BRUN, messy: true, skin: PEAU }
-const FATIMA: Look = { robe: '#9a5f93', long: true, hair: BRUN, skin: PEAU }
+const FATIMA: Look = { robe: '#9a5f93', long: true, scarf: '#f7e3c4', skin: PEAU }
 const MERE: Look = { robe: '#c9827f', long: true, scarf: '#f6e6c0', skin: PEAU }
-const PERE: Look = { robe: '#e4cf9f', long: true, hair: BRUN, beard: '#3a2a20', skin: PEAU }
+const PERE: Look = { robe: '#e4cf9f', long: true, scarf: '#f7e3c4', beard: '#3a2a20', skin: PEAU }
 const MAITRE: Look = { robe: '#9fa5ae', long: true, cap: '#ffffff', beard: '#8d8a84', skin: PEAU }
 const ELEVE: Look = { robe: '#e08a4e', pants: '#46556e', hair: BRUN, curly: true, skin: '#bd7f55' }
 const ANCIEN: Look = { robe: '#f3ead9', long: true, cap: '#ffffff', beard: '#f1efe9', skin: '#a8724a' }
 
 const Encre = ({ d, w = 3.4, c = BRUN }: { d: string; w?: number; c?: string }) => <path d={d} stroke={c} strokeWidth={w} fill="none" strokeLinecap="round" strokeLinejoin="round" />
 
-/** Fâṭima : une natte, et un crayon sur l'oreille. */
+/** Fâṭima : une tresse de tissu, et un crayon sur l'oreille. */
 export const Fille = ({ x, y, s, left, right, face }: { x: number; y: number; s: number } & Pick<Parameters<typeof Personnage>[0], 'left' | 'right' | 'face'>) => (
   <>
     <Personnage look={FATIMA} x={x} y={y} s={s} left={left} right={right} face={face} still />
     <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Encre d="M-18 -128 q-8 9 -4 17 q-7 7 -2 16 q-5 7 0 14" w={9} />
+      <Encre d="M-18 -128 q-8 9 -4 17 q-7 7 -2 16 q-5 7 0 14" c="#d59ac7" w={9} />
       <Encre d="M-28 -84 h9" w={5} c="#e02d3c" />
       <Encre d="M15 -148 L42 -157" w={6.5} c="#f59e42" />
       <Encre d="M43 -157.4 L49 -159.4" w={3.6} />
@@ -503,8 +503,8 @@ const Avenir = () => (
     <path d="M49 42 H52 Q60 48 46 54 Q32 60 58 68 Q78 76 72 90 H24 Q40 78 28 68 Q20 58 42 51 Q52 47 49 42 Z" fill="#f3e2bd" />
     <g transform="translate(50 88) scale(0.25)">
       <Personnage look={FATIMA} still />
-      <circle cx="0" cy="-136" r="21" fill={BRUN} />
-      <Encre d="M0 -122 q6 9 0 18 q-6 9 0 18" w={11} />
+      <ellipse cy="-136" rx="29" ry="33" fill="#f7e3c4" />
+      <Encre d="M0 -122 q6 9 0 18 q-6 9 0 18" c="#d59ac7" w={11} />
       <Encre d="M-5 -84 h10" w={6} c="#e02d3c" />
     </g>
     <path d="M80 82 V58" stroke="#8a4b22" strokeWidth="4" strokeLinecap="round" />

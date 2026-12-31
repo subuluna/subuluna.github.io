@@ -19,8 +19,8 @@ export interface MediaSlot {
 }
 
 export const slots = {
-  garcon: { file: 'personnage-garcon.webp', alt: 'Un garçon souriant dans une ruelle ensoleillée, devant une grande porte en bois', source: 'assets/video-ia/personnages/garcon.webp (droits à vérifier)' },
-  soeurs: { file: 'personnages-soeurs.webp', alt: 'Deux sœurs qui marchent dans la ruelle au coucher du soleil', source: 'assets/video-ia/personnages/soeurs.webp (droits à vérifier)' },
+  garcon: { file: 'personnage-garcon.webp', alt: 'Un garçon souriant dans une ruelle ensoleillée, devant une grande porte en bois', source: 'personnages/garcon.webp (droits à vérifier)' },
+  soeurs: { file: 'personnages-soeurs.webp', alt: 'Deux sœurs qui marchent dans la ruelle au coucher du soleil', source: 'personnages/soeurs.webp (droits à vérifier)' },
   conteur: { file: 'scene-conteur.webp', alt: 'Le conteur et les enfants rassemblés dans la ruelle', source: 'fond « groupe » du chapitre 1 (droits à vérifier)' },
   porte: { file: 'scene-porte.webp', alt: 'La grande porte de la ruelle', source: 'fond « porte » du chapitre 1 (droits à vérifier)' },
 } satisfies Record<string, MediaSlot>

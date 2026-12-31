@@ -53,7 +53,7 @@ import { Feuille, Piege } from './Piege'
 import { Rive } from './Ponts'
 import { Relecture } from './Relecture'
 import { Sourate } from './Sourate'
-import { COUVERTURES, Photo } from './tableaux'
+import { Couverture as GrandDessin, Photo } from './tableaux'
 import { FeuilleGardee, VieillePage } from './VieillePage'
 
 export interface PorteProps {
@@ -166,7 +166,7 @@ export default function Porte({ course, chapter, story, section, next }: PortePr
     <Livret.Provider value={livret}>
       <Reliure course={course.slug} chapter={n} pages={aided} open={section && ouvrir(section, aided)} hidden={lesson}>
         <p className="mx-auto mt-3 max-w-3xl px-4 text-center text-sm text-muted">
-          La voix du livre est une voix de synthèse. Les traductions et les explications du Coran sont une aide à la lecture, pas encore relues par une personne qualifiée. Une erreur ? Écris à{' '}
+          Les traductions et les explications du Coran sont une aide à la lecture, pas encore relues par une personne qualifiée. Une erreur ? Écris à{' '}
           <a href={`mailto:${CONTACT}`} className="underline underline-offset-2">
             {CONTACT}
           </a>
@@ -189,12 +189,11 @@ const feuillesDe = (story: DoorStory) => story.letters.filter((page) => 'moment'
 const TETES: Partial<Record<DoorStory['cover']['people'][number]['who'], [number, number, number, number]>> = { bilal: [14, 8, 72, 72], ane: [0, -4, 62, 62], mere: [15, -2, 46, 46], ghalib: [0, 0, 100, 100], chat: [17, 2, 66, 66], rashid: [18, -2, 64, 64], fatima: [18, -2, 64, 64], grandpere: [17, 1, 46, 46] }
 
 function Couverture({ story: { cover }, title, n }: { story: DoorStory; title: string; n: number }) {
-  const Dessin = COUVERTURES[cover.image]
   return (
     <div className="grid lg:grid-cols-2">
       <div className="min-w-0 p-5 sm:p-8 lg:pr-12">
         <svg viewBox="0 0 800 450" aria-hidden className="block h-auto w-full rounded-2xl ring-2 ring-line">
-          <Dessin />
+          <GrandDessin name={cover.image} />
         </svg>
         <p className="kicker mt-6">Lire l’arabe · Porte {n}</p>
         <h2 className="livre-titre text-4xl! md:text-5xl!">

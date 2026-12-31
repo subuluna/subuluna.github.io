@@ -22,7 +22,7 @@ declare module 'virtual:courses' {
 declare module 'virtual:audio-voices' {
   export interface Voice {
     /** Absent pour un fichier que le registre ne connaît pas (narration facultative). */
-    kind?: 'humaine' | 'synthèse'
+    kind?: 'humaine' | 'cours'
     name?: string
     licence?: string
     link?: string

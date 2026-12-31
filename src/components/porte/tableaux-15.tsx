@@ -1,10 +1,11 @@
+import { illustration } from '../Illustration'
 /**
  * Les dessins de la porte 15. Le salon, le soir où les lunettes ont disparu ; les repères des signes ; les six images du vieux livre de lecture de Jaddî ; et le mouchoir.
  * Un Coran ouvert n'y montre jamais un vrai texte, seulement des traits, et personne de sacré n'y est dessiné.
  */
 import type { ReactNode } from 'react'
 import { FIGURES, Personnage, type Look } from '../livre/personnages'
-import { ChatRond, TeteChat } from './images-10'
+import { TeteChat } from './images-10'
 import { Medaille } from './images-15'
 import { Eclat, Trait } from './pieces'
 
@@ -61,57 +62,8 @@ export const LivreFerme = () => (
 /** Le salon, le soir : tout le monde cherche, sauf le chat. */
 export const Fauteuil = () => (
   <>
-    <path d="M0 0 H800 V450 H0 Z" fill="#e9d3b0" />
-    {Array.from({ length: 11 }, (_, i) => (
-      <path key={i} d={`M${20 + i * 76} 0 V352`} stroke="#e1c89f" strokeWidth="12" />
-    ))}
-    <path d="M56 30 H226 V224 H56 Z" fill="#fff" />
-    <path d="M68 42 H214 V212 H68 Z" fill="#26365f" />
-    <path d="M176 74 A25 25 0 1 0 184 114 A20 20 0 0 1 176 74 Z" fill="#ffe08a" />
-    <path d="M92 70 h.1 M118 104 h.1 M96 134 h.1 M196 142 h.1 M136 62 h.1" stroke="#fff3cf" strokeWidth="6" strokeLinecap="round" />
-    <path d="M68 180 H98 V160 L118 144 L138 160 V180 H168 V166 H200 V180 H214 V212 H68 Z" fill="#18254a" />
-    <path d="M112 166 h12 v12 h-12 z M178 184 h10 v10 h-10 z" fill="#ffd98a" />
-    <path d="M141 42 V212 M68 128 H214" stroke="#fff" strokeWidth="7" />
-    <path d="M44 220 H238 V234 H44 Z" fill="#c99a5c" />
-    <path d="M0 352 H800 V450 H0 Z" fill="#c4935a" />
-    <path d="M0 352 H800 V360 H0 Z" fill="#a87542" />
-    <path d="M150 384 H662 L716 442 H92 Z" fill="#8f2f45" />
-    <path d="M168 392 H644 L684 434 H124 Z" fill="none" stroke="#ffd98a" strokeWidth="4" strokeDasharray="12 8" />
-    {/* La lampe, et le rond de lumière où l'on lit. */}
-    <circle cx="634" cy="128" r="150" fill="#ffe7a8" opacity="0.34" />
-    <circle cx="634" cy="128" r="92" fill="#fff0c0" opacity="0.42" />
-    <path d="M634 150 V392" stroke="#7a5230" strokeWidth="9" />
-    <path d="M600 396 q34 -18 68 0 z" fill="#7a5230" />
-    <path d="M604 70 H664 L686 150 H582 Z" fill="#ffd166" />
-    <path d="M604 70 H664 L667 82 H601 Z M584 140 H684 L686 150 H582 Z" fill="#e2674a" />
-    {/* Le fauteuil. */}
-    <path d="M330 206 Q330 132 402 132 H456 Q528 132 528 206 V366 H330 Z" fill="#2f7f86" />
-    <path d="M350 214 Q350 152 408 152 H450 Q508 152 508 214 V330 H350 Z" fill="#3b959c" />
-    <Personnage look={JADDI} x={429} y={424} s={1.52} left="bas" right="bas" face="surpris" still />
-    {/* Assis : la robe passe sur ses genoux. */}
-    <path d="M388 300 Q429 288 470 300 L484 352 H374 Z" fill="#8caa76" />
-    <path d="M376 340 H482 L478 408 H434 L429 366 L424 408 H380 Z" fill="#7f9c6a" />
-    <path d="M388 410 h32 M438 410 h32" stroke="#5b3a1e" strokeWidth="12" strokeLinecap="round" />
-    <path d="M330 262 Q304 262 304 288 V392 H348 V288 Q348 262 330 262 Z M528 262 Q554 262 554 288 V392 H510 V288 Q510 262 528 262 Z" fill="#256a70" />
-    <path d="M312 290 Q312 274 328 272 M546 290 Q546 274 530 272" stroke="#5fb3b9" strokeWidth="5" fill="none" strokeLinecap="round" />
-    <Ouvert x={429} y={312} s={0.58} />
-    {/* Il tapote sa poche, et il touche son nez. */}
-    <path d="M396 246 Q372 262 384 286" stroke="#7f9c6a" strokeWidth="18" fill="none" strokeLinecap="round" />
-    <circle cx="386" cy="292" r="10" fill={JADDI.skin} />
-    <path d="M462 248 Q500 262 480 230 Q466 214 447 222" stroke="#7f9c6a" strokeWidth="18" fill="none" strokeLinecap="round" />
-    <circle cx="443" cy="222" r="9.500" fill={JADDI.skin} />
-    <path d="M574 262 q0 -16 -16 -14 V404" stroke="#8a4b22" strokeWidth="8" fill="none" strokeLinecap="round" />
-    {/* Le sac en tissu, sur sa petite table : jamais par terre. */}
-    <path d="M688 300 H792 V314 H688 Z" fill="#a8672f" />
-    <path d="M700 314 L692 412 M780 314 L788 412" stroke="#8a5426" strokeWidth="9" strokeLinecap="round" />
-    <path d="M708 300 V252 Q740 240 772 252 V300 Z" fill="#cdb98f" />
-    <path d="M720 254 Q722 216 740 216 Q758 216 760 254" stroke="#b39c6c" strokeWidth="6" fill="none" />
-    <path d="M740 262 L748 274 L740 286 L732 274 Z" fill={VERT} />
-    {/* Yûsuf a la tête sous le tapis ; Laylâ soulève un coussin. */}
-    <Personnage look={FIGURES.layla} x={272} y={412} s={1.28} right="leve" left="bas" face="surpris" still hold={<path d="M-24 -26 Q0 -34 24 -26 Q32 -4 24 16 Q0 24 -24 16 Q-32 -4 -24 -26 Z" fill="#f59e42" stroke="#c9752a" strokeWidth="2" />} />
-    <Personnage look={FIGURES.yusuf} x={128} y={420} s={1.32} right="tendu" left="leve" face="surpris" still hold={<path d="M-2 -8 L26 -22 L34 -6 L8 10 Z" fill="#e2674a" stroke="#a8432c" strokeWidth="2" strokeLinejoin="round" />} />
-    {/* Le chat a pris le haut du dossier. */}
-    <ChatRond x={429} y={136} s={0.98} yeux="ouverts" />
+    <image href={illustration('couverture-fauteuil')} width="800" height="450" />
+    <Ouvert x={535} y={339} s={0.65} />
   </>
 )
 
