@@ -228,7 +228,7 @@ export function Hub({ onPreview }: { onPreview: (book: Book) => void }) {
 
       {/* Scène de la carte active, en grand derrière le bandeau. */}
       <div id="scene-hub" role="tabpanel" aria-labelledby={`onglet-${tab}`} className="relative mt-4">
-        <Scene theme={current.theme} plan={current.plan} open={(current.stars ?? 0) >= 2} accent={current.color} className="h-[22rem] rounded-[2rem] ring-4 ring-card soft-shadow md:h-[26rem]">
+        <Scene theme={current.theme} plan={current.plan} open={(current.stars ?? 0) >= 2} className="h-[22rem] rounded-[2rem] ring-4 ring-card soft-shadow md:h-[26rem]">
           <div className="absolute inset-0 bg-gradient-to-r from-page/95 via-page/70 to-transparent md:via-page/40" />
           <AnimatePresence mode="wait">
             <motion.div

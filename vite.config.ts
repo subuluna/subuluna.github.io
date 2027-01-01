@@ -5,11 +5,11 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
 
-/** Le site ne publie aucun PDF : le build s'arrête s'il en trouve un dans public/ ou dans dist/. */
+/** Seuls PDF publiés : nos feuilles d'écriture (`npm run feuilles`). Le build s'arrête s'il en trouve un autre dans public/ ou dans dist/. */
 function interdirePdf(): Plugin {
   const verifier = (dossier: string) => {
     const chemin = fileURLToPath(new URL(dossier, import.meta.url))
-    const pdf = existsSync(chemin) ? readdirSync(chemin, { recursive: true, encoding: 'utf8' }).filter((f) => /\.pdf$/i.test(f)) : []
+    const pdf = existsSync(chemin) ? readdirSync(chemin, { recursive: true, encoding: 'utf8' }).filter((f) => /\.pdf$/i.test(f) && !/^feuilles\/porte-\d\d\.pdf$/.test(f)) : []
     if (pdf.length) throw new Error(`PDF interdit dans ${dossier} : ${pdf.join(', ')}`)
   }
   return {

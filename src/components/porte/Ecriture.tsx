@@ -1,4 +1,4 @@
-import { ArrowRight, Eraser, Eye, PenLine, RotateCcw, Volume2 } from 'lucide-react'
+import { ArrowRight, Download, Eraser, Eye, PenLine, RotateCcw, Volume2 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { play, sfx } from '../../audio/soundEngine'
 import { useAudio, useSoundState } from '../../audio/useAudio'
@@ -19,7 +19,7 @@ const isMark = (char: string) => /\p{M}/u.test(char)
 const joins = (letter: string | undefined) => letter !== undefined && !LONERS.includes(letter)
 
 /** Écrire : un mot attaché lettre après lettre, l'ardoise, puis la dictée. Avec `copy`, les mots de l'ardoise font une phrase, posée mot après mot sur une ligne. */
-export function Ecriture({ writing: { title, text, build, tip, trace, copy, dictation, dictationTitle, alif }, letters }: { writing: DoorStory['writing']; /** Les lettres du clavier de la dictée. */ letters: string[] }) {
+export function Ecriture({ n, writing: { title, text, build, tip, trace, copy, dictation, dictationTitle, alif }, letters }: { /** Le numéro de la porte. */ n: number; writing: DoorStory['writing']; /** Les lettres du clavier de la dictée. */ letters: string[] }) {
   return (
     <div className="grid lg:grid-cols-2">
       <div className="min-w-0 p-5 sm:p-8 lg:pr-12">
@@ -41,11 +41,27 @@ export function Ecriture({ writing: { title, text, build, tip, trace, copy, dict
       </div>
       <div className="min-w-0 space-y-10 p-5 pt-0 sm:p-8 sm:pt-0 lg:pt-8 lg:pl-12">
         <Ardoise words={trace} copy={copy} />
+        <Feuille n={n} />
         {dictation && <Dictee items={dictation} title={dictationTitle} letters={letters} alif={alif} />}
       </div>
     </div>
   )
 }
+
+/** La feuille de la porte, à imprimer : `npm run feuilles` les écrit toutes. */
+const Feuille = ({ n }: { n: number }) => (
+  <section aria-labelledby="feuille-titre" className="card flex flex-col items-start gap-3 p-5">
+    <h3 id="feuille-titre" className="livre-titre">
+      Sur le papier
+    </h3>
+    <p className="leading-relaxed">
+      <Texte>Une feuille à imprimer, avec les mêmes mots : repasse sur le gris, recopie, puis écris sans modèle.</Texte>
+    </p>
+    <a href={`/feuilles/porte-${String(n).padStart(2, '0')}.pdf`} download={`subuluna-ecriture-porte-${n}.pdf`} className={primaryButton}>
+      <Download size={18} aria-hidden /> Télécharger la feuille (PDF)
+    </a>
+  </section>
+)
 
 /** Le mot se construit sous les yeux : ce que la main vient d'ajouter est en orange. */
 function Attacher({ build: { word, steps } }: { build: DoorStory['writing']['build'] }) {

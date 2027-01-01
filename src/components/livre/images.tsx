@@ -1,6 +1,6 @@
 import { illustration } from '../Illustration'
 /** Une image par mot : la même chose que dans les décors, seule sur 100 × 100. */
-import { useId, type ReactNode } from 'react'
+import { type ReactNode } from 'react'
 import { Ane, Bureau, Chaise, Chameau, Chat, Cheval, Chien, Cle, Coq, Etoile, Lit, Livre, Maison, Mosquee, Mouchoir, Porte, Qamis, Stylo } from './objets'
 import { BureauCasse, ChaiseCassee, EauFroide, PorteOuverte, QamisSale, StyloCasse } from './objets-04'
 import { Boutique, Cahier } from './objets-05'
@@ -19,25 +19,7 @@ import { Aeroport, Assiettes, Baignee, Bibliotheque, Blanc, Bleu, Bulletin, Bus,
 import { Buste, FIGURES, Livres, Rouleau } from './personnages'
 
 /** Une grosse pierre ronde. */
-export const Pierre = () => {
-  const id = useId()
-  return (
-    <>
-      <radialGradient id={id} cx="0.36" cy="0.24" r="0.9">
-        <stop stopColor="#e6e0d6" />
-        <stop offset="0.45" stopColor="#b3aa9d" />
-        <stop offset="1" stopColor="#675f58" />
-      </radialGradient>
-      <ellipse cx="51" cy="84" rx="39" ry="7" fill="#2b2118" opacity="0.22" />
-      <path d="M12 66 Q10 44 28 30 Q46 15 66 23 Q86 31 91 56 Q94 78 74 84 Q46 90 26 83 Q13 78 12 66 Z" fill={`url(#${id})`} />
-      <path d="M30 36 Q44 24 60 27" stroke="#fff" strokeWidth="5" opacity="0.5" fill="none" strokeLinecap="round" />
-      <path d="M58 42 L66 54 L62 64 M66 54 L78 58" stroke="#5b534c" strokeWidth="2.2" opacity="0.6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-      {[[32, 58, 2.4], [42, 70, 1.8], [74, 72, 2.2], [48, 46, 1.6], [24, 70, 1.6]].map(([x, y, r]) => (
-        <circle key={x} cx={x} cy={y} r={r} fill="#5b534c" opacity="0.4" />
-      ))}
-    </>
-  )
-}
+export const Pierre = () => <image href={illustration('pierre')} x="6" y="16" width="90" height="74" preserveAspectRatio="xMidYMax meet" />
 
 /** L'imam au turban blanc : le visage du père de `famille`, sans sa famille. */
 export const Imam = () => (

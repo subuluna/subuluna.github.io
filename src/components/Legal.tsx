@@ -1,5 +1,5 @@
 import { House } from 'lucide-react'
-import { HOME_TITLE } from '../lib/route'
+import { contactHref, HOME_TITLE } from '../lib/route'
 import { useEffect, useRef, type ReactNode } from 'react'
 import { CONTACT, ghostButton, Linked } from './ui'
 
@@ -67,7 +67,7 @@ export function Legal() {
           </p>
         </Part>
         <Part title="Données personnelles" className="md:col-span-2">
-          <p>Subuluna ne collecte rien sur ses visiteurs : ni compte, ni cookie, ni mesure d’audience.</p>
+          <p>Une visite de Subuluna ne laisse rien : ni compte, ni cookie, ni mesure d’audience. Seuls les messages qu’on lui envoie lui parviennent.</p>
           <p>
             Quand on touche un verset, sa récitation est lue depuis les serveurs d’<Linked href="https://alquran.cloud/terms-and-conditions">Al Quran Cloud</Linked>, qui reçoivent alors l’adresse IP de l’appareil. Ce service dit garder ses journaux 29 jours au plus.
           </p>
@@ -77,7 +77,11 @@ export function Legal() {
             <Linked href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</Linked>.
           </p>
           <p>
-            Un message envoyé à {contact} sert seulement à y répondre. Il est possible à tout moment de demander à le consulter ou à le faire effacer et, en cas de désaccord, de s’adresser à la{' '}
+            Le formulaire de la page <a href={contactHref} className="underline underline-offset-2">Nous contacter</a> est un formulaire Google. Il ne se charge que si on l’ouvre : Google reçoit alors l’adresse IP de l’appareil, peut déposer des cookies, et garde le message pour Subuluna. L’adresse e-mail n’y est pas obligatoire :{' '}
+            <Linked href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</Linked>.
+          </p>
+          <p>
+            Un message, envoyé par ce formulaire ou à {contact}, sert seulement à y répondre et à améliorer le site. Il est possible à tout moment de demander à le consulter ou à le faire effacer et, en cas de désaccord, de s’adresser à la{' '}
             <Linked href="https://www.cnil.fr/fr/plaintes">CNIL</Linked>.
           </p>
         </Part>

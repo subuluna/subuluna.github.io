@@ -1,7 +1,7 @@
 # Médias de la série
 
-Déposer ici les visuels et clips **validés** ; le site les prend sans autre réglage. Tant qu'un fichier
-manque, la scène est dessinée en SVG/CSS (`src/components/Scene.tsx`).
+Déposer ici les visuels et clips **validés** ; le site les prend sans autre réglage. Aucun dessin ne les
+remplace : sans elles, la scène de la ruelle reste vide (`src/components/Scene.tsx`).
 
 | Fichier | Contenu |
 |---|---|

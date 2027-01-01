@@ -14,6 +14,7 @@
     "livres": "node scripts/livres.mjs",
     "voices": "node scripts/voices.mjs",
     "pages": "node scripts/pages.mjs",
+    "feuilles": "node scripts/feuilles.mjs",
     "listen": "node scripts/listen.mjs"
   },
   "dependencies": {

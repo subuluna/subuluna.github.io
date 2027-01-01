@@ -21,5 +21,6 @@ session/
 inventaire.json
 progress.json
 
-# Aucun PDF n'est publié : le site n'expose que les cours interactifs
+# Seuls PDF publiés : nos feuilles d'écriture à imprimer
 *.pdf
+!public/feuilles/porte-[0-9][0-9].pdf
