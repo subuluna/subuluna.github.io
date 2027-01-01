@@ -108,6 +108,7 @@ export const books: Book[] = [
     chapters: 56,
     pages: 349,
     description: 'Passer de la lecture à la compréhension et à l’expression, en suivant le tome 1 de la méthode dite « de Médine ». La grammaire avance pas à pas, et douze dialogues mettent le vocabulaire en situation : famille, logement, repas, travail. Il faut déjà savoir lire l’arabe avec ses voyelles.',
+    arabicTitle: 'سَنَةٌ فِي الْمَدِينَةِ',
   },
   {
     id: '01-coran-et-tajwid/apprendre-a-reciter-correctement-le-coran',
@@ -118,6 +119,7 @@ export const books: Book[] = [
     chapters: 14,
     pages: 68,
     description: 'Un manuel de tajwîd progressif, de niveau débutant à intermédiaire, selon la lecture de Ḥafṣ d’après ʿÂṣim : points d’articulation, caractéristiques des lettres, nûn et mîm sans voyelle, allongements.',
+    arabicTitle: 'تَجْوِيدُ الْقُرْآنِ',
   },
   {
     id: '01-coran-et-tajwid/apprendre-le-coran-avec-l-imam-boussenna',
@@ -128,6 +130,7 @@ export const books: Book[] = [
     chapters: 1,
     pages: 9,
     description: 'Une introduction à la mémorisation du Coran pour les enfants et leurs parents : pourquoi apprendre, et comment avancer par la répétition.',
+    arabicTitle: 'حِفْظُ الْقُرْآنِ',
   },
   {
     id: '01-coran-et-tajwid/explication-du-coran-juzz-amma',
@@ -138,6 +141,7 @@ export const books: Book[] = [
     chapters: 44,
     pages: 289,
     description: 'Une explication simplifiée des 37 sourates du dernier trentième du Coran, d’an-Nabaʾ à an-Nâs, avec des rappels pratiques sur la foi, la prière et le comportement.',
+    arabicTitle: 'تَفْسِيرُ جُزْءِ عَمَّ',
   },
   {
     id: '01-coran-et-tajwid/le-coran-histoire-memorisation-et-merites',
@@ -148,6 +152,7 @@ export const books: Book[] = [
     chapters: 5,
     pages: 25,
     description: 'Comment le Coran est parvenu jusqu’à nous, comment l’apprendre par cœur, et les mérites de sa lecture et de sa mémorisation.',
+    arabicTitle: 'تَارِيخُ الْقُرْآنِ',
   },
   {
     id: '01-coran-et-tajwid/tajwid-simplifie-pour-petits-et-grands',
@@ -158,6 +163,7 @@ export const books: Book[] = [
     chapters: 11,
     pages: 46,
     description: 'Les règles du tajwîd expliquées couleur par couleur, d’après le code du muṣḥaf de tajwîd. Pour ceux qui savent déjà lire l’arabe.',
+    arabicTitle: 'التَّجْوِيدُ الْمُيَسَّرُ',
   },
   {
     id: '02-aqida/dogme-et-unicite',

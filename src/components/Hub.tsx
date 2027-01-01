@@ -2,7 +2,7 @@ import { BookHeart, ChevronLeft, ChevronRight, Compass, createLucideIcon, DoorOp
 import { AnimatePresence, motion } from 'motion/react'
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { ADVENTURE_COURSE, workshopKind } from '../data/adventures'
-import { books, type Book, type ThemeId } from '../data/catalog'
+import { books, type Book, type ThemeId, themeOf } from '../data/catalog'
 import { syllablesOf } from '../data/letters'
 import { courseOf, nounOf } from '../data/courses'
 import { allDoors } from '../data/portes'
@@ -56,7 +56,7 @@ function bookItem(book: Book, i: number, plan: Plan, store: ReturnType<typeof us
     kicker: course ? `${course.chapters.length} ${nounOf(course.slug)}s${course.total ? ` ouverts sur ${course.total}` : ''}` : 'Bientôt',
     title: book.title,
     subtitle: book.subtitle,
-    glyph: book.arabicTitle ?? (book.theme === '01-coran-et-tajwid' ? 'ق' : 'ع'),
+    glyph: book.arabicTitle ?? themeOf(book).arabic ?? 'ع',
     color: color(i),
     plan,
     theme: (i % 10) + 1,
@@ -303,10 +303,15 @@ function Tile({ item, index, active, onSelect, onEnter }: { item: HubItem; index
         }
       }}
       aria-label={`${item.kicker} : ${item.title}${item.soon ? ', bientôt' : ''}`}
-      className="tile relative flex h-52 w-44 shrink-0 cursor-pointer flex-col overflow-hidden rounded-3xl bg-card p-4 text-left soft-shadow"
+      className="tile relative flex h-56 w-44 shrink-0 cursor-pointer flex-col overflow-hidden rounded-3xl bg-card p-4 text-left soft-shadow"
     >
       <span aria-hidden className="absolute inset-x-0 top-0 h-24 opacity-90" style={{ background: `linear-gradient(135deg, ${item.color}, color-mix(in srgb, ${item.color}, white 35%))` }} />
-      <span aria-hidden lang="ar" dir="rtl" className="relative mt-1 block truncate text-center text-4xl leading-[1.6]! text-white drop-shadow">
+      <span
+        aria-hidden
+        lang="ar"
+        dir="rtl"
+        className={`relative text-center text-white drop-shadow ${item.book ? '-mx-2 -mt-4 grid h-24 shrink-0 place-items-center text-[1.6rem] leading-[1.6]! text-balance' : `mt-1 block truncate leading-[1.6]! ${item.glyph.split(' ').length > 3 ? '-mx-2 text-3xl' : 'text-4xl'}`}`}
+      >
         {item.glyph}
       </span>
       <span className="relative mt-auto font-display text-xs font-semibold tracking-wide uppercase" style={{ color: item.color }}>
