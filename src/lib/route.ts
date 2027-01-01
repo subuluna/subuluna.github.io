@@ -5,6 +5,7 @@ import { useSyncExternalStore } from 'react'
  * - `#/cours/<cours>/` : page du cours (sommaire, objectifs, progression) ;
  * - `#/cours/<cours>/<chapitre>[/lecon|/atelier|/recap|/jeu|/coran]` : lecteur, avec une section facultative ;
  * - `#/mentions-legales` : mentions légales ;
+ * - `#/contact` : nous contacter ;
  * - `#bibliotheque`, `#a-propos`… : ancres de l'accueil.
  * Une adresse de cours inconnue mène à une page qui le dit : jamais à la Porte 1 ni à l'accueil sans explication.
  */
@@ -12,6 +13,7 @@ export type Section = 'lecon' | 'atelier' | 'recap' | 'jeu' | 'coran'
 export type Route =
   | { page: 'home'; anchor: string }
   | { page: 'legal' }
+  | { page: 'contact' }
   | { page: 'course'; course: string; filter?: string }
   | { page: 'chapter'; course: string; chapter: number; section?: Section }
   | { page: 'unknown'; hash: string }
@@ -19,6 +21,7 @@ export type Route =
 /** Le titre de l'accueil, le même que dans `index.html`. */
 export const HOME_TITLE = 'Apprendre à lire l’arabe gratuitement | Subuluna'
 export const legalHref = '#/mentions-legales'
+export const contactHref = '#/contact'
 export const courseHref = (course: string): string => `#/cours/${course}/`
 export const chapterHref = (course: string, chapter: number, section?: Section): string => `#/cours/${course}/${chapter}${section ? `/${section}` : ''}`
 
@@ -48,6 +51,7 @@ export function parseRoute(hash: string): Route {
   const [root, course, chapter, section, ...rest] = parts
   if (!root) return { page: 'home', anchor: '' }
   if (root === 'mentions-legales' && !course) return { page: 'legal' }
+  if (root === 'contact' && !course) return { page: 'contact' }
   if (root !== 'cours') return ['accueil', 'chemins', 'bibliotheque', 'a-propos'].includes(root) && !course ? { page: 'home', anchor: root } : { page: 'unknown', hash }
   if (!course) return { page: 'home', anchor: 'bibliotheque' }
   if (!chapter || chapter === 'index' || chapter === 'sommaire') return { page: 'course', course, filter: hash.match(/[?&]type=([\w-]+)/)?.[1] }

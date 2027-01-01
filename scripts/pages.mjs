@@ -100,7 +100,7 @@ function page(url, { title, description, data, body }) {
 <main>
 ${body}
 </main>
-<footer><a href="/">Subuluna</a> : des cours gratuits, sans compte ni publicité. <a href="/#/mentions-legales">Mentions légales</a><br>Nous suivre : ${RESEAUX.map(({ name, url }) => `<a href="${url}" rel="me">${name}</a>`).join(', ')}</footer>
+<footer><a href="/">Subuluna</a> : des cours gratuits, sans compte ni publicité. <a href="/#/contact">Nous contacter</a> · <a href="/#/mentions-legales">Mentions légales</a><br>Nous suivre : ${RESEAUX.map(({ name, url }) => `<a href="${url}" rel="me">${name}</a>`).join(', ')}</footer>
 </body>
 </html>
 `)

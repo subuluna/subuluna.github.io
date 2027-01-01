@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react'
 import { About } from './components/About'
 import { AudioStatus } from './components/AudioStatus'
 import { Axes } from './components/Axes'
+import { Contact } from './components/Contact'
 import { CourseIndex } from './components/CourseIndex'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
@@ -48,6 +49,7 @@ export function App() {
 function Page({ route }: { route: Route }) {
   if (route.page === 'home') return <Home anchor={route.anchor} />
   if (route.page === 'legal') return <Legal />
+  if (route.page === 'contact') return <Contact />
   const course = route.page === 'unknown' ? undefined : resolveCourse(route.course)
   if (!course || route.page === 'unknown') return <NotFound soon={route.page === 'unknown' ? undefined : resolveBook(route.course)} />
   return route.page === 'course' ? <CourseIndex key={course.slug} course={course} filter={route.filter} /> : <Reader slug={course.slug} n={route.chapter} section={route.section} />

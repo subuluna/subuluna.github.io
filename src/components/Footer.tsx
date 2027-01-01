@@ -1,7 +1,6 @@
 import { BookOpen, Mail, Scale } from 'lucide-react'
 import RESEAUX from '../data/reseaux.json'
-import { legalHref } from '../lib/route'
-import { CONTACT } from './ui'
+import { contactHref, legalHref } from '../lib/route'
 
 const link = 'inline-flex min-h-11 items-center gap-2.5 text-sm text-muted transition-colors hover:text-teal'
 
@@ -13,6 +12,20 @@ const SIGNES: Record<string, string> = {
   Facebook: 'M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z',
 }
 
+export const Reseaux = () => (
+  <ul aria-label="Subuluna sur les réseaux" className="mt-5 flex gap-3">
+    {RESEAUX.map(({ name, url }) => (
+      <li key={name}>
+        <a href={url} target="_blank" rel="me noopener" title={name} aria-label={`Subuluna sur ${name} (nouvel onglet)`} className="grid size-11 place-items-center rounded-full border-2 border-line bg-card text-muted transition-colors hover:border-teal hover:text-teal">
+          <svg viewBox="0 0 24 24" className="size-5 fill-current" aria-hidden>
+            <path fillRule="evenodd" d={SIGNES[name]} />
+          </svg>
+        </a>
+      </li>
+    ))}
+  </ul>
+)
+
 export function Footer() {
   return (
     <footer className="border-t-2 border-line bg-sand/50">
@@ -22,26 +35,16 @@ export function Footer() {
           <img src="/logo-nuit.webp" alt="Subuluna" width={465} height={568} loading="lazy" className="hidden h-56 w-auto night:block" />
           <p className="mt-4 text-xl">Subuluna — Chemins de savoir</p>
           <p className="mt-2 text-sm text-muted">Tous les cours sont gratuits.</p>
-          <ul aria-label="Subuluna sur les réseaux" className="mt-5 flex gap-3">
-            {RESEAUX.map(({ name, url }) => (
-              <li key={name}>
-                <a href={url} target="_blank" rel="me noopener" title={name} aria-label={`Subuluna sur ${name} (nouvel onglet)`} className="grid size-11 place-items-center rounded-full border-2 border-line bg-card text-muted transition-colors hover:border-teal hover:text-teal">
-                  <svg viewBox="0 0 24 24" className="size-5 fill-current" aria-hidden>
-                    <path fillRule="evenodd" d={SIGNES[name]} />
-                  </svg>
-                </a>
-              </li>
-            ))}
-          </ul>
+          <Reseaux />
         </div>
         <div className="flex flex-col items-start">
           <a href="/lire-l-arabe/" className={link}>
             <BookOpen aria-hidden className="size-5" />
             Le programme de « Lire l’arabe »
           </a>
-          <a href={`mailto:${CONTACT}`} className={link}>
+          <a href={contactHref} className={link}>
             <Mail aria-hidden className="size-5" />
-            {CONTACT}
+            Nous contacter
           </a>
           <a href="https://github.com/subuluna" className={link}>
             <svg viewBox="0 0 16 16" className="size-5 fill-current" aria-hidden>
