@@ -17,7 +17,7 @@ const links = [
 export function Logo() {
   return (
     <span className="flex items-center gap-2.5">
-      <img src="/emblem.webp" alt="" width={144} height={176} className="h-11 w-auto drop-shadow-sm" />
+      <img src="/emblem.webp" alt="" width={277} height={182} className="h-10 w-auto shrink-0 drop-shadow-sm" />
       <span className="font-display text-2xl font-semibold text-ink max-[409px]:sr-only">Subuluna</span>
       <span lang="ar" dir="rtl" className="hidden text-xl text-teal-deep sm:inline night:text-teal">
         سُبُلُنَا

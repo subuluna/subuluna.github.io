@@ -9,7 +9,8 @@ export function Footer() {
     <footer className="border-t-2 border-line bg-sand/50">
       <div className="shell flex flex-col gap-10 py-14 md:flex-row md:items-end md:justify-between">
         <div>
-          <img src="/logo.webp" alt="Subuluna" width={424} height={560} loading="lazy" className="h-56 w-auto" />
+          <img src="/logo.webp" alt="Subuluna" width={465} height={568} loading="lazy" className="h-56 w-auto night:hidden" />
+          <img src="/logo-nuit.webp" alt="Subuluna" width={465} height={568} loading="lazy" className="hidden h-56 w-auto night:block" />
           <p className="mt-4 text-xl">Subuluna — Chemins de savoir</p>
           <p className="mt-2 text-sm text-muted">Tous les cours sont gratuits.</p>
         </div>
