@@ -9,6 +9,12 @@ import { DECORS_05, LIEUX_05 } from './decors-05'
 import { DECORS_06, LIEUX_06 } from './decors-06'
 import { DECORS_07, LIEUX_07 } from './decors-07'
 import { DECORS_08, LIEUX_08 } from './decors-08'
+import { DECORS_09, LIEUX_09 } from './decors-09'
+import { DECORS_10, LIEUX_10 } from './decors-10'
+import { DECORS_11, LIEUX_11 } from './decors-11'
+import { DECORS_12, LIEUX_12 } from './decors-12'
+import { DECORS_13, LIEUX_13 } from './decors-13'
+import { DECORS_14, LIEUX_14 } from './decors-14'
 import { Bureau, Chaise, Chat, Chien, Cle, Coq, Livre, Maison, Mosquee, Mouchoir, Pose, Qamis, Stylo, TeteChameau, TeteCheval } from './objets'
 import { Carnet, FIGURES, Livres, Personnage, Rouleau, Sacoche } from './personnages'
 
@@ -329,7 +335,7 @@ const Puits = () => (
   </>
 )
 
-export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05, ...DECORS_06, ...DECORS_07, ...DECORS_08 }
+export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05, ...DECORS_06, ...DECORS_07, ...DECORS_08, ...DECORS_09, ...DECORS_10, ...DECORS_11, ...DECORS_12, ...DECORS_13, ...DECORS_14 }
 export type Decor = keyof typeof DECORS
 
 /** Où toucher, dans chaque décor : [x, y, largeur, hauteur], sur 800 × 450. */
@@ -345,11 +351,17 @@ export const LIEUX: Partial<Record<Decor, Record<string, [number, number, number
   ...LIEUX_06,
   ...LIEUX_07,
   ...LIEUX_08,
+  ...LIEUX_09,
+  ...LIEUX_10,
+  ...LIEUX_11,
+  ...LIEUX_12,
+  ...LIEUX_13,
+  ...LIEUX_14,
   soir: { porte: [28, 34, 162, 376], bureau: [196, 300, 194, 128], lit: [424, 154, 376, 296], etoile: [396, 48, 64, 64], livre: [508, 248, 204, 96] },
 }
 
 /** Une image est plus haute que son cadre : elle montre le haut, sauf si l'important est en bas. En unités du cadre, 70 au plus. */
-const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45, plan: 60, pieces: 50, cabinet: 30, dodo: 50, recre: 20, appel: 35, reportage: 30, globe: 10, montagne: 50, cle: 50, crac: 50, labas: 30, enhaut: 10 }
+const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45, plan: 60, pieces: 50, cabinet: 30, dodo: 50, recre: 20, appel: 35, reportage: 30, globe: 10, montagne: 50, cle: 50, crac: 50, labas: 30, enhaut: 10, banc: 40, souslavoiture: 38, illuminee: 10, bonneporte: 15, entree: 42, nouvelles: 35, prenoms: 65, plateau10: 25, assis: 50, trottoir: 40, atelier: 30, pre: 50, chute: 60, neuf11: 65, voitures12: 45, banquette: 40, panne: 50, piquenique: 50, lever: 20, voisines: 20, festin: 30, oeuf13: 35, bleue: 40, couveuse: 20, album14: 40, derniere14: 40 }
 
 export function Illustration({ decor, className = '' }: { decor: Decor; className?: string }) {
   const src = illustration('livre-' + decor)
