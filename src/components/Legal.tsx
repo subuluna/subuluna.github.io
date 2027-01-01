@@ -77,7 +77,7 @@ export function Legal() {
             <Linked href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</Linked>.
           </p>
           <p>
-            Le formulaire de la page <a href={contactHref} className="underline underline-offset-2">Nous contacter</a> est un formulaire Google. Il ne se charge que si on l’ouvre : Google reçoit alors l’adresse IP de l’appareil, peut déposer des cookies, et garde le message pour Subuluna. L’adresse e-mail n’y est pas obligatoire :{' '}
+            Le formulaire de la page <a href={contactHref} className="underline underline-offset-2">Nous contacter</a> envoie le message par Google Forms. Google n’est contacté qu’au moment de l’envoi : il reçoit alors l’adresse IP de l’appareil et garde le message pour Subuluna. Aucun cookie n’est déposé. L’adresse e-mail n’y est pas obligatoire :{' '}
             <Linked href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</Linked>.
           </p>
           <p>
