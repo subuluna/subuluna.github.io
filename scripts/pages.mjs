@@ -3,7 +3,7 @@
  * avec `sitemap.xml` et `robots.txt`. L'application n'a qu'une adresse (le reste suit un `#`) : un moteur de recherche n'y voit qu'une page.
  * Tout vient des portes elles-mêmes (`src/data/portes/`) : rien à tenir à jour ici.
  */
-import { mkdirSync, readdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { createServer } from 'vite'
 import { ROOT } from './audio-book.mjs'
@@ -63,7 +63,8 @@ table{width:100%;border-collapse:collapse;background:var(--card);border:2px soli
 ol.doors{list-style:none;padding:0}ol.doors li{background:var(--card);border:2px solid var(--line);border-radius:1rem;padding:1rem 1.2rem;margin:.8rem 0}ol.doors p{margin:.3rem 0 0}
 .next{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;margin-top:2.5rem}footer{color:var(--muted);font-size:.95rem;border-top:2px solid var(--line);margin-top:2rem}`
 
-const WHO = { '@type': 'Organization', name: 'Subuluna', url: `${SITE}/`, logo: `${SITE}/icon-192.png` }
+const RESEAUX = JSON.parse(readFileSync(new URL('../src/data/reseaux.json', import.meta.url), 'utf8'))
+const WHO = { '@type': 'Organization', name: 'Subuluna', url: `${SITE}/`, logo: `${SITE}/icon-192.png`, sameAs: RESEAUX.map(({ url }) => url) }
 const trail = (...steps) => ({ '@type': 'BreadcrumbList', itemListElement: steps.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + url })) })
 
 function page(url, { title, description, data, body }) {
@@ -99,7 +100,7 @@ function page(url, { title, description, data, body }) {
 <main>
 ${body}
 </main>
-<footer><a href="/">Subuluna</a> : des cours gratuits, sans compte ni publicité. <a href="/#/mentions-legales">Mentions légales</a></footer>
+<footer><a href="/">Subuluna</a> : des cours gratuits, sans compte ni publicité. <a href="/#/mentions-legales">Mentions légales</a><br>Nous suivre : ${RESEAUX.map(({ name, url }) => `<a href="${url}" rel="me">${name}</a>`).join(', ')}</footer>
 </body>
 </html>
 `)
