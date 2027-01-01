@@ -6,6 +6,9 @@ import { DECORS_01, LIEUX_01 } from './decors-01'
 import { DECORS_03, LIEUX_03 } from './decors-03'
 import { DECORS_04, LIEUX_04 } from './decors-04'
 import { DECORS_05, LIEUX_05 } from './decors-05'
+import { DECORS_06, LIEUX_06 } from './decors-06'
+import { DECORS_07, LIEUX_07 } from './decors-07'
+import { DECORS_08, LIEUX_08 } from './decors-08'
 import { Bureau, Chaise, Chat, Chien, Cle, Coq, Livre, Maison, Mosquee, Mouchoir, Pose, Qamis, Stylo, TeteChameau, TeteCheval } from './objets'
 import { Carnet, FIGURES, Livres, Personnage, Rouleau, Sacoche } from './personnages'
 
@@ -326,7 +329,7 @@ const Puits = () => (
   </>
 )
 
-export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05 }
+export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05, ...DECORS_06, ...DECORS_07, ...DECORS_08 }
 export type Decor = keyof typeof DECORS
 
 /** Où toucher, dans chaque décor : [x, y, largeur, hauteur], sur 800 × 450. */
@@ -339,11 +342,14 @@ export const LIEUX: Partial<Record<Decor, Record<string, [number, number, number
   ...LIEUX_03,
   ...LIEUX_04,
   ...LIEUX_05,
+  ...LIEUX_06,
+  ...LIEUX_07,
+  ...LIEUX_08,
   soir: { porte: [28, 34, 162, 376], bureau: [196, 300, 194, 128], lit: [424, 154, 376, 296], etoile: [396, 48, 64, 64], livre: [508, 248, 204, 96] },
 }
 
 /** Une image est plus haute que son cadre : elle montre le haut, sauf si l'important est en bas. En unités du cadre, 70 au plus. */
-const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45 }
+const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45, plan: 60, pieces: 50, cabinet: 30, dodo: 50, recre: 20, appel: 35, reportage: 30, globe: 10, montagne: 50, cle: 50, crac: 50, labas: 30, enhaut: 10 }
 
 export function Illustration({ decor, className = '' }: { decor: Decor; className?: string }) {
   const src = illustration('livre-' + decor)
