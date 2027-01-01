@@ -1,6 +1,11 @@
+import { illustration } from '../Illustration'
 /** Les lieux de l'histoire, sur 800 × 450. Une chose qui a un nom arabe y a sa place dans `LIEUX`, pour qu'on puisse la toucher. */
 import type { ReactNode } from 'react'
 import { Bird, Cloud, Palm } from '../scenes/parts'
+import { DECORS_01, LIEUX_01 } from './decors-01'
+import { DECORS_03, LIEUX_03 } from './decors-03'
+import { DECORS_04, LIEUX_04 } from './decors-04'
+import { DECORS_05, LIEUX_05 } from './decors-05'
 import { Bureau, Chaise, Chat, Chien, Cle, Coq, Livre, Maison, Mosquee, Mouchoir, Pose, Qamis, Stylo, TeteChameau, TeteCheval } from './objets'
 import { Carnet, FIGURES, Livres, Personnage, Rouleau, Sacoche } from './personnages'
 
@@ -321,23 +326,31 @@ const Puits = () => (
   </>
 )
 
-export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits }
+export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05 }
 export type Decor = keyof typeof DECORS
 
 /** Où toucher, dans chaque décor : [x, y, largeur, hauteur], sur 800 × 450. */
 export const LIEUX: Partial<Record<Decor, Record<string, [number, number, number, number]>>> = {
-  reveil: { porte: [40, 96, 110, 246], cle: [152, 96, 74, 118], qamis: [232, 292, 108, 118], livre: [374, 214, 88, 88], bureau: [336, 302, 134, 74] },
-  pieges: { cle: [152, 96, 74, 118], stylo: [364, 196, 82, 92], mouchoir: [278, 344, 80, 76], chaise: [436, 262, 112, 134], lit: [702, 196, 96, 200], qamis: [592, 270, 108, 154] },
-  rue: { maison: [14, 128, 208, 132], mosquee: [268, 88, 272, 176], medecin: [126, 236, 112, 190], etudiant: [336, 266, 130, 168], commercant: [548, 236, 128, 190], professeur: [698, 236, 100, 192] },
-  cour: { chameau: [186, 40, 146, 160], coq: [366, 102, 104, 98], cheval: [592, 170, 170, 126], chat: [350, 280, 128, 128], chien: [60, 268, 164, 168] },
-  soir: { etoile: [340, 62, 122, 150], livre: [548, 292, 122, 62] },
+  reveil: { porte: [8, 42, 138, 294], lit: [544, 172, 242, 210], cle: [166, 64, 50, 92], bureau: [342, 256, 176, 110], livre: [404, 202, 50, 62], qamis: [242, 230, 106, 166] },
+  pieges: { porte: [8, 40, 136, 296], cle: [166, 64, 50, 92], stylo: [396, 184, 40, 66], mouchoir: [278, 338, 62, 74], chaise: [432, 246, 104, 168], lit: [545, 176, 246, 206], qamis: [554, 222, 108, 192] },
+  rue: { maison: [14, 102, 220, 214], mosquee: [264, 26, 262, 262], medecin: [104, 130, 134, 296], etudiant: [304, 184, 110, 242], commercant: [470, 154, 138, 272], professeur: [648, 154, 126, 272] },
+  cour: { chameau: [168, 46, 172, 160], coq: [358, 82, 132, 126], cheval: [578, 110, 206, 150], chat: [250, 258, 236, 174], chien: [44, 260, 138, 180] },
+  ...LIEUX_01,
+  ...LIEUX_03,
+  ...LIEUX_04,
+  ...LIEUX_05,
+  soir: { porte: [28, 34, 162, 376], bureau: [196, 300, 194, 128], lit: [424, 154, 376, 296], etoile: [396, 48, 64, 64], livre: [508, 248, 204, 96] },
 }
 
+/** Une image est plus haute que son cadre : elle montre le haut, sauf si l'important est en bas. En unités du cadre, 70 au plus. */
+const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45 }
+
 export function Illustration({ decor, className = '' }: { decor: Decor; className?: string }) {
+  const src = illustration('livre-' + decor)
   const Dessin = DECORS[decor]
   return (
     <svg viewBox="0 0 800 450" aria-hidden className={className}>
-      <Dessin />
+      {src ? <image href={src} y={-(REMONTE[decor] ?? 0)} width="800" height="900" preserveAspectRatio="xMidYMin meet" /> : <Dessin />}
     </svg>
   )
 }

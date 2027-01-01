@@ -82,10 +82,10 @@ export function CourseIndex({ course, filter }: { course: Course; filter?: strin
       </nav>
 
       <header className="mt-6">
-        <Scene theme={Math.min(resume, 10)} plan={doors ? 'porte' : 'grande_soeur'} open={percent === 100} className="rounded-[2rem] ring-4 ring-card soft-shadow">
+        <Scene theme={1} plan={doors ? 'porte' : 'grande_soeur'} open={percent === 100} className="rounded-[2rem] ring-4 ring-card soft-shadow">
           <div className="absolute inset-0 bg-gradient-to-r from-page/95 via-page/85 to-page/40 md:via-page/70 md:to-transparent" />
           <div className="relative max-w-xl p-6 py-10 md:p-10 md:py-14">
-            <p className="font-display font-semibold text-mango">Sommaire du cours · {plural(course.chapters.length, noun)}</p>
+            <p className="font-display font-semibold text-mango">Sommaire du cours · {course.total ? `${course.chapters.length} ${noun}s ouverts sur ${course.total}` : plural(course.chapters.length, noun)}</p>
             <h1 ref={heading} tabIndex={-1} className="mt-1 text-4xl leading-tight font-semibold outline-none md:text-5xl">
               {title}
             </h1>
@@ -108,7 +108,7 @@ export function CourseIndex({ course, filter }: { course: Course; filter?: strin
       <div className="mt-6 grid gap-5 lg:grid-cols-2">
         <section aria-labelledby="objectifs" className="card p-6">
           <h2 id="objectifs" className="flex items-center gap-2 text-2xl font-semibold">
-            <Target aria-hidden className="text-mango" /> Ce que tu sauras faire
+            <Target aria-hidden className="text-mango" /> {course.total ? 'Où mène le cours entier' : 'Ce que tu sauras faire'}
           </h2>
           <ul className="mt-4 space-y-3 font-semibold">
             {(COURSE_GOALS[course.slug] ?? []).map((goal) => (
@@ -137,8 +137,9 @@ export function CourseIndex({ course, filter }: { course: Course; filter?: strin
 
       <section aria-labelledby="sommaire" className="mt-12">
         <h2 id="sommaire" className="text-3xl font-semibold md:text-4xl">
-          {doors ? `Les ${inWords(course.chapters.length)} portes` : `Les ${course.chapters.length} chapitres`}
+          {doors ? `Les ${inWords(course.chapters.length)} portes` : course.total ? `Les ${inWords(course.chapters.length)} premiers chapitres` : `Les ${course.chapters.length} chapitres`}
         </h2>
+        {course.total && <p className="mt-2 max-w-2xl font-semibold text-muted">L’histoire compte {course.total} chapitres. Les suivants s’ouvrent peu à peu.</p>}
         <div className="mt-5 flex flex-col gap-4 lg:flex-row lg:items-center">
           <label className="relative block w-full lg:max-w-sm">
             <span className="sr-only">Rechercher dans le sommaire</span>
@@ -159,12 +160,12 @@ export function CourseIndex({ course, filter }: { course: Course; filter?: strin
             ))}
           </div>
         </div>
-        {!doors && (
+        {!doors && new Set(entries.map((entry) => entry.kind)).size > 1 && (
           <div role="group" aria-label="Filtrer par type" className="mt-3 flex flex-wrap gap-2">
             <Chip active={kind === 'tous'} onClick={() => setKind('tous')}>
               Tous les types
             </Chip>
-            {CHAPTER_KINDS.map(([id, label]) => (
+            {CHAPTER_KINDS.filter(([id]) => entries.some((entry) => entry.kind === id)).map(([id, label]) => (
               <Chip key={id} active={kind === id} onClick={() => setKind(id)}>
                 {label} · {entries.filter((entry) => entry.kind === id).length}
               </Chip>

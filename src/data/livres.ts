@@ -10,14 +10,22 @@ import type { Decor } from '../components/livre/decors'
 import type { ImageName } from '../components/livre/images'
 import type { Who } from '../components/livre/personnages'
 import type { Glyph } from './adventures'
-import { textTrack, type AudioTrack, type Heard } from './audioManifest'
+import { hasFile, pageTrack, textTrack, type AudioTrack, type Heard } from './audioManifest'
 import type { Chapter, Section } from './courses'
 
+/** Une phrase dite ailleurs, dont on n'entend que les morceaux `from` à `to`. */
+export interface Extrait extends Heard {
+  from: number
+  to?: number
+  /** Leur translittération en toutes lettres, quand la phrase entière l'abrège. */
+  read?: string
+}
+
 /**
- * Ce qu'on entend : l'exemple `ex` du chapitre en entier, ou seulement ses morceaux `from` à `to` (séparés par `؟`, `،` ou `/`) ;
- * sinon un mot seul du cours, ou un verset.
+ * Ce qu'on entend : l'exemple `ex` du chapitre en entier, ou seulement ses morceaux `from` à `to` (séparés par `؟`, `،`, `.` ou `/`) ;
+ * sinon un mot ou une phrase d'un autre chapitre, en entier ou en morceaux, ou un verset.
  */
-export type Say = [ex: number, from?: number, to?: number] | Heard
+export type Say = [ex: number, from?: number, to?: number] | Heard | Extrait
 
 /** Une réplique de l'histoire. */
 export interface Line {
@@ -108,6 +116,8 @@ export interface Word extends Glyph {
 export interface Story {
   /** Translittération complète des morceaux d'un exemple qui l'abrège (« hâdhâ miftâḥun / kitâbun »). */
   spelled?: Record<number, string[]>
+  /** Qui pose les questions du défi ; Ibrâhîm, le plus souvent. */
+  host?: string
   cover: { decor: Decor; text: string[]; people: { who: Who; text: string }[]; goals: string[] }
   scenes: Scene[]
   words: { place: string; items: Word[] }[]
@@ -116,7 +126,7 @@ export interface Story {
   keep: string[]
   writing: { copy: Say[]; tip: string; dictation: { say: Say; fr: string }[] }
   challenge: Round[]
-  verse?: Heard & { decor: Decor; before: string; fr: string; source: string; after: string }
+  verse?: Heard & { decor: Decor; title?: string; before: string; fr: string; source: string; after: string }
   /** Ce qui attend le lecteur au chapitre suivant. */
   next: string
   grammar: Section[]
@@ -144,21 +154,40 @@ export const loadStory = (course: string, n: number): Promise<Story> => {
 const BEFORE = 0.06
 const AFTER = 0.15
 
-const piecesOf = (text: string) => text.split(/\s*\/\s*|(?<=[؟،?,])\s+/)
+const piecesOf = (text: string) => text.split(/\s*\/\s*|(?<=[؟،?,.])(?<!pl\.)\s+/)
 const pathOf = (track: AudioTrack) => track.src.replace(/^\.\/audio\//, '')
+
+/** Le premier cours a déjà dit beaucoup de ces phrases, dans la même voix : son enregistrement sert, quand celui-ci n'a pas le sien. */
+const LAST_DOOR = 16
+function heardTrack(item: Heard): AudioTrack {
+  const own = textTrack(item)
+  const door = hasFile(own) || item.recited ? own : pageTrack(LAST_DOOR, item)
+  return hasFile(door) ? { ...door, id: own.id } : own
+}
 
 /** Le fichier, les morceaux et le texte de ce qu'on entend. Utilisé par le site et par `npm run livres`. */
 export function readSay(chapter: Pick<Chapter, 'examples'>, story: Pick<Story, 'spelled'>, say: Say) {
-  if (!Array.isArray(say)) return { ...say, track: textTrack(say), path: pathOf(textTrack(say)), count: 1, first: 0, last: 0 }
+  if (!Array.isArray(say)) {
+    const track = heardTrack(say)
+    if ('from' in say) {
+      const part = pieces(say, piecesOf(say.tr), track, say.from, say.to ?? say.from)
+      return { ...part, ar: part.ar.replace(/،$/, ''), tr: (say.read ?? part.tr.replace(/,$/, '')).replace(/^pl\. /, '') }
+    }
+    return { ar: say.ar, tr: say.tr, track, path: pathOf(track), count: 1, first: 0, last: 0 }
+  }
   const [ex, from, to = from] = say
   const example = chapter.examples[ex]
   if (!example) throw new Error(`Exemple ${ex} absent du chapitre`)
-  const ar = piecesOf(example.ar)
-  const tr = story.spelled?.[ex] ?? piecesOf(example.tr)
-  const [first, last] = [from ?? 0, to ?? ar.length - 1]
-  if (tr.length !== ar.length || last >= ar.length || first > last) throw new Error(`Morceaux ${first} à ${last} impossibles : l'exemple ${ex} en a ${ar.length} en arabe, ${tr.length} en translittération`)
-  const cut = (pieces: string[]) => pieces.slice(first, last + 1).join(' ')
-  return { ar: cut(ar), tr: cut(tr), track: textTrack(example), path: pathOf(textTrack(example)), count: ar.length, first, last }
+  const part = pieces(example, story.spelled?.[ex] ?? piecesOf(example.tr), textTrack(example), from, to)
+  return { ...part, ar: part.ar.replace(/،$/, ''), tr: part.tr.replace(/,$/, '') }
+}
+
+function pieces(whole: Glyph, tr: string[], track: AudioTrack, from = 0, to?: number) {
+  const ar = piecesOf(whole.ar)
+  const [first, last] = [from, to ?? ar.length - 1]
+  if (tr.length !== ar.length || last >= ar.length || first > last) throw new Error(`Morceaux ${first} à ${last} impossibles : « ${whole.tr} » en a ${ar.length} en arabe, ${tr.length} en translittération`)
+  const cut = (all: string[]) => all.slice(first, last + 1).join(' ')
+  return { ar: cut(ar), tr: cut(tr), track, path: pathOf(track), count: ar.length, first, last }
 }
 
 /** La piste d'une réplique : le bon morceau du bon enregistrement. `id` la distingue des autres sur la page. */

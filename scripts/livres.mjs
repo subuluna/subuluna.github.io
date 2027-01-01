@@ -19,7 +19,7 @@ import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSy
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { createServer } from 'vite'
-import { fileOf, hashOf, ROOT } from './audio-book.mjs'
+import { fileOf, hashOf, ROOT, saysOf } from './audio-book.mjs'
 import { canDecode, readWav, toWav } from './waveform.mjs'
 
 /** Les versets que le site public joue depuis Al Quran Cloud. */
@@ -48,19 +48,6 @@ function between(silences, wanted) {
   const size = ([from, to]) => to - from
   const long = [...silences].sort((a, b) => size(b) - size(a))
   return size(long[wanted - 1]) >= 1.5 * size(long[wanted]) ? long.slice(0, wanted).sort((a, b) => a[0] - b[0]) : silences
-}
-
-/** Tout ce qui se touche ou s'entend dans une histoire, avec l'endroit où c'est écrit. */
-function* saysOf(value, place = '') {
-  if (!value || typeof value !== 'object') return
-  for (const [key, item] of Object.entries(value)) {
-    const here = place ? `${place}.${key}` : key
-    if (['say', 'then', 'question', 'reply'].includes(key)) yield [here, item]
-    else if (key === 'copy') yield* item.map((say, i) => [`${here}.${i}`, say])
-    else if (key === 'terms') yield* item.map(({ ar, tr }, i) => [`${here}.${i}`, { ar, tr }])
-    else if (key === 'verse' && item) yield [here, { ar: item.ar, tr: item.tr, recited: item.recited }]
-    else yield* saysOf(item, here)
-  }
 }
 
 /** Tous les textes d'une porte, français compris, avec l'endroit où ils sont écrits. */

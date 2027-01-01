@@ -66,7 +66,9 @@ function voixAudio(): Plugin {
 }
 
 /** Cours ouverts en ligne : ceux dont tous les sons sont enregistrés et écoutés. Y ajouter un cours le publie à la mise en ligne suivante. */
-const EN_LIGNE = ['lire-l-arabe']
+const EN_LIGNE = ['lire-l-arabe', 'pour-enfin-parler-comprendre-l-arabe']
+/** Un cours ouvert en ligne chapitre par chapitre : le dernier chapitre ouvert. Le site annonce que la suite arrive. */
+const CHAPITRES_EN_LIGNE: Record<string, number> = { 'pour-enfin-parler-comprendre-l-arabe': 5 }
 /** Portes de « Lire l'arabe » réécrites en livre et ouvertes en ligne. Une porte absente de la liste garde en ligne son ancienne version. */
 const PORTES_EN_LIGNE: number[] = Array.from({ length: 16 }, (_, i) => i + 1)
 
@@ -79,6 +81,15 @@ function coursOuverts(): Plugin {
   const id = '\0virtual:courses'
   const dossiers = process.env.CI ? EN_LIGNE : ['*']
   const motifs = (fichier: string, racine = 'courses') => JSON.stringify(dossiers.map((dossier) => `/src/data/${racine}/${dossier}/${fichier}`))
+  /** Les fichiers numérotés d'un cours : ceux de ses chapitres ouverts. */
+  const numerotes = (suffixe: string, racine = 'courses') =>
+    JSON.stringify(
+      dossiers.flatMap((dossier) => {
+        const dernier = process.env.CI ? CHAPITRES_EN_LIGNE[dossier] : undefined
+        const noms = dernier ? Array.from({ length: dernier }, (_, i) => String(i + 1).padStart(2, '0')) : ['[0-9]*']
+        return noms.map((nom) => `/src/data/${racine}/${dossier}/${nom}.${suffixe}`)
+      }),
+    )
   const livre = dossiers.some((dossier) => existsSync(fileURLToPath(new URL(`./src/data/livres/${dossier === '*' ? '' : dossier}`, import.meta.url))))
   const sommaire = fileURLToPath(new URL('./src/data/portes/index.json', import.meta.url))
   const portes = () => (JSON.parse(readFileSync(sommaire, 'utf8')) as { n: number; title: string }[]).filter(({ n }) => !process.env.CI || PORTES_EN_LIGNE.includes(n))
@@ -87,11 +98,13 @@ function coursOuverts(): Plugin {
     resolveId: (source) => (source === 'virtual:courses' ? id : undefined),
     load: (module) =>
       module === id
-        ? `export const courses = Object.values(import.meta.glob(${motifs('index.json')}, { eager: true, import: 'default' }))
-export const chapterFiles = import.meta.glob(${motifs('[0-9]*.json')}, { import: 'default' })
+        ? `const dernier = ${JSON.stringify(process.env.CI ? CHAPITRES_EN_LIGNE : {})}
+const ouvert = (item) => dernier[item.slug] ? { ...item, total: item.chapters.length, chapters: item.chapters.filter(({ n }) => n <= dernier[item.slug]) } : item
+export const courses = Object.values(import.meta.glob(${motifs('index.json')}, { eager: true, import: 'default' })).map(ouvert)
+export const chapterFiles = import.meta.glob(${numerotes('json')}, { import: 'default' })
 const cuts = import.meta.glob(${motifs('coupes.json', 'livres')}, { eager: true, import: 'default' })
-export const storyBooks = Object.entries(import.meta.glob(${motifs('index.json', 'livres')}, { eager: true, import: 'default' })).map(([path, book]) => ({ ...book, cuts: cuts[path.replace('index', 'coupes')] ?? {} }))
-export const storyFiles = import.meta.glob(${motifs('[0-9]*.ts', 'livres')}, { import: 'default' })
+export const storyBooks = Object.entries(import.meta.glob(${motifs('index.json', 'livres')}, { eager: true, import: 'default' })).map(([path, book]) => ({ ...ouvert(book), cuts: cuts[path.replace('index', 'coupes')] ?? {} }))
+export const storyFiles = import.meta.glob(${numerotes('ts', 'livres')}, { import: 'default' })
 export const loadBook = ${livre ? "() => import('/src/components/livre/Livre.tsx')" : 'undefined'}
 export const doorBook = ${JSON.stringify(portes())}
 export const doorFiles = ${portes().length ? `import.meta.glob(${JSON.stringify(portes().map(({ n }) => `/src/data/portes/${String(n).padStart(2, '0')}.ts`))}, { import: 'default' })` : '{}'}

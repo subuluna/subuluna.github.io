@@ -53,7 +53,7 @@ function bookItem(book: Book, i: number, plan: Plan, store: ReturnType<typeof us
   const resume = course ? progressOf(store, course) : undefined
   return {
     id: book.id,
-    kicker: course ? `${course.chapters.length} ${nounOf(course.slug)}s` : 'Bientôt',
+    kicker: course ? `${course.chapters.length} ${nounOf(course.slug)}s${course.total ? ` ouverts sur ${course.total}` : ''}` : 'Bientôt',
     title: book.title,
     subtitle: book.subtitle,
     glyph: book.arabicTitle ?? (book.theme === '01-coran-et-tajwid' ? 'ق' : 'ع'),

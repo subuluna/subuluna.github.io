@@ -38,6 +38,19 @@ const roots = (text) =>
       .map((word) => word.replace(/^[وف]?ال(?=..)/, '')),
   )
 
+/** Tout ce qui se touche ou s'entend dans une histoire, avec l'endroit où c'est écrit. */
+export function* saysOf(value, place = '') {
+  if (!value || typeof value !== 'object') return
+  for (const [key, item] of Object.entries(value)) {
+    const here = place ? `${place}.${key}` : key
+    if (['say', 'then', 'question', 'reply'].includes(key)) yield [here, item]
+    else if (key === 'copy') yield* item.map((say, i) => [`${here}.${i}`, say])
+    else if (key === 'terms') yield* item.map(({ ar, tr }, i) => [`${here}.${i}`, { ar, tr }])
+    else if (key === 'verse' && item) yield [here, { ar: item.ar, tr: item.tr, recited: item.recited }]
+    else yield* saysOf(item, here)
+  }
+}
+
 /**
  * Tout ce que le site peut faire entendre, un élément par fichier : `tracks` (pistes de l'app),
  * `kind` (lettre, syllabe, mot, phrase, chapitre), `where`, `door`, `priority`, `text`, `say`, `tr`, et
@@ -49,7 +62,7 @@ export async function loadPlan() {
     const manifest = await server.ssrLoadModule('/src/data/audioManifest.ts')
     const { allAdventures, ADVENTURE_COURSE } = await server.ssrLoadModule('/src/data/adventures.ts')
     const { courses, loadChapter } = await server.ssrLoadModule('/src/data/courses.ts')
-    const { storyOf, loadStory } = await server.ssrLoadModule('/src/data/livres.ts')
+    const { storyOf, loadStory, readSay } = await server.ssrLoadModule('/src/data/livres.ts')
     const { doorOf, loadDoorStory, glyphsOf, nameTrack } = await server.ssrLoadModule('/src/data/portes.ts')
     const { doorBook } = await server.ssrLoadModule('virtual:courses')
     const { syllablesOf } = await server.ssrLoadModule('/src/data/letters.ts')
@@ -109,6 +122,17 @@ export async function loadPlan() {
       for (const { n } of list) {
         const verse = storyOf(slug, n) && (await loadStory(slug, n)).verse
         if (verse) add(manifest.textTrack(verse), `Chapitre ${n}`)
+      }
+
+    // Un livre emprunte aussi des mots à d'autres chapitres, qui ne sont pas toujours ouverts en ligne.
+    for (const { slug, chapters: list } of courses)
+      for (const { n } of list) {
+        if (!storyOf(slug, n)) continue
+        const [chapter, story] = await Promise.all([loadChapter(slug, n), loadStory(slug, n)])
+        for (const [, say] of saysOf(story)) {
+          const { track } = readSay(chapter, story, say)
+          if (!plan.has(pathOf(track))) add(track, `Chapitre ${n}`)
+        }
       }
 
     const count = new Map()

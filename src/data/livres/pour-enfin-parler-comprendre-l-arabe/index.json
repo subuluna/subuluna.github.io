@@ -1,0 +1,294 @@
+{
+  "slug": "pour-enfin-parler-comprendre-l-arabe",
+  "title": "Un an à Médine",
+  "parts": [
+    { "title": "L’arrivée", "from": 1, "to": 10 },
+    { "title": "Le quartier", "from": 11, "to": 17 },
+    { "title": "Chez soi", "from": 18, "to": 27 },
+    { "title": "Raconter sa journée", "from": 28, "to": 43 },
+    { "title": "À table et en classe", "from": 44, "to": 52 },
+    { "title": "Au revoir, Médine", "from": 53, "to": 56 }
+  ],
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Le départ",
+      "summary": "Deux heures d’attente à l’aéroport, un grand-père et une serviette en papier. Pourquoi la même porte finit-elle de trois façons ? Tu apprends à voir qui fait l’action, ce qui la reçoit, et à qui sont les choses."
+    },
+    {
+      "n": 2,
+      "title": "Le jeu d’Ibrâhîm",
+      "summary": "Premier matin à Médine. Un petit garçon entre dans la chambre et pose sa première question : « Qu’est-ce que c’est ? » De la chambre à la cour aux animaux, tu apprends à montrer, à demander et à répondre."
+    },
+    {
+      "n": 3,
+      "title": "Sur la terrasse",
+      "summary": "La nuit tombe sur Médine. Du toit de la maison, on voit une étoile, une mosquée, un lit sur la terrasse d’en face. Tout est loin, et il faut un nouveau mot pour le montrer. Mais que devient ce mot quand les choses s’approchent ?"
+    },
+    {
+      "n": 4,
+      "title": "La chambre en désordre",
+      "summary": "Au retour de la mosquée, la porte est ouverte, le stylo est cassé, la chaise aussi. Qui a fait ça ? Pour trouver le coupable, tu apprends à passer de « une porte » à « la porte », et à dire comment sont les choses."
+    },
+    {
+      "n": 5,
+      "title": "La boutique de ʿAbbâs",
+      "summary": "Il faut un stylo, un cahier et des dattes. Chez ʿAbbâs, on goûte le sucre, on croque une pomme, et l’on pèse les mots sur une vieille balance. Soleil ou lune ? Tu apprends quand le « l » de l’article se tait."
+    },
+    {
+      "n": 6,
+      "title": "Où est la montre ?",
+      "summary": "La montre de Yûsuf a disparu. On la cherche dans la rue, dans la cuisine, sur le bureau… Tu apprends à demander « où ? », à répondre « dans » et « sur », et à choisir entre « il » et « elle »."
+    },
+    {
+      "n": 7,
+      "title": "Premier jour d’école",
+      "summary": "Une cour, dix langues, et un professeur qui quitte la classe au bout de deux minutes. Qui est sorti ? Où est-il allé ? Tu apprends à dire d’où tu viens et à raconter tes premiers trajets, avec tes premiers verbes."
+    },
+    {
+      "n": 8,
+      "title": "Les objets trouvés",
+      "summary": "Un livre, une clé, un stylo en deux morceaux : tout ce qui se perd finit sur le bureau du directeur. À qui est-ce ? Tu apprends à coller deux noms pour dire « le livre de Muḥammad », et le mystère du professeur est enfin résolu."
+    },
+    {
+      "n": 9,
+      "title": "La ville, le soir",
+      "summary": "Une invitation, une adresse dite trop vite, et la nuit qui tombe. Un banc qui sait tout, un chien sous une voiture, une ville illuminée : tu apprends à appeler quelqu’un, à dire de qui l’on est le fils, et à demander ton chemin."
+    },
+    {
+      "n": 10,
+      "title": "Enchanté !",
+      "summary": "Du thé, des coussins, et personne pour parler à ta place. Comment vas-tu ? Comment t’appelles-tu ? Tu tiens ta première vraie conversation, et tu découvres qu’une seule voyelle dit si l’on parle à un garçon ou à une fille."
+    },
+    {
+      "n": 11,
+      "title": "Le vélo d’Anas",
+      "summary": "Un vélo contre un mur, un autre qui a disparu, et une vache qui sonne. En suivant la piste, tu découvres la petite lettre ronde qui dit qu’un nom est féminin, et tu demandes à qui sont les choses."
+    },
+    {
+      "n": 12,
+      "title": "Un café chaud",
+      "summary": "Réveil avant l’aube, une voiture, deux sacs identiques et un pneu crevé. En montant voir le soleil se lever, tu accordes tes phrases : le café est chaud, la main est sale, le soleil est beau."
+    },
+    {
+      "n": 13,
+      "title": "Celle-ci, celle-là",
+      "summary": "La fête des voisins vue de la terrasse, un œuf que personne n’a pondu et une voiture qui ne démarrera pas. Tu apprends à montrer une femme ou une chose au loin, et tu choisis entre quatre petits mots."
+    },
+    {
+      "n": 14,
+      "title": "La photo de famille",
+      "summary": "Un album rouge, un bébé à la montre géante, et un arbre qui porte des noms. Tu apprends à dire « ma maison », « son père », « sa sœur », et à présenter une famille entière."
+    },
+    {
+      "n": 15,
+      "title": "Cet homme",
+      "summary": "Chaque soir, un homme pose un panier devant une vieille porte et s’enfuit. Yûsuf mène l’enquête : tu apprends à dire « cet homme », « cette voiture », et à situer une maison."
+    },
+    {
+      "n": 16,
+      "title": "À l’hôpital",
+      "summary": "Le docteur Ḥâmid s’envole pour la France, ʿÎsâ a la jambe dans le plâtre et une poule court dans les couloirs. Tu lis la lettre qui a perdu ses points, et tu dis à qui sont les choses."
+    },
+    {
+      "n": 17,
+      "title": "L’appel de l’aube",
+      "summary": "Une nuit chez le docteur Saʿîd, une voix au-dessus des toits et une file devant la salle de bain. Tu dis ce que chacun est en train de faire, et tu pars dans le matin avec toute la rue."
+    },
+    {
+      "n": 18,
+      "title": "L’élève studieux",
+      "summary": "Une table neuve au premier rang, un moineau à la fenêtre et une carte postale du Caire. Tu décris enfin les choses : un élève studieux, une grande ville, un petit oiseau."
+    },
+    {
+      "n": 19,
+      "title": "Studieux ou paresseux ?",
+      "summary": "Yûsuf se réveille à neuf heures, le stylo du maître meurt, et Maḥmûd a de la farine dans les cheveux. Tu apprends à dire que tu as faim, soif, ou que tu es en colère, et pourquoi."
+    },
+    {
+      "n": 20,
+      "title": "Le nouveau",
+      "summary": "Un garçon entre par la porte et ressort par la fenêtre. Le nouvel élève, celui qui vient de sortir, le fils du directeur : tu désignes les gens sans jamais te tromper."
+    },
+    {
+      "n": 21,
+      "title": "Celui qui est à l’hôpital",
+      "summary": "Le maître n’a plus de voix et son remplaçant s’est trompé d’école. Le livre qui est sur le bureau, le médecin qui est au dispensaire : tu lis tes premières longues phrases."
+    },
+    {
+      "n": 22,
+      "title": "Où habites-tu ?",
+      "summary": "Cinq étages sans ascenseur, un propriétaire immense et une voix qui descend du plafond. Tu visites un appartement et tu dis ce que tu veux."
+    },
+    {
+      "n": 23,
+      "title": "Ma maison, ta maison",
+      "summary": "Un déménagement, deux cents étiquettes et une panne de courant. Mon, ton, son : en arabe, ils se collent à la fin des mots."
+    },
+    {
+      "n": 24,
+      "title": "As-tu un frère ?",
+      "summary": "Un monsieur à chapeau compte les habitants de l’immeuble et en trouve toujours un de trop. Tu apprends à dire que tu as un frère, une voiture, ou que tu n’en as pas."
+    },
+    {
+      "n": 25,
+      "title": "Avec qui ?",
+      "summary": "Un vendredi, tout le monde sort par deux et personne ne veut dire pourquoi. Avec moi, avec toi, ton père, son frère : Laylâ mène l’enquête."
+    },
+    {
+      "n": 26,
+      "title": "Les meubles",
+      "summary": "Un lit qui rebondit, un canapé qui a connu une chèvre et cinq étages à monter par la fenêtre. Tu meubles une maison entière en arabe."
+    },
+    {
+      "n": 27,
+      "title": "Ma maison",
+      "summary": "La fenêtre est ouverte, et pourtant il n’y a personne. Tout ce que tu sais de la maison se retrouve ici, avec une page entière à lire seul."
+    },
+    {
+      "n": 28,
+      "title": "Elle est partie",
+      "summary": "Raconter à Papa et Maman : le verbe au féminin, et comment saluer chacun."
+    },
+    {
+      "n": 29,
+      "title": "Qui est sorti ?",
+      "summary": "À la récréation : la phrase qui commence par l'action, « il est sorti », « elle est sortie »."
+    },
+    {
+      "n": 30,
+      "title": "Je pars à sept heures",
+      "summary": "Papa apprend à dire l'heure : les chiffres arabes et le présent."
+    },
+    {
+      "n": 31,
+      "title": "Un commerçant, des commerçants",
+      "summary": "Au marché avec Maman : les pluriels qui changent la musique du mot."
+    },
+    {
+      "n": 32,
+      "title": "Ce sont mes amis",
+      "summary": "Yûsuf présente sa classe : « ceux-ci », et les pluriels en « -ûna »."
+    },
+    {
+      "n": 33,
+      "title": "Les enfants de Muḥammad",
+      "summary": "Trois petits perdus : ses enfants, mes oncles, leur maison."
+    },
+    {
+      "n": 34,
+      "title": "Elles sont sorties",
+      "summary": "Douze femmes médecins en baskets : le pluriel des filles et ses verbes."
+    },
+    {
+      "n": 35,
+      "title": "Ceux-ci, ceux-là",
+      "summary": "Sur le toit, Yûsuf prête ses yeux à Marwân : montrer de près et de loin."
+    },
+    {
+      "n": 36,
+      "title": "Jour de lessive",
+      "summary": "Le futur, les travaux de la maison et une chaussette rouge."
+    },
+    {
+      "n": 37,
+      "title": "Notre maison",
+      "summary": "Toute la famille au lit : notre, votre, et « qu'Allah te guérisse »."
+    },
+    {
+      "n": 38,
+      "title": "Dans quelle école ?",
+      "summary": "Un jeu à la radio : « quel ? », « vous êtes allés », « nous sommes allés »."
+    },
+    {
+      "n": 39,
+      "title": "Et vous, les sœurs ?",
+      "summary": "Le rendez-vous secret de Maman : « vous » au féminin, et un examen dans deux mois."
+    },
+    {
+      "n": 40,
+      "title": "Après le cours",
+      "summary": "Où est Ibrâhîm ? Moi, toi, nous, vous, et l'appel à la prière."
+    },
+    {
+      "n": 41,
+      "title": "Jour de congé",
+      "summary": "Tôt, tard, le matin : une journée sans électricité."
+    },
+    {
+      "n": 42,
+      "title": "Des livres partout",
+      "summary": "La malle de Marwân : pour les choses au pluriel, l'arabe dit « elle »."
+    },
+    {
+      "n": 43,
+      "title": "Les portes sont ouvertes",
+      "summary": "La fête de l'immeuble : décrire des choses au pluriel."
+    },
+    {
+      "n": 44,
+      "title": "À table !",
+      "summary": "Une table faite de trois portes, dix-neuf convives, et une façon très douce de prendre des nouvelles : laʿalla."
+    },
+    {
+      "n": 45,
+      "title": "Combien de frères ?",
+      "summary": "Monsieur Fuʾâd croise deux fois le même homme. On apprend à demander combien, et à dire deux."
+    },
+    {
+      "n": 46,
+      "title": "Ces deux-là",
+      "summary": "Deux voitures, deux maîtres, deux maisons : montrer ce qui va par paires, et compter les jours."
+    },
+    {
+      "n": 47,
+      "title": "De trois à dix",
+      "summary": "Une sortie à la palmeraie, un passager clandestin, et la drôle de règle des nombres."
+    },
+    {
+      "n": 48,
+      "title": "Au restaurant",
+      "summary": "Jaddî a pris la carte avant tout le monde. On commande, avec min faḍlik, et on lit jusqu’au mot du bas."
+    },
+    {
+      "n": 49,
+      "title": "Je dis, je mange, je fais",
+      "summary": "Radio Immeuble émet depuis le toit : parler de soi au présent, une petite émission entière."
+    },
+    {
+      "n": 50,
+      "title": "Trois sœurs, cinq frères",
+      "summary": "À la maternité, on compte les filles, les frères et les jours. Et on cherche un nom."
+    },
+    {
+      "n": 51,
+      "title": "Mon école",
+      "summary": "Yûsuf écrit à son ancienne classe. Ta première vraie lettre en arabe, de bout en bout."
+    },
+    {
+      "n": 52,
+      "title": "Vrai ou faux ?",
+      "summary": "La classe de France a tout compris à l’envers. On corrige, et on plante des épingles sur la carte."
+    },
+    {
+      "n": 53,
+      "title": "La famille de Ḥâmid",
+      "summary": "Laylâ dessine ceux qui les ont accueillis, et découvre les noms qui refusent le -n."
+    },
+    {
+      "n": 54,
+      "title": "D’une ville à l’autre",
+      "summary": "Des paquets, des étiquettes, des départs : à Zaynab, de La Mecque, vers Londres."
+    },
+    {
+      "n": 55,
+      "title": "Le dernier repas",
+      "summary": "Vingt assiettes, une vieille chaise et son secret : les petits ordres d’une dernière soirée."
+    },
+    {
+      "n": 56,
+      "title": "Et maintenant, au travail",
+      "summary": "Retour en France. Mon livre, mon travail, et une chaise à tirer pour quelqu’un qui arrive."
+    }
+  ]
+}

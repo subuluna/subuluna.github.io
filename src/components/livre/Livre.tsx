@@ -43,7 +43,7 @@ export default function Livre({ course, chapter, story, section, next }: LivrePr
     { id: 'mots', tab: 'Mots', title: 'Les mots du chapitre', content: <Mots story={story} /> },
     { id: 'ecrire', tab: 'Écrire', title: 'Écris, à la main', content: <Ecrire writing={story.writing} /> },
     { id: 'defi', tab: 'Défi', title: 'Le défi', content: <Defi course={course.slug} chapter={chapter} story={story} /> },
-    { id: 'fin', tab: 'Fin', title: 'La dernière page', content: <Fin story={story} n={chapter.n} href={next === undefined ? undefined : chapterHref(course.slug, next)} next={next} /> },
+    { id: 'fin', tab: 'Fin', title: 'La dernière page', content: <Fin story={story} n={chapter.n} href={next === undefined ? undefined : chapterHref(course.slug, next)} next={next} soon={next === undefined && course.total !== undefined} /> },
   ]
 
   const livret = useMemo<Ressources>(() => {
@@ -146,6 +146,7 @@ function Couverture({ story, title, book, parts, part }: { story: Story; title: 
 
 function Defi({ course, chapter, story }: { course: string; chapter: Chapter; story: Story }) {
   const { track, textOf } = useLivret()
+  const host = story.host ?? 'Ibrâhîm'
   const rounds = useMemo(
     () =>
       story.challenge.map(
@@ -162,12 +163,12 @@ function Defi({ course, chapter, story }: { course: string; chapter: Chapter; st
   )
   return (
     <div className="p-5 sm:p-8">
-      <MiniGame course={course} chapter={chapter.n} content={chapter} story={{ kicker: 'Le défi d’Ibrâhîm', title: `${rounds.length} questions, 3 étoiles`, rounds, picture: <Illustration decor="arrivee" className="block size-full min-h-56 object-cover" /> }} />
+      <MiniGame course={course} chapter={chapter.n} content={chapter} story={{ kicker: `Le défi ${/^[AEIOUÂÎÛ]/.test(host) ? 'd’' : 'de '}${host}`, title: `${rounds.length} questions, 3 étoiles`, rounds, picture: <Illustration decor={story.cover.decor} className="block size-full min-h-56 object-cover" /> }} />
     </div>
   )
 }
 
-function Fin({ story, n, next, href }: { story: Story; n: number; next?: number; href?: string }) {
+function Fin({ story, n, next, href, soon }: { story: Story; n: number; next?: number; href?: string; soon: boolean }) {
   const { verse } = story
   const words = story.words.reduce((sum, { items }) => sum + items.length, story.small.length)
   return (
@@ -210,12 +211,13 @@ function Fin({ story, n, next, href }: { story: Story; n: number; next?: number;
             Ouvrir le chapitre {next} <ArrowRight size={18} aria-hidden />
           </a>
         )}
+        {soon && <p className="mt-5 font-display text-lg font-semibold text-mango">Le chapitre {n + 1} arrive bientôt.</p>}
       </section>
       {verse && (
         <section aria-labelledby="verset-titre" className="min-w-0 p-5 pt-0 sm:p-8 sm:pt-0 lg:pt-8 lg:pl-12">
           <p className="kicker">Une ligne du Coran</p>
           <h2 id="verset-titre" className="livre-titre">
-            Tu la comprends déjà
+            {verse.title ?? 'Tu la comprends déjà'}
           </h2>
           <Illustration decor={verse.decor} className="mt-4 block h-auto w-full rounded-2xl ring-2 ring-line" />
           <div className="livre-recit mt-5">

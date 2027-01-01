@@ -27,8 +27,9 @@ export function Reader({ slug, n, section }: { slug: string; n: number; section?
   const course = courses.find((item) => item.slug === slug)
   const entry = course?.chapters.find((chapter) => chapter.n === n)
   if (!course || !entry) {
+    const soon = course?.total !== undefined && n > 0 && n <= course.total
     return (
-      <Message title="Oups, ce chapitre n’existe pas.">
+      <Message title={soon ? `Le chapitre ${n} arrive bientôt.` : 'Oups, ce chapitre n’existe pas.'}>
         <a href={course ? courseHref(course.slug) : '#bibliotheque'} className={primaryButton}>
           {course ? 'Voir le sommaire du cours' : 'Voir tous les cours'}
         </a>

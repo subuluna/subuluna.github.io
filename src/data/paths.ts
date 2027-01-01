@@ -12,7 +12,12 @@ const LIRE = 'lire-l-arabe'
 const PARLER = 'pour-enfin-parler-comprendre-l-arabe'
 
 /** L'adresse mène-t-elle quelque part ? Un cours fermé n'est pas dans cette version du site (vite.config.ts). */
-const isOpen = (href: string) => !href.startsWith('#/cours/') || courses.some((course) => href.startsWith(courseHref(course.slug)))
+const isOpen = (href: string) => {
+  const [, slug, n, kind] = href.match(/^#\/cours\/([^/]+)\/(\d+)?(?:.*type=(\w+))?/) ?? []
+  if (!slug) return true
+  const chapters = courses.find((course) => course.slug === slug)?.chapters
+  return !!chapters?.some((chapter) => (n ? chapter.n === Number(n) : !kind || kindOf(chapter.title) === kind))
+}
 
 // ---------- Nature d'un chapitre ----------
 
@@ -165,7 +170,10 @@ const AXES: Axis[] = [
 /** Un axe dont le cours est fermé perd ses liens et son avancement ; il annonce le manuel avec ceux qui viendront. */
 export const axes = AXES.map((axis): Axis => {
   const { course } = axis.chapters
-  if (isOpen(courseHref(course))) return axis
+  if (isOpen(courseHref(course))) {
+    const open = titles(course).map(({ n }) => n)
+    return { ...axis, chapters: { course, numbers: axis.chapters.numbers.filter((n) => open.includes(n)) }, links: axis.links.filter(({ href }) => isOpen(href)) }
+  }
   const own = books.filter(({ id }) => id.endsWith(`/${course}`)).map(({ id }) => id)
   return { ...axis, chapters: { course, numbers: [] }, links: axis.links.filter(({ href }) => isOpen(href)), books: [...own, ...axis.books] }
 })
@@ -193,13 +201,16 @@ export function axisProgress(store: Store, axis: Axis) {
 
 // ---------- Freins, repères et compétences ----------
 
+/** Un cours dont le site n'ouvre encore que les premiers chapitres. */
+const partial = (slug: string) => courses.some((course) => course.slug === slug && course.total !== undefined)
+
 type Scope = 'accueil' | typeof LIRE | typeof PARLER
 export const scopeOf = (course: string): Scope => (course === PARLER ? PARLER : LIRE)
 
 export const RIBBON: Record<Scope, string[]> = {
   accueil: ['Pour adultes', 'Accès libre et gratuit', 'Aucun prérequis pour lire', 'Vocalisation progressive', 'Écoute et ateliers', 'Progression sans compte'],
   [LIRE]: ['Cours pour adultes', 'Accès libre et gratuit', 'Aucun prérequis', `28 lettres, ${titles(LIRE).length} portes`, 'Écoute et écriture guidée', 'Progression sans compte'],
-  [PARLER]: ['Accès libre et gratuit', 'Prérequis : lire avec les voyelles', '12 dialogues', 'Vocalisation progressive', 'Écoute et mini-exercices'],
+  [PARLER]: ['Accès libre et gratuit', 'Prérequis : lire avec les voyelles', ...(partial(PARLER) ? [] : ['12 dialogues']), 'Vocalisation progressive', 'Écoute et mini-exercices'],
 }
 
 export interface Hurdle {
@@ -217,11 +228,14 @@ const HURDLES: Record<'temps' | 'voyelles' | 'gorge' | 'perdu' | 'oubli' | 'regl
   regles: { icon: 'repere', title: 'Les règles me découragent', text: 'Une règle par leçon, une fiche récap, puis un exercice corrigé tout de suite.', link: { label: 'Commencer par « ceci est… »', href: chapterHref(PARLER, 2) } },
   muet: { icon: 'voix', title: 'Je comprends, mais je ne parle pas', text: 'Les dialogues se répètent à voix haute, phrase par phrase, puis en chaîne.', link: { label: 'Répéter le premier dialogue', href: chapterHref(PARLER, 10, 'atelier') } },
 }
-export const hurdlesOf: Record<Scope, Hurdle[]> = {
+const HURDLES_OF: Record<Scope, Hurdle[]> = {
   accueil: [HURDLES.temps, HURDLES.voyelles, HURDLES.perdu, HURDLES.oubli],
   [LIRE]: [HURDLES.voyelles, HURDLES.gorge, HURDLES.oubli],
   [PARLER]: [HURDLES.regles, HURDLES.muet, { ...HURDLES.temps, link: { label: 'Un dialogue court : la famille', href: chapterHref(PARLER, 14) } }],
 }
+
+/** Un conseil qui mène à un chapitre fermé attend son ouverture. */
+export const hurdlesOf = Object.fromEntries(Object.entries(HURDLES_OF).map(([scope, list]) => [scope, list.filter(({ link }) => isOpen(link.href))])) as Record<Scope, Hurdle[]>
 
 export interface SkillFamily {
   title: string
@@ -282,10 +296,13 @@ const TAJWID: Stop = { title: 'Le cours de tajwîd', why: 'Il est encore en rele
 
 const PARLER_SOON: Stop = { title: 'Pour enfin parler et comprendre l’arabe', why: 'Ses sons sont en cours d’enregistrement : il s’ouvrira ici dès qu’ils seront prêts.' }
 
+/** Le cours s'ouvre peu à peu : en attendant le chapitre visé, l'histoire se lit depuis son début. */
+const PARLER_DEBUT = chapitre(1, 'Un an à Médine, chapitre 1 : le départ', 'L’histoire commence ici. Les chapitres suivants s’ouvrent peu à peu.')
+
 /** Un point d'entrée, puis la suite conseillée, dans l'ordre. Ce qui mène à un cours fermé tient en une ligne, « Bientôt ». */
 export function recommend(answers: Answers): Stop[] {
-  const stops = plan(answers).map((stop) => (stop.href && !isOpen(stop.href) ? PARLER_SOON : stop))
-  const open = stops.filter((stop, i) => stop !== PARLER_SOON || stops.indexOf(stop) === i)
+  const stops = plan(answers).map((stop) => (stop.href && !isOpen(stop.href) ? (partial(PARLER) ? PARLER_DEBUT : PARLER_SOON) : stop))
+  const open = stops.filter((stop, i) => stops.findIndex((other) => other === stop || (stop.href !== undefined && other.href === stop.href)) === i)
   return open[0]?.href ? open : [porte(10, 'Porte 10 : la grande lecture', 'En attendant la suite : des mots entiers à lire à voix haute.'), ...open]
 }
 

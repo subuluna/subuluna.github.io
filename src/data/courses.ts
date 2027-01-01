@@ -50,6 +50,8 @@ export interface Course {
   /** Date de validation éditoriale, AAAA-MM-JJ. */
   validatedOn: string
   chapters: { n: number; title: string; cards: number; quiz: number }[]
+  /** Nombre de chapitres du cours entier, quand le site n'en ouvre encore que les premiers (`CHAPITRES_EN_LIGNE`, vite.config.ts). */
+  total?: number
 }
 
 /**
