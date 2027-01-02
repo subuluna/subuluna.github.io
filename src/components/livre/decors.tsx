@@ -28,6 +28,19 @@ import { DECORS_24, LIEUX_24 } from './decors-24'
 import { DECORS_25, LIEUX_25 } from './decors-25'
 import { DECORS_26, LIEUX_26 } from './decors-26'
 import { DECORS_27, LIEUX_27 } from './decors-27'
+import { DECORS_28, LIEUX_28 } from './decors-28'
+import { DECORS_29, LIEUX_29 } from './decors-29'
+import { DECORS_30, LIEUX_30 } from './decors-30'
+import { DECORS_31, LIEUX_31 } from './decors-31'
+import { DECORS_32, LIEUX_32 } from './decors-32'
+import { DECORS_33, LIEUX_33 } from './decors-33'
+import { DECORS_34, LIEUX_34 } from './decors-34'
+import { DECORS_35, LIEUX_35 } from './decors-35'
+import { DECORS_36, LIEUX_36 } from './decors-36'
+import { DECORS_37, LIEUX_37 } from './decors-37'
+import { DECORS_38, LIEUX_38 } from './decors-38'
+import { DECORS_39, LIEUX_39 } from './decors-39'
+import { DECORS_40, LIEUX_40 } from './decors-40'
 import { Bureau, Chaise, Chat, Chien, Cle, Coq, Livre, Maison, Mosquee, Mouchoir, Pose, Qamis, Stylo, TeteChameau, TeteCheval } from './objets'
 import { Carnet, FIGURES, Livres, Personnage, Rouleau, Sacoche } from './personnages'
 
@@ -348,7 +361,7 @@ const Puits = () => (
   </>
 )
 
-export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05, ...DECORS_06, ...DECORS_07, ...DECORS_08, ...DECORS_09, ...DECORS_10, ...DECORS_11, ...DECORS_12, ...DECORS_13, ...DECORS_14, ...DECORS_15, ...DECORS_16, ...DECORS_17, ...DECORS_18, ...DECORS_19, ...DECORS_20, ...DECORS_21, ...DECORS_22, ...DECORS_23, ...DECORS_24, ...DECORS_25, ...DECORS_26, ...DECORS_27 }
+export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05, ...DECORS_06, ...DECORS_07, ...DECORS_08, ...DECORS_09, ...DECORS_10, ...DECORS_11, ...DECORS_12, ...DECORS_13, ...DECORS_14, ...DECORS_15, ...DECORS_16, ...DECORS_17, ...DECORS_18, ...DECORS_19, ...DECORS_20, ...DECORS_21, ...DECORS_22, ...DECORS_23, ...DECORS_24, ...DECORS_25, ...DECORS_26, ...DECORS_27, ...DECORS_28, ...DECORS_29, ...DECORS_30, ...DECORS_31, ...DECORS_32, ...DECORS_33, ...DECORS_34, ...DECORS_35, ...DECORS_36, ...DECORS_37, ...DECORS_38, ...DECORS_39, ...DECORS_40 }
 export type Decor = keyof typeof DECORS
 
 /** Où toucher, dans chaque décor : [x, y, largeur, hauteur], sur 800 × 450. */
@@ -383,11 +396,24 @@ export const LIEUX: Partial<Record<Decor, Record<string, [number, number, number
   ...LIEUX_25,
   ...LIEUX_26,
   ...LIEUX_27,
+  ...LIEUX_28,
+  ...LIEUX_29,
+  ...LIEUX_30,
+  ...LIEUX_31,
+  ...LIEUX_32,
+  ...LIEUX_33,
+  ...LIEUX_34,
+  ...LIEUX_35,
+  ...LIEUX_36,
+  ...LIEUX_37,
+  ...LIEUX_38,
+  ...LIEUX_39,
+  ...LIEUX_40,
   soir: { porte: [28, 34, 162, 376], bureau: [196, 300, 194, 128], lit: [424, 154, 376, 296], etoile: [396, 48, 64, 64], livre: [508, 248, 204, 96] },
 }
 
 /** Une image est plus haute que son cadre : elle montre le haut, sauf si l'important est en bas. En unités du cadre, 70 au plus. */
-const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45, plan: 60, pieces: 50, cabinet: 30, dodo: 50, recre: 20, appel: 35, reportage: 30, globe: 10, montagne: 50, cle: 50, crac: 50, labas: 30, enhaut: 10, banc: 40, souslavoiture: 38, illuminee: 10, bonneporte: 15, entree: 42, nouvelles: 35, prenoms: 65, plateau10: 25, assis: 50, trottoir: 40, atelier: 30, pre: 50, chute: 60, neuf11: 65, voitures12: 45, banquette: 40, panne: 50, piquenique: 50, lever: 20, voisines: 20, festin: 30, oeuf13: 35, bleue: 40, couveuse: 20, album14: 40, derniere14: 40, vieilleporte: 40, boutique15: 30, ecole15: 10, oncle15: 50, echange: 40, valise16: 8, chambre16: 15, couloir16: 20, fermiere16: 15, priere16: 20, entree17: 45, dortoir: 30, lavabo: 30, coin17: 45, chemin17: 30, rang18: 10, riche18: 44, moineau18: 10, carte18: 30, bulletin18: 30, classe19: 20, stylo19: 35, recre19: 40, four19: 20, mot19: 28, classe20: 20, portail20: 35, chaise20: 45, arriere20: 45, oeufs20: 35, telephone21: 20, deux21: 30, specialiste21: 40, conte21: 18, retour21: 50, immeuble22: 35, hasan22: 30, escalier22: 5, visite22: 45, appel22: 5, plafond22: 30, papier23: 15, etiquettes23: 36, palier23: 45, noir23: 20, mur23: 40, premier24: 40, deuxieme24: 30, troisieme24: 40, quatrieme24: 65, ascenseur24: 8, huit25: 60, directeur25: 30, peres25: 60, carte25: 3, mot25: 20, magasin26: 25, lits26: 8, salon26: 45, cuisine26: 18, corde26: 2, pieces26: 50, pret27: 8, terminal27: 10, fenetre27: 15, porte27: 45, vue27: 25, toit27: 45 }
+const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45, plan: 60, pieces: 50, cabinet: 30, dodo: 50, recre: 20, appel: 35, reportage: 30, globe: 10, montagne: 50, cle: 50, crac: 50, labas: 30, enhaut: 10, banc: 40, souslavoiture: 38, illuminee: 10, bonneporte: 15, entree: 42, nouvelles: 35, prenoms: 65, plateau10: 25, assis: 50, trottoir: 40, atelier: 30, pre: 50, chute: 60, neuf11: 65, voitures12: 45, banquette: 40, panne: 50, piquenique: 50, lever: 20, voisines: 20, festin: 30, oeuf13: 35, bleue: 40, couveuse: 20, album14: 40, derniere14: 40, vieilleporte: 40, boutique15: 30, ecole15: 10, oncle15: 50, echange: 40, valise16: 8, chambre16: 15, couloir16: 20, fermiere16: 15, priere16: 20, entree17: 45, dortoir: 30, lavabo: 30, coin17: 45, chemin17: 30, rang18: 10, riche18: 44, moineau18: 10, carte18: 30, bulletin18: 30, classe19: 20, stylo19: 35, recre19: 40, four19: 20, mot19: 28, classe20: 20, portail20: 35, chaise20: 45, arriere20: 45, oeufs20: 35, telephone21: 20, deux21: 30, specialiste21: 40, conte21: 18, retour21: 50, immeuble22: 35, hasan22: 30, escalier22: 5, visite22: 45, appel22: 5, plafond22: 30, papier23: 15, etiquettes23: 36, palier23: 45, noir23: 20, mur23: 40, premier24: 40, deuxieme24: 30, troisieme24: 40, quatrieme24: 65, ascenseur24: 8, huit25: 60, directeur25: 30, peres25: 60, carte25: 3, mot25: 20, magasin26: 25, lits26: 8, salon26: 45, cuisine26: 18, corde26: 2, pieces26: 50, pret27: 8, terminal27: 10, fenetre27: 15, porte27: 45, vue27: 25, toit27: 45, dejeuner28: 52, salut28: 20, conte28: 45, vase28: 45, dame28: 12, liste28: 18, sortie29: 15, femmes29: 25, ambulance29: 15, grille29: 30, devant29: 30, repas30: 80, dodo30: 30, fajr30: 50, bus30: 40, tujjar31: 30, melons31: 12, gens31: 60, livres31: 30, retour31: 50, mains32: 10, riches32: 12, cour32: 60, fond32: 30, peres33: 12, boutique33: 20, gardien33: 30, sortie34: 50, rue34: 40, filles34: 20, horloge30: 55, bibli32: 30, indices33: 20, filles33: 45, visite34: 30, toit34: 55, bancs35: 20, savants35: 35, femmes35: 15, recit35: 55, nuit35: 30, conseil36: 15, taches36: 45, rose36: 60, vendredi36: 45, soir36: 55, valise37: 25, lits37: 30, soupe37: 15, cadre37: 30, porte37: 30, micro38: 15, sac38: 62, question38: 60, silence38: 35, lot38: 15, chute39: 35, tableau39: 20, date39: 30, retour39: 20, gateau39: 60, cartable40: 60, enquete40: 30, oreilles40: 75, minaret40: 22, nuit40: 52 }
 
 export function Illustration({ decor, className = '' }: { decor: Decor; className?: string }) {
   const src = illustration('livre-' + decor)

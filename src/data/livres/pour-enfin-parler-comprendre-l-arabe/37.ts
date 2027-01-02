@@ -1,0 +1,212 @@
+/** Chapitre 37, « Notre maison » : *-nâ*, *-kum*, une famille entière au lit et le mot qui manquait à la porte. Les numéros sont ceux de `courses/…/37.json`. */
+import type { Story } from '../../livres'
+import { W } from './mots'
+import { HAMID, I, JADDI, c, choix, dire, ecrit, f, fr, note, oral, petit, r, scene } from './outils'
+
+export default {
+  host: 'Laylâ',
+  cover: {
+    decor: 'malades37',
+    text: [
+      'Il y a un cadre vide sur la porte, depuis le jour du bail. Cinq personnes ont proposé un mot. Aucun n’allait. *Bayt*, c’est n’importe quelle maison. *Baytî*, c’est la mienne, pas la tienne. Il manquait quelque chose de petit, au bout.',
+      'Ce matin, la famille entière éternue. On n’a jamais été aussi mal, ni aussi serrés. C’est sans doute pour cela que le mot va venir aujourd’hui. Deux lettres : *-nâ*. Notre.',
+    ],
+    people: [
+      { who: 'layla', text: 'a de la fièvre et un cadre vide.' },
+      { who: 'hamid', text: 'revient. Avec sa valise et sa voiture verte.' },
+      { who: 'maman', text: 'soigne tout le monde, éternue la dernière.' },
+    ],
+    goals: ['dire « notre maison » : *baytunâ*', 'souhaiter la guérison : *shafâka Llâh*', 'dire « nous » et « vous » : *naḥnu, antum*'],
+  },
+  scenes: [
+    scene(
+      'La valise',
+      'valise37',
+      [
+        'On frappe. Personne ne se lève. On frappe encore, puis une voix, derrière la porte :',
+        HAMID([0, 2], 'Que la paix soit sur vous.'),
+        'Laylâ connaît cette voix. Elle tombe du lit, court avec sa couverture sur les épaules, ouvre. Dr Ḥâmid est là, un peu bronzé, sa petite valise à la main.',
+        '— Je rentre de chez vous, dit-il. Je suis passé devant votre rue. J’ai habité trois semaines à côté de votre boulangerie. On m’a demandé d’où je venais. J’ai dit : de Médine. Et de Paris, un peu.',
+        HAMID([3], 'J’habite à Paris.'),
+        '— Vous ? s’étonne Ibrâhîm du fond de son lit.',
+        '— C’est ce que je répétais au téléphone. Chacun son tour.',
+      ],
+      choix(
+        'Qui revient ?',
+        'Écoute bien la porte.',
+        r('Dr Ḥâmid salue…', [fr('toute la famille', { ar: 'أَنْتُمْ', tr: 'antum' }), fr('un homme seul', { ar: 'أَنْتَ', tr: 'anta' })], 0, '*ʿalaykum*, sur vous tous.', { say: [0, 2] }),
+        r('Où habitait-il, là-bas ?', [fr('à Paris', { ar: 'أَسْكُنُ بِبَارِيس', tr: 'askunu bi-Bârîs' }), fr('à l’hôtel de Médine', { ar: 'الْمَدِينَةُ الْمُنَوَّرَةُ', tr: 'al-madîna al-munawwara' })], 0, '*askunu bi-Bârîs*, j’habite à Paris.', { say: [3] }),
+        r('*Antum*, c’est…', [fr('vous', { ar: 'أَنْتُمْ', tr: 'antum' }), fr('nous', { ar: 'نَحْنُ', tr: 'naḥnu' })], 0, '*antum*, vous ; *naḥnu*, nous.'),
+      ),
+      note(
+        'Nous et vous',
+        [f([3], 'J’habite à Paris.', 'أَسْكُنُ | askunu | j’habite', 'بِبَارِيس | bi-Bârîs | à Paris')],
+        ['*Sakana, yaskunu*, habiter. « À » une ville : *bi-* ou *fî*, les deux se disent.', '*Naḥnu* et *antum* existent seuls. Au bout d’un mot, ils deviennent *-nâ* et *-kum*.'],
+        { words: [{ say: { ar: 'نَحْنُ', tr: 'naḥnu' }, fr: 'nous' }, { say: { ar: 'أَنْتُمْ', tr: 'antum' }, fr: 'vous' }] },
+      ),
+    ),
+    scene(
+      'Qu’Allah te guérisse',
+      'lits37',
+      [
+        'Il pose la valise, il sort le stéthoscope. Il fait le tour des lits. À chacun, il dit la même chose, et pourtant jamais tout à fait.',
+        'À Yûsuf :',
+        HAMID([1, 0], 'Qu’Allah te guérisse (à un homme).'),
+        'À Laylâ :',
+        HAMID([1, 1], 'Qu’Allah te guérisse (à une femme).'),
+        'À toute la chambre, sur le pas de la porte :',
+        HAMID([1, 2], 'Qu’Allah vous guérisse.'),
+        '— C’est grave ? demande Papa, d’une toute petite voix.',
+        '— Un rhume. Le même pour cinq. C’est la première chose que vous partagez dans cette maison ?',
+        '— La deuxième, dit Ibrâhîm. Il y a eu le rose.',
+      ],
+      choix(
+        'Souhaite la guérison',
+        'Trois fins pour un même vœu.',
+        r('À Maman, qui tousse :', [c([1, 1]), c([1, 0])], 0, '*shafâki Llâh*, avec « i ».', { image: 'mere' }),
+        r('Écoute. À combien de personnes parle-t-on ?', [fr('à plusieurs', { ar: 'جَمْع', tr: 'jamʿ' }), fr('à une', { ar: 'وَاحِد', tr: 'wâḥid' })], 0, '*shafâkumu Llâh* : *-kum*, vous.', { say: [1, 2] }),
+        r('Et pour un absent, « qu’Allah le guérisse » ?', [c({ ar: 'شَفَاهُ الله', tr: 'shafâhu Llâh' }), c([1, 0])], 0, '*shafâhu Llâh*, avec *-hu*, lui.', { image: 'lit' }),
+      ),
+      note(
+        'Un vœu au passé',
+        [f([1, 0], 'Qu’Allah te guérisse (à un homme).', 'شَفَا | shafâ | qu’il guérisse', 'كَ | ka | toi', 'اللهُ | Llâh | Allah')],
+        ['Mot à mot : « Allah t’a guéri ». L’arabe fait ses vœux au passé, comme si c’était déjà arrivé. C’est une façon d’espérer.', '*Kum* prend un petit « u » pour glisser vers *Allâh* : *shafâkumu Llâh*.'],
+      ),
+    ),
+    scene(
+      'Le bon chemin',
+      'soupe37',
+      [
+        'Midi. On entend du bruit à la cuisine. Dr Ḥâmid n’a jamais su faire la cuisine. Il a appris à Paris, dans le petit appartement, en regardant le voisin par la fenêtre. Il fait une soupe. Il y met une carotte entière, parce que le voisin mettait des carottes. Personne ne lui avait dit de les couper.',
+        'Jaddî goûte. Il ferme les yeux.',
+        JADDI([2, 0], 'Qu’Allah te guide.'),
+        '— C’est bon ?',
+        '— C’est chaud, dit Jaddî, qui ne ment jamais. Puis il en redemande.',
+        HAMID([2, 1], 'Qu’Allah vous guide.'),
+        'La carotte passe d’une assiette à l’autre. Elle finit dans la cage de la poule.',
+      ],
+      choix(
+        'Deux vœux',
+        'Lequel est lequel ?',
+        r('« Qu’Allah vous guide » ?', [c([2, 1]), c([1, 2])], 0, '*yahdîkumu Llâh*. *Shafâkum*, c’est pour la guérison.'),
+        r('Écoute. Quel vœu ?', [fr('la guérison', { ar: 'شَفَاهُ الله', tr: 'shafâhu Llâh' }), fr('le bon chemin', [2, 0])], 1, '*yahdîka Llâh*, qu’Allah te guide.', { say: [2, 0] }),
+        r('Où est Dr Ḥâmid ?', [W.cuisine, W.chambre], 0, '*maṭbakh*, la cuisine.', { say: { ar: 'مَطْبَخ', tr: 'maṭbakh' } }),
+      ),
+      note(
+        'Guider',
+        [f([2, 0], 'Qu’Allah te guide.', 'يَهْدِي | yahdî | qu’il guide', 'كَ | ka | toi', 'اللهُ | Llâh | Allah')],
+        ['Tu connais ce verbe sans le savoir : *ihdinâ*, « guide-nous », dans al-Fâtiḥa. Et ce *-nâ*, à la fin… Regarde-le bien.'],
+      ),
+    ),
+    scene(
+      'Le mot',
+      'cadre37',
+      [
+        'Le soir, la fièvre tombe. Ibrâhîm montre à Dr Ḥâmid tout ce qui a changé : le canapé, les étiquettes, la fenêtre. Il parle, il parle, enroulé dans sa couverture.',
+        I([4], 'Notre nouvelle maison est proche de l’aéroport.'),
+        'Laylâ relève la tête.',
+        '— Répète.',
+        '— C’est proche de l’aéroport ?',
+        '— Avant.',
+        '— *Baytunâ* ?',
+        'Personne ne bouge. Papa regarde Maman. Yûsuf est déjà debout, il cherche le gros feutre. Ils arrivent devant la porte, tous, pieds nus, le nez rouge, et Laylâ décroche le cadre.',
+        'Elle n’écrit pas tout de suite. Elle fait d’abord écrire une lettre à chacun.',
+      ],
+      choix(
+        'Notre',
+        'Deux lettres au bout.',
+        r('« Notre maison » ?', [c([4]), c({ ar: 'بَيْتِي، أُمِّي، أَبِي، سَيَّارَتِي', tr: 'baytî, ummî, abî, sayyâratî', from: 0 })], 0, '*baytunâ*, avec *-nâ*.', { image: 'maison' }),
+        r('De quoi la maison est-elle proche ?', [W.aeroport, W.hopital], 0, '*mina l-maṭâri*, de l’aéroport.', { say: [4] }),
+        r('« Votre » ?', [c({ ar: 'ـكُمْ', tr: '-kum' }), c({ ar: 'ـنَا', tr: '-nâ' })], 0, '*-kum*, votre ; *-nâ*, notre.'),
+      ),
+      note(
+        'Notre maison',
+        [f([4], 'Notre nouvelle maison est proche de l’aéroport.', 'بَيْتُنَا | baytunâ | notre maison', 'الْجَدِيدُ | l-jadîdu | nouvelle', 'قَرِيبٌ | qarîbun | (est) proche', 'مِنَ الْمَطَارِ | mina l-maṭâri | de l’aéroport')],
+        ['*Baytunâ* est déjà bien connu : c’est la nôtre, on sait laquelle. Alors le mot qui le décrit prend *al-* : *baytunâ l-jadîdu*.', 'Ne l’écourte pas : *-nâ* est long. Avec un « na » court, ce serait autre chose.'],
+        { words: [{ say: { ar: 'ـنَا', tr: '-nâ' }, fr: 'notre, nos' }, { say: { ar: 'ـكُمْ', tr: '-kum' }, fr: 'votre, vos' }] },
+      ),
+    ),
+    scene(
+      'بَيْتُنَا',
+      'porte37',
+      [
+        'Ce n’est pas une belle écriture. Le ب est de Papa, un peu raide. Le ي est de Jaddî, qui s’est appliqué. Le ت est de Yûsuf. Le ن est de Maman. Pour l’alif, on a soulevé Ibrâhîm : il est monté de travers, très haut, il sort presque du cadre.',
+        'Laylâ a mis les voyelles. Elle a l’habitude de veiller sur les petits signes.',
+        'Dr Ḥâmid accroche le cadre. Il recule d’un pas, lit, relit. Il est rentré ce matin d’un pays où il répétait *j’habite à Paris* pour s’en convaincre.',
+        '— Je peux rester dîner ? demande-t-il.',
+        '— Lisez, dit Ibrâhîm. C’est écrit : *-nâ*. Vous êtes dedans.',
+      ],
+      oral(
+        'Chez nous',
+        dire('lit', { ar: 'كَيْفَ حَالُكَ / حَالُكِ', tr: 'kayfa ḥâluka / ḥâluki', from: 0 }, [1, 0], 'Comment vas-tu ? Qu’Allah te guérisse.'),
+        dire('maison', { ar: 'أَيْنَ بَيْتُ الْمُدَرِّسِ ؟ هُوَ بَعِيدٌ', tr: 'ayna baytu l-mudarrisi ? huwa baʿîdun', from: 0 }, [4], 'Où est la maison ? Notre nouvelle maison est proche de l’aéroport.'),
+        dire('avion', { ar: 'مِنْ أَيْنَ', tr: 'min ayna' }, [3], 'D’où ? J’habite à Paris.'),
+      ),
+    ),
+  ],
+  words: [
+    { place: 'Au lit', items: [W.lit, W.mere, W.famille, W.grandpere, W.hopital] },
+    { place: 'À la maison', items: [W.maison, W.cuisine, W.chambre, W.porte] },
+    { place: 'Ailleurs', items: [W.aeroport, W.avion, W.universite, W.voiture] },
+  ],
+  small: [petit({ ar: 'نَحْنُ', tr: 'naḥnu' }, 'nous'), petit({ ar: 'أَنْتُمْ', tr: 'antum' }, 'vous'), petit({ ar: 'ـنَا', tr: '-nâ' }, 'notre'), petit({ ar: 'ـكُمْ', tr: '-kum' }, 'votre'), petit({ ar: 'مَرِيض، مَرِيضَة', tr: 'marîḍ, marîḍa' }, 'malade'), petit({ ar: 'كُلِّيَّة', tr: 'kulliyya' }, 'une faculté'), petit({ ar: 'شَفَاهُ الله', tr: 'shafâhu Llâh' }, 'qu’Allah le guérisse')],
+  keep: [
+    '*-nâ*, notre ; *-kum*, votre.',
+    '*Baytunâ l-jadîdu* : le mot qui décrit prend *al-*.',
+    '*Shafâka, shafâki, shafâkumu Llâh* : toi, toi, vous.',
+    'Une maison devient la nôtre quand on y a éternué ensemble.',
+  ],
+  writing: {
+    copy: [[4], [3], [1, 0]],
+    tip: 'بَيْتُنَا : écris-le comme eux, une lettre par personne si tu peux. L’alif de la fin ne s’attache à rien après lui : il ferme la porte.',
+    dictation: [
+      ecrit([0, 2], 'Que la paix soit sur vous.'),
+      ecrit([1, 0], 'Qu’Allah te guérisse (à un homme).'),
+      ecrit([2, 1], 'Qu’Allah vous guide.'),
+      ecrit([3], 'J’habite à Paris.'),
+      ecrit([4], 'Notre nouvelle maison est proche de l’aéroport.'),
+    ],
+  },
+  challenge: [
+    r('« Notre » se dit…', [c({ ar: 'ـنَا', tr: '-nâ' }), c({ ar: 'ـكُمْ', tr: '-kum' })], 0, '*-nâ*.', { image: 'maison' }),
+    r('Écoute. Que souhaite-t-on ?', [fr('la guérison', { ar: 'مَرِيض، مَرِيضَة', tr: 'marîḍ, marîḍa' }), fr('un bon voyage', { ar: 'مَعَ السَّلَامَةِ', tr: 'maʿa s-salâmati' })], 0, '*shafâki Llâh*, à une femme malade.', { say: [1, 1] }),
+    r('Écoute. Comment est la maison ?', [fr('nouvelle', { ar: 'جَدِيدٌ', tr: 'jadîd' }), fr('vieille', { ar: 'الْقَاهِرَةُ مَدِينَةٌ قَدِيمَةٌ', tr: 'al-Qâhiratu madînatun qadîmatun' })], 0, '*al-jadîdu*, la nouvelle.', { say: [4] }),
+    r('Toute la famille tousse. Tu dis…', [c([1, 2]), c([1, 0])], 0, '*shafâkumu Llâh*.', { image: 'famille' }),
+    r('« Nous » ?', [c({ ar: 'نَحْنُ', tr: 'naḥnu' }), c({ ar: 'أَنْتُمْ', tr: 'antum' })], 0, '*naḥnu*.', { image: 'famille' }),
+    r('Écoute. Où habite-t-il ?', [fr('à Paris', { ar: 'أَسْكُنُ بِبَارِيس', tr: 'askunu bi-Bârîs' }), fr('à La Mecque', { ar: 'الْكَعْبَةُ فِي مَكَّةَ', tr: 'al-Kaʿbatu fî Makkata' })], 0, '*bi-Bârîs*, à Paris.', { say: { ar: 'أَسْكُنُ بِبَارِيس', tr: 'askunu bi-Bârîs' } }),
+  ],
+  verse: {
+    decor: 'lutrin',
+    title: 'Vous et moi',
+    before: 'Mon, ton, notre, votre : deux étiquettes suffisent parfois à tout dire. Voici le dernier verset d’une petite sourate que beaucoup d’enfants savent par cœur.',
+    ar: 'لَكُمْ دِينُكُمْ وَلِيَ دِينِ',
+    tr: 'lakum dînukum wa-liya dîni',
+    fr: 'À vous votre religion, et à moi ma religion.',
+    source: 'Coran, sourate al-Kâfirûn (109), verset 6',
+    recited: '109-006',
+    after: '*Lakum*, à vous ; *dînukum*, votre religion : deux fois *-kum*. *Dîni*, ma religion : l’étiquette *-î* s’est faite toute petite, un simple « i ». On s’arrête sur le « n » : *dîn*.',
+  },
+  next: 'Le lendemain, tout le monde est guéri, et le téléphone sonne. C’est la radio de Médine. Quelqu’un a inscrit la famille à un jeu. En direct. Ce soir. « Ce n’est pas moi », dit Marwân, avant qu’on lui ait posé la question.',
+  grammar: [
+    {
+      title: 'Toutes les étiquettes, enfin',
+      level: 2,
+      blocks: [
+        {
+          type: 'table',
+          head: ['En arabe', 'En français'],
+          rows: [
+            ['بَيْتِي (baytî)', 'ma maison'],
+            ['بَيْتُكَ، بَيْتُكِ (baytuka, baytuki)', 'ta maison (à lui, à elle)'],
+            ['بَيْتُهُ، بَيْتُهَا (baytuhu, baytuhâ)', 'sa maison (à lui, à elle)'],
+            ['بَيْتُنَا (baytunâ)', 'notre maison'],
+            ['بَيْتُكُمْ (baytukum)', 'votre maison'],
+            ['بَيْتُهُمْ، بَيْتُهُنَّ (baytuhum, baytuhunna)', 'leur maison (à eux, à elles)'],
+          ],
+        },
+        { type: 'p', text: 'Il n’en manque qu’une, « votre », pour un groupe de femmes. Elle arrive au chapitre 39.' },
+      ],
+    },
+  ],
+  terms: [{ ar: 'ضَمِيرٌ مُتَّصِلٌ', tr: 'ḍamîr muttaṣil', fr: 'le pronom attaché, l’étiquette' }],
+} satisfies Story
