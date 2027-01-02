@@ -242,16 +242,12 @@
    ]
   },
   {
-   "title": "Mots du texte et chiffres arabes",
+   "title": "Mots du texte",
    "level": 2,
    "blocks": [
     {
      "type": "p",
      "text": "Avec l'alif-lâm, le tanwîn disparaît : « un » devient « u »."
-    },
-    {
-     "type": "p",
-     "text": "L'image montre un cadran avec les chiffres arabes de 1 à 12. Il faut les apprendre. On les trouve dans beaucoup de livres, en bas de page dans certains exemplaires du Coran, et toujours pour les numéros des versets. Les connaître jusqu'à 12 suffit pour commencer."
     },
     {
      "type": "p",
@@ -277,9 +273,9 @@
    "fr": "Je pars à sept heures"
   },
   {
-   "ar": "١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠ ١١ ١٢",
+   "ar": "1 2 3 4 5 6 7 8 9 10 11 12",
    "tr": "",
-   "fr": "Les chiffres arabes de 1 à 12"
+   "fr": "Les nombres de 1 à 12"
   }
  ],
  "vocabulary": [

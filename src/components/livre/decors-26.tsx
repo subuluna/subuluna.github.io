@@ -18,8 +18,8 @@ export const [DECORS_26, LIEUX_26] = scenes({
       <Ob n="miroir" x={490} y={300} h={130} />
       <Ob n="rideau" x={340} y={210} h={120} />
       <Ob n="frigo" x={740} y={400} h={210} />
-      <Prix x={600} y={296} t="٧" />
-      <Prix x={380} y={262} t="٥" />
+      <Prix x={600} y={296} t="7" />
+      <Prix x={380} y={262} t="5" />
       <Nous h={178} />
     </Chez>
   ),

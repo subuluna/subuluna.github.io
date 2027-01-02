@@ -377,25 +377,6 @@ export default {
       blocks: [{ type: 'p', text: 'قَرِيبٌ (*qarîbun*) veut dire « proche », بَعِيدٌ (*baʿîdun*) « loin ». Placés après un nom, ils forment une phrase complète : مُحَمَّدٌ بَعِيدٌ, « Muḥammad est loin ».' }],
     },
     {
-      title: 'Les chiffres de 1 à 20',
-      level: 2,
-      blocks: [
-        { type: 'p', text: 'Voici les chiffres des livres arabes et des versets du Coran. Dans un nombre, ils se lisent comme les nôtres, de gauche à droite.' },
-        {
-          type: 'table',
-          head: ['1 à 5', '6 à 10', '11 à 15', '16 à 20'],
-          rows: [
-            ['1 : ١', '6 : ٦', '11 : ١١', '16 : ١٦'],
-            ['2 : ٢', '7 : ٧', '12 : ١٢', '17 : ١٧'],
-            ['3 : ٣', '8 : ٨', '13 : ١٣', '18 : ١٨'],
-            ['4 : ٤', '9 : ٩', '14 : ١٤', '19 : ١٩'],
-            ['5 : ٥', '10 : ١٠', '15 : ١٥', '20 : ٢٠'],
-          ],
-        },
-        { type: 'p', text: 'Le 5 est un petit rond, qu’on prend facilement pour un zéro. Le zéro arabe, lui, est un simple point. Dix s’écrit donc avec un trait et un point, et onze avec deux traits.' },
-      ],
-    },
-    {
       title: 'Bien prononcer',
       level: 2,
       blocks: [{ type: 'p', text: 'Donne à chaque lettre sa vraie place, même dans les mots faciles : *sarîrun*, avec un « i » long et un « r » roulé d’un seul coup de langue. Entraîne-toi aussi sur les prénoms : le *ḥ* de Ḥamîd, le *r* de Karîm.' }],

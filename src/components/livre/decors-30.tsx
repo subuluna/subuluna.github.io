@@ -5,11 +5,11 @@ import { LeSalon } from './decors-27'
 import { Table } from './quartier'
 import { EnRue, Chez, EnCuisine, DansLaNuit, Nous, Qui, Ob, Ici, scenes } from './lieux'
 
-/** Une horloge aux chiffres arabes ; `h` : l'heure pile. */
+/** Une horloge ; `h` : l'heure pile. */
 export const Horloge30 = ({ x, y, r, h }: { x: number; y: number; r: number; h: number }) => (
   <g transform={`translate(${x} ${y}) scale(${r / 100})`}>
     <circle r="100" fill="#fffdf6" stroke="#a9632f" strokeWidth="12" />
-    {['١٢', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩', '١٠', '١١'].map((c, i) => (
+    {['12', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11'].map((c, i) => (
       <text key={c} x={74 * Math.sin((i * Math.PI) / 6)} y={-74 * Math.cos((i * Math.PI) / 6) + 10} textAnchor="middle" fontSize="28" fontFamily="Amiri" fill="#26346f">{c}</text>
     ))}
     <path d="M0 0 V-58" stroke="#26346f" strokeWidth="6" strokeLinecap="round" />

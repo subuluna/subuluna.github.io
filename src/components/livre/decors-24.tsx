@@ -53,7 +53,7 @@ export const [DECORS_24, LIEUX_24] = scenes({
     </EnRue>
   ),
   premier24: (
-    <Etage n="١">
+    <Etage n="1">
       <Qui n="vendeur" x={640} y={430} h={222} z="grandpere" />
       <Compteur x={500} y={440} h={212} />
       <Qui n="faysal" x={360} y={438} h={130} z="garcon" />
@@ -61,7 +61,7 @@ export const [DECORS_24, LIEUX_24] = scenes({
     </Etage>
   ),
   deuxieme24: (
-    <Etage n="٢" portes={[290, 560]}>
+    <Etage n="2" portes={[290, 560]}>
       <Qui n="zaynab" x={330} y={432} h={206} />
       <Ob n="livre" x={392} y={370} h={50} />
       <Qui n="docteure" x={560} y={432} h={212} z="doctoresse" />
@@ -70,7 +70,7 @@ export const [DECORS_24, LIEUX_24] = scenes({
     </Etage>
   ),
   troisieme24: (
-    <Etage n="٣">
+    <Etage n="3">
       <Qui n="ali" x={600} y={432} h={214} z="frere" />
       <g transform="translate(478 250) rotate(-5)">
         <rect x="-58" y="-62" width="116" height="122" rx="6" fill="#fff" stroke="#e6cfa8" strokeWidth="3" />
@@ -82,7 +82,7 @@ export const [DECORS_24, LIEUX_24] = scenes({
     </Etage>
   ),
   quatrieme24: (
-    <Etage n="٤">
+    <Etage n="4">
       <Table x={520} y={350} w={260} h={80} />
       <Vue n="the" x={480} y={352} h={62} />
       <Vue n="dattes" x={572} y={352} h={54} />

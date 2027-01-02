@@ -61,7 +61,7 @@ export const [DECORS_27, LIEUX_27] = scenes({
     </EnRue>
   ),
   porte27: (
-    <Etage n="٥" portes={[]}>
+    <Etage n="5" portes={[]}>
       <path d="M470 344 V80 H690 V344 Z" fill="#7a4320" />
       <path d="M486 344 V96 H674 V344 Z" fill="#ffe7a8" />
       <Qui n="papa" x={548} y={350} h={236} z="pere" />

@@ -56,7 +56,7 @@ export const [DECORS_23, LIEUX_23] = scenes({
   palier23: (
     <Piece sol={334} haut="#f3e2c0" bas="#e0c391">
       <Ob n="porte" x={250} y={338} h={226} />
-      <Mot x={420} y={90} w={74} h={56} t={36}>٤</Mot>
+      <Mot x={420} y={90} w={74} h={56} t={36}>4</Mot>
       <Qui n="maitresse" x={560} y={430} h={214} z="mere" />
       <path d="M632 150 V404" stroke="#a9632f" strokeWidth="9" strokeLinecap="round" />
       <path d="M612 396 h40 l10 44 h-60 Z" fill="#e2b14a" />

@@ -44,7 +44,7 @@ export const [DECORS_22, LIEUX_22] = scenes({
       <path d="M0 440 h110 v-44 h110 v-44 h110 v-44 h110 v-44 h110 v-44 H800" stroke="#8b5530" strokeWidth="6" fill="none" />
       <path d="M20 330 L556 114 M60 420 V316 M170 376 V272 M280 332 V228 M390 288 V184 M500 244 V140" stroke="#7a4320" strokeWidth="6" />
       <Ob n="porte" x={722} y={224} h={180} />
-      <Mot x={500} y={24} w={70} h={56} t={38}>٥</Mot>
+      <Mot x={500} y={24} w={70} h={56} t={38}>5</Mot>
       <LeGrand x={620} y={222} h={100} />
       <Vue n="fille-oasis" x={410} y={310} h={132} flip />
       <Vue n="ibrahim" x={300} y={354} h={112} flip />

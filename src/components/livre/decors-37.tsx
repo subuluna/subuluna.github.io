@@ -16,7 +16,7 @@ export const [DECORS_37, LIEUX_37] = scenes({
     </EnChambre>
   ),
   valise37: (
-    <Etage n="٥" portes={[330]}>
+    <Etage n="5" portes={[330]}>
       <Ici z="porte" x={330} y={338} w={150} h={220} />
       <Qui n="hamid" x={560} y={438} h={226} />
       <g transform="translate(680 436)"><rect x="-44" y="-62" width="88" height="62" rx="8" fill="#a9632f" stroke="#6b3d1c" strokeWidth="4" /><path d="M-16 -62 v-14 h32 v14 M-44 -34 h88" stroke="#6b3d1c" strokeWidth="5" fill="none" /></g>
@@ -42,7 +42,7 @@ export const [DECORS_37, LIEUX_37] = scenes({
     </EnCuisine>
   ),
   cadre37: (
-    <Etage n="٥" portes={[560]}>
+    <Etage n="5" portes={[560]}>
       <Ici z="porte" x={560} y={338} w={150} h={220} />
       <rect x="604" y="150" width="130" height="84" rx="6" fill="#fffdf6" stroke="#a9632f" strokeWidth="8" />
       <Qui n="papa" x={360} y={438} h={222} />
@@ -52,7 +52,7 @@ export const [DECORS_37, LIEUX_37] = scenes({
     </Etage>
   ),
   porte37: (
-    <Etage n="٥" portes={[]}>
+    <Etage n="5" portes={[]}>
       <Halo x={420} y={210} r={210} force={0.6} />
       <Ob n="porte" x={420} y={440} h={330} />
       <Mot x={420} y={232} w={190} h={100} t={60} fond="#fffdf6" bord="#a9632f">بَيْتُنَا</Mot>

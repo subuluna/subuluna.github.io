@@ -185,11 +185,12 @@ export function Hub({ onPreview }: { onPreview: (book: Book) => void }) {
     <section id="accueil" aria-labelledby="accueil-titre" className="shell pt-6 pb-14 md:pt-10">
       <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <div>
-          <p className="font-display font-semibold text-mango">
-            <span lang="ar" dir="rtl" className="ml-1 text-2xl">
+          <p className="flex flex-wrap items-baseline gap-x-3 font-display text-[2rem] leading-tight font-semibold text-mango md:text-[2.5rem]">
+            <span lang="ar" dir="rtl">
               السَّلَامُ عَلَيْكُمْ
-            </span>{' '}
-            · Bienvenue !
+            </span>
+            <span aria-hidden>·</span>
+            <span className="text-[0.82em]">Bienvenue !</span>
           </p>
           <h1 id="accueil-titre" className="mt-1 text-4xl leading-tight font-semibold md:text-5xl">
             Quelle porte <span className="text-teal-deep night:text-teal"><span className="whitespace-nowrap">ouvres-tu</span> aujourd’hui ?</span>

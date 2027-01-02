@@ -2,7 +2,7 @@
  "n": 3,
  "slug": "cours-2-dhalika",
  "title": "Cours 2 : dhâlika, le démonstratif de l'éloigné",
- "summary": "Après une révision du vocabulaire du cours 1, l'enseignant présente ذَلِكَ, qui désigne ce qui est masculin, singulier et éloigné. On l'emploie dans l'affirmation comme dans la question, avec mâ, man et a-. Le cours se termine par quatre nouveaux mots et les chiffres arabes de 1 à 20.",
+ "summary": "Après une révision du vocabulaire du cours 1, l'enseignant présente ذَلِكَ, qui désigne ce qui est masculin, singulier et éloigné. On l'emploie dans l'affirmation comme dans la question, avec mâ, man et a-. Le cours se termine par quatre nouveaux mots.",
  "sections": [
   {
    "title": "Révision : traduire du français vers l'arabe",
@@ -102,16 +102,6 @@
     {
      "type": "p",
      "text": "L'exercice « اقْرَأْ وَاكْتُبْ » demande de lire puis de recopier quatre phrases. La conjugaison sera vue plus tard."
-    }
-   ]
-  },
-  {
-   "title": "Les chiffres arabes",
-   "level": 2,
-   "blocks": [
-    {
-     "type": "p",
-     "text": "L'enseignant affiche les chiffres arabes de 1 à 20 et demande de les apprendre par cœur. Le 5 est un petit rond, à ne pas confondre avec le point qui note le 0. Le 10 s'écrit avec un trait et un point, le 11 avec deux traits. Ces chiffres servent pour les exercices, les livres en arabe et les exemplaires du Coran entièrement en arabe."
     }
    ]
   }
@@ -224,8 +214,7 @@
   "ذَلِكَ désigne ce qui est masculin, singulier et éloigné, هَذَا ce qui est proche.",
   "La prolongation de ذَلِكَ, comme celle de هَذَا, se prononce mais ne s'écrit pas.",
   "Les questions se construisent de la même façon : مَا ذَلِكَ ؟ مَنْ ذَلِكَ ؟ أَذَلِكَ… ؟",
-  "On répond avec le même démonstratif que la question.",
-  "Il faut savoir lire les chiffres arabes de 1 à 20."
+  "On répond avec le même démonstratif que la question."
  ],
  "cards": [
   {

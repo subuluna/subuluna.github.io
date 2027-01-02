@@ -7,7 +7,7 @@ import { Chez, Qui, Ob, Mot, Tableau, scenes } from './lieux'
 
 export const [DECORS_39, LIEUX_39] = scenes({
   secret39: (
-    <Etage n="٢" portes={[]}>
+    <Etage n="2" portes={[]}>
       <path d="M400 338 V80 H700 V338 Z" fill="#7a4320" />
       <path d="M416 338 V96 H684 V338 Z" fill="#ffe7a8" />
       <Tableau x={450} y={110} w={210} h={100} mot="Bonjour" />
@@ -48,7 +48,7 @@ export const [DECORS_39, LIEUX_39] = scenes({
     </Chez>
   ),
   retour39: (
-    <Etage n="٢" portes={[300]}>
+    <Etage n="2" portes={[300]}>
       <Qui n="tante" x={440} y={436} h={208} />
       <Qui n="zaynab" x={540} y={440} h={206} />
       <Qui n="maitresse" x={640} y={436} h={208} />

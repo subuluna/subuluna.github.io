@@ -21,7 +21,7 @@ export function Logo() {
     <span className="flex items-center gap-2.5">
       <img src="/emblem.webp" alt="" width={277} height={182} className="h-10 w-auto shrink-0 drop-shadow-sm" />
       <span className="font-display text-2xl font-semibold text-ink max-[409px]:sr-only">Subuluna</span>
-      <span lang="ar" dir="rtl" className="hidden text-xl text-teal-deep sm:inline lg:max-xl:hidden night:text-teal">
+      <span lang="ar" dir="rtl" className="relative top-px hidden text-3xl leading-8 font-bold text-teal-deep sm:inline lg:max-xl:hidden night:text-teal">
         سُبُلُنَا
       </span>
     </span>

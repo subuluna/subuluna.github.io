@@ -2671,7 +2671,7 @@
     "phrases/ta2kulu-taquulu.mp3": {"text":"تَأْكُلُ، تَقُولُ","tr":"taʾkulu, taqûlu","where":"Chapitre 30","priority":5,"voice":"subuluna-cours","status":"validé","hash":"6ccfefcd6a9ba135"},
     "mots/yadhhabu.mp3": {"text":"يَذْهَبُ","tr":"yaḏhabu","where":"Chapitre 30","priority":5,"voice":"subuluna-cours","status":"validé","hash":"f0b18d91a6960fa7"},
     "mots/7aafila.mp3": {"text":"حَافِلَة","tr":"ḥâfila","where":"Chapitre 30","priority":5,"voice":"subuluna-cours","status":"validé","hash":"c4e5739275878a21"},
-    "phrases/texte-1anqnzo.mp3": {"text":"١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠ ١١ ١٢","say":"١، ٢، ٣، ٤، ٥، ٦، ٧، ٨، ٩، ١٠، ١١، ١٢","tr":"","where":"Chapitre 30","priority":5,"voice":"subuluna-cours","status":"validé","hash":"3bdb3e0911196c5a"},
+    "phrases/texte-1gpixpg.mp3": {"text":"1 2 3 4 5 6 7 8 9 10 11 12","say":"1، 2، 3، 4، 5، 6، 7، 8، 9، 10، 11، 12","tr":"","where":"Chapitre 30","priority":5,"voice":"subuluna-cours","status":"validé","hash":"3bdb3e0911196c5a"},
     "phrases/kitaabun_kitaabaani_kutubun.mp3": {"text":"كِتَابٌ / كِتَابَانِ / كُتُبٌ","say":"كِتَابٌ، كِتَابَانِ، كُتُبٌ","tr":"kitâbun / kitâbâni / kutubun","where":"Chapitre 31","priority":5,"voice":"subuluna-cours","status":"validé","hash":"b73463c4d39c7cdc"},
     "mots/jam3.mp3": {"text":"جَمْع","tr":"jamʿ","where":"Chapitre 31","priority":5,"voice":"subuluna-cours","status":"validé","hash":"a327acf788832e99"},
     "phrases/jadiidun_judud.mp3": {"text":"جَدِيدٌ / جُدُدٌ","say":"جَدِيدٌ، جُدُد","tr":"jadîdun / judud","where":"Chapitre 31","priority":5,"voice":"subuluna-cours","status":"validé","hash":"91b4479b9497e917"},

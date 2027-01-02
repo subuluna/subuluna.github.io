@@ -71,7 +71,7 @@ export const [DECORS_34, LIEUX_34] = scenes({
     </Chez>
   ),
   filles34: (
-    <Etage n="٣">
+    <Etage n="3">
       <Qui n="saida" x={420} y={438} h={176} z="fille" />
       <Qui n="fatima" x={510} y={436} h={164} />
       <Qui n="khadija" x={594} y={438} h={150} />

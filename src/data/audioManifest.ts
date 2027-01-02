@@ -80,11 +80,11 @@ const HINTS: Record<VowelKind, number> = { courte: 0.35, longue: 0.6, tanwin: 0.
 const RATES: Record<VowelKind, number> = { courte: 1, longue: 0.4, tanwin: 0.8 }
 
 const MARKS = /[\u064B-\u0652\u0670]/g
-/** Syllabes d'un mot vocalisé, comptées en temps : une par voyelle, une de plus par lettre de prolongation. Un nombre en chiffres (`١٢`) se dit en 1 s environ, pause comprise. */
+/** Syllabes d'un mot vocalisé, comptées en temps : une par voyelle, une de plus par lettre de prolongation. Un nombre en chiffres (`12`) se dit en 1 s environ, pause comprise. */
 function wordHint(ar: string): number {
   const vowels = ar.match(/[\u064B-\u0650]/g)?.length ?? 0
   const longs = ar.match(/\u064E[اى]|\u0650ي(?![\u064B-\u0650])|\u064Fو(?![\u064B-\u0650])|آ/g)?.length ?? 0
-  const numbers = ar.match(/[٠-٩]+/g)?.length ?? 0
+  const numbers = ar.match(/\d+/g)?.length ?? 0
   return Math.round((0.15 + 0.25 * (vowels + longs) + numbers + (/[\u064B-\u064D]/.test(ar) ? 0.15 : 0)) * 100) / 100
 }
 
@@ -125,7 +125,7 @@ export function readingOf(ar: string, tr: string): string {
     // Le trait d'allongement de `ـكُمْ` est une affaire d'écriture.
     .replace(/ـ/g, '')
     .replace(/\s*[/=+]\s*/g, '، ')
-    .replace(/([٠-٩])\s+(?=[٠-٩])/g, '$1، ')
+    .replace(/(\d)\s+(?=\d)/g, '$1، ')
     .replace(/\s+/g, ' ')
     .trim()
   // Sans translittération, rien ne dit comment le mot finit : il se lit tel quel.
