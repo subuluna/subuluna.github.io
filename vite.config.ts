@@ -68,7 +68,7 @@ function voixAudio(): Plugin {
 /** Cours ouverts en ligne : ceux dont tous les sons sont enregistrés et écoutés. Y ajouter un cours le publie à la mise en ligne suivante. */
 const EN_LIGNE = ['lire-l-arabe', 'pour-enfin-parler-comprendre-l-arabe']
 /** Un cours ouvert en ligne chapitre par chapitre : le dernier chapitre ouvert. Le site annonce que la suite arrive. */
-const CHAPITRES_EN_LIGNE: Record<string, number> = { 'pour-enfin-parler-comprendre-l-arabe': 21 }
+const CHAPITRES_EN_LIGNE: Record<string, number> = { 'pour-enfin-parler-comprendre-l-arabe': 27 }
 /** Portes de « Lire l'arabe » réécrites en livre et ouvertes en ligne. Une porte absente de la liste garde en ligne son ancienne version. */
 const PORTES_EN_LIGNE: number[] = Array.from({ length: 16 }, (_, i) => i + 1)
 

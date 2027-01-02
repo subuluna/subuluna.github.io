@@ -1,0 +1,235 @@
+/** Chapitre 23, « Ma maison, ta maison » : mon, ton, son, collés à la fin des mots, un déménagement et trop d'étiquettes. Les numéros sont ceux de `courses/…/23.json`. */
+import type { Story } from '../../livres'
+import { W } from './mots'
+import { I, L, Y, c, choix, dire, ecrit, f, fr, note, oral, petit, r, scene } from './outils'
+
+export default {
+  spelled: {"0": ["anâ dhahabtu ilâ l-masjidi"]},
+  host: 'Ibrâhîm',
+  cover: {
+    decor: 'bail23',
+    text: [
+      'Monsieur Ḥasan tient la clé très haut. Trois mains essaient de l’attraper. « C’est mon appartement ! » « Non, le mien ! » « J’ai dit la première ! »',
+      'En français, *mon* se met devant : ma maison. En arabe, il se colle derrière, comme une étiquette : *bayt*, *baytî*. Un son de plus, et la maison est à toi. Prépare-toi, on va étiqueter tout ce qui ne bouge pas.',
+    ],
+    people: [
+      { who: 'ibrahim', text: 'a trouvé un rouleau de deux cents étiquettes.' },
+      { who: 'yusuf', text: 'dit *mon* plus vite que son ombre.' },
+      { who: 'layla', text: 'remplit un papier très officiel.' },
+    ],
+    goals: ['dire « ma maison » : *baytî*', 'choisir entre *-ka*, *-ki*, *-hu*, *-hâ*', 'dire où tu habites'],
+  },
+  scenes: [
+    scene(
+      'Le papier officiel',
+      'papier23',
+      [
+        '— Un papier d’abord, dit monsieur Ḥasan. Nom, prénom, adresse actuelle.',
+        'Ils appellent Papa. Il dicte, sa voix saute un mot sur trois, mais il a préparé sa phrase, on l’entend tourner une page.',
+        L([1], 'J’habite à Paris.'),
+        'Laylâ répète tout haut pour le propriétaire, puis elle écrit. Son stylo ralentit sur *Bârîs*. Bientôt, cette ligne ne sera plus vraie. Elle ne sait pas si elle est contente ou si elle a un trou dans le ventre. Les deux, on dirait.',
+        '— Et sur la porte, je mets quel nom ? demande monsieur Ḥasan.',
+        'Il leur tend un petit cadre vide. Personne ne trouve le mot. *Mon* ne va pas, ils sont trop nombreux. *Ton* non plus. Laylâ glisse le cadre dans son cahier.',
+        '— On verra plus tard, dit-elle. Il nous manque un mot.',
+      ],
+      choix(
+        'Remplis la fiche',
+        'Une réponse par ligne.',
+        r('« J’habite à Paris. »', [c([1]), c([0])], 0, '*askunu bi-Bârîs*. Le *bi-* dit « à ».', { image: 'maison' }),
+        r('Qui parle, dans *askunu* ?', [fr('moi', { ar: 'أَنَا', tr: 'anâ' }), fr('lui', { ar: 'هُوَ', tr: 'huwa' })], 0, 'Le « a- » du début, c’est « je ».'),
+        r('Laylâ veut dire « le logement ».', [c({ ar: 'سَكَن', tr: 'sakan' }), c({ ar: 'سَكَتَ', tr: 'sakata' })], 0, '*sakan*, le logement. Tu y entends *askunu*.'),
+      ),
+      note(
+        'J’habite à…',
+        [f([1], 'J’habite à Paris.', 'أَسْكُنُ | askunu | j’habite', 'بِبَارِيس | bi-Bârîs | à Paris')],
+        ['*Fî* et *bi-* conviennent tous les deux pour une ville. *Bi-* se colle au mot.'],
+        { words: [{ say: { ar: 'أَسْكُنُ بِمَدِينَةِ بَارِيسَ', tr: 'askunu bi-madînati Bârîs' }, fr: 'J’habite dans la ville de Paris.' }, { say: { ar: 'أَنَا مِنْ فَرَنْسَا', tr: 'anâ min Faransâ' }, fr: 'Je suis de France.' }] },
+      ),
+    ),
+    scene(
+      'Deux cents étiquettes',
+      'etiquettes23',
+      [
+        'Le grand jour. Aḥmad a prêté des cartons, ʿAlî son dos, et Ibrâhîm s’est chargé des étiquettes. Une seule consigne : écrire sur chaque carton à qui il est.',
+        I([2, 0], 'Ma maison.'),
+        I([2, 1], 'Ma mère.'),
+        I([2, 2], 'Mon père.'),
+        I([2, 3], 'Ma voiture.'),
+        '— Ibrâhîm, dit Laylâ, tu ne peux pas coller « ma mère » sur un carton de casseroles.',
+        '— C’est pour elle.',
+        '— Et tu n’as pas de voiture.',
+        '— C’est pour plus tard.',
+        'À midi, il reste six étiquettes. Il y en a une sur la porte, une sur le robinet qui chante, une sur ʿAlî. Elle dit *akhî*, mon frère. ʿAlî refuse qu’on l’enlève.',
+      ],
+      choix(
+        'Colle « mon »',
+        'Un petit « î » à la fin, et c’est à toi.',
+        r('« Ma maison », c’est…', [c({ ar: 'بَيْتٌ', tr: 'baytun' }), c([2, 0])], 1, '*bayt* + *-î* = *baytî*.', { image: 'maison' }),
+        r('« Ma mère » ?', [c([2, 1]), c([2, 2])], 0, '*ummî*. *Abî*, c’est « mon père ».', { image: 'mere' }),
+        r('Lequel veut dire « mon livre » ?', [c({ ar: 'كِتَابِي', tr: 'kitâbî' }), c({ ar: 'كِتَابُهُ', tr: 'kitâbuhu' })], 0, '*kitâbî*, mon livre.', { image: 'livre' }),
+        r('Et qui est *akhî* ?', [fr('mon frère', { ar: 'أَخ', tr: 'akh' }), fr('ma sœur', { ar: 'أُخْتٌ', tr: 'ukhtun' })], 0, '*akh* + *-î* = *akhî*.', { image: 'frere' }),
+      ),
+      note(
+        'L’étiquette *-î*',
+        [f([2, 3], 'Ma voiture.', 'سَيَّارَةٌ | sayyâra | une voiture', 'ي | -î | mon, ma')],
+        [
+          '*-î* remplace la dernière voyelle : *baytun* devient *baytî*. Plus de *tanwîn*, plus de *al-* : la chose est à toi, cela suffit.',
+          'Si le mot finit par ة, le ت se réveille : *sayyâra*, *sayyâratî*.',
+        ],
+        { words: [{ say: { ar: 'أَخِي', tr: 'akhî' }, fr: 'mon frère' }, { say: { ar: 'كِتَابِي', tr: 'kitâbî' }, fr: 'mon livre' }, { say: { ar: 'صَدِيقِي', tr: 'ṣadîqî' }, fr: 'mon ami' }] },
+      ),
+    ),
+    scene(
+      'La dame du quatrième',
+      'palier23',
+      [
+        '*Boum*, fait un carton. *Boum, boum*, répond un manche à balai, sous le plancher.',
+        'On ouvre. Une petite dame se tient sur le palier, le balai au poing. Derrière sa jupe, un garçon les regarde avec un seul œil.',
+        L({ ar: 'أُمُّ كَرِيمٍ أَمَامَ الْبَابِ', tr: 'ummu karîmin amâma l-bâbi' }, 'La mère de Karîm est devant la porte.'),
+        '— C’est vous, les éléphants ?',
+        'Ibrâhîm veut arranger les choses. Il sort une étiquette et la tend à la dame, avec son plus beau sourire :',
+        I([3, 0], 'Ta maison.'),
+        '— *Baytuki*, corrige le garçon. C’est une dame.',
+        I([3, 1], 'Ta maison (à une femme).'),
+        'Umm Karîm regarde l’étiquette, puis le petit bonhomme couvert de colle. Elle pose son balai. Elle revient deux minutes plus tard avec un plateau de gâteaux à la semoule. « Les éléphants doivent manger », dit-elle.',
+      ],
+      choix(
+        'À lui ou à elle ?',
+        'Regarde à qui tu parles.',
+        r('Tu parles à Umm Karîm de sa maison.', [c([3, 0]), c([3, 1])], 1, '*baytuki*, avec « i » : tu parles à une femme.', { image: 'mere' }),
+        r('Tu parles à Karîm de la sienne.', [c([3, 0]), c([3, 1])], 0, '*baytuka*, avec « a » : tu parles à un garçon.', { image: 'garcon' }),
+        r('« Comment vas-tu ? » À une dame :', [c({ ar: 'كَيْفَ حَالُكَ؟ كَيْفَ حَالُكِ؟', tr: 'kayfa ḥâluka ? kayfa ḥâluki ?', from: 0 }), c({ ar: 'كَيْفَ حَالُكَ؟ كَيْفَ حَالُكِ؟', tr: 'kayfa ḥâluka ? kayfa ḥâluki ?', from: 1 })], 1, '*kayfa ḥâluki ?* La même étiquette, *-ki*.'),
+      ),
+      note(
+        'Ton, ta',
+        [f([3, 0], 'Ta maison (à un homme).', 'بَيْتُ | baytu | la maison', 'كَ | -ka | de toi, garçon'), f([3, 1], 'Ta maison (à une femme).', 'بَيْتُ | baytu | la maison', 'كِ | -ki | de toi, fille')],
+        ['Le français regarde la chose : *ton* sac, *ta* maison. L’arabe regarde la personne : *-ka* pour un garçon, *-ki* pour une fille.', 'Tu connaissais déjà ces étiquettes : *mâ smuka ?*, comment t’appelles-tu ? *Maʿaka*, avec toi.'],
+      ),
+    ),
+    scene(
+      'Ibrâhîm n’est plus là',
+      'noir23',
+      [
+        'Le soir, plus d’électricité. Dans l’escalier, il fait noir comme dans un four. On compte les têtes à tâtons. Laylâ, Yûsuf, ʿAlî, Aḥmad… Il en manque une petite.',
+        'On crie, on appelle. Au cinquième, au troisième, dans la rue. Rien. Yûsuf suit les étiquettes tombées sur les marches. *Baytî. Baytî. Baytî.* Elles descendent toutes.',
+        'Alors, en bas, une canne tape le sol, tranquille : *toc, toc*. Et deux ombres entrent, une grande, une toute petite.',
+        I([0], 'Moi, je suis parti à la mosquée.'),
+        '— Tout seul ? Dans le noir ?',
+        '— Avec Marwân.',
+        '— Tu as guidé Marwân dans l’escalier ? dit Laylâ, émue.',
+        '— Mais non, dit Ibrâhîm. Je ne voyais rien. C’est lui qui m’a guidé.',
+      ],
+      choix(
+        'Où étais-tu ?',
+        'Demande-le à Ibrâhîm.',
+        r('Où est-il allé ?', [W.mosquee, W.marche], 0, '*ilâ l-masjidi*, à la mosquée.', { say: [0] }),
+        r('Que veut dire *dhahabtu* ?', [fr('je suis parti', { ar: 'ذَهَبْتُ إِلَى الْحَمَّامِ', tr: 'dhahabtu ilâ l-ḥammâm' }), fr('il est parti', { ar: 'ذَهَبَ', tr: 'dhahaba' })], 0, '*dhahab-tu*. Le *-tu* de la fin, c’est « je ».'),
+        r('Marwân ne voit pas. Quel mot parle des yeux ?', [c({ ar: 'هَذِهِ أُذُنٌ وَهَذِهِ عَيْنٌ', tr: 'hâdhihi udhunun wa hâdhihi ʿaynun' }), c({ ar: 'هَذِهِ يَدٌ وَهَذِهِ رِجْلٌ', tr: 'hâdhihi yadun wa hâdhihi rijlun' })], 0, '*ʿaynun*, un œil.', { image: 'oeil' }),
+      ),
+      note(
+        'Moi, je…',
+        [f([0], 'Moi, je suis parti à la mosquée.', 'أَنَا | anâ | moi', 'ذَهَبْتُ | dhahabtu | je suis parti', 'إِلَى الْمَسْجِدِ | ilâ l-masjidi | à la mosquée')],
+        ['*Dhahabtu* suffit : le *-tu* dit déjà « je ». Si tu ajoutes *anâ*, tu insistes, comme « moi, je ».', 'Il y a donc deux sortes de pronoms. Les séparés vivent seuls : *anâ, anta, huwa*. Les attachés se collent à la fin d’un mot : *-î, -ka, -hu*.'],
+      ),
+    ),
+    scene(
+      'La dernière étiquette',
+      'mur23',
+      [
+        'La lumière revient d’un coup. Karîm est assis au milieu du salon vide. Il a tout rangé pendant qu’on cherchait. Les casseroles sont avec les casseroles. Sur chaque porte, il a corrigé les étiquettes.',
+        '— Là, c’est la chambre du petit, dit-il.',
+        Y([3, 2], 'Sa maison (à lui).'),
+        '— Là, celle de ta sœur.',
+        Y([3, 3], 'Sa maison (à elle).'),
+        '— Et cette pièce ? demande Laylâ devant la plus grande, celle qui a deux fenêtres.',
+        'Sur la porte, Karîm n’a rien écrit. Il y a juste deux petits bonshommes, dessinés au feutre, qui se tiennent par la main.',
+        '— Celle-là, dit-il, on attend qu’ils arrivent.',
+      ],
+      oral(
+        'À qui est-ce ?',
+        dire('maison', { ar: 'لِمَنْ هَذِهِ ؟ هَذِهِ لِخَالِدٍ', tr: 'liman hâdhihi ? hâdhihi li-Khâlidin', from: 0 }, { ar: 'بَيْتِي، أُمِّي، أَبِي، سَيَّارَتِي', tr: 'baytî, ummî, abî, sayyâratî', from: 0 }, 'C’est à qui ? Ma maison.'),
+        dire('mosquee', { ar: 'أَيْنَ ذَهَبْتَ؟', tr: 'ayna dhahabta ?' }, [0], 'Où es-tu parti ? Moi, je suis parti à la mosquée.'),
+        dire('garcon', { ar: 'أَيْنَ بَيْتُ الْمُدَرِّسِ ؟ هُوَ بَعِيدٌ', tr: 'ayna baytu l-mudarrisi ? huwa baʿîdun', from: 0 }, [3, 2], 'Tu montres celle du garçon : sa maison.'),
+        dire('fille', { ar: 'أَيْنَ بَيْتُ الْمُدَرِّسِ ؟ هُوَ بَعِيدٌ', tr: 'ayna baytu l-mudarrisi ? huwa baʿîdun', from: 0 }, [3, 3], 'Tu montres celle de la fille : sa maison.'),
+      ),
+      note(
+        'Son, sa',
+        [f([3, 2], 'Sa maison (à lui).', 'بَيْتُ | baytu | la maison', 'هُ | -hu | de lui'), f([3, 3], 'Sa maison (à elle).', 'بَيْتُ | baytu | la maison', 'هَا | -hâ | d’elle')],
+        ['En français, « sa maison » ne dit pas à qui. En arabe, on le sait tout de suite : *-hu* pour lui, *-hâ* pour elle.', '*Huwa* et *-hu*, *hiya* et *-hâ* : le même « h » des deux côtés.'],
+      ),
+    ),
+  ],
+  words: [
+    { place: 'Dans l’appartement', items: [W.maison, W.porte, W.chambre, W.cuisine, W.livre] },
+    { place: 'Les gens', items: [W.mere, W.pere, W.frere, W.garcon, W.fille] },
+    { place: 'Dehors', items: [W.voiture, W.mosquee, W.marche, W.oeil] },
+  ],
+  small: [petit({ ar: 'أَنَا', tr: 'anâ' }, 'moi, je'), petit({ ar: 'أَنْتَ', tr: 'anta' }, 'toi (garçon)'), petit({ ar: 'هُوَ', tr: 'huwa' }, 'lui, il'), petit({ ar: 'هِيَ', tr: 'hiya' }, 'elle'), petit({ ar: 'أُمِّي', tr: 'ummî' }, 'ma mère'), petit({ ar: 'أَبِي', tr: 'abî' }, 'mon père'), petit({ ar: 'أَخِي', tr: 'akhî' }, 'mon frère'), petit({ ar: 'سَكَن', tr: 'sakan' }, 'le logement'), petit({ ar: 'زَمِيل', tr: 'zamîl' }, 'un camarade')],
+  keep: [
+    '*-î*, mon ; *-ka*, ton (garçon) ; *-ki*, ton (fille) ; *-hu*, son (à lui) ; *-hâ*, son (à elle).',
+    'Avec une étiquette, plus de *al-* ni de *tanwîn* : *baytî*.',
+    'Le ة devient ت : *sayyâratî*, ma voiture.',
+    'On choisit l’étiquette d’après la personne, pas d’après la chose.',
+  ],
+  writing: {
+    copy: [[1], [0], [2, 3]],
+    tip: 'Dans سَيَّارَتِي, le ة rond s’est ouvert en ت pour tenir la main du ي. C’est toujours ainsi : ة n’existe qu’au bout d’un mot.',
+    dictation: [
+      ecrit([2, 0], 'Ma maison.'),
+      ecrit([3, 0], 'Ta maison (à un homme).'),
+      ecrit([3, 3], 'Sa maison (à elle).'),
+      ecrit([1], 'J’habite à Paris.'),
+      ecrit([0], 'Moi, je suis parti à la mosquée.'),
+    ],
+  },
+  challenge: [
+    r('Tu parles à Laylâ de sa maison.', [c([3, 1]), c([3, 0])], 0, '*baytuki* : tu parles à une fille.', { image: 'fille' }),
+    r('Tu parles de Laylâ, à Yûsuf.', [c([3, 2]), c([3, 3])], 1, '*baytuhâ*, sa maison à elle.', { image: 'fille' }),
+    r('« Ma voiture » s’écrit avec…', [fr('un ت ouvert', { ar: 'بَيْتِي، أُمِّي، أَبِي، سَيَّارَتِي', tr: 'baytî, ummî, abî, sayyâratî', from: 3 }), fr('un ة rond', { ar: 'سَيَّارَةٌ', tr: 'sayyâratun' })], 0, '*sayyâratî* : le ة s’est ouvert.', { image: 'voiture' }),
+    r('Écoute. À qui est ce livre ?', [fr('à lui', { ar: 'هُوَ', tr: 'huwa' }), fr('à elle', { ar: 'هِيَ', tr: 'hiya' })], 1, '*kitâbuhâ*, son livre à elle.', { say: { ar: 'كِتَابُهَا', tr: 'kitâbuhâ' } }),
+    r('Écoute. Qui est-ce ?', [fr('mon père', { ar: 'أَبِي', tr: 'abî' }), fr('ma mère', { ar: 'أُمِّي', tr: 'ummî' })], 1, '*ummî*.', { say: { ar: 'أُمِّي', tr: 'ummî' } }),
+    r('Tu réponds à « Où habites-tu ? »', [c([1]), c([0])], 0, '*askunu bi-…*, j’habite à…'),
+  ],
+  verse: {
+    decor: 'lutrin',
+    title: 'Ton cœur, ouvert',
+    before: 'Une étiquette est collée à la fin de ce verset. Tu la connais depuis ce matin : c’est *-ka*. Le Coran s’adresse ici au Prophète ﷺ.',
+    ar: 'أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ',
+    tr: 'a-lam nashraḥ laka ṣadraka',
+    fr: 'N’avons-Nous pas ouvert pour toi ta poitrine ?',
+    source: 'Coran, sourate ash-Sharḥ (94), verset 1',
+    recited: '094-001',
+    after: 'Deux fois *-ka* : *laka*, pour toi ; *ṣadraka*, ta poitrine. *Ṣadr* est l’endroit du cœur ; l’ouvrir, c’est l’apaiser. Le récitant s’arrête : on entend *ṣadrak*.',
+  },
+  next: 'Le lendemain, on frappe. Un homme avec un chapeau, une planchette et onze crayons. « Recensement ! Combien de personnes dans cet immeuble ? » Umm Karîm ouvre la bouche, la referme. Elle n’est plus très sûre.',
+  grammar: [
+    {
+      title: 'Les pronoms, séparés et attachés',
+      level: 2,
+      blocks: [
+        {
+          type: 'table',
+          head: ['Séparé', 'Attaché', 'Sens', 'Exemple'],
+          rows: [
+            ['أَنَا (anâ)', 'ي (-î)', 'moi, mon', 'بَيْتِي (baytî)'],
+            ['أَنْتَ (anta)', 'كَ (-ka)', 'toi, ton (garçon)', 'بَيْتُكَ (baytuka)'],
+            ['أَنْتِ (anti)', 'كِ (-ki)', 'toi, ton (fille)', 'بَيْتُكِ (baytuki)'],
+            ['هُوَ (huwa)', 'هُ (-hu)', 'lui, son', 'بَيْتُهُ (baytuhu)'],
+            ['هِيَ (hiya)', 'هَا (-hâ)', 'elle, son', 'بَيْتُهَا (baytuhâ)'],
+          ],
+        },
+      ],
+    },
+    {
+      title: 'La voyelle avant l’étiquette',
+      level: 2,
+      blocks: [
+        { type: 'p', text: 'Le nom garde sa voyelle du moment : *baytuka* tout seul, mais *fî baytika* après *fî*, « dans ta maison ». Seul *-î* l’avale toujours : *baytî*, *fî baytî*.' },
+      ],
+    },
+  ],
+  terms: [
+    { ar: 'ضَمِيرٌ مُنْفَصِلٌ', tr: 'ḍamîr munfaṣil', fr: 'pronom séparé' },
+    { ar: 'ضَمِيرٌ مُتَّصِلٌ', tr: 'ḍamîr muttaṣil', fr: 'pronom attaché' },
+  ],
+} satisfies Story

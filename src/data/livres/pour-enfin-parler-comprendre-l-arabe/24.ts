@@ -1,0 +1,237 @@
+/** Chapitre 24, « As-tu un frère ? » : les 12 exemples du cours, un recensement étage par étage et un ascenseur qui sert à autre chose. Les numéros sont ceux de `courses/…/24.json`. */
+import type { Story } from '../../livres'
+import { W } from './mots'
+import { ALI, DAME, FAYSAL, I, L, VOISIN, Y, c, choix, dire, ecrit, f, fr, note, oral, petit, r, scene } from './outils'
+
+export default {
+  spelled: {"2": ["a-laka ukhtun ?", "naʿam,", "lî ukhtun wâḥidatun"], "5": ["hâdhihi bintun ṭâlibatun,", "ismuhâ Zaynabu"], "6": ["Âminatu fî l-ghurfati wa-ummuhâ fî l-maṭbakhi"], "7": ["ʿÂʾishatu ṭabîbatun wa-ukhtuhâ mumarriḍatun"], "8": ["kharaja Muḥammadun mina l-faṣli wa-kharaja maʿahu zamîluhu"], "9": ["hâdhihi yadî,", "hâdhihi yaduka"], "10": ["ukhtî lahâ ṭiflun ṣaghîrun"], "11": ["ʿindî kitâbun,", "lî akhun"]},
+  host: 'Yûsuf',
+  cover: {
+    decor: 'planchette24',
+    text: [
+      'L’homme au chapeau s’appelle monsieur Fuʾâd. Il compte les gens. C’est son métier. Il a compté des rues entières, des villages, un paquebot. Mais cet immeuble-ci lui résiste : l’an dernier il a trouvé vingt-trois, l’année d’avant dix-neuf.',
+      'Il lui faut des aides. Yûsuf se propose avant même de savoir pour quoi. Étage après étage, on va demander à chacun son nom, sa ville, et s’il a un frère, une sœur, une voiture. En arabe, il y a deux façons de dire « j’ai ». Tu vas avoir besoin des deux.',
+    ],
+    people: [
+      { who: 'yusuf', text: 'porte la planchette. Il y tient.' },
+      { who: 'layla', text: 'dessine une petite tête par personne.' },
+      { who: 'ibrahim', text: 'compte aussi les chats.' },
+    ],
+    goals: ['demander « as-tu un frère ? » : *a-laka… ?*', 'demander « as-tu une voiture ? » : *a-ʿindaka… ?*', 'présenter une famille entière'],
+  },
+  scenes: [
+    scene(
+      'Rez-de-chaussée et premier',
+      'premier24',
+      [
+        '— Commençons par toi, dit monsieur Fuʾâd à un petit bonhomme assis sur la première marche, qui mange un gâteau.',
+        FAYSAL([0], 'Quel est ton nom ? Mon nom est Fayṣal.'),
+        '— Il n’habite pas ici ! dit Yûsuf. Il vient pour les gâteaux.',
+        'Monsieur Fuʾâd gomme. Au premier, un vieux monsieur ouvre, un tarbouche rouge sur la tête et une canne à pommeau.',
+        VOISIN([1], 'Je suis du Caire.'),
+        '— Votre nom ?',
+        '— Mon nom ? Il est long. Asseyez-vous.',
+        'Il est si long, avec tous les grands-pères dedans, que monsieur Fuʾâd use son premier crayon. Une personne au premier. On respire.',
+      ],
+      choix(
+        'Nom et ville',
+        'Remplis la première ligne.',
+        r('Tu demandes son nom à Fayṣal.', [c([0, 0]), c({ ar: 'أَيْنَ أَنْتَ؟ أَنَا فِي الْمَطَارِ', tr: 'ayna anta ? anâ fî l-maṭâri', from: 0 })], 0, '*mâ smuka ?* Mot à mot : « quoi, ton nom ? »', { image: 'garcon' }),
+        r('Que répond-il ?', [c([0, 1]), c([1])], 0, '*ismî Fayṣalun* : *ism* + *-î*, mon nom.'),
+        r('D’où est le monsieur au tarbouche ?', [fr('du Caire', { ar: 'الْقَاهِرَة', tr: 'al-Qâhira' }), fr('de Médine', { ar: 'الْمَدِينَةُ الْمُنَوَّرَةُ', tr: 'al-madîna al-munawwara' })], 0, '*mina l-qâhirati*, du Caire.', { say: [1] }),
+      ),
+      note(
+        'Mon nom, ton nom',
+        [f([0, 0], 'Quel est ton nom ?', 'مَا | mâ | quoi', 'اسْمُكَ | smuka | ton nom'), f([0, 1], 'Mon nom est Fayṣal.', 'اسْمِي | ismî | mon nom (est)', 'فَيْصَلٌ | Fayṣalun | Fayṣal')],
+        ['Les étiquettes du chapitre 23 sont partout : *ismî*, *ismuka*, *ismuhâ*.', '*Ism* perd son « i » après une voyelle : *mâ smuka*. L’alif reste écrit.'],
+      ),
+    ),
+    scene(
+      'Le deuxième étage',
+      'deuxieme24',
+      [
+        'Au deuxième, deux portes. À la première, une jeune fille, un livre ouvert dans chaque main.',
+        L([5], 'Cette fille est une étudiante, son nom est Zaynab.'),
+        'C’est la grande sœur de Fayṣal ! Elle vient réviser chez son amie Âmina, au calme.',
+        L([6], 'Âmina est dans la chambre et sa mère dans la cuisine.'),
+        'Une de passage, deux qui habitent. À la porte d’en face, deux femmes en blouse mettent leurs chaussures en courant.',
+        I([7], 'ʿÂʾisha est médecin et sa sœur infirmière.'),
+        '— Vous avez une minute ?',
+        '— Non !',
+        'Elles sont déjà dans l’escalier. Monsieur Fuʾâd écrit : *deux, pressées*.',
+      ],
+      choix(
+        'Sa mère, sa sœur',
+        'Suis le *-hâ*.',
+        r('Où est la mère d’Âmina ?', [W.cuisine, W.chambre], 0, '*ummuhâ fî l-maṭbakhi*, sa mère est dans la cuisine.', { say: [6] }),
+        r('Quel est le métier de la sœur de ʿÂʾisha ?', [W.infirmiere, W.doctoresse], 0, '*ukhtuhâ mumarriḍatun*, sa sœur est infirmière.', { say: [7] }),
+        r('Comment s’appelle l’étudiante ?', [fr('Zaynab', { ar: 'زَيْنَبُ خَلْفَ الزَّهْرَةِ', tr: 'zaynabu khalfa z-zahrati' }), fr('Âmina', { ar: 'آمِنَةُ طَالِبَةٌ', tr: 'Âminatu ṭâlibatun' })], 0, '*ismuhâ Zaynabu*, son nom est Zaynab.', { say: [5] }),
+      ),
+      note(
+        'Une phrase, deux personnes',
+        [f([7], 'ʿÂʾisha est médecin et sa sœur infirmière.', 'عَائِشَةُ طَبِيبَةٌ | ʿÂʾishatu ṭabîbatun | ʿÂʾisha est médecin', 'وَأُخْتُهَا | wa-ukhtuhâ | et sa sœur', 'مُمَرِّضَةٌ | mumarriḍatun | (est) infirmière')],
+        ['*Ukhtuhâ*, « la sœur d’elle ». Le *-hâ* évite de répéter le nom.', 'Regarde *ʿÂʾishatu* et *Zaynabu* : pas de *tanwîn*. Les noms de femmes n’en prennent pas.'],
+      ),
+    ),
+    scene(
+      'Le troisième, chez ʿAlî',
+      'troisieme24',
+      [
+        'ʿAlî habite en face, mais il est au troisième, chez un voisin, à cause d’un robinet. Il répond pour tout le monde.',
+        Y([2], 'As-tu une sœur ? Oui, j’ai une seule sœur.'),
+        '— Elle vit loin. Elle a un petit, ajoute-t-il, et il sort une photo.',
+        ALI([10], 'Ma sœur a un petit enfant.'),
+        Y([3], 'As-tu une voiture ? Non, je n’ai pas de voiture.'),
+        '— Pourquoi tu dis *a-laka* pour ma sœur et *a-ʿindaka* pour la voiture ? demande ʿAlî, qui le sait très bien.',
+        'Yûsuf réfléchit, la planchette contre le cœur.',
+        '— Parce qu’une voiture, on peut la vendre.',
+        '— Et une sœur ?',
+        '— J’ai essayé. Personne n’en veut.',
+        'Laylâ fait semblant de ne pas avoir entendu. Pour l’instant.',
+      ],
+      choix(
+        'Deux façons d’avoir',
+        'Les gens d’un côté, les choses de l’autre.',
+        r('Tu demandes : as-tu une sœur ?', [c([2, 0]), c([3, 0])], 0, '*a-laka ukhtun ?* Pour la famille : *laka*.', { image: 'soeur' }),
+        r('Tu demandes : as-tu une voiture ?', [c([2, 0]), c([3, 0])], 1, '*a-ʿindaka sayyâratun ?* Pour une chose : *ʿindaka*.', { image: 'voiture' }),
+        r('Combien de sœurs a ʿAlî ?', [fr('une seule', { ar: 'وَاحِد', tr: 'wâḥid' }), fr('aucune', { ar: 'لَا', tr: 'lâ' })], 0, '*ukhtun wâḥidatun*, une seule sœur.', { say: [2, 1] }),
+        r('Il n’a pas de voiture. Que dit-il ?', [c([3, 1]), c([2, 1])], 0, '*mâ ʿindî*, je n’ai pas.', { image: 'voiture' }),
+      ),
+      note(
+        'J’ai',
+        [f([11, 0], 'J’ai un livre.', 'عِنْدِي | ʿindî | chez moi, j’ai', 'كِتَابٌ | kitâbun | un livre'), f([11, 1], 'J’ai un frère.', 'لِي | lî | à moi, j’ai', 'أَخٌ | akhun | un frère')],
+        ['Il n’y a pas de verbe « avoir » en arabe. On dit « chez moi, un livre » ou « à moi, un frère ».', '*ʿIndî* pour une chose, qui vient et qui part. *Lî* pour quelqu’un de la famille, qui reste.', 'Pour dire non : *mâ ʿindî*, je n’ai pas.'],
+      ),
+    ),
+    scene(
+      'Le quatrième, chez Umm Karîm',
+      'quatrieme24',
+      [
+        'Umm Karîm a sorti le thé. Quand on demande combien ils sont, elle répond « trois », et elle regarde la porte.',
+        DAME([4], 'Son père est en Algérie.'),
+        '— Il travaille là-bas, dit-elle. Il revient quand les dattes sont mûres.',
+        'Monsieur Fuʾâd hésite. Faut-il compter quelqu’un qui n’est pas là ? Il y a un silence. Puis il écrit *trois*, sans gommer.',
+        '— Et Karîm, où est-il ?',
+        '— À l’école, non ?',
+        I([8], 'Muḥammad est sorti de la classe et son camarade est sorti avec lui.'),
+        '— Son camarade, c’était Karîm ! dit Ibrâhîm. Je les ai vus.',
+        'Umm Karîm pose la théière. Il n’est pas rentré. Il ne rentre jamais tout de suite. Et il ne veut jamais dire où il va.',
+      ],
+      choix(
+        'Qui est où ?',
+        'Aide Umm Karîm.',
+        r('Où est le père de Karîm ?', [fr('en Algérie', { ar: 'أَبُوهُ فِي الْجَزَائِرِ', tr: 'abûhu fî l-jazâʾiri' }), fr('au Caire', { ar: 'الْقَاهِرَة', tr: 'al-Qâhira' })], 0, '*fî l-jazâʾiri*, en Algérie.', { say: [4] }),
+        r('Qui est sorti avec Muḥammad ?', [fr('son camarade', { ar: 'زَمِيل', tr: 'zamîl' }), fr('son frère', { ar: 'أَخ', tr: 'akh' })], 0, '*zamîluhu*, son camarade.', { say: [8] }),
+        r('« Avec lui » se dit…', [c({ ar: 'مَعَهُ', tr: 'maʿahu' }), c({ ar: 'مَعَ', tr: 'maʿa' })], 0, '*maʿa* + *-hu*.'),
+      ),
+      note(
+        'Un père un peu spécial',
+        [f([4], 'Son père est en Algérie.', 'أَبُوهُ | abûhu | son père (est)', 'فِي الْجَزَائِرِ | fî l-jazâʾiri | en Algérie')],
+        ['*Ab*, le père, glisse un long « û » avant l’étiquette : *abûhu*, *abûka*, *abûhâ*. Pareil pour *akh*, le frère : *akhûhu*, *akhûka*.', 'Une exception, la plus douce : « mon père » reste *abî*, « mon frère » reste *akhî*.'],
+      ),
+    ),
+    scene(
+      'Un de trop',
+      'ascenseur24',
+      [
+        'Au cinquième, on compte les cartons. Au-dessus, Marwân fait compter ses radios. Laylâ additionne les petites têtes. Dix-huit. Monsieur Fuʾâd additionne les noms. Dix-sept.',
+        '— Il y a quelqu’un de trop, dit-il, tout pâle. Chaque année, il y a quelqu’un de trop.',
+        'C’est alors qu’Ibrâhîm voit la lumière. Un fil jaune, tout fin, sous la porte de l’ascenseur en panne.',
+        'On tire à trois. Dedans, il y a un tapis, une lampe, douze livres, et Karîm, un crayon derrière l’oreille.',
+        '— C’est mon bureau, dit-il, très rouge. Chez moi, il y a le bruit. Ici, je travaille.',
+        'Il leur tend la main. Une grande main d’encre bleue. Yûsuf lui tend la sienne.',
+        Y([9], 'Ceci est ma main, ceci est ta main.'),
+        'Monsieur Fuʾâd efface *panne* et écrit : *bureau de Karîm*. Puis il regarde ses onze crayons, il en choisit un, tout neuf, et il le pose sur le tapis.',
+      ],
+      oral(
+        'La fiche de l’immeuble',
+        dire('garcon', [0, 0], [0, 1], 'Quel est ton nom ? Mon nom est Fayṣal.'),
+        dire('soeur', [2, 0], [2, 1], 'As-tu une sœur ? Oui, j’ai une seule sœur.'),
+        dire('voiture', [3, 0], [3, 1], 'As-tu une voiture ? Non, je n’ai pas de voiture.'),
+      ),
+    ),
+  ],
+  words: [
+    { place: 'Dans l’immeuble', items: [W.chambre, W.cuisine, W.chaise, W.livre, W.cahier, W.cle] },
+    { place: 'La famille', items: [W.soeur, W.frere, W.mere, W.pere, W.bebe, W.garcon] },
+    { place: 'Et puis', items: [W.doctoresse, W.infirmiere, W.voiture, W.main, W.chien] },
+  ],
+  small: [petit({ ar: 'عِنْدِي', tr: 'ʿindî' }, 'j’ai (une chose)'), petit({ ar: 'اسْمِي', tr: 'ismî' }, 'mon nom'), petit({ ar: 'مَعَهُ', tr: 'maʿahu' }, 'avec lui'), petit({ ar: 'وَاحِد', tr: 'wâḥid' }, 'un, un seul'), petit({ ar: 'نَعَمْ', tr: 'naʿam' }, 'oui'), petit({ ar: 'زَمِيل', tr: 'zamîl' }, 'un camarade'), petit({ ar: 'مِنْدِيل', tr: 'mindîl' }, 'un mouchoir'), petit({ ar: 'حَقِيبَة', tr: 'ḥaqîba' }, 'un sac, un cartable'), petit({ ar: 'أَبِي', tr: 'abî' }, 'mon père')],
+  keep: [
+    '*ʿIndî kitâbun*, j’ai un livre ; *lî akhun*, j’ai un frère.',
+    '*A-laka… ?* et *a-ʿindaka… ?* : as-tu… ?',
+    '*Mâ ʿindî* : je n’ai pas.',
+    '*Abûhu*, son père ; *abî*, mon père.',
+  ],
+  writing: {
+    copy: [[0, 1], [2, 1], [5]],
+    tip: '*Yad*, la main, est un mot féminin, sans ة pour te prévenir. Tu le vois à *hâdhihi* : هَذِهِ يَدِي. Beaucoup de choses qui vont par deux dans le corps sont féminines.',
+    dictation: [
+      ecrit([0, 1], 'Mon nom est Fayṣal.'),
+      ecrit([11, 0], 'J’ai un livre.'),
+      ecrit([1], 'Je suis du Caire.'),
+      ecrit([10], 'Ma sœur a un petit enfant.'),
+      ecrit([6], 'Âmina est dans la chambre et sa mère dans la cuisine.'),
+    ],
+  },
+  challenge: [
+    r('« J’ai un frère. »', [c([11, 1]), c([11, 0])], 0, '*lî akhun*. Pour la famille, *lî*.', { image: 'frere' }),
+    r('« J’ai un livre. »', [c([11, 1]), c([11, 0])], 1, '*ʿindî kitâbun*. Pour une chose, *ʿindî*.', { image: 'livre' }),
+    r('Écoute. Qui a un petit enfant ?', [W.soeur, W.pere], 0, '*ukhtî lahâ ṭiflun*, ma sœur a un enfant.', { say: [10] }),
+    r('« Ta main » se dit…', [c([9, 1]), c([9, 0])], 0, '*hâdhihi yaduka*, ceci est ta main.', { image: 'main' }),
+    r('« Son père » (à lui) :', [c({ ar: 'أَبِي', tr: 'abî' }), c({ ar: 'أَبُوهُ فِي الْجَزَائِرِ', tr: 'abûhu fî l-jazâʾiri' })], 1, '*abûhu*, avec un long « û ».', { image: 'pere' }),
+    r('Qui dit « Je suis du Caire » ?', [c([1]), c([0, 1])], 0, '*anâ mina l-qâhirati*.'),
+  ],
+  verse: {
+    decor: 'lutrin',
+    title: 'Hârûn, mon frère',
+    before: 'Moûsâ, sur lui la paix, reçoit une grande mission. Il a peur de ne pas savoir bien parler. Il demande de l’aide à son Seigneur, et il donne un nom. Le mot *akhî*, tu sais le lire.',
+    ar: 'هَارُونَ أَخِي',
+    tr: 'hârûna akhî',
+    fr: '… Hârûn, mon frère.',
+    source: 'Coran, sourate Ṭâ-Hâ (20), verset 30',
+    recited: '020-030',
+    after: '*Akh*, un frère, et l’étiquette *-î* : *akhî*, « mon frère ». Deux mots, et l’on sait tout de suite à qui il fait confiance.',
+  },
+  next: 'Vendredi, il se passe quelque chose de bizarre. Ḥâmid… non, pas Ḥâmid. Un autre Ḥâmid, au deuxième, sort avec Khâlid. Le docteur part avec l’ingénieur. Le maître s’enferme avec le directeur. Tout le monde sort par deux, et personne ne veut dire pourquoi.',
+  grammar: [
+    {
+      title: 'Avoir, sans le verbe avoir',
+      level: 2,
+      blocks: [
+        {
+          type: 'table',
+          head: ['', 'Une chose', 'Une personne'],
+          rows: [
+            ['j’ai', 'عِنْدِي (ʿindî)', 'لِي (lî)'],
+            ['tu as (garçon)', 'عِنْدَكَ (ʿindaka)', 'لَكَ (laka)'],
+            ['tu as (fille)', 'عِنْدَكِ (ʿindaki)', 'لَكِ (laki)'],
+            ['il a', 'عِنْدَهُ (ʿindahu)', 'لَهُ (lahu)'],
+            ['elle a', 'عِنْدَهَا (ʿindahâ)', 'لَهَا (lahâ)'],
+          ],
+        },
+        { type: 'p', text: 'Pour poser la question, on colle *a-* devant : أَعِنْدَكَ ؟, أَلَكَ ؟ Pour dire non, on met *mâ* devant.' },
+      ],
+    },
+    {
+      title: 'Le père et le frère',
+      level: 2,
+      blocks: [
+        {
+          type: 'table',
+          head: ['', 'Le père', 'Le frère'],
+          rows: [
+            ['mon', 'أَبِي (abî)', 'أَخِي (akhî)'],
+            ['ton (garçon)', 'أَبُوكَ (abûka)', 'أَخُوكَ (akhûka)'],
+            ['son (à lui)', 'أَبُوهُ (abûhu)', 'أَخُوهُ (akhûhu)'],
+            ['son (à elle)', 'أَبُوهَا (abûhâ)', 'أَخُوهَا (akhûhâ)'],
+          ],
+        },
+      ],
+    },
+  ],
+  terms: [
+    { ar: 'مُذَكَّرٌ', tr: 'mudhakkar', fr: 'masculin' },
+    { ar: 'مُؤَنَّثٌ', tr: 'muʾannath', fr: 'féminin' },
+  ],
+} satisfies Story
