@@ -15,6 +15,13 @@ import { DECORS_11, LIEUX_11 } from './decors-11'
 import { DECORS_12, LIEUX_12 } from './decors-12'
 import { DECORS_13, LIEUX_13 } from './decors-13'
 import { DECORS_14, LIEUX_14 } from './decors-14'
+import { DECORS_15, LIEUX_15 } from './decors-15'
+import { DECORS_16, LIEUX_16 } from './decors-16'
+import { DECORS_17, LIEUX_17 } from './decors-17'
+import { DECORS_18, LIEUX_18 } from './decors-18'
+import { DECORS_19, LIEUX_19 } from './decors-19'
+import { DECORS_20, LIEUX_20 } from './decors-20'
+import { DECORS_21, LIEUX_21 } from './decors-21'
 import { Bureau, Chaise, Chat, Chien, Cle, Coq, Livre, Maison, Mosquee, Mouchoir, Pose, Qamis, Stylo, TeteChameau, TeteCheval } from './objets'
 import { Carnet, FIGURES, Livres, Personnage, Rouleau, Sacoche } from './personnages'
 
@@ -335,7 +342,7 @@ const Puits = () => (
   </>
 )
 
-export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05, ...DECORS_06, ...DECORS_07, ...DECORS_08, ...DECORS_09, ...DECORS_10, ...DECORS_11, ...DECORS_12, ...DECORS_13, ...DECORS_14 }
+export const DECORS = { arrivee: Arrivee, reveil: Reveil, pieges: Pieges, rue: Rue, cour: Cour, soir: Soir, puits: Puits, ...DECORS_01, ...DECORS_03, ...DECORS_04, ...DECORS_05, ...DECORS_06, ...DECORS_07, ...DECORS_08, ...DECORS_09, ...DECORS_10, ...DECORS_11, ...DECORS_12, ...DECORS_13, ...DECORS_14, ...DECORS_15, ...DECORS_16, ...DECORS_17, ...DECORS_18, ...DECORS_19, ...DECORS_20, ...DECORS_21 }
 export type Decor = keyof typeof DECORS
 
 /** Où toucher, dans chaque décor : [x, y, largeur, hauteur], sur 800 × 450. */
@@ -357,11 +364,18 @@ export const LIEUX: Partial<Record<Decor, Record<string, [number, number, number
   ...LIEUX_12,
   ...LIEUX_13,
   ...LIEUX_14,
+  ...LIEUX_15,
+  ...LIEUX_16,
+  ...LIEUX_17,
+  ...LIEUX_18,
+  ...LIEUX_19,
+  ...LIEUX_20,
+  ...LIEUX_21,
   soir: { porte: [28, 34, 162, 376], bureau: [196, 300, 194, 128], lit: [424, 154, 376, 296], etoile: [396, 48, 64, 64], livre: [508, 248, 204, 96] },
 }
 
 /** Une image est plus haute que son cadre : elle montre le haut, sauf si l'important est en bas. En unités du cadre, 70 au plus. */
-const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45, plan: 60, pieces: 50, cabinet: 30, dodo: 50, recre: 20, appel: 35, reportage: 30, globe: 10, montagne: 50, cle: 50, crac: 50, labas: 30, enhaut: 10, banc: 40, souslavoiture: 38, illuminee: 10, bonneporte: 15, entree: 42, nouvelles: 35, prenoms: 65, plateau10: 25, assis: 50, trottoir: 40, atelier: 30, pre: 50, chute: 60, neuf11: 65, voitures12: 45, banquette: 40, panne: 50, piquenique: 50, lever: 20, voisines: 20, festin: 30, oeuf13: 35, bleue: 40, couveuse: 20, album14: 40, derniere14: 40 }
+const REMONTE: Partial<Record<Decor, number>> = { photo: 72, hublot: 15, pierre: 30, desordre: 45, plan: 60, pieces: 50, cabinet: 30, dodo: 50, recre: 20, appel: 35, reportage: 30, globe: 10, montagne: 50, cle: 50, crac: 50, labas: 30, enhaut: 10, banc: 40, souslavoiture: 38, illuminee: 10, bonneporte: 15, entree: 42, nouvelles: 35, prenoms: 65, plateau10: 25, assis: 50, trottoir: 40, atelier: 30, pre: 50, chute: 60, neuf11: 65, voitures12: 45, banquette: 40, panne: 50, piquenique: 50, lever: 20, voisines: 20, festin: 30, oeuf13: 35, bleue: 40, couveuse: 20, album14: 40, derniere14: 40, vieilleporte: 40, boutique15: 30, ecole15: 10, oncle15: 50, echange: 40, valise16: 8, chambre16: 15, couloir16: 20, fermiere16: 15, priere16: 20, entree17: 45, dortoir: 30, lavabo: 30, coin17: 45, chemin17: 30, rang18: 10, riche18: 44, moineau18: 10, carte18: 30, bulletin18: 30, classe19: 20, stylo19: 35, recre19: 40, four19: 20, mot19: 28, classe20: 20, portail20: 35, chaise20: 45, arriere20: 45, oeufs20: 35, telephone21: 20, deux21: 30, specialiste21: 40, conte21: 18, retour21: 50 }
 
 export function Illustration({ decor, className = '' }: { decor: Decor; className?: string }) {
   const src = illustration('livre-' + decor)
